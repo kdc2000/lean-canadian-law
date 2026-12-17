@@ -1,0 +1,156 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasConditions.incarceration_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-5-3-incarceration",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "34a11245ceb6811dab049fdb47378c5a9652b6b591f34957869ac35965703bf4",
+    "interpretation_sha256": "0ef7e6179df769808e318ee062356415c1e09216dbefb2a282647e5ee3366cd5",
+    "declaration_fingerprint": "9d06920e290f9c0d2717845682ab42c9ed20c7953bd38ee00aa3ee3727f53c26",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "5906b45de0eebd6c08bdeef610fd45341aa916546d8bd12d7b34f790ce58f15b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-5-3-incarceration",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasConditions.incarceration_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "7696f1f4d06423b04a3b7578512cebcab842eb40afcffbef448e677398de15b1",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasConditions.incarceration_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.incarcerationReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-3-incarceration",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(3)",
+        "revision": "855cdfc",
+        "sha256": "e992fd7a4608bf46c9ebc908eb039ab3cada5a5cc4c04ea603240d9993c0b2ff",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(3)",
+        "revision": "855cdfc",
+        "sha256": "32e7352e544b22a9119e60cba4e7040a0604ea90366ff27d42bef420f6997cf4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-3-incarceration-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.incarcerationReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "place of the month in the period of incarceration, first month is 1": "c.incarcerationPeriodMonth",
+      "sentence to be served in a penitentiary by virtue of an Act of Parliament": "c.facts.contains .federalPenitentiarySentence",
+      "length of the sentence to be served in a prison, days": "c.prisonSentenceDays",
+      "province of the prison has an agreement under section 41": "c.facts.contains .provincialAgreementUnderDesdaS41"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.incarceration_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(3): the bar on payment for months of incarceration after the first, for a penitentiary sentence or a prison sentence over 90 days under a provincial agreement, on supplied findings and numbers. True means the bar applies. Not how the months are counted."
+  },
+  "envelope_id": "6ae79d2f65f9b58684cec56914e93b8ef9168e89193850ca355f0001e33174db"
+}

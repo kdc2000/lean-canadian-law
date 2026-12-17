@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-oas-6-census-information-v1",
+  "provision": "Old Age Security Act s. 6",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:6",
+      "language": "en",
+      "text": "Census statistics6Subject to the conditions specified in the regulations, the Minister is entitled, for the purpose of ascertaining the age of any pensioner or any applicant for a pension, to obtain from Statistics Canada, on request, any information respecting the age of a pensioner or applicant that is contained in the returns of any census taken more than thirty years before the date of the request.R.S., c. O-6, s. 3; 1970-71-72, c. 15, s. 39",
+      "sha256": "376ad9ca5fa6b38555f0c4829047f335f9ded5a3ca3f3572e96d57853c997abe"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:6",
+      "language": "fr",
+      "text": "Données de recensement6Sous réserve des conditions réglementaires, le ministre a le droit, pour vérifier l’âge d’un pensionné ou d’un demandeur, de s’adresser à Statistique Canada pour obtenir tous les renseignements pertinents recueillis lors de recensements antérieurs aux trente ans précédant la date de la demande.S.R., ch. O-6, art. 3; 1970-71-72, ch. 15, art. 39",
+      "sha256": "6475422b00000c45ffa02fe72ec94dbaf715c057ad44c2379c31481180c4767b"
+    }
+  ],
+  "readings": {
+    "en": "Subject to the conditions specified in the regulations, the Minister is entitled, for the purpose of ascertaining the age of any pensioner or any applicant for a pension, to obtain from Statistics Canada, on request, any information respecting the age of a pensioner or applicant that is contained in the returns of any census taken more than thirty years before the date of the request. Formal term: agePurpose and yearsSinceCensus > 30 and regulationConditions.",
+    "fr": "The French entitles the Minister, 'Sous réserve des conditions réglementaires' and 'pour vérifier l'âge d'un pensionné ou d'un demandeur', to obtain from Statistique Canada 'tous les renseignements pertinents recueillis lors de recensements antérieurs aux trente ans précédant la date de la demande'.",
+    "joint": "Both versions give the entitlement for the purpose of checking the age of a pensioner or applicant, subject to the regulations, and only for a census older than thirty years at the date of the request. A census taken exactly thirty years before is not covered."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "yearsSinceCensus is supplied so that it is above 30 exactly when the census was taken more than thirty years before the date of the request. A count that rounds any part year up does this. A count in completed years does not: thirty years and six months would be supplied as 30 and the evaluator would deny what the text allows."
+  ],
+  "unresolved": [
+    "The unit of the supplied count of years. The case record does not say whether part years are dropped. See the assumption and the competing reading recorded for this binding.",
+    "English limits the information to information respecting age contained in census returns. French says 'tous les renseignements pertinents'. The generated rule follows the English, and the condition proved here does not turn on the difference.",
+    "French 'd'un demandeur' is not limited to an applicant for a pension as the English is.",
+    "The conditions the regulations specify."
+  ],
+  "authorities": []
+}

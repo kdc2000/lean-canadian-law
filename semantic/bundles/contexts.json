@@ -644,5 +644,143 @@
     },
     "evaluator": "CaLaw.Rules.OasPensionEligibilityAmount.age75DeferredPartialPension",
     "correspondence": "CaLaw.Semantics.OasAmounts.age75DeferredPartialPension_eq_reference"
+  },
+  "calaw-oas-2-payment-period": {
+    "bundle": "interp-oas-2-payment-period-v1",
+    "sha256": "3e73871ba016c338e62f6c0f768df13af3af5f6ae9fbc3e30001d8b438ec1d32",
+    "input_context": [
+      "month is the month in relation to which the payment period is asked, written YYYYMM. A value below 190001 means no month was supplied, and the rule then does not apply.",
+      "The supplied number is a real calendar month. A value such as 199813 is not rejected."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.paymentPeriod_iff"
+  },
+  "calaw-oas-3-1b-full-pension-1977-cohort": {
+    "bundle": "interp-oas-3-1b-full-pension-1977-cohort-v1",
+    "sha256": "53f0d533a99d423ce7cc6746bdd3ccec26800630f06056cf3efff719a6692fa0",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "Ages are supplied in completed years, so 'has attained sixty-five years of age' is age >= 65 and 'had attained twenty-five years of age' is age on July 1, 1977 >= 25.",
+      "The aggregate presence before the ten years and the aggregate absences during them are supplied as exact whole numbers in the same unit. The case record names them in years. If part years were dropped before the comparison, the three-times test could come out differently from the text."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.cohort1977_iff"
+  },
+  "calaw-oas-3-1c-forty-years": {
+    "bundle": "interp-oas-3-1c-forty-years-v1",
+    "sha256": "963dba3df03123502d22e02b7084e9f20c1bdf237d7d86295c9303e68a3f9961",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "Age is supplied in completed years, so 'has attained sixty-five years of age' is age >= 65.",
+      "The aggregate period of residence after eighteen and before approval is supplied in completed years. Dropping a part year does not change whether the period is at least forty years."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.fortyYears_iff"
+  },
+  "calaw-oas-3-2-partial-pension-eligibility": {
+    "bundle": "interp-oas-3-2-partial-pension-eligibility-v1",
+    "sha256": "fc1e94d491bd3bc4cddd8b21fc7a64739d32b880ec105dee492ac59c5c4c06e4",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "Age is supplied in completed years, so 'has attained sixty-five years of age' is age >= 65.",
+      "The aggregate period of residence after eighteen and before approval is supplied in completed years. Dropping a part year does not change any of the three comparisons, with ten, twenty and forty years."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.partialPension_iff"
+  },
+  "calaw-oas-3-4-rounding": {
+    "bundle": "interp-oas-3-4-rounding-v1",
+    "sha256": "59e2a74e272ba49553fdc3b83de51353642f12e6fcb7602b900b1137b93698f5",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "The aggregate period is supplied in whole months, and 'a multiple of a year' is a multiple of twelve months. Days beyond whole months are dropped before the period is supplied, which does not change the rounded number of years."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.rounding_iff"
+  },
+  "calaw-oas-4-1-legal-status": {
+    "bundle": "interp-oas-4-1-legal-status-v1",
+    "sha256": "7d2f6e3437bada9693027a51badf4a08b13d85b88d8e82110ed648accc1cc50d",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.legalStatus_iff"
+  },
+  "calaw-oas-5-1-payment-prerequisites": {
+    "bundle": "interp-oas-5-1-payment-prerequisites-v1",
+    "sha256": "612c4c7def01ab8a282bef5df7c70a738b737dc0763d1ff29b720ce4b89e65c6",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "The application finding is true when an application has been made by or on behalf of the person, or is deemed made under subsection (2), or has been waived under subsection (4). The generated rule folds those two later subsections into the one finding."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.noPayment_iff"
+  },
+  "calaw-oas-5-1-prior-period": {
+    "bundle": "interp-oas-5-1-prior-period-v1",
+    "sha256": "6b25f359d8e059bc30de3354b7efafbae3dff9f5f011eb1642617b768c574cdf",
+    "input_context": [
+      "periodDay is a day in the period the payment would be for and approvalDay is the day the application is approved, both written YYYYMMDD. Such numbers are in calendar order. A period day below 19000101 means none was supplied, and the rule then does not apply.",
+      "A period that runs across the approval day is supplied day by day or split at that day.",
+      "The exception finding is supplied as true when a provision of the Act authorizes payment for the earlier period. The proof does not test it."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.priorPeriod_iff"
+  },
+  "calaw-oas-5-3-incarceration": {
+    "bundle": "interp-oas-5-3-incarceration-v1",
+    "sha256": "2e1e4b91bdc6ff5db0f687e490024c4f8f4c5bc4791e2a18232bfb9d319db187",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "month is the place of the month in the period of incarceration, counted from 1 for the first month. Zero means no month of incarceration was supplied, and the rule then does not apply.",
+      "The length of the prison sentence is supplied in whole days.",
+      "The agreement finding is about the province in which the prison is located."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.incarceration_iff"
+  },
+  "calaw-oas-6-census-information": {
+    "bundle": "interp-oas-6-census-information-v1",
+    "sha256": "fd28ebe243845e5cc66591c4c6ed6798d774cd479d83c360d6defc6465bad333",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "yearsSinceCensus is supplied so that it is above 30 exactly when the census was taken more than thirty years before the date of the request. A count that rounds any part year up does this. A count in completed years does not: thirty years and six months would be supplied as 30 and the evaluator would deny what the text allows."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.census_iff"
+  },
+  "calaw-oas-7-4-index-reduction": {
+    "bundle": "interp-oas-7-4-index-reduction-v1",
+    "sha256": "aba5d213718de80548b694d647b26775eabba0ab6e40e8ba093f0061eb6ba3c7",
+    "input_context": [
+      "first and second are the Consumer Price Index for the first and second adjustment quarters of the payment quarter, and dropBaseline is the index for the second adjustment quarter of the earlier payment quarter in which the drop occurred. Each is supplied as the index times 1000, as a whole number. Zero means not supplied.",
+      "dropBaseline is zero when no earlier drop is still in effect. It describes the drop that is in effect for the quarter being evaluated.",
+      "In the quarter that recovers from an earlier drop, second is supplied on the footing paragraph (b) requires, as the index of the earlier second adjustment quarter. The proof noAdjustment_recovery shows the evaluator then lets the adjustment resume. If the ordinary second adjustment quarter is supplied instead and its index is above the first, the evaluator reports no adjustment, as an example in the Lean file shows."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.noAdjustment_iff"
+  },
+  "calaw-oas-7.1-4-deferral-limit": {
+    "bundle": "interp-oas-7.1-4-deferral-limit-v1",
+    "sha256": "0904e0d95e25d79b983f956ccbc7d449417133daa33e1b7966dc11b8a056bf00",
+    "input_context": [
+      "month is the month being tested and attained70 is the month in which the person attains 70 years of age, both written YYYYMM. Such numbers are in calendar order. A value below 190001 means not supplied, and the paragraph that needs it then does not apply.",
+      "The paragraph (c) finding is supplied as true or false for the month. The proof does not test it."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasConditions.deferralLimit_iff"
   }
 }

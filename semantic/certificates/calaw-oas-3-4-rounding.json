@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasConditions.rounding_iff proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-3-4-rounding",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "5add63bad42ed2594230b4cea68fb8d66f9fcfabdb41ecd69675d9bd70a4ad9c",
+    "interpretation_sha256": "5f642586e7f3530f00982d616410b342a7b6e2652235b9f64fe5b61bb06714fa",
+    "declaration_fingerprint": "9d06920e290f9c0d2717845682ab42c9ed20c7953bd38ee00aa3ee3727f53c26",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "48c9668c71714a315d47e73a12416115491159812947a342f0dfc5f6e9ac9d4e"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-3-4-rounding",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasConditions.rounding_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "ce80e66bb9880a80bf3ab7691f18b6bcc75caf920f9f64fea0e333370ab2c814",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasConditions.rounding_iff proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.roundingReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-4-rounding",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(4)",
+        "revision": "855cdfc",
+        "sha256": "0b1c00a001f09d5d9b27110257bf627e89e9d39a6370717591ebbbd6ac05bc26",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(4)",
+        "revision": "855cdfc",
+        "sha256": "50f93a4579d6818aab5c52de230dd6d111c47706147fa0e883850985bb2e48b7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-4-rounding-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.roundingReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "calculating the amount of a partial monthly pension under subsection (3)": "c.facts.contains .calculatingPartialPensionUnderS3_3",
+      "aggregate period of residence, whole months": "c.canadaResAggregateMonths"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.rounding_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(4): whether rounding to the lower multiple of a year changes a supplied aggregate period in months, for the subsection (3) calculation. Not the rounded value as an output of the evaluator."
+  },
+  "envelope_id": "c280ca05be27260dd74c369fcf8b206e37ffa1f12521b0f0e60d126f2057ea5f"
+}

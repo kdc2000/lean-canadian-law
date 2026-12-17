@@ -2553,5 +2553,517 @@
     "route": "B",
     "dependencies": [],
     "expected_scope": "Section 7.1(6): the 10% increase of the supplied deferred partial monthly pension and the period in which it applies, on supplied dates. Not the subsection 7.1(2) calculation or the dates."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-2-payment-period",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-2-payment-period-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.paymentPeriodReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_2_PAYMENT_PERIOD c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month in relation to which the payment period is asked, YYYYMM": "c.yyyymm"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.paymentPeriod_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, payment period: whether a supplied month falls under paragraph (a), (b) or (c) of the definition, with the seams at April 1998 and July 1999. Not the identification of the resulting period."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-1b-full-pension-1977-cohort",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "c92e9b4abf2bbc3c3c830e03f6caf3152793ad14624eb491c762c5bed7207cc1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "5b36b9052f4530b92112daaf0a7d1a3de4c3f539860e72a52d167af272be522f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-1b-full-pension-1977-cohort-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.cohort1977Reference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "was a pensioner on July 1, 1977": "c.facts.contains .wasPensionerOn19770701",
+      "age in completed years on July 1, 1977": "c.ageYearsOn19770701",
+      "resided in Canada on July 1, 1977": "c.facts.contains .residedInCanadaOn19770701",
+      "had resided in Canada for any period after eighteen": "c.facts.contains .residedInCanadaAfter18Before19770701",
+      "possessed a valid immigration visa on July 1, 1977": "c.facts.contains .heldValidImmigrationVisaOn19770701",
+      "age in completed years": "c.ageYears",
+      "resided in Canada for the ten years immediately preceding approval": "c.facts.contains .residedInCanada10YearsPrecedingApproval",
+      "aggregate presence in Canada after eighteen and before those ten years": "c.presenceYearsBeforeFinal10",
+      "aggregate absences from Canada during those ten years": "c.absenceYearsDuringFinal10",
+      "resided in Canada for at least one year immediately preceding approval": "c.facts.contains .residedInCanada1YearPrecedingApproval"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.cohort1977_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(1)(b): the three cumulative conditions for a full pension for a person who was not a pensioner on July 1, 1977, on supplied findings, ages and aggregate periods. Not the findings themselves or the rest of the Act."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-1c-forty-years",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "c92e9b4abf2bbc3c3c830e03f6caf3152793ad14624eb491c762c5bed7207cc1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "5b36b9052f4530b92112daaf0a7d1a3de4c3f539860e72a52d167af272be522f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-1c-forty-years-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.fortyYearsReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1C c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "was a pensioner on July 1, 1977": "c.facts.contains .wasPensionerOn19770701",
+      "age in completed years": "c.ageYears",
+      "aggregate residence in Canada after eighteen and before approval, completed years": "c.canadaResYearsAfter18"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.fortyYears_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(1)(c): the three cumulative conditions for a full pension on forty years of residence, on a supplied finding, age and aggregate period. Not how residence is established or the rest of the Act."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-2-partial-pension-eligibility",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(2)",
+        "revision": "855cdfc",
+        "sha256": "1a0eb00322cd9fce3c7d7953054784cbbbd2261c035906d7ac95de8a434333b9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(2)",
+        "revision": "855cdfc",
+        "sha256": "c4d83d490365e1112fc8fcccbd1df03a6a296537a0a5721f553d05d93f089765",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-2-partial-pension-eligibility-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.partialPensionReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "eligible for a full monthly pension under subsection (1)": "c.facts.contains .eligibleForFullPensionUnderS3_1",
+      "age in completed years": "c.ageYears",
+      "aggregate residence in Canada after eighteen and before approval, completed years": "c.canadaResYearsAfter18",
+      "resident in Canada on the day preceding approval": "c.facts.contains .residentInCanadaOnDayPrecedingApproval"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.partialPension_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(2): the conditions for a partial pension, including the day-before-approval residence condition for an aggregate period under twenty years, on supplied findings, age and aggregate period. Not the amount, the findings themselves or the rest of the Act."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-4-rounding",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(4)",
+        "revision": "855cdfc",
+        "sha256": "0b1c00a001f09d5d9b27110257bf627e89e9d39a6370717591ebbbd6ac05bc26",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(4)",
+        "revision": "855cdfc",
+        "sha256": "50f93a4579d6818aab5c52de230dd6d111c47706147fa0e883850985bb2e48b7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-4-rounding-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.roundingReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "calculating the amount of a partial monthly pension under subsection (3)": "c.facts.contains .calculatingPartialPensionUnderS3_3",
+      "aggregate period of residence, whole months": "c.canadaResAggregateMonths"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.rounding_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(4): whether rounding to the lower multiple of a year changes a supplied aggregate period in months, for the subsection (3) calculation. Not the rounded value as an output of the evaluator."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-4-1-legal-status",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:4(1)",
+        "revision": "855cdfc",
+        "sha256": "3b8d1a56be517c808f4a0d2a319ed7412ae147b233943e8af77724489eb22c87",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:4(1)",
+        "revision": "855cdfc",
+        "sha256": "1da8748a7a14dba7226270ae84e13b3a97c9cd3f09d93e91413abf3dbceef9b7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-4-1-legal-status-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.legalStatusReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "was a pensioner on July 1, 1977": "c.facts.contains .wasPensionerOn19770701",
+      "Canadian citizen on the day preceding approval": "c.facts.contains .citizenOnDayPrecedingApproval",
+      "legally resident in Canada on the day preceding approval": "c.facts.contains .legallyResidentInCanadaOnDayPrecedingApproval",
+      "Canadian citizen on the day preceding the day of ceasing to reside in Canada": "c.facts.contains .citizenOnDayPrecedingCeasingResidence",
+      "legally resident in Canada on the day preceding the day of ceasing to reside in Canada": "c.facts.contains .legallyResidentInCanadaOnDayPrecedingCeasingResidence"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.legalStatus_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 4(1): the citizenship or legal residence requirement for a person who was not a pensioner on July 1, 1977, on supplied findings. True means the requirement applies and is met. Not the meaning of legal residence."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-1-payment-prerequisites",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-1-payment-prerequisites-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.noPaymentReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "qualified under subsection 3(1) or (2)": "c.facts.contains .qualifiedUnderS3_1OrS3_2",
+      "application made by or on behalf of the person, or deemed made, or waived": "c.facts.contains .applicationMadeOrDeemedOrWaived",
+      "application approved": "c.facts.contains .applicationApproved"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.noPayment_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(1), first branch: the bar on payment when qualification, application and approval are not all present, on three supplied findings. True means the bar applies. Not the findings themselves."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-1-prior-period",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-1-prior-period-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.priorPeriodReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "a day in the period the payment is in respect of, YYYYMMDD": "c.periodYyyymmdd",
+      "day on which the application is approved, YYYYMMDD": "c.approvalYyyymmdd",
+      "the Act provides for payment for the earlier period": "c.facts.contains .statutoryExceptionAuthorizesPriorPayment"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.priorPeriod_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(1), second branch: the bar on payment for a period before the day of approval, on supplied days and a supplied finding that no exception applies. True means the bar applies. Not the exceptions themselves."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-3-incarceration",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(3)",
+        "revision": "855cdfc",
+        "sha256": "e992fd7a4608bf46c9ebc908eb039ab3cada5a5cc4c04ea603240d9993c0b2ff",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(3)",
+        "revision": "855cdfc",
+        "sha256": "32e7352e544b22a9119e60cba4e7040a0604ea90366ff27d42bef420f6997cf4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-3-incarceration-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.incarcerationReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "place of the month in the period of incarceration, first month is 1": "c.incarcerationPeriodMonth",
+      "sentence to be served in a penitentiary by virtue of an Act of Parliament": "c.facts.contains .federalPenitentiarySentence",
+      "length of the sentence to be served in a prison, days": "c.prisonSentenceDays",
+      "province of the prison has an agreement under section 41": "c.facts.contains .provincialAgreementUnderDesdaS41"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.incarceration_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(3): the bar on payment for months of incarceration after the first, for a penitentiary sentence or a prison sentence over 90 days under a provincial agreement, on supplied findings and numbers. True means the bar applies. Not how the months are counted."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-6-census-information",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:6",
+        "revision": "855cdfc",
+        "sha256": "376ad9ca5fa6b38555f0c4829047f335f9ded5a3ca3f3572e96d57853c997abe",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:6",
+        "revision": "855cdfc",
+        "sha256": "6475422b00000c45ffa02fe72ec94dbaf715c057ad44c2379c31481180c4767b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-6-census-information-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.censusReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_6 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "request made to ascertain the age of a pensioner or applicant for a pension": "c.facts.contains .requestToAscertainAgeOfPensionerOrApplicant",
+      "years from the census to the date of the request": "c.yearsSinceCensus",
+      "conditions specified in the regulations are met": "c.facts.contains .oasRegulationConditionsSatisfied"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.census_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 6: the conditions on which the Minister is entitled to census age information, on two supplied findings and a supplied count of years since the census. Not the regulations or how the years are counted."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-7-4-index-reduction",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:7(4)",
+        "revision": "855cdfc",
+        "sha256": "3667ce96b3c7d6c57ee48f45cf0febc809e72f3570a269d3b427384d5d0c5e8d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:7(4)",
+        "revision": "855cdfc",
+        "sha256": "444eb2919cd6ca67787562ba253129427703e2ca49a0aab308640d48a3001f5f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-7-4-index-reduction-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.noAdjustmentReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_7_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "Consumer Price Index for the first adjustment quarter, times 1000": "c.cpiFirstAdjQuarterMilli",
+      "Consumer Price Index for the second adjustment quarter, times 1000": "c.cpiSecondAdjQuarterMilli",
+      "index for the second adjustment quarter of the earlier quarter where the drop occurred, times 1000, zero if none": "c.cpiDropQuarterSecondAdjQuarterMilli"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.noAdjustment_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 7(4): whether the subsection (2) adjustment is withheld for a payment quarter, because the index dropped in that quarter or because an earlier drop has not been recovered, on supplied index figures. True means no adjustment. Not the choice of baseline quarter or the adjusted amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-7.1-4-deferral-limit",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:7.1(4)",
+        "revision": "855cdfc",
+        "sha256": "243b3891d065b1e80f48c6715d2452d9215b37e8d7022ee1e993566f6a840190",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:7.1(4)",
+        "revision": "855cdfc",
+        "sha256": "d14ce0090670dc8c60cac37fd794e5b9d452e3af0cb9062c029a9c74b73df299",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-7.1-4-deferral-limit-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.deferralLimitReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_7_1_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month being tested, YYYYMM": "c.yyyymm",
+      "month in which the person attains 70, YYYYMM": "c.attained70Yyyymm",
+      "pension would not be paid or would be suspended in the month if the person were a pensioner": "c.facts.contains .monthWouldBeUnpaidOrSuspendedIfPensioner"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.deferralLimit_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 7.1(4): whether a month is excluded from the deferral increase, by date, by the month of attaining 70 or by a supplied finding under paragraph (c). True means the month does not count. Not the count of months or the increase."
   }
 ]

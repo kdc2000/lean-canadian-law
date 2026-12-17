@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-5-1-prior-period-v1",
+  "provision": "Old Age Security Act s. 5(1), second branch",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "en",
+      "text": "(1)No pension may be paid to any person unless that person is qualified under subsection 3(1) or (2), an application therefor has been made by or on behalf of that person and the application has been approved, and, except as provided in this Act, no pension may be paid to any person in respect of any period prior to the day on which that person’s application is approved.",
+      "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "fr",
+      "text": "(1)Pour toucher la pension, la personne qui y a droit aux termes du paragraphe 3(1) ou (2) doit faire agréer la demande qu’elle présente ou qui est présentée en son nom. Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi.",
+      "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812"
+    }
+  ],
+  "readings": {
+    "en": "Except as provided in this Act, no pension may be paid to any person in respect of any period prior to the day on which that person's application is approved. Formal term: 19000101 <= periodDay < approvalDay and not exceptionProvided.",
+    "fr": "The French says 'Le paiement de la pension n'est rétroactif que dans la mesure prévue par la présente loi.' It does not name the day of approval.",
+    "joint": "Both versions bar payment for the past except where the Act provides. The English fixes the line at the day the application is approved, and the French 'rétroactif' is read against the same day, the approval required by its first sentence. A day before the approval day is barred and the approval day itself is not."
+  },
+  "assumptions": [
+    "periodDay is a day in the period the payment would be for and approvalDay is the day the application is approved, both written YYYYMMDD. Such numbers are in calendar order. A period day below 19000101 means none was supplied, and the rule then does not apply.",
+    "A period that runs across the approval day is supplied day by day or split at that day.",
+    "The exception finding is supplied as true when a provision of the Act authorizes payment for the earlier period. The proof does not test it."
+  ],
+  "unresolved": [
+    "Which provisions of the Act provide otherwise, such as an earlier effective day of approval under section 8, and whether one applies.",
+    "The first branch of the subsection, on qualification, application and approval, which is a separate rule."
+  ],
+  "authorities": []
+}

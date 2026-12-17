@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-5-1-payment-prerequisites-v1",
+  "provision": "Old Age Security Act s. 5(1), first branch",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "en",
+      "text": "(1)No pension may be paid to any person unless that person is qualified under subsection 3(1) or (2), an application therefor has been made by or on behalf of that person and the application has been approved, and, except as provided in this Act, no pension may be paid to any person in respect of any period prior to the day on which that person’s application is approved.",
+      "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "fr",
+      "text": "(1)Pour toucher la pension, la personne qui y a droit aux termes du paragraphe 3(1) ou (2) doit faire agréer la demande qu’elle présente ou qui est présentée en son nom. Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi.",
+      "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812"
+    }
+  ],
+  "readings": {
+    "en": "No pension may be paid to any person unless that person is qualified under subsection 3(1) or (2), an application therefor has been made by or on behalf of that person and the application has been approved. Formal term: not (qualified and applicationMade and approved).",
+    "fr": "The French states the same three things as what the person must do: 'Pour toucher la pension, la personne qui y a droit aux termes du paragraphe 3(1) ou (2) doit faire agréer la demande qu'elle présente ou qui est présentée en son nom.'",
+    "joint": "Both versions make qualification, an application and its approval cumulative conditions of payment. The English states them as a bar and the French as a requirement. The rule is the bar: it applies when the three are not all met. The rule lists the three failures as alternatives, and the proof shows that is the same as denying the conjunction."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "The application finding is true when an application has been made by or on behalf of the person, or is deemed made under subsection (2), or has been waived under subsection (4). The generated rule folds those two later subsections into the one finding."
+  ],
+  "unresolved": [
+    "Whether the person is qualified under subsection 3(1) or (2). It is a supplied finding and is not derived here from section 3.",
+    "How a deemed or waived application satisfies the approval condition.",
+    "The second branch of the subsection, on periods before approval, which is a separate rule."
+  ],
+  "authorities": []
+}

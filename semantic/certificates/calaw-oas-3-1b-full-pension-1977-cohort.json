@@ -1,0 +1,160 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasConditions.cohort1977_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-3-1b-full-pension-1977-cohort",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "b7c394cdad91f6449b7294e80c19286adc05dbbe37a61330092fea32f5cd59ed",
+    "interpretation_sha256": "48130ea34e570b0abc4655fdff0c0e97da580ee7dea53a8fb58e7de2f9d17856",
+    "declaration_fingerprint": "9d06920e290f9c0d2717845682ab42c9ed20c7953bd38ee00aa3ee3727f53c26",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "4afb95b8a87a429dcdc1715d8d3451d89c1fe4e31d71e706a6495e00b6e0298a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-3-1b-full-pension-1977-cohort",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasConditions.cohort1977_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "f2f292c78df5f9d7b752a270de45a6906e025cbcbefcc115f06b080b1bc93297",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasConditions.cohort1977_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasConditions.cohort1977Reference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-1b-full-pension-1977-cohort",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "c92e9b4abf2bbc3c3c830e03f6caf3152793ad14624eb491c762c5bed7207cc1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "5b36b9052f4530b92112daaf0a7d1a3de4c3f539860e72a52d167af272be522f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-1b-full-pension-1977-cohort-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasConditions.cohort1977Reference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "was a pensioner on July 1, 1977": "c.facts.contains .wasPensionerOn19770701",
+      "age in completed years on July 1, 1977": "c.ageYearsOn19770701",
+      "resided in Canada on July 1, 1977": "c.facts.contains .residedInCanadaOn19770701",
+      "had resided in Canada for any period after eighteen": "c.facts.contains .residedInCanadaAfter18Before19770701",
+      "possessed a valid immigration visa on July 1, 1977": "c.facts.contains .heldValidImmigrationVisaOn19770701",
+      "age in completed years": "c.ageYears",
+      "resided in Canada for the ten years immediately preceding approval": "c.facts.contains .residedInCanada10YearsPrecedingApproval",
+      "aggregate presence in Canada after eighteen and before those ten years": "c.presenceYearsBeforeFinal10",
+      "aggregate absences from Canada during those ten years": "c.absenceYearsDuringFinal10",
+      "resided in Canada for at least one year immediately preceding approval": "c.facts.contains .residedInCanada1YearPrecedingApproval"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasConditions.cohort1977_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(1)(b): the three cumulative conditions for a full pension for a person who was not a pensioner on July 1, 1977, on supplied findings, ages and aggregate periods. Not the findings themselves or the rest of the Act."
+  },
+  "envelope_id": "1337b978de31f2552d7e0a9ca21b4454cb5416ae9f8e14d587800b929af5f154"
+}

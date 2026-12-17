@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 48,
-    "bindings": 50
+    "verified": 60,
+    "bindings": 62
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -47,7 +47,7 @@
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
-      "verified": 10
+      "verified": 22
     },
     "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)": {
       "encoded": 65,
@@ -947,7 +947,7 @@
       "act": "Old Age Security Act (O-9)",
       "block": "oas-pension-eligibility-amount",
       "encoded": 48,
-      "verified": 10
+      "verified": 22
     },
     {
       "act": "Old Age Security Act (O-9)",
@@ -1593,6 +1593,171 @@
         "How the month in which a person attains 75 years of age is determined from a date of birth.",
         "Which payment quarter a month belongs to.",
         "Rounding of the monthly amount to cents for payment. The proof keeps the exact fraction."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-2-payment-period",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PAYMENT-PERIOD",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 2, payment period: whether a supplied month falls under paragraph (a), (b) or (c) of the definition, with the seams at April 1998 and July 1999. Not the identification of the resulting period.",
+      "unresolved": [
+        "Which fiscal year, or which July to June period, contains the month. The evaluator reports only that one of the three paragraphs applies, not which paragraph or which period results.",
+        "The meaning of fiscal year, which comes from the Interpretation Act."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-1b-full-pension-1977-cohort",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(1)(b): the three cumulative conditions for a full pension for a person who was not a pensioner on July 1, 1977, on supplied findings, ages and aggregate periods. Not the findings themselves or the rest of the Act.",
+      "unresolved": [
+        "What counts as residence and as presence in Canada, which the regulations define.",
+        "What counts as a valid immigration visa on July 1, 1977.",
+        "The opening words 'Subject to this Act and the regulations', which bring in the rest of the Act, including sections 4 and 5.",
+        "'May be paid' in English against 'est payable' in French. The proof covers who qualifies, not whether payment is a discretion or an entitlement."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-1c-forty-years",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1C",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(1)(c): the three cumulative conditions for a full pension on forty years of residence, on a supplied finding, age and aggregate period. Not how residence is established or the rest of the Act.",
+      "unresolved": [
+        "What counts as residence and as presence in Canada, which the regulations define.",
+        "How the aggregate period is added up from separate periods of residence.",
+        "The opening words 'Subject to this Act and the regulations', which bring in the rest of the Act, including sections 4 and 5.",
+        "'May be paid' in English against 'est payable' in French. The proof covers who qualifies, not whether payment is a discretion or an entitlement."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-2-partial-pension-eligibility",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(2): the conditions for a partial pension, including the day-before-approval residence condition for an aggregate period under twenty years, on supplied findings, age and aggregate period. Not the amount, the findings themselves or the rest of the Act.",
+      "unresolved": [
+        "Whether the person is eligible for a full pension under subsection (1). It is a supplied finding and is not derived here from the three paragraphs of that subsection.",
+        "What counts as residence and as presence in Canada, which the regulations define.",
+        "The opening words 'Subject to this Act and the regulations', which bring in the rest of the Act, including sections 4 and 5.",
+        "'May be paid' in English against 'est payable' in French. The proof covers who qualifies, not whether payment is a discretion or an entitlement.",
+        "The amount of the partial pension, which subsection (3) gives."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-4-rounding",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(4): whether rounding to the lower multiple of a year changes a supplied aggregate period in months, for the subsection (3) calculation. Not the rounded value as an output of the evaluator.",
+      "unresolved": [
+        "The rounded number of years itself. The generated rule has no formula and the evaluator reports only whether rounding changes the period. The subsection (3) rule takes the rounded years as supplied.",
+        "How the aggregate period is added up from separate periods of residence."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-4-1-legal-status",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 4(1): the citizenship or legal residence requirement for a person who was not a pensioner on July 1, 1977, on supplied findings. True means the requirement applies and is met. Not the meaning of legal residence.",
+      "unresolved": [
+        "A result of false does not separate a person who fails the requirement from a person who was a pensioner on July 1, 1977, to whom it does not apply. The proof reads true as 'the requirement applies and is met' and shows separately that the evaluator returns false for every 1977 pensioner.",
+        "The requirement is necessary, not sufficient. Eligibility also needs section 3.",
+        "The meaning of legal residence, which regulations under subsection (2) give, and of Canadian citizen.",
+        "Which day is the day the person ceased to reside in Canada."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-1-payment-prerequisites",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(1), first branch: the bar on payment when qualification, application and approval are not all present, on three supplied findings. True means the bar applies. Not the findings themselves.",
+      "unresolved": [
+        "Whether the person is qualified under subsection 3(1) or (2). It is a supplied finding and is not derived here from section 3.",
+        "How a deemed or waived application satisfies the approval condition.",
+        "The second branch of the subsection, on periods before approval, which is a separate rule."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-1-prior-period",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-1B",
+      "competing": [
+        "The French sentence does not name the day against which payment is retroactive. The proof follows the English, which fixes it at the day the application is approved."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(1), second branch: the bar on payment for a period before the day of approval, on supplied days and a supplied finding that no exception applies. True means the bar applies. Not the exceptions themselves.",
+      "unresolved": [
+        "Which provisions of the Act provide otherwise, such as an earlier effective day of approval under section 8, and whether one applies.",
+        "The first branch of the subsection, on qualification, application and approval, which is a separate rule."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-3-incarceration",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(3): the bar on payment for months of incarceration after the first, for a penitentiary sentence or a prison sentence over 90 days under a provincial agreement, on supplied findings and numbers. True means the bar applies. Not how the months are counted.",
+      "unresolved": [
+        "How the months of a period of incarceration are counted, including when the first month ends.",
+        "What is a penitentiary, and what is a prison under the Prisons and Reformatories Act.",
+        "Resumption of payment on release, which section 9.2 governs."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-6-census-information",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-6",
+      "competing": [
+        "Years since the census counted in completed years versus counted so that any part year takes the count above the whole number. The text allows a census taken more than thirty years before the request, however little more. The proof takes the supplied count to be above 30 exactly in that case. With completed years the rule would be narrower than the text by up to a year."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 6: the conditions on which the Minister is entitled to census age information, on two supplied findings and a supplied count of years since the census. Not the regulations or how the years are counted.",
+      "unresolved": [
+        "The unit of the supplied count of years. The case record does not say whether part years are dropped. See the assumption and the competing reading recorded for this binding.",
+        "English limits the information to information respecting age contained in census returns. French says 'tous les renseignements pertinents'. The generated rule follows the English, and the condition proved here does not turn on the difference.",
+        "French 'd'un demandeur' is not limited to an applicant for a pension as the English is.",
+        "The conditions the regulations specify."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-7-4-index-reduction",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-7-4",
+      "competing": [
+        "In a recovery quarter, the second index supplied as the ordinary second adjustment quarter versus the one paragraph (b) deems. The correspondence holds on either footing because the reference reads the same supplied figure. Only the deemed footing gives the result the text intends in a recovery quarter, which noAdjustment_recovery proves."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 7(4): whether the subsection (2) adjustment is withheld for a payment quarter, because the index dropped in that quarter or because an earlier drop has not been recovered, on supplied index figures. True means no adjustment. Not the choice of baseline quarter or the adjusted amount.",
+      "unresolved": [
+        "Which earlier payment quarter supplies the baseline when the index drops in more than one quarter before it recovers.",
+        "The amount of the adjustment when it resumes, which subsection (2) gives with the deemed second adjustment quarter.",
+        "The Consumer Price Index figures themselves and their averaging over an adjustment quarter."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-7.1-4-deferral-limit",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-7.1-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 7.1(4): whether a month is excluded from the deferral increase, by date, by the month of attaining 70 or by a supplied finding under paragraph (c). True means the month does not count. Not the count of months or the increase.",
+      "unresolved": [
+        "Paragraph (c) itself: whether the pension would not be paid under subsection 5(3) or would be suspended under subsection 9(1) or (3). English frames it as 'if the person were a pensioner' and French as 'dans le cas d'un pensionné'. The finding is supplied, so the proof does not turn on the difference.",
+        "How the month in which a person attains 70 is determined from a date of birth.",
+        "The count of deferral months and the increase itself, which subsections (1) and (2) give."
       ]
     }
   ]

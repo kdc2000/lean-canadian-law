@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-oas-7-4-index-reduction-v1",
+  "provision": "Old Age Security Act s. 7(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:7(4)",
+      "language": "en",
+      "text": "Effect of reduction in Consumer Price Index(4)Where, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter,(a)no pension adjustment shall be made pursuant to subsection (2) in respect of that payment quarter; and(b)no pension adjustment shall be made pursuant to that subsection in respect of any subsequent payment quarter until, in relation to a subsequent payment quarter, the Consumer Price Index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the Consumer Price Index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a), in which case the second adjustment quarter that relates to the payment quarter referred to in that paragraph shall be deemed to be the second adjustment quarter that relates to that subsequent payment quarter.",
+      "sha256": "3667ce96b3c7d6c57ee48f45cf0febc809e72f3570a269d3b427384d5d0c5e8d"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:7(4)",
+      "language": "fr",
+      "text": "Baisse de l’indice(4)Si, pour un trimestre de paiement donné, l’indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles suivantes s’appliquent :a)la pension n’est pas rajustée pour le trimestre de paiement en question;b)le rajustement ne commence que pour le trimestre de paiement où l’indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l’alinéa a), ce second trimestre de rajustement étant réputé constituer le second trimestre de rajustement par rapport au trimestre de paiement où commence le rajustement.",
+      "sha256": "444eb2919cd6ca67787562ba253129427703e2ca49a0aab308640d48a3001f5f"
+    }
+  ],
+  "readings": {
+    "en": "Where, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter, (a) no pension adjustment shall be made under subsection (2) in respect of that payment quarter, and (b) no pension adjustment shall be made in respect of any subsequent payment quarter until, in relation to a subsequent payment quarter, the index for its first adjustment quarter is higher than the index for the second adjustment quarter of the payment quarter in paragraph (a), in which case that second adjustment quarter is deemed to be the second adjustment quarter of the subsequent payment quarter. Formal term: (0 < first < second) or (0 < dropBaseline and not (dropBaseline < first)).",
+    "fr": "The French has the same two rules: 'la pension n'est pas rajustée pour le trimestre de paiement en question', and 'le rajustement ne commence que pour le trimestre de paiement où l'indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l'alinéa a)', with the same deeming of the second adjustment quarter.",
+    "joint": "Both versions stop the adjustment for a payment quarter whose first index is lower than its second, and keep it stopped for later quarters until a quarter whose first index is higher than the second index of the quarter where the drop occurred. Equal indexes in the opening words are not a drop. In paragraph (b) an index equal to the earlier one is not higher, so the adjustment stays stopped."
+  },
+  "assumptions": [
+    "first and second are the Consumer Price Index for the first and second adjustment quarters of the payment quarter, and dropBaseline is the index for the second adjustment quarter of the earlier payment quarter in which the drop occurred. Each is supplied as the index times 1000, as a whole number. Zero means not supplied.",
+    "dropBaseline is zero when no earlier drop is still in effect. It describes the drop that is in effect for the quarter being evaluated.",
+    "In the quarter that recovers from an earlier drop, second is supplied on the footing paragraph (b) requires, as the index of the earlier second adjustment quarter. The proof noAdjustment_recovery shows the evaluator then lets the adjustment resume. If the ordinary second adjustment quarter is supplied instead and its index is above the first, the evaluator reports no adjustment, as an example in the Lean file shows."
+  ],
+  "unresolved": [
+    "Which earlier payment quarter supplies the baseline when the index drops in more than one quarter before it recovers.",
+    "The amount of the adjustment when it resumes, which subsection (2) gives with the deemed second adjustment quarter.",
+    "The Consumer Price Index figures themselves and their averaging over an adjustment quarter."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-oas-3-2-partial-pension-eligibility-v1",
+  "provision": "Old Age Security Act s. 3(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:3(2)",
+      "language": "en",
+      "text": "Payment of partial pension(2)Subject to this Act and the regulations, a partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection (1) and(a)has attained sixty-five years of age; and(b)has resided in Canada after attaining eighteen years of age and prior to the day on which that person’s application is approved for an aggregate period of at least ten years but less than forty years and, where that aggregate period is less than twenty years, was resident in Canada on the day preceding the day on which that person’s application is approved.",
+      "sha256": "1a0eb00322cd9fce3c7d7953054784cbbbd2261c035906d7ac95de8a434333b9"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:3(2)",
+      "language": "fr",
+      "text": "Pension partielle(2)Sous réserve des autres dispositions de la présente loi et de ses règlements, une pension partielle est payable aux personnes qui ne peuvent bénéficier de la pleine pension et qui, à la fois :a)ont au moins soixante-cinq ans;b)ont, après l’âge de dix-huit ans, résidé en tout au Canada pendant au moins dix ans mais moins de quarante ans avant la date d’agrément de leur demande et, si la période totale de résidence est inférieure à vingt ans, résidaient au Canada le jour précédant la date d’agrément de leur demande.",
+      "sha256": "c4d83d490365e1112fc8fcccbd1df03a6a296537a0a5721f553d05d93f089765"
+    }
+  ],
+  "readings": {
+    "en": "A partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection (1) and (a) has attained sixty-five years of age, and (b) has resided in Canada after attaining eighteen years of age and prior to the day on which the application is approved for an aggregate period of at least ten years but less than forty years and, where that aggregate period is less than twenty years, was resident in Canada on the day preceding the day on which the application is approved. Formal term: not eligibleFull and age >= 65 and 10 <= residenceYears < 40 and (residenceYears < 20 implies residentDayBefore).",
+    "fr": "The French gives the same conditions with 'à la fois' for persons 'qui ne peuvent bénéficier de la pleine pension': 'ont au moins soixante-cinq ans', and 'ont ... résidé en tout au Canada pendant au moins dix ans mais moins de quarante ans avant la date d'agrément de leur demande et, si la période totale de résidence est inférieure à vingt ans, résidaient au Canada le jour précédant la date d'agrément'.",
+    "joint": "Both versions require the person to be outside the full pension, to have attained 65, and to have at least ten but less than forty years of residence. Both make residence on the day before approval a further condition only when the aggregate period is less than twenty years. The rule writes that last condition as 'twenty years or more, or resident on that day', and the proof shows the two forms agree."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "Age is supplied in completed years, so 'has attained sixty-five years of age' is age >= 65.",
+    "The aggregate period of residence after eighteen and before approval is supplied in completed years. Dropping a part year does not change any of the three comparisons, with ten, twenty and forty years."
+  ],
+  "unresolved": [
+    "Whether the person is eligible for a full pension under subsection (1). It is a supplied finding and is not derived here from the three paragraphs of that subsection.",
+    "What counts as residence and as presence in Canada, which the regulations define.",
+    "The opening words 'Subject to this Act and the regulations', which bring in the rest of the Act, including sections 4 and 5.",
+    "'May be paid' in English against 'est payable' in French. The proof covers who qualifies, not whether payment is a discretion or an entitlement.",
+    "The amount of the partial pension, which subsection (3) gives."
+  ],
+  "authorities": []
+}
