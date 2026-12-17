@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisConditions.deemedApplication_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-11-3-deemed-application",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e0dee728697f2fe406750fd1502da92a5c7ad9a120e5c2f1bf9430c05d4dfa0a",
+    "interpretation_sha256": "fbb04498c8fbb56c54a35f9c635bc48c69f3835ab6955056c0235d28ec6fe5dc",
+    "declaration_fingerprint": "b794f9c5bf6895503008e055eacd41326a59b27e0b59eec375c8b1dc5cfa1732",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "ed7e69f9108922e8ba8e665340b29c14d1149d58f12d8e1fdcf9ec9ff23f7188"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-11-3-deemed-application",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisConditions.deemedApplication_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "3c158f94f893552dac131112fc0daa9329c265765afdf5d965bf97dc49d698f1",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisConditions.deemedApplication_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.deemedApplicationReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3-deemed-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3)",
+        "revision": "855cdfc",
+        "sha256": "4ce2a385021c8c63f927cbd9a87f250acebbc4baf0ffe4e41b6b597645fe16df",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3)",
+        "revision": "855cdfc",
+        "sha256": "596b1008cfc088467a89cb864ba07c217078972df93a3d702b3deb06a1c36efa",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3-deemed-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.deemedApplicationReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an allowance ceased to be payable by reason of the person having reached sixty-five": "c.facts.contains .allowanceCeasedDueToAge65",
+      "the person's age in completed years": "c.ageYears"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.deemedApplication_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3): the power to deem an application made and approved is open when an allowance ended at 65 and the person has reached 65, on one supplied finding and the supplied age. Not the day of deeming."
+  },
+  "envelope_id": "2f9b3db5f7202ce4e006ba9821ee541f65db134303d890ecf00020abe0dd6b2f"
+}

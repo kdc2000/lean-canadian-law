@@ -1143,5 +1143,316 @@
     "original_domain": {},
     "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
     "correspondence": "CaLaw.Semantics.OasPaymentFindings.pensionDeemedNotPayable_iff"
+  },
+  "calaw-oas-gis-2-common-law-partner": {
+    "bundle": "interp-oas-gis-2-common-law-partner-v1",
+    "sha256": "55a60bf70cf8f5155a41e78c38942dc02a5e460b49b01522bd218a5778b4aea8",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "cohabitationMonths is the number of whole months of continuous cohabitation in a conjugal relationship up to the relevant time."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.commonLawPartner_iff"
+  },
+  "calaw-oas-gis-2-specially-qualified-individual": {
+    "bundle": "interp-oas-gis-2-specially-qualified-individual-v1",
+    "sha256": "f936dc77435a5331bdb32dc52484925b25b27f0b37da4b4f43f6beaae8e84bf9",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "canadaResYearsAfter18 is the aggregate period of residence in Canada after attaining eighteen, in whole years. Dropping a part year cannot change the test, because ten is a whole number."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.speciallyQualified_iff"
+  },
+  "calaw-oas-gis-2.1-1-full-monthly-pension": {
+    "bundle": "interp-oas-gis-2.1-1-full-monthly-pension-v1",
+    "sha256": "65c042fd45a2ed62f63f52711c0692b10da8fb1c550e65492fc558da363a7334",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.fullMonthlyPension_iff"
+  },
+  "calaw-oas-gis-2.1-2-monthly-pension": {
+    "bundle": "interp-oas-gis-2.1-2-monthly-pension-v1",
+    "sha256": "bad5a2c87c539385e6cbe3de3af03bc0c5b68b8dce0bca8236db95b0db6c8b8a",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.monthlyPension_iff"
+  },
+  "calaw-oas-gis-11-2-application-required": {
+    "bundle": "interp-oas-gis-11-2-application-required-v1",
+    "sha256": "3bb7bd40575852a48adbae6b7e153f6789585e06cc556d1cb27ee08bfaa50ad4",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "A case that supplies neither finding is a case where the bar applies."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.applicationRequired_iff"
+  },
+  "calaw-oas-gis-11-3-deemed-application": {
+    "bundle": "interp-oas-gis-11-3-deemed-application-v1",
+    "sha256": "a5e12009ebcb6c31e7ca1a2d6f441ff97b4d14db75fc3cca026a6a2b27bc2a79",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.deemedApplication_iff"
+  },
+  "calaw-oas-gis-11-3.1-waiver-at-65": {
+    "bundle": "interp-oas-gis-11-3.1-waiver-at-65-v1",
+    "sha256": "bb9d10f881ef08250b50f2e5a5ac025c3480eeb705858f37f4c18f039311e285",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.waiverAtSixtyFive_iff"
+  },
+  "calaw-oas-gis-11-3.3-inaccuracies": {
+    "bundle": "interp-oas-gis-11-3.3-inaccuracies-v1",
+    "sha256": "3a370b88bbb9bf49a0c439695d2b4b5d9573493ae0d2e2324a78b43fef518e46",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied. The time is before the day the person attains 65 exactly when the age is at least 1 and below 65."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.correction_iff"
+  },
+  "calaw-oas-gis-11-3.4-declining-waiver": {
+    "bundle": "interp-oas-gis-11-3.4-declining-waiver-v1",
+    "sha256": "2b624a88422fe5ea759892c5da608b48899ea19d5e96c32aa134fe7b1a206f60",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied. The time is before the day the person attains 65 exactly when the age is at least 1 and below 65."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.decliningWaiver_iff"
+  },
+  "calaw-oas-gis-11-3.5-cancellation-of-waiver": {
+    "bundle": "interp-oas-gis-11-3.5-cancellation-of-waiver-v1",
+    "sha256": "4b027261e935ae5c024ca9774d48935eadb0e47269a645b04ee37781e99e37ec",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied. The time is before the day the person attains 65 exactly when the age is at least 1 and below 65."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff"
+  },
+  "calaw-oas-gis-11-5-notice-of-subsequent-application": {
+    "bundle": "interp-oas-gis-11-5-notice-of-subsequent-application-v1",
+    "sha256": "781e7ccd6746868cca189e14fe82938c3b756815829a7fe6f3722e0c1e5db812",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "daysNoticeBeforeMonth is the number of days between the written notice and the first day of the month, or the first of the months, for which an application is required."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.subsequentApplicationNotice_iff"
+  },
+  "calaw-oas-gis-11-6-cancellation-notice": {
+    "bundle": "interp-oas-gis-11-6-cancellation-notice-v1",
+    "sha256": "c4fe225adafb37c9bffb5b7a39013217f6ac540aa33d6160c3dd57f8087c96b8",
+    "input_context": [
+      "daysNoticeBeforeMonth is the number of days between the written notice and the first day of the month, or the first of the months, for which an application is required."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.cancellationNotice_iff"
+  },
+  "calaw-oas-gis-11-7-limitations": {
+    "bundle": "interp-oas-gis-11-7-limitations-v1",
+    "sha256": "6205965c2f6d4d40669b7c330b3ea98b0114907e8e62297d73224f1b38bd67e9",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthsBefore is how many months the month in question lies before the month in which the application was received, was deemed made or was waived.",
+      "absenceMonths is the number of consecutive months the pensioner remained outside Canada before the month, not counting the month of departure. monthsSinceCeased is the number of months, before the beginning of the month, since the pensioner ceased to reside in Canada.",
+      "A case that does not supply the finding that a pension may be paid for the month is treated as a month for which no pension may be paid."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.noSupplement_iff"
+  },
+  "calaw-oas-gis-11-8-sponsorship-exception": {
+    "bundle": "interp-oas-gis-11-8-sponsorship-exception-v1",
+    "sha256": "0182ab2e57e2f659a64bf54ffe2524a55d833e4bf8b433f52f3e0fe0f1b8cf6e",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.sponsorshipException_iff"
+  },
+  "calaw-oas-gis-12.1-3-indexation-gate": {
+    "bundle": "interp-oas-gis-12.1-3-indexation-gate-v1",
+    "sha256": "8d70dbc30dccb2ad9db6c302053158d7f7cd050a46edea6f113146b1d6335661",
+    "input_context": [
+      "paymentQuarterStart is the first month of the payment quarter, written YYYYMM. Such numbers are in calendar order."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.indexationQuarter_iff"
+  },
+  "calaw-oas-gis-14-7-estimate-payment-bar": {
+    "bundle": "interp-oas-gis-14-7-estimate-payment-bar-v1",
+    "sha256": "57a6fde3ea8899b341fa3c44d16199a2692bd4bacc5092d0893e3c0eccd03bec",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.estimatePaymentBar_iff"
+  },
+  "calaw-oas-gis-15-2-application-on-hold": {
+    "bundle": "interp-oas-gis-15-2-application-on-hold-v1",
+    "sha256": "7d1b4cc5d2a362f5cfd600d91bd903cb9f9aae3ab161c352f4f5a056a71884a4",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.applicationOnHold_iff"
+  },
+  "calaw-oas-gis-15-2.4-spouse-inaccuracies": {
+    "bundle": "interp-oas-gis-15-2.4-spouse-inaccuracies-v1",
+    "sha256": "7460004a4b8ec4a78c21057fdf040dd45edfa7c8f12cdcfc318a822c2d844019",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied. The time is before the day the person attains 65 exactly when the age is at least 1 and below 65. The age is that of the person whose application may be waived, not of the spouse or common-law partner."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.spouseCorrection_iff"
+  },
+  "calaw-oas-gis-15-3-direction": {
+    "bundle": "interp-oas-gis-15-3-direction-v1",
+    "sha256": "89a31c2ed8975b970f77b941c5aee39abafd611a8c750d0830e46e29b7a72265",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.direction_iff"
+  },
+  "calaw-oas-gis-15-3.2-incarcerated-spouse-direction": {
+    "bundle": "interp-oas-gis-15-3.2-incarcerated-spouse-direction-v1",
+    "sha256": "df51b6201497f22cffc245429c5f8915d2999311f4c64fe8c73cdb2be98f9135",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.incarceratedSpouseDirection_iff"
+  },
+  "calaw-oas-gis-15-4.1-separated-spouses": {
+    "bundle": "interp-oas-gis-15-4.1-separated-spouses-v1",
+    "sha256": "4a086e8058f3d8880042439f422bc72523fd011b5b0aa54997581cecb55df0d5",
+    "input_context": [
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later.",
+      "separationMonths is the number of whole months the separation has lasted, not counting the month in which the spouses became separated."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.separationDirection_iff"
+  },
+  "calaw-oas-gis-15-4.2-partner-lost-otherwise-than-by-death": {
+    "bundle": "interp-oas-gis-15-4.2-partner-lost-otherwise-than-by-death-v1",
+    "sha256": "828db7dac529050ccffcebc325feab44fc545885d91a6da65f52df91be4cdee1",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later.",
+      "For this rule separationMonths is the number of the month in question, counting the months that follow the month in which the person ceased to have a common-law partner. The first month after it is 1."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.partnerLost_iff"
+  },
+  "calaw-oas-gis-15-5-review-before-july-1999": {
+    "bundle": "interp-oas-gis-15-5-review-before-july-1999-v1",
+    "sha256": "ddd3d8e1a76544cb3df8806460bf2c46e58a418e188f1f20198309f812209203",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodEnd is the last month of the payment period, written YYYYMM. A value below 190001 means none was supplied, and the rule then does not apply."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.reviewBeforeJuly1999_iff"
+  },
+  "calaw-oas-gis-15-5.1-review-after-june-1999": {
+    "bundle": "interp-oas-gis-15-5.1-review-after-june-1999-v1",
+    "sha256": "e7d870fe2851197302b5b0b2c6a82d9cb354f76be8fa4238ef802e68e4c287d8",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.reviewAfterJune1999_iff"
+  },
+  "calaw-oas-gis-15-6.1-partner-gained": {
+    "bundle": "interp-oas-gis-15-6.1-partner-gained-v1",
+    "sha256": "67feb0a4d8511df664f80abd38f30acef5e8c57702ec71715d9ea90208e32f7f",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.partnerGained_iff"
+  },
+  "calaw-oas-gis-15-7.1-spouse-lost": {
+    "bundle": "interp-oas-gis-15-7.1-spouse-lost-v1",
+    "sha256": "3023f34adc6359e53f79aa17981356f4df8b64fd44d9e77faf60c9daa8313d6c",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.spouseLost_iff"
+  },
+  "calaw-oas-gis-15-7.2-partner-died": {
+    "bundle": "interp-oas-gis-15-7.2-partner-died-v1",
+    "sha256": "a40e46c4f6e191da009cc03540d603bf5812c3943a42e8f2f42d8c4bfb3f45a0",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.partnerDied_iff"
+  },
+  "calaw-oas-gis-15-9-notification-of-change": {
+    "bundle": "interp-oas-gis-15-9-notification-of-change-v1",
+    "sha256": "a3ec73e255bf5b370cf75c7673fdacd8570991023c1fc1eec663dc88b1ff1e4b",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.notificationOfChange_iff"
+  },
+  "calaw-oas-gis-16-2-notification-of-applicant": {
+    "bundle": "interp-oas-gis-16-2-notification-of-applicant-v1",
+    "sha256": "2dc488e6c915a9a3bc83449a78e3bcd50cece589ab2c8ce23e805a17e9adf245",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasGisCond",
+    "correspondence": "CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff"
   }
 }

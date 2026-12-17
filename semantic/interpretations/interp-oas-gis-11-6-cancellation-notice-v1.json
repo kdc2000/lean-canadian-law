@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-11-6-cancellation-notice-v1",
+  "provision": "Old Age Security Act s. 11(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:11(6)",
+      "language": "en",
+      "text": "Cancellation of waiver(6)Notwithstanding that the requirement for an application for payment of a supplement for any month or months has been waived under subsection (4), the Minister may require that the pensioner make an application for payment of a supplement for that month or for any of those months, and in such a case, the Minister shall, not later than fifteen days before that month or the first of those months, notify the pensioner in writing that an application is required.",
+      "sha256": "9eea9b44d853a562c18ab3701f0c0f502a03dbc9e815d679ea01c7518d2f055d"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:11(6)",
+      "language": "fr",
+      "text": "Levée de la dispense(6)Le fait que le ministre a, à l’égard du versement d’un supplément pour un ou plusieurs mois, accordé la dispense prévue au paragraphe (4) ne l’empêche pas d’assujettir par la suite ce versement à la présentation d’une telle demande; le cas échéant, le ministre est tenu, au moins quinze jours avant le mois — ou le premier des mois — en question, d’en notifier le pensionné.",
+      "sha256": "3a8dd45ea1ff11b32e3c4fedb6620c4fbe15ba27e85dcef3344aeea7b09fe57f"
+    }
+  ],
+  "readings": {
+    "en": "Notwithstanding that the requirement for an application for payment of a supplement for any month or months has been waived under subsection (4), the Minister may require that the pensioner make an application for payment of a supplement for that month or for any of those months, and in such a case, the Minister shall, not later than fifteen days before that month or the first of those months, notify the pensioner in writing that an application is required. Formal term: daysNotice >= 15.",
+    "fr": "The French says 'le cas échéant, le ministre est tenu, au moins quinze jours avant le mois — ou le premier des mois — en question, d'en notifier le pensionné'.",
+    "joint": "Both versions let the Minister require an application despite a waiver and set the same fifteen-day notice. The generated rule carries the notice period alone."
+  },
+  "assumptions": [
+    "daysNoticeBeforeMonth is the number of days between the written notice and the first day of the month, or the first of the months, for which an application is required."
+  ],
+  "unresolved": [
+    "Whether a waiver under subsection (4) was given and whether the Minister requires an application. The generated rule has no finding for either, so the proof covers the notice period and nothing else.",
+    "That the notice was in writing. English says so and French says 'notifier'.",
+    "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used."
+  ],
+  "authorities": []
+}

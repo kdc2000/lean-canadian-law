@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-11-3-deemed-application-v1",
+  "provision": "Old Age Security Act s. 11(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:11(3)",
+      "language": "en",
+      "text": "Application deemed to be made and approved(3)Where an allowance ceases to be payable to a person by reason of that person having reached sixty-five years of age, the Minister may deem an application under subsection (2) to have been made by that person and approved, on the day on which the person reached that age.",
+      "sha256": "4ce2a385021c8c63f927cbd9a87f250acebbc4baf0ffe4e41b6b597645fe16df"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:11(3)",
+      "language": "fr",
+      "text": "Demande réputée présentée et agréée(3)Dans le cas où le droit à l’allocation d’une personne expire parce qu’elle a atteint l’âge de soixante-cinq ans, le ministre peut réputer la demande prévue au paragraphe (2) présentée et agréée à la date où cette personne a atteint cet âge.",
+      "sha256": "596b1008cfc088467a89cb864ba07c217078972df93a3d702b3deb06a1c36efa"
+    }
+  ],
+  "readings": {
+    "en": "Where an allowance ceases to be payable to a person by reason of that person having reached sixty-five years of age, the Minister may deem an application under subsection (2) to have been made by that person and approved, on the day on which the person reached that age. Formal term: allowanceCeasedAt65 and age >= 65.",
+    "fr": "The French says 'Dans le cas où le droit à l'allocation d'une personne expire parce qu'elle a atteint l'âge de soixante-cinq ans, le ministre peut réputer la demande prévue au paragraphe (2) présentée et agréée à la date où cette personne a atteint cet âge'.",
+    "joint": "Both versions let the Minister deem an application made and approved when an allowance ends because the person reached 65. The age test adds nothing the finding does not already say, and the rule carries both."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied."
+  ],
+  "unresolved": [
+    "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+    "The day on which the deemed application takes effect. The evaluator tests that 65 has been reached, not which day it was.",
+    "Whether the allowance ceased for that reason, which is a matter for the allowance block."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-15-7.1-spouse-lost-v1",
+  "provision": "Old Age Security Act s. 15(7.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:15(7.1)",
+      "language": "en",
+      "text": "Where applicant ceases to have a spouse(7.1)Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by a person who at any time in the payment period ceases to have a spouse, the supplement paid to the person, for any month in that payment period after the month in which the person ceased to have a spouse, shall be calculated as though the person did not have a spouse on the last day of the previous payment period.",
+      "sha256": "83304e8f771681dee15e6e9919a4cb230b14f51998004ad94e6fca812d9bc880"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:15(7.1)",
+      "language": "fr",
+      "text": "Personne qui cesse d’avoir un époux(7.1)Lorsqu’une demande de supplément est faite pour une période de paiement qui commence après juin 1999 par une personne qui a cessé d’avoir un époux au cours de cette période de paiement, le supplément à verser à celle-ci, à compter du mois suivant celui où elle cesse d’avoir un époux, est calculé comme si cette personne n’avait pas eu d’époux le dernier jour de la période de paiement précédente.",
+      "sha256": "ef5284623a30c922ee083db77c84fbc74269b22601ef24bd06fba3fabd0412b9"
+    }
+  ],
+  "readings": {
+    "en": "Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by a person who at any time in the payment period ceases to have a spouse, the supplement paid to the person, for any month in that payment period after the month in which the person ceased to have a spouse, shall be calculated as though the person did not have a spouse on the last day of the previous payment period. Formal term: paymentPeriodStart > 199906 and ceasedToHaveSpouse and monthAfterCessation.",
+    "fr": "The French says 'par une personne qui a cessé d'avoir un époux au cours de cette période de paiement, le supplément à verser à celle-ci, à compter du mois suivant celui où elle cesse d'avoir un époux, est calculé comme si cette personne n'avait pas eu d'époux le dernier jour de la période de paiement précédente'.",
+    "joint": "Both versions change the calculation from the month after the person ceases to have a spouse, for a payment period that commences after June 1999."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+  ],
+  "unresolved": [
+    "That the month is in the same payment period, which English says and the rule leaves to the month finding.",
+    "How a person ceases to have a spouse. Separation is dealt with in subsection (4.1).",
+    "The recalculated supplement. The evaluator reports only that the changed basis applies."
+  ],
+  "authorities": []
+}

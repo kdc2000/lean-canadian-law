@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-15-4.2-partner-lost-otherwise-than-by-death-v1",
+  "provision": "Old Age Security Act s. 15(4.2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:15(4.2)",
+      "language": "en",
+      "text": "Where applicant ceases to have a common-law partner otherwise than by death(4.2)Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by a person who at any time in the payment period ceases to have a common-law partner otherwise than by reason of the common-law partner’s death, the supplement paid to the person, for any month in that payment period after the third month following the month in which the person ceased to have a common-law partner, shall be calculated as though the person did not have a common-law partner on the last day of the previous payment period.",
+      "sha256": "fa727d06bb03a18c6f8e47748385965e1365588ab7f64af9022dd317b0d97bbb"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:15(4.2)",
+      "language": "fr",
+      "text": "Personne qui cesse d’avoir un conjoint de fait, sauf par décès(4.2)Lorsqu’une demande de supplément est faite pour une période de paiement qui commence après juin 1999 par une personne qui a cessé d’avoir un conjoint de fait, sauf par décès, au cours de cette période de paiement, le supplément à verser à celle-ci, après le troisième mois suivant celui où elle cesse d’avoir un conjoint de fait, est calculé comme si cette personne n’avait pas eu de conjoint de fait le dernier jour de la période de paiement précédente.",
+      "sha256": "9558b8ddb86552960fe2bef5180eed282255000c01fd035dd3ecf9b8bcf1c584"
+    }
+  ],
+  "readings": {
+    "en": "Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by a person who at any time in the payment period ceases to have a common-law partner otherwise than by reason of the common-law partner's death, the supplement paid to the person, for any month in that payment period after the third month following the month in which the person ceased to have a common-law partner, shall be calculated as though the person did not have a common-law partner on the last day of the previous payment period. Formal term: paymentPeriodStart > 199906 and ceasedNotByDeath and monthsAfterCessation > 3.",
+    "fr": "The French says 'par une personne qui a cessé d'avoir un conjoint de fait, sauf par décès, au cours de cette période de paiement, le supplément à verser à celle-ci, après le troisième mois suivant celui où elle cesse d'avoir un conjoint de fait, est calculé comme si cette personne n'avait pas eu de conjoint de fait le dernier jour de la période de paiement précédente'.",
+    "joint": "Both versions change the calculation for months after the third month following the month in which the common-law partnership ended otherwise than by death. If the months following that month are numbered from one, these are the months numbered above three."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later.",
+    "For this rule separationMonths is the number of the month in question, counting the months that follow the month in which the person ceased to have a common-law partner. The first month after it is 1."
+  ],
+  "unresolved": [
+    "That the month is in the same payment period. The rule does not test it.",
+    "That an application has been made. The rule has no finding for it.",
+    "The recalculated supplement. The evaluator reports only that the changed basis applies."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-12.1-3-indexation-gate-v1",
+  "provision": "Old Age Security Act s. 12.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:12.1(3)",
+      "language": "en",
+      "text": "Indexation(3)Subject to subsection (2.1), for the purpose of calculating the amount payable under subsection (1) or (2) for any month in a payment quarter beginning after September 30, 2011, the amount to be determined for A in that subsection is the amount obtained by multiplying(a)the amount determined for A for any month in the three-month period immediately before that payment quarterby(b)the ratio that the Consumer Price Index for the first adjustment quarter that relates to that payment quarter bears to the Consumer Price Index for the second adjustment quarter that relates to that payment quarter.",
+      "sha256": "77ad1d55018d3216a7f6afac42c13be2d2bb71e598d85bc2d36d359114d1e439"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:12.1(3)",
+      "language": "fr",
+      "text": "Indexation(3)Sous réserve du paragraphe (2.1), pour le calcul du montant prévu aux paragraphes (1) ou (2) pour tout mois d’un trimestre de paiement commençant après le 30 septembre 2011, la somme visée à l’élément A des formules prévues à ces paragraphes est égale au produit des éléments suivants :a)la somme prévue à cet élément A pour tout mois du trimestre précédant ce trimestre de paiement;b)la fraction ayant respectivement pour numérateur et dénominateur les indices des prix à la consommation pour les premier et second trimestres de rajustement.",
+      "sha256": "329f9ad266e991ca5029a77764d23a50c78a75b16475ee13fc3999e6e8748bca"
+    }
+  ],
+  "readings": {
+    "en": "Subject to subsection (2.1), for the purpose of calculating the amount payable under subsection (1) or (2) for any month in a payment quarter beginning after September 30, 2011, the amount to be determined for A in that subsection is the amount obtained by multiplying the amount determined for A for any month in the three-month period immediately before that payment quarter by the ratio that the Consumer Price Index for the first adjustment quarter bears to the Consumer Price Index for the second adjustment quarter. Formal term: paymentQuarterStart > 201109.",
+    "fr": "The French says 'pour tout mois d'un trimestre de paiement commençant après le 30 septembre 2011, la somme visée à l'élément A des formules prévues à ces paragraphes est égale au produit des éléments suivants'.",
+    "joint": "Both versions index the amount A for quarters that begin after September 30, 2011. The generated rule carries the product in words and types only the date. A payment quarter begins on the first day of a month, so it begins after September 30, 2011 exactly when its first month is October 2011 or later."
+  },
+  "assumptions": [
+    "paymentQuarterStart is the first month of the payment quarter, written YYYYMM. Such numbers are in calendar order."
+  ],
+  "unresolved": [
+    "The indexed amount, which is the earlier amount times the ratio of the two indices. The generated rule has no formula for it, so nothing about the amount is proved.",
+    "The opening words 'Subject to subsection (2.1)'.",
+    "Subsection (5), which stops the adjustment when the index falls."
+  ],
+  "authorities": []
+}

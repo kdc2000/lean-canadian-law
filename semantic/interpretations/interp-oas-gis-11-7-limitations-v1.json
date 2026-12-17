@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-11-7-limitations-v1",
+  "provision": "Old Age Security Act s. 11(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:11(7)",
+      "language": "en",
+      "text": "Limitations on payment of supplement(7)No supplement may be paid to a pensioner for(a)any month that is more than eleven months before the month in which the application is received or is deemed to have been made or in which the requirement for an application has been waived, as the case may be;(b)any month for which no pension may be paid to the pensioner;(c)any month throughout which the pensioner is absent from Canada having commenced to be absent from Canada either before or after becoming a pensioner and having remained outside Canada before that month for six consecutive months, exclusive of the month in which the pensioner left Canada;(d)any month throughout which the pensioner is not resident in Canada, having ceased to reside in Canada, either before or after becoming a pensioner, six months before the beginning of that month; or(e)any month during which the pensioner is a person in respect of whom an undertaking by a sponsor is in effect as provided under the Immigration and Refugee Protection Act.",
+      "sha256": "d02ff198d7704f59c6a4663ecd7f00b965f737dfbb1c6c27ce39bb6516476237"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:11(7)",
+      "language": "fr",
+      "text": "Restrictions(7)Il n’est versé aucun supplément pour :a)tout mois antérieur de plus de onze mois à celui de la réception de la demande, de l’octroi de la dispense de demande ou de la présentation présumée de la demande;b)tout mois pour lequel le pensionné ne peut recevoir de pension;c)tout mois complet d’absence suivant six mois d’absence ininterrompue du Canada, le mois du départ n’étant pas compté et indépendamment du fait que celui-ci soit survenu avant ou après l’ouverture du droit à pension;d)tout mois complet de non-résidence au Canada suivant la période de six mois consécutive à la cessation de résidence, que celle-ci soit survenue avant ou après l’ouverture du droit à pension;e)tout mois pendant lequel le pensionné est une personne à l’égard de laquelle un répondant est lié par un engagement en cours de validité pris sous le régime de la Loi sur l’immigration et la protection des réfugiés.",
+      "sha256": "27726bf36513cd174dc9103a0e71764971bf6a4398a3731ebf771cc0bce88662"
+    }
+  ],
+  "readings": {
+    "en": "No supplement may be paid to a pensioner for (a) any month that is more than eleven months before the month in which the application is received or is deemed to have been made or in which the requirement for an application has been waived; (b) any month for which no pension may be paid to the pensioner; (c) any month throughout which the pensioner is absent from Canada having remained outside Canada before that month for six consecutive months, exclusive of the month in which the pensioner left Canada; (d) any month throughout which the pensioner is not resident in Canada, having ceased to reside in Canada six months before the beginning of that month; or (e) any month during which an undertaking by a sponsor is in effect under the Immigration and Refugee Protection Act. Formal term: monthsBefore > 11 or not pensionPayable or (absentThroughout and absenceMonths >= 6) or (notResidentThroughout and monthsSinceCeased >= 6) or sponsored.",
+    "fr": "The French says 'Il n'est versé aucun supplément pour : a) tout mois antérieur de plus de onze mois à celui de la réception de la demande, de l'octroi de la dispense de demande ou de la présentation présumée de la demande; b) tout mois pour lequel le pensionné ne peut recevoir de pension; c) tout mois complet d'absence suivant six mois d'absence ininterrompue du Canada, le mois du départ n'étant pas compté', 'd) tout mois complet de non-résidence au Canada suivant la période de six mois consécutive à la cessation de résidence' and 'e) tout mois pendant lequel le pensionné est une personne à l'égard de laquelle un répondant est lié par un engagement en cours de validité'.",
+    "joint": "Both versions list five kinds of month for which nothing is paid, and one is enough. For paragraph (d) English says the pensioner ceased to reside 'six months before the beginning of that month' and French bars every full month of non-residence after the six-month period. The rule follows the French and bars the month once six or more months have passed. Otherwise the two say the same."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "monthsBefore is how many months the month in question lies before the month in which the application was received, was deemed made or was waived.",
+    "absenceMonths is the number of consecutive months the pensioner remained outside Canada before the month, not counting the month of departure. monthsSinceCeased is the number of months, before the beginning of the month, since the pensioner ceased to reside in Canada.",
+    "A case that does not supply the finding that a pension may be paid for the month is treated as a month for which no pension may be paid."
+  ],
+  "unresolved": [
+    "Subsection (8) lifts paragraph (e) for two groups. The generated rule does not carry that. See the competing reading recorded for this binding.",
+    "What counts as absence from Canada and as residence in Canada, which the regulations define.",
+    "Whether a pension may be paid for the month, which is a matter for the pension blocks.",
+    "English paragraph (d) can be read as exactly six months. See the joint reading."
+  ],
+  "authorities": []
+}
