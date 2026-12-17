@@ -3093,5 +3093,216 @@
     "original_domain": {},
     "evaluator": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_122_71.evaluate",
     "correspondence": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_122_71.correct"
+  },
+  "calaw-oas-8-1-earlier-effective-date": {
+    "bundle": "interp-oas-8-1-earlier-effective-date-v1",
+    "sha256": "c1e89412f940a78455229a1e12bf93337581c0bf89ce99e0d97113ec3235d692",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "receiptDay is the day the application was received and effectiveDate is the earlier day on which the approval is to take effect, both written YYYYMMDD. Such numbers are in calendar order. A receipt day below 19000101 means none was supplied, and the rule then does not apply.",
+      "The finding that the application was approved after the last day of the month of receipt is supplied. It is not derived from the days."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff"
+  },
+  "calaw-oas-8-2-retroactive-approval": {
+    "bundle": "interp-oas-8-2-retroactive-approval-v1",
+    "sha256": "d4e3c30dfb48147f2e47688d9017ac1a3f9e7511e732e18cedca53c97b7fb047",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "oneYearBeforeReceipt is the day one year before the day the application was received, attained65Day is the day the applicant attained 65 and effectiveDay is the earlier day on which the approval is to take effect, all written YYYYMMDD. Such numbers are in calendar order. A limit below 19000101 means it was not supplied, and the rule then does not apply.",
+      "The day one year before receipt is supplied as its own number. It is not computed from the day of receipt.",
+      "The finding that the applicant attained 65 before the day of receipt is supplied. It is not derived from the supplied days."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff"
+  },
+  "calaw-oas-9-1-absence-suspension": {
+    "bundle": "interp-oas-9-1-absence-suspension-v1",
+    "sha256": "a9607a0046050b846f4b550a8af90ecb7a12017c620c4b85af468a72c4888c8f",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthsOutside is the number of consecutive whole months the pensioner has remained outside Canada after becoming a pensioner, not counting the month in which the pensioner left Canada."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.absenceSuspension_iff"
+  },
+  "calaw-oas-9-2-twenty-years-absence": {
+    "bundle": "interp-oas-9-2-twenty-years-absence-v1",
+    "sha256": "8ec538aee969801737a1ffab820ed8697e38e731fb36487cfa6df74e2c6b51e4",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthsOutside is the number of consecutive whole months the pensioner has remained outside Canada after becoming a pensioner, not counting the month in which the pensioner left Canada."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff"
+  },
+  "calaw-oas-9-3-non-residence-suspension": {
+    "bundle": "interp-oas-9-3-non-residence-suspension-v1",
+    "sha256": "787540024ee3899d289e97f3d80bab07ae5956aa98e23e130584eabf919baf5a",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthsSince is the number of whole months that have passed after the end of the month in which the pensioner ceased to reside in Canada."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.nonResidenceSuspension_iff"
+  },
+  "calaw-oas-9-4-twenty-years-non-residence": {
+    "bundle": "interp-oas-9-4-twenty-years-non-residence-v1",
+    "sha256": "1e4fe8721aaa895f2bafe77a9f7aa7f7b703537b9fb4095b0236d144b168d2ea",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthsSince is the number of whole months that have passed after the end of the month in which the pensioner ceased to reside in Canada."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff"
+  },
+  "calaw-oas-9.1-4-reinstatement": {
+    "bundle": "interp-oas-9.1-4-reinstatement-v1",
+    "sha256": "77d58e49cabf1532cfb506e70680efc792a8a15f810103bf545988256357cb13",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+      "monthAfterReceipt is the month following the month in which the Minister receives the request, chosenMonth is the month the pensioner chose in the request and commencement is the month in which payment commences, all written YYYYMM. Such numbers are in calendar order. A value below 190001 for either of the first two means it was not supplied, and the rule then does not apply.",
+      "The month following receipt is supplied as its own number. It is not computed from a day of receipt."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentConditions.reinstatement_iff"
+  },
+  "calaw-oas-8-1-commencement": {
+    "bundle": "interp-oas-8-1-commencement-v1",
+    "sha256": "5519d42952cc4c002a251cea502ed4edd2584ff968d57bce10d88fd9b05748e1",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.commencement_iff"
+  },
+  "calaw-oas-8-2.1-incarcerated-commencement": {
+    "bundle": "interp-oas-8-2.1-incarcerated-commencement-v1",
+    "sha256": "50465595de5ff21fb4521a7a273abaf1e46fee738f9b879ac378b26fde744a3e",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff"
+  },
+  "calaw-oas-9-1-resumption-on-return": {
+    "bundle": "interp-oas-9-1-resumption-on-return-v1",
+    "sha256": "2fc5572f0c0386e513f80cb0056c3b1b734302042a4d072977ca644ce9606fd8",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.resumptionOnReturn_iff"
+  },
+  "calaw-oas-9-3-resumption-on-residence": {
+    "bundle": "interp-oas-9-3-resumption-on-residence-v1",
+    "sha256": "0b972d6b96f6f3af72abb14786fe79a2ce8b6808a9f29c1541381f093cbda189",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.resumptionOnResidence_iff"
+  },
+  "calaw-oas-9-5-non-compliance-suspension": {
+    "bundle": "interp-oas-9-5-non-compliance-suspension-v1",
+    "sha256": "c9ac4311f6a72c0c1f5e4be1f7792e29e89e102e62471dea5c632b7d46cd8272",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.nonCompliance_iff"
+  },
+  "calaw-oas-9-5-resumption-on-compliance": {
+    "bundle": "interp-oas-9-5-resumption-on-compliance-v1",
+    "sha256": "33fb13579110aca52da0ad148188e71df0430491077cfb7bea227ed8754145c1",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.resumptionOnCompliance_iff"
+  },
+  "calaw-oas-9.1-1-cessation-request": {
+    "bundle": "interp-oas-9.1-1-cessation-request-v1",
+    "sha256": "a032dda3ff7b2a6460d259ef5503c5990917e12533fda411ea491b780ec39600",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.cessationRequest_iff"
+  },
+  "calaw-oas-9.1-2-cessation": {
+    "bundle": "interp-oas-9.1-2-cessation-v1",
+    "sha256": "3fb052e582239508ce066539083340fd6761cef59f7642077563daaa33526070",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.cessation_iff"
+  },
+  "calaw-oas-9.1-3-reinstatement-request": {
+    "bundle": "interp-oas-9.1-3-reinstatement-request-v1",
+    "sha256": "b42582dfc4653e209b76807fa1851e4804f24d0b0b983cc4757addb9bb50d60c",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.reinstatementRequest_iff"
+  },
+  "calaw-oas-9.2-resumption-after-release": {
+    "bundle": "interp-oas-9.2-resumption-after-release-v1",
+    "sha256": "0d88236c9a98e1efb34621d883edc4aada5aac8b71c946001d3059381c77f5cb",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.resumptionAfterRelease_iff"
+  },
+  "calaw-oas-9.3-1-cancellation-request": {
+    "bundle": "interp-oas-9.3-1-cancellation-request-v1",
+    "sha256": "a9dcef9aedc2a90f80f0715df3435712a2f13a9de5b2f3f81bb9765e7f37dcd7",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.cancellationRequest_iff"
+  },
+  "calaw-oas-9.3-2a-application-deemed-never-made": {
+    "bundle": "interp-oas-9.3-2-cancellation-effect-v1",
+    "sha256": "4ab4d7c4d6ff5ccbb408f219b720c0b7a5d0d3d2f0430157629cf25d4dc8cf2c",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.applicationDeemedNeverMade_iff"
+  },
+  "calaw-oas-9.3-2b-pension-deemed-not-payable": {
+    "bundle": "interp-oas-9.3-2-cancellation-effect-v1",
+    "sha256": "4ab4d7c4d6ff5ccbb408f219b720c0b7a5d0d3d2f0430157629cf25d4dc8cf2c",
+    "input_context": [
+      "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+    ],
+    "original_domain": {},
+    "evaluator": "CaLaw.Rules.evalRuleOasPensionCond",
+    "correspondence": "CaLaw.Semantics.OasPaymentFindings.pensionDeemedNotPayable_iff"
   }
 }

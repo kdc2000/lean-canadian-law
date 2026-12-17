@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-oas-8-2-retroactive-approval-v1",
+  "provision": "Old Age Security Act s. 8(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:8(2)",
+      "language": "en",
+      "text": "Exception(2)Notwithstanding subsection (1), where a person who has applied to receive a pension attained the age of sixty-five years before the day on which the application was received, the approval of the application may be effective as of such earlier day, not before the later of(a)a day one year before the day on which the application was received, and(b)the day on which the applicant attained the age of sixty-five years,as may be prescribed by regulation.",
+      "sha256": "6bd14e849f98744a134881e7aa90acecbde31d4d03428db8940839ce06e66f3e"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:8(2)",
+      "language": "fr",
+      "text": "Exception(2)Toutefois, si le demandeur a déjà atteint l’âge de soixante-cinq ans au moment de la réception de la demande, l’effet de l’agrément peut être rétroactif à la date fixée par règlement, celle-ci ne pouvant être antérieure au jour où il atteint cet âge ni précéder de plus d’un an le jour de réception de la demande.",
+      "sha256": "7903f5f6363aad1932c018feabae25d1ed6d95c3e954ad9ec8901b75461d21b8"
+    }
+  ],
+  "readings": {
+    "en": "Notwithstanding subsection (1), where a person who has applied to receive a pension attained the age of sixty-five years before the day on which the application was received, the approval of the application may be effective as of such earlier day, not before the later of (a) a day one year before the day on which the application was received, and (b) the day on which the applicant attained the age of sixty-five years, as may be prescribed by regulation. Formal term: applied and attained65BeforeReceipt and prescribedDay and effectiveDay >= oneYearBeforeReceipt and effectiveDay >= attained65Day.",
+    "fr": "The French says 'si le demandeur a déjà atteint l'âge de soixante-cinq ans au moment de la réception de la demande, l'effet de l'agrément peut être rétroactif à la date fixée par règlement, celle-ci ne pouvant être antérieure au jour où il atteint cet âge ni précéder de plus d'un an le jour de réception de la demande'.",
+    "joint": "English gives one limit, the later of two days. French gives two limits, each of which must hold. They are the same: a day is not before the later of two days exactly when it is before neither. The reference states the two limits as the French does, and the proof shows that this equals the maximum the generated rule takes."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "oneYearBeforeReceipt is the day one year before the day the application was received, attained65Day is the day the applicant attained 65 and effectiveDay is the earlier day on which the approval is to take effect, all written YYYYMMDD. Such numbers are in calendar order. A limit below 19000101 means it was not supplied, and the rule then does not apply.",
+    "The day one year before receipt is supplied as its own number. It is not computed from the day of receipt.",
+    "The finding that the applicant attained 65 before the day of receipt is supplied. It is not derived from the supplied days."
+  ],
+  "unresolved": [
+    "English requires 65 to be attained before the day the application was received. French says the applicant 'a déjà atteint' 65 'au moment de la réception', which may reach an application received on the day of the birthday. See the competing reading recorded for this binding.",
+    "The earlier day the regulations prescribe.",
+    "How the day one year before receipt is found, for example for an application received on February 29."
+  ],
+  "authorities": []
+}

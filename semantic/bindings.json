@@ -11451,5 +11451,860 @@
     "route": "C",
     "dependencies": [],
     "expected_scope": "Income Tax Act s. 122.71 (CWB-122.71). Declared-finding interpretation of the power before overrides. Test: provincialAgreement & eligible & residentInProvinceYearEnd & (basicCalculation | disabilityCalculation)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-1-earlier-effective-date",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "45e7920516a15f32b6a19ff65f3546537d490c591ca0de7d178c7a9d68d4a4d9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "79acebea23b0f14072f95de7b2ec28fd30eff5a5f237e4c7080cb08a9cf23cb7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-1-earlier-effective-date-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "application approved after the last day of the month in which it was received": "c.facts.contains .applicationApprovedAfterLastDayOfReceiptMonth",
+      "the earlier date is as prescribed by regulation": "c.facts.contains .earlierEffectiveDatePrescribedByRegulation",
+      "day on which the application was received, YYYYMMDD": "c.applicationReceivedYyyymmdd",
+      "earlier date as of which the approval is effective, YYYYMMDD": "c.effectiveDateYyyymmdd"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(1), second branch: an approval may take effect on an earlier prescribed date that is not before the day of receipt, on two supplied findings and two supplied days. Not the prescribed date itself."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-2-retroactive-approval",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(2)",
+        "revision": "855cdfc",
+        "sha256": "6bd14e849f98744a134881e7aa90acecbde31d4d03428db8940839ce06e66f3e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(2)",
+        "revision": "855cdfc",
+        "sha256": "7903f5f6363aad1932c018feabae25d1ed6d95c3e954ad9ec8901b75461d21b8",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-2-retroactive-approval-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person has applied to receive a pension": "c.facts.contains .hasAppliedToReceivePension",
+      "attained 65 before the day on which the application was received": "c.facts.contains .attained65BeforeApplicationReceived",
+      "the earlier day is as prescribed by regulation": "c.facts.contains .earlierEffectiveDatePrescribedByRegulation",
+      "day one year before the day on which the application was received, YYYYMMDD": "c.oneYearBeforeReceiptYyyymmdd",
+      "day on which the applicant attained 65, YYYYMMDD": "c.attained65Yyyymmdd",
+      "earlier day as of which the approval is effective, YYYYMMDD": "c.effectiveDateYyyymmdd"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(2): an approval may take effect on an earlier prescribed day that is before neither the day one year before receipt nor the day the applicant attained 65, on three supplied findings and three supplied days. Not the prescribed day itself."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-1-absence-suspension",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "3ffd2a8561fd0ba91985237e21fef732493a2bac21138691a8dd0c05ad92060d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "65e6394fe432623e31cdf758b7730e839c5ddff40e36f0073add28f2837ced18",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-1-absence-suspension-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.absenceCircumstances c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner left Canada, before or after becoming a pensioner": "c.facts.contains .pensionerLeftCanada",
+      "consecutive months outside Canada after becoming a pensioner, month of leaving not counted": "c.monthsOutsideCanadaAfterPensioner",
+      "the pensioner continues to be absent from Canada after those six months": "c.facts.contains .pensionerContinuesAbsentFromCanada"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.absenceSuspension_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(1): suspension of payment after six consecutive months outside Canada for a pensioner who continues to be absent, on two supplied findings and a supplied count of months. True means the suspension applies, before any exception under subsection (2)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-2-twenty-years-absence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "3ffd2a8561fd0ba91985237e21fef732493a2bac21138691a8dd0c05ad92060d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "65e6394fe432623e31cdf758b7730e839c5ddff40e36f0073add28f2837ced18",
+        "language": "fr"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(2)",
+        "revision": "855cdfc",
+        "sha256": "14bccf0228fecfecceb27923960874450d0e0954897997cfab497e595a95424e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(2)",
+        "revision": "855cdfc",
+        "sha256": "25bcb47b1b43adf2a3b621e2a8153a4e071509f1213b87e4039e1259741eeb87",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-2-twenty-years-absence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner left Canada, before or after becoming a pensioner": "c.facts.contains .pensionerLeftCanada",
+      "consecutive months outside Canada after becoming a pensioner, month of leaving not counted": "c.monthsOutsideCanadaAfterPensioner",
+      "the pensioner continues to be absent from Canada after those six months": "c.facts.contains .pensionerContinuesAbsentFromCanada",
+      "the pensioner establishes twenty years of residence after eighteen at the time of leaving Canada": "c.facts.contains .establishesResided20YearsAfter18WhenLeftCanada"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(2): the exception to the subsection (1) suspension for a pensioner who establishes twenty years of residence after eighteen when leaving Canada, on supplied findings and a supplied count of months. Not the twenty years themselves."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-3-non-residence-suspension",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "b5f0a95ba4f11487f9bee91cffbbcb3410837b03efd76a401eeda08ffc9f7a00",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "6b703a4a801f52a34676ec8b23a6dfcd14d1ede80228b0c9479ef83933a8d21c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-3-non-residence-suspension-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.nonResidenceCircumstances c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_3A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner ceases to reside in Canada, before or after becoming a pensioner": "c.facts.contains .pensionerCeasesToResideInCanada",
+      "months passed after the end of the month in which the pensioner ceased to reside in Canada": "c.monthsSinceCeasedResidence"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.nonResidenceSuspension_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(3): suspension of payment six months after the end of the month in which the pensioner ceased to reside in Canada, on a supplied finding and a supplied count of months. True means the suspension applies, before any exception under subsection (4)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-4-twenty-years-non-residence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "b5f0a95ba4f11487f9bee91cffbbcb3410837b03efd76a401eeda08ffc9f7a00",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "6b703a4a801f52a34676ec8b23a6dfcd14d1ede80228b0c9479ef83933a8d21c",
+        "language": "fr"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(4)",
+        "revision": "855cdfc",
+        "sha256": "af3a982394db7dbbeb19770c511c04e0c3e8f68f880e30671f3bc8c6b76ce264",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(4)",
+        "revision": "855cdfc",
+        "sha256": "c7ee9b3bb345ca04d6c44f4d2345240e6153b1e965155b7c040f4a0de5c2e775",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-4-twenty-years-non-residence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner ceases to reside in Canada, before or after becoming a pensioner": "c.facts.contains .pensionerCeasesToResideInCanada",
+      "months passed after the end of the month in which the pensioner ceased to reside in Canada": "c.monthsSinceCeasedResidence",
+      "the pensioner establishes twenty years of residence after eighteen at the time of ceasing to reside in Canada": "c.facts.contains .establishesResided20YearsAfter18WhenCeasedResidence"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(4): the exception to the subsection (3) suspension for a pensioner who establishes twenty years of residence after eighteen when ceasing to reside in Canada, on supplied findings and a supplied count of months. Not the twenty years themselves."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.1-4-reinstatement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(4)",
+        "revision": "855cdfc",
+        "sha256": "edf63a32ccab8aa49db334899f08225391df0f0988c872d1a7e428c75d97574b",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(4)",
+        "revision": "855cdfc",
+        "sha256": "30651df52770a162cb6d68f1ee9e2444f00d0aa16868ae1017fb4195f43868ee",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.1-4-reinstatement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.reinstatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Minister has received a request under subsection (3)": "c.facts.contains .ministerReceivedRequestUnderS9_1_3",
+      "month following the month in which the Minister receives the request, YYYYMM": "c.monthAfterReceiptYyyymm",
+      "month chosen by the pensioner in the request, YYYYMM": "c.monthChosenByPensionerYyyymm",
+      "month in which payment commences, YYYYMM": "c.paymentCommencementYyyymm"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.reinstatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.1(4): a supplied month of commencement is the later of the month following receipt of the reinstatement request and the month the pensioner chose, on a supplied finding and three supplied months. True means the supplied month is the one the subsection fixes."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-1-commencement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "45e7920516a15f32b6a19ff65f3546537d490c591ca0de7d178c7a9d68d4a4d9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "79acebea23b0f14072f95de7b2ec28fd30eff5a5f237e4c7080cb08a9cf23cb7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-1-commencement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.commencementReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the application for the pension has been approved": "c.facts.contains .applicationApproved"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.commencement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(1), first branch: the duty to commence payment arises once the application has been approved, on that one supplied finding. Not the month of commencement."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-2.1-incarcerated-commencement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(2.1)",
+        "revision": "855cdfc",
+        "sha256": "4ab8b2a12d819339f6fe3b9f9fc85722cfba6e7a64a5b4126fa7450fa8d15c2e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(2.1)",
+        "revision": "855cdfc",
+        "sha256": "9aa914d0d98a50db5b242d599b07687dc99cf1fd341e176676e76f8a912811bc",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-2.1-incarcerated-commencement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person is described in subsection 5(3)": "c.facts.contains .describedInS5_3",
+      "the application is approved while the person is incarcerated": "c.facts.contains .applicationApprovedWhileIncarcerated",
+      "the person is released": "c.facts.contains .releasedFromIncarceration",
+      "the person notifies the Minister in writing before or after release": "c.facts.contains .notifiesMinisterInWritingBeforeOrAfterRelease"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(2.1): payment commences for the month of release for a person whose application was approved while incarcerated, once written notice is given, on four supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-1-resumption-on-return",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "3ffd2a8561fd0ba91985237e21fef732493a2bac21138691a8dd0c05ad92060d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "65e6394fe432623e31cdf758b7730e839c5ddff40e36f0073add28f2837ced18",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-1-resumption-on-return-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.resumptionOnReturnReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "payment was suspended under subsection 9(1)": "c.facts.contains .pensionSuspendedUnderS9_1",
+      "the pensioner returns to Canada": "c.facts.contains .pensionerReturnsToCanada"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.resumptionOnReturn_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(1), closing words: payment suspended for absence may resume when the pensioner returns to Canada, on two supplied findings. Not the month of resumption."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-3-resumption-on-residence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "b5f0a95ba4f11487f9bee91cffbbcb3410837b03efd76a401eeda08ffc9f7a00",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "6b703a4a801f52a34676ec8b23a6dfcd14d1ede80228b0c9479ef83933a8d21c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-3-resumption-on-residence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.resumptionOnResidenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_3B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "payment was suspended under subsection 9(3)": "c.facts.contains .pensionSuspendedUnderS9_3",
+      "the pensioner resumes residence in Canada": "c.facts.contains .pensionerResumesResidenceInCanada"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.resumptionOnResidence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(3), closing words: payment suspended for non-residence may resume when the pensioner resumes residence in Canada, on two supplied findings. Not the month of resumption."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-5-non-compliance-suspension",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(5)",
+        "revision": "855cdfc",
+        "sha256": "751a331ee4c58151a41d4242ea9c6ad57928b94e542b8bfd9b9ecf5676149f96",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(5)",
+        "revision": "855cdfc",
+        "sha256": "d484e119049495581db9f4fb8bba0005bfca99b5fc198e849f1e26570b247eb4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-5-non-compliance-suspension-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.nonComplianceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_5A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner fails to comply with a provision of the Act or the regulations": "c.facts.contains .pensionerFailsToComplyWithActOrRegulations"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.nonCompliance_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(5), first branch: the power to suspend payment is available when the pensioner fails to comply with the Act or the regulations, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-5-resumption-on-compliance",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(5)",
+        "revision": "855cdfc",
+        "sha256": "751a331ee4c58151a41d4242ea9c6ad57928b94e542b8bfd9b9ecf5676149f96",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(5)",
+        "revision": "855cdfc",
+        "sha256": "d484e119049495581db9f4fb8bba0005bfca99b5fc198e849f1e26570b247eb4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-5-resumption-on-compliance-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.resumptionOnComplianceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_5B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pension was suspended under subsection 9(5)": "c.facts.contains .pensionSuspendedUnderS9_5",
+      "the pensioner has complied with those provisions": "c.facts.contains .pensionerHasCompliedWithProvisions"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.resumptionOnCompliance_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(5), second branch: payment suspended for failure to comply may resume when the pensioner has complied, on two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.1-1-cessation-request",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(1)",
+        "revision": "855cdfc",
+        "sha256": "8b97aa1f2991ec4fb2b55dd177bba065720d42f27c4b61fbed99077db0063f93",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(1)",
+        "revision": "855cdfc",
+        "sha256": "f8480169360de0ba76094620ced29fa51319323c1dc3aac9c58d368495a12c88",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.1-1-cessation-request-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.cessationRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request is made to the Minister in writing": "c.facts.contains .requestMadeToMinisterInWriting"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.cessationRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.1(1): a request that the pension cease to be payable is validly made when it is made to the Minister in writing, on that one supplied finding. Not that the person is a pensioner."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.1-2-cessation",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(2)",
+        "revision": "855cdfc",
+        "sha256": "1233a2bbacdb4dd1c093d25f356fcf59ec63d62f1d88ae4e7afdc227a23cb5f3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(2)",
+        "revision": "855cdfc",
+        "sha256": "fb6c37dd9db91fa6389158897707af1fe93050594f42245d6e14ffb9cd7a1259",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.1-2-cessation-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.cessationReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Minister approves a request under subsection (1)": "c.facts.contains .ministerApprovesRequestUnderS9_1_1"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.cessation_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.1(2): the pension ceases to be payable once the Minister approves a request under subsection (1), on that one supplied finding. Not the day it ceases."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.1-3-reinstatement-request",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(3)",
+        "revision": "855cdfc",
+        "sha256": "bca5f0ee12b3827a5166deb399fccd9b020e7be9a08ec45b93f8d2c3c10aee07",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.1(3)",
+        "revision": "855cdfc",
+        "sha256": "dee905453f0cbaf2f9df48257b035bec9d14bda701fed696e169aa412fa237f8",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.1-3-reinstatement-request-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.reinstatementRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_1_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pension has ceased to be payable under subsection (2)": "c.facts.contains .pensionCeasedPayableUnderS9_1_2",
+      "the request is made to the Minister in writing": "c.facts.contains .requestMadeToMinisterInWriting"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.reinstatementRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.1(3): a request for reinstatement is validly made when the pension has ceased under subsection (2) and the request is made to the Minister in writing, on two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.2-resumption-after-release",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.2",
+        "revision": "855cdfc",
+        "sha256": "2e951d03e9aeb0d2a75c1c3817bd88f6dabb025e05624dd5d24ec6604bb5575e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.2",
+        "revision": "855cdfc",
+        "sha256": "bb08b2a95454c7c19fa9e45dd2f5b1daf9a60164cd2be169fc8bdcbbf820cbd4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.2-resumption-after-release-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.resumptionAfterReleaseReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2_RESUME c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "payment is suspended by virtue of subsection 5(3)": "c.facts.contains .pensionSuspendedByVirtueOfS5_3",
+      "the pensioner is released": "c.facts.contains .releasedFromIncarceration",
+      "the pensioner notifies the Minister in writing before or after release": "c.facts.contains .notifiesMinisterInWritingBeforeOrAfterRelease"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.resumptionAfterRelease_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.2: payment suspended for incarceration resumes for the month of release once written notice is given, on three supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.3-1-cancellation-request",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(1)",
+        "revision": "855cdfc",
+        "sha256": "30da087847026342774beb5bd15622d6ad18775815c6c2121e1dade67eb0ccca",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(1)",
+        "revision": "855cdfc",
+        "sha256": "a9b5cdd7ad0814b6ff9ffad69509de6c59ea55e91f8f16a52e25ba60a3521a54",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.3-1-cancellation-request-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.cancellationRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_3_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "payment of the pension has commenced": "c.facts.contains .pensionPaymentCommenced",
+      "the request is made in the prescribed manner and within the prescribed time": "c.facts.contains .cancellationRequestInPrescribedMannerAndTime"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.cancellationRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.3(1): a request for cancellation is validly made after payment has commenced, in the prescribed manner and time, on two supplied findings. Not the prescribed manner or time."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.3-2a-application-deemed-never-made",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(2)",
+        "revision": "855cdfc",
+        "sha256": "42495b4a7e1572a4c41de40edd6f88a80be68fcb6449a51a91987cd6f53063fe",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(2)",
+        "revision": "855cdfc",
+        "sha256": "6e93f2bc5f6109b8431cbd0e3fbb3b5c03aed068d78ac8638240f800ec0bbf6c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.3-2-cancellation-effect-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.cancellationEffectReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_3_2_a c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request under subsection (1) is granted": "c.facts.contains .cancellationRequestGranted",
+      "the amounts are repaid within the prescribed time": "c.facts.contains .amountsRepaidWithinPrescribedTime"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.applicationDeemedNeverMade_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.3(2)(a): the application is deemed never to have been made when the cancellation request is granted and the amounts are repaid in time, on two supplied findings. Not the effect of the deeming."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9.3-2b-pension-deemed-not-payable",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(2)",
+        "revision": "855cdfc",
+        "sha256": "42495b4a7e1572a4c41de40edd6f88a80be68fcb6449a51a91987cd6f53063fe",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9.3(2)",
+        "revision": "855cdfc",
+        "sha256": "6e93f2bc5f6109b8431cbd0e3fbb3b5c03aed068d78ac8638240f800ec0bbf6c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9.3-2-cancellation-effect-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.cancellationEffectReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_3_2_b c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request under subsection (1) is granted": "c.facts.contains .cancellationRequestGranted",
+      "the amounts are repaid within the prescribed time": "c.facts.contains .amountsRepaidWithinPrescribedTime"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.pensionDeemedNotPayable_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9.3(2)(b): the pension is deemed not to have been payable during the period in question when the cancellation request is granted and the amounts are repaid in time, on two supplied findings. Not the effect of the deeming."
   }
 ]

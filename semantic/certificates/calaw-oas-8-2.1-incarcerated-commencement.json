@@ -1,0 +1,154 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-8-2.1-incarcerated-commencement",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPaymentFindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "703b39e9d8cf69bef117ef4627c96aedb192f2c7e66f0decabcd28b8d849b263",
+    "interpretation_sha256": "a0fea72cc13f6bfb5e0082f1b35eb25f7f0f95e384e4c6971c44514dd84e6e8d",
+    "declaration_fingerprint": "68ef5167fdb99a84eabdf3a06ded163071dea08a1cf781c77c6ca5062e815385",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "cfd3ae1e2ecdb7c3cec243f60ebc29fd2bd03e134200ce1fed919f446f09da91"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-8-2.1-incarcerated-commencement",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "6140f6531e2905e4c2df36188a17c691e614adf7a97c0dae84aeed9f5d86a96d",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-2.1-incarcerated-commencement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(2.1)",
+        "revision": "855cdfc",
+        "sha256": "4ab8b2a12d819339f6fe3b9f9fc85722cfba6e7a64a5b4126fa7450fa8d15c2e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(2.1)",
+        "revision": "855cdfc",
+        "sha256": "9aa914d0d98a50db5b242d599b07687dc99cf1fd341e176676e76f8a912811bc",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-2.1-incarcerated-commencement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencementReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person is described in subsection 5(3)": "c.facts.contains .describedInS5_3",
+      "the application is approved while the person is incarcerated": "c.facts.contains .applicationApprovedWhileIncarcerated",
+      "the person is released": "c.facts.contains .releasedFromIncarceration",
+      "the person notifies the Minister in writing before or after release": "c.facts.contains .notifiesMinisterInWritingBeforeOrAfterRelease"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentFindings.incarceratedCommencement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(2.1): payment commences for the month of release for a person whose application was approved while incarcerated, once written notice is given, on four supplied findings."
+  },
+  "envelope_id": "eeaae5a6607b3de5c91edf602e9aa4b598d7ffb4a0a259b48630d404dacececb"
+}

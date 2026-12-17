@@ -1,0 +1,158 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-8-2-retroactive-approval",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPaymentConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "1fb6fb6f4843d88a7ac754cbd6c1484db12c25297787b0eb3b0c3e760b34a0b9",
+    "interpretation_sha256": "81b63ab668110daad8e9bf365075ae5364a3e2af3a0ac25acce448a8a54004dd",
+    "declaration_fingerprint": "68ef5167fdb99a84eabdf3a06ded163071dea08a1cf781c77c6ca5062e815385",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "54aacf3965a6690b29bbd4a0896bdba34515f7b595018eb40251983d93a77137"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-8-2-retroactive-approval",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "ff88ab84505691c674deb746190d555dfea311f7ff9b6f14be7dbd5b90380877",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-2-retroactive-approval",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(2)",
+        "revision": "855cdfc",
+        "sha256": "6bd14e849f98744a134881e7aa90acecbde31d4d03428db8940839ce06e66f3e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(2)",
+        "revision": "855cdfc",
+        "sha256": "7903f5f6363aad1932c018feabae25d1ed6d95c3e954ad9ec8901b75461d21b8",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-2-retroactive-approval-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.retroactiveApprovalReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person has applied to receive a pension": "c.facts.contains .hasAppliedToReceivePension",
+      "attained 65 before the day on which the application was received": "c.facts.contains .attained65BeforeApplicationReceived",
+      "the earlier day is as prescribed by regulation": "c.facts.contains .earlierEffectiveDatePrescribedByRegulation",
+      "day one year before the day on which the application was received, YYYYMMDD": "c.oneYearBeforeReceiptYyyymmdd",
+      "day on which the applicant attained 65, YYYYMMDD": "c.attained65Yyyymmdd",
+      "earlier day as of which the approval is effective, YYYYMMDD": "c.effectiveDateYyyymmdd"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.retroactiveApproval_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(2): an approval may take effect on an earlier prescribed day that is before neither the day one year before receipt nor the day the applicant attained 65, on three supplied findings and three supplied days. Not the prescribed day itself."
+  },
+  "envelope_id": "a3ef11f7ec1cb4b646a8cebaea8b744bb573729441b89fb8821632ea0f667438"
+}

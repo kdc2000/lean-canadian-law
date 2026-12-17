@@ -1,6 +1,6 @@
 # Federal semantic coverage
 
-**259 of 8,774 encoded rules** have a proof at the stated scope across 261 verified bindings. Each block and rule ID counts once. Shared definitions in different modules count separately. Findings alone add no rule.
+**279 of 8,774 encoded rules** have a proof at the stated scope across 281 verified bindings. Each block and rule ID counts once. Shared definitions in different modules count separately. Findings alone add no rule.
 
 Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Each instrument counts once across languages. Presence does not imply complete encoding. PCMLTFR blocks appear under the parent Act and include SOR/2002-184.
 
@@ -18,7 +18,7 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | Employment Insurance Act (E-5.6) | 0 | 693 |
 | Excise Tax Act (E-15) | 0 | 1599 |
 | Income Tax Act (I-3.3) | 42 | 1966 |
-| Old Age Security Act (O-9) | 48 | 431 |
+| Old Age Security Act (O-9) | 68 | 431 |
 | Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501) | 0 | 65 |
 
 ## By block
@@ -174,7 +174,7 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | oas-general-recovery | 0 | 120 |
 | oas-gis | 0 | 105 |
 | oas-pension-eligibility-amount | 48 | 48 |
-| oas-pension-payment | 0 | 31 |
+| oas-pension-payment | 20 | 31 |
 | pcmltfr-msb-vasp-reporting-a | 0 | 44 |
 | pcmltfr-msb-vasp-reporting-b | 0 | 21 |
 | pilot-cc | 32 | 32 |

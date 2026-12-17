@@ -17,7 +17,7 @@ SEM = ROOT / "semantic"
 PROJECT = ROOT / ".lake/semantic-v2"
 RULES = ("CanadaWorkersBenefit", "CanadaWorkersBenefitAdvances",
          "CanadaWorkersBenefitCoordination", "CanadaWorkersBenefitFilingAndDeath",
-         "Labour", "HomicideCausation", "OasPensionEligibilityAmount",
+         "Labour", "HomicideCausation", "OasPensionEligibilityAmount", "OasPensionPayment",
          "PartiesDefences", "FoundationsGeneral", "ExtraterritorialJurisdiction")
 
 

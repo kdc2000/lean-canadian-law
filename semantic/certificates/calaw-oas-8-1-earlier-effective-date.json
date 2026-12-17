@@ -1,0 +1,154 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-8-1-earlier-effective-date",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPaymentConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "f4e0f77e7fea16c68be2479c8929c08d116282088e86198b17a0b1ae9a76b40a",
+    "interpretation_sha256": "343d9e52b3896fcb3e485d50a05a4897debc756ae3553602f152b12fd4161f60",
+    "declaration_fingerprint": "68ef5167fdb99a84eabdf3a06ded163071dea08a1cf781c77c6ca5062e815385",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c856447a10a8c277b41b8ebc44d68bd1c48e2d3e982e90c42785c19e4c055887"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-8-1-earlier-effective-date",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "0fb516c563d17e48c9375b30d240064d0939755606243141b7fe94332d6a4a41",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-8-1-earlier-effective-date",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "45e7920516a15f32b6a19ff65f3546537d490c591ca0de7d178c7a9d68d4a4d9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:8(1)",
+        "revision": "855cdfc",
+        "sha256": "79acebea23b0f14072f95de7b2ec28fd30eff5a5f237e4c7080cb08a9cf23cb7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-8-1-earlier-effective-date-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDateReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_8_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "application approved after the last day of the month in which it was received": "c.facts.contains .applicationApprovedAfterLastDayOfReceiptMonth",
+      "the earlier date is as prescribed by regulation": "c.facts.contains .earlierEffectiveDatePrescribedByRegulation",
+      "day on which the application was received, YYYYMMDD": "c.applicationReceivedYyyymmdd",
+      "earlier date as of which the approval is effective, YYYYMMDD": "c.effectiveDateYyyymmdd"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.earlierEffectiveDate_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 8(1), second branch: an approval may take effect on an earlier prescribed date that is not before the day of receipt, on two supplied findings and two supplied days. Not the prescribed date itself."
+  },
+  "envelope_id": "ef84967fdbb28711d504e48e0188d453a70f3c900b2f404f287170ea0516b671"
+}
