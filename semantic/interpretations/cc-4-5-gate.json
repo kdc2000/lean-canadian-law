@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-4-5-gate-v1",
+  "provision": "Criminal Code s. 4(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:4(5)",
+      "language": "en",
+      "text": "Sexual intercourse(5)For the purposes of this Act, sexual intercourse is complete on penetration to even the slightest degree, notwithstanding that seed is not emitted.",
+      "sha256": "019df4316dd0dc606b4802df5ac7482d511457144b5a6813c164cd040a2f0b44"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:4(5)",
+      "language": "fr",
+      "text": "Rapports sexuels(5)Pour l’application de la présente loi, les rapports sexuels sont complets s’il y a pénétration même au moindre degré et bien qu’il n’y ait pas émission de semence.",
+      "sha256": "bfe86d13a21e5269678232be893d55b6cb22aef132e0804f7d91ba97b913d345"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the purposes of this Act, sexual intercourse is complete on penetration to even the slightest degree, notwithstanding that seed is not emitted. The term 'sexual intercourse' is defined by this provision itself. The 'notwithstanding' is concessive over a fact (non-emission), not over a provision, and is carried as a fact-based notwithstanding edge, on the precedent of CC-23.1-FGC in cc-parties-defences. Bilingual note: the French text is concessive without the override word ('bien qu'il n'y ait pas émission de semence'); the effect is the same, and the English text is encoded.",
+    "formal_gate": "penetration & (moreThanSlight | !moreThanSlight)",
+    "scope": "Criminal Code s. 4(5) (CC-4-5). Declared-finding interpretation of the definition before overrides. Test: penetration & (moreThanSlight | !moreThanSlight)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Language and interpretation limits recorded in the rule: For the purposes of this Act, sexual intercourse is complete on penetration to even the slightest degree, notwithstanding that seed is not emitted. The term 'sexual intercourse' is defined by this provision itself. The 'notwithstanding' is concessive over a fact (non-emission), not over a provision, and is carried as a fact-based notwithstanding edge, on the precedent of CC-23.1-FGC in cc-parties-defences. Bilingual note: the French text is concessive without the override word ('bien qu'il n'y ait pas émission de semence'); the effect is the same, and the English text is encoded."
+  ],
+  "authorities": []
+}

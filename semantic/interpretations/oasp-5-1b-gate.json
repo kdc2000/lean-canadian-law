@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5-1b-gate-v1",
+  "provision": "Old Age Security Act s. 5(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "en",
+      "text": "(1)No pension may be paid to any person unless that person is qualified under subsection 3(1) or (2), an application therefor has been made by or on behalf of that person and the application has been approved, and, except as provided in this Act, no pension may be paid to any person in respect of any period prior to the day on which that person’s application is approved.",
+      "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(1)",
+      "language": "fr",
+      "text": "(1)Pour toucher la pension, la personne qui y a droit aux termes du paragraphe 3(1) ou (2) doit faire agréer la demande qu’elle présente ou qui est présentée en son nom. Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi.",
+      "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Except as provided in the Act (such as retroactive approval under s. 8(1)–(2) in sibling block oas-pension-payment), no pension may be paid to any person in respect of any period prior to the day on which that person's application is approved. Bilingual note (R. v. Daoust): EN explicitly anchors non-retroactivity to 'any period prior to the day on which that person’s application is approved', whereas FR states concisely 'Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi'; under R. v. Daoust, EN supplies the explicit benchmark date (approval day) consistent with s. 8(1)–(2). Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "priorPeriod & !statutoryExceptionAuthorizesPriorPayment",
+    "scope": "Old Age Security Act s. 5(1) (OASP-5-1B). Typed condition before overrides. Test: priorPeriod & !statutoryExceptionAuthorizesPriorPayment."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: Except as provided in the Act (such as retroactive approval under s. 8(1)–(2) in sibling block oas-pension-payment), no pension may be paid to any person in respect of any period prior to the day on which that person's application is approved. Bilingual note (R. v. Daoust): EN explicitly anchors non-retroactivity to 'any period prior to the day on which that person’s application is approved', whereas FR states concisely 'Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi'; under R. v. Daoust, EN supplies the explicit benchmark date (approval day) consistent with s. 8(1)–(2). Prose conditions remain Design Plan v2 marked debt."
+  ],
+  "authorities": []
+}

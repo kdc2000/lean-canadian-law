@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-4.11-gate-v1",
+  "provision": "Criminal Code s. 7(4.11)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.11)",
+      "language": "en",
+      "text": "Offence in relation to trafficking in persons(4.11)Notwithstanding anything in this Act or any other Act, every one who, outside Canada, commits an act or omission that if committed in Canada would be an offence against section 279.01, 279.011, 279.02 or 279.03 shall be deemed to commit that act or omission in Canada if the person who commits the act or omission is a Canadian citizen or a permanent resident within the meaning of subsection 2(1) of the Immigration and Refugee Protection Act.",
+      "sha256": "f11881974b1c491de9986cbb27ca030d0c55b8136f224f0e23db183a964dd919"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.11)",
+      "language": "fr",
+      "text": "Infraction relative à la traite des personnes(4.11)Malgré les autres dispositions de la présente loi ou toute autre loi, le citoyen canadien ou le résident permanent au sens du paragraphe 2(1) de la Loi sur l’immigration et la protection des réfugiés qui, à l’étranger est l’auteur d’un fait — acte ou omission — qui, s’il était commis au Canada, constituerait une infraction aux articles 279.01, 279.011, 279.02 ou 279.03 est réputé l’avoir commis au Canada.",
+      "sha256": "a29e8694c0c4f71ab900ae7fc112178c730d1b240aa5b42e025fa4be68d72d0c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding anything in the Criminal Code or any other Act, a Canadian citizen or IRPA permanent resident who commits outside Canada a human-trafficking offence against s. 279.01, 279.011, 279.02 or 279.03 is deemed to commit it in Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignTraffickingOffence & (citizen | permanentResident)",
+    "scope": "Criminal Code s. 7(4.11) (CC-7-4.11). Declared-finding interpretation of the definition before overrides. Test: foreignTraffickingOffence & (citizen | permanentResident)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

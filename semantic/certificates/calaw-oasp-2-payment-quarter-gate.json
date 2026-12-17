@@ -1,0 +1,159 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oasp-2-payment-quarter-gate",
+  "declaration": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate",
+  "module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "84a7f42e3b8c42a539e7953b4ca13665e0a7536d80331b78699fc73b409677d9",
+    "interpretation_sha256": "c4c299a7829620120abca90fed93557509993d733f1d8d5e9da5da84fed75eaa",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "912060214493f6dbcff306e48300564374bbb9db2bfa34f29aebfffb2f9519fa"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oasp-2-payment-quarter-gate",
+    "declaration": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate",
+    "theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "650b38597090cc4f152bc966013374152cc42da8827f47e449674ee0c5b2ef99",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x) ↔ (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oasp-2-payment-quarter-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+    "declaration": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oasp-2-payment-quarter-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.Findings",
+      "proposition": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.reference x",
+      "target": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "threeMonths": "x.threeMonths = true",
+      "firstDay": "x.firstDay = true",
+      "january": "x.january = true",
+      "april": "x.april = true",
+      "july": "x.july = true",
+      "october": "x.october = true",
+      "inPaymentPeriod": "x.inPaymentPeriod = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_2_PAYMENT_QUARTER.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Old Age Security Act s. 2 (OASP-2-PAYMENT-QUARTER). Declared-finding interpretation of the definition before overrides. Test: threeMonths & firstDay & (january | april | july | october) & inPaymentPeriod."
+  },
+  "envelope_id": "0eed4fe32094a970bddf5aa66a97b60198f3773c3e29239957089818af430e67"
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-8-3-gate-v1",
+  "provision": "Criminal Code s. 8(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:8(3)",
+      "language": "en",
+      "text": "Common law principles continued(3)Every rule and principle of the common law that renders any circumstance a justification or excuse for an act or a defence to a charge continues in force and applies in respect of proceedings for an offence under this Act or any other Act of Parliament except in so far as they are altered by or are inconsistent with this Act or any other Act of Parliament.",
+      "sha256": "a785b9946ccebbc5b4e6a1c29adebdedab48fc132265b9af7e6fa4bd013465b5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:8(3)",
+      "language": "fr",
+      "text": "Principes de la common law maintenus(3)Chaque règle et chaque principe de la common law qui font d’une circonstance une justification ou excuse d’un acte, ou un moyen de défense contre une inculpation, demeurent en vigueur et s’appliquent à l’égard des poursuites pour une infraction visée par la présente loi ou toute autre loi fédérale, sauf dans la mesure où ils sont modifiés par la présente loi ou une autre loi fédérale ou sont incompatibles avec l’une d’elles.",
+      "sha256": "c680f8f4b464400540edade16338a3566a83faf1a168f5508f5a9ea3fc75173c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every rule and principle of the common law that renders a circumstance a justification or excuse for an act, or a defence to a charge, continues in force for proceedings for an offence under the Criminal Code or any other Act of Parliament, except in so far as the rule is altered by, or is inconsistent with, such an Act.",
+    "formal_gate": "federalProceeding & (justification | excuse | defence) & !altered & !inconsistent",
+    "scope": "Criminal Code s. 8(3) (CC-8-3). Declared-finding interpretation of the permission before overrides. Test: federalProceeding & (justification | excuse | defence) & !altered & !inconsistent."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

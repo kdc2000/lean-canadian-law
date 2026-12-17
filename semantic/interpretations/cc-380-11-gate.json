@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-380-11-gate-v1",
+  "provision": "Criminal Code s. 380(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:380(1.1)",
+      "language": "en",
+      "text": "Minimum punishment(1.1)When a person is prosecuted on indictment and convicted of one or more offences referred to in subsection (1), the court that imposes the sentence shall impose a minimum punishment of imprisonment for a term of two years if the total value of the subject-matter of the offences exceeds one million dollars.",
+      "sha256": "4c2d4b4ac47a2ee4f02e1e5f6c1faabf221908a398784fd3717e86ba6bb590d5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:380(1.1)",
+      "language": "fr",
+      "text": "Peine minimale(1.1)Le tribunal qui détermine la peine à infliger à une personne qui, après avoir été poursuivie par acte d’accusation, est déclarée coupable d’une ou de plusieurs infractions prévues au paragraphe (1) est tenu de lui infliger une peine minimale d’emprisonnement de deux ans si la valeur totale de l’objet des infractions en cause dépasse un million de dollars.",
+      "sha256": "0f4b4718edae7d640af8a7ae315d77a54eb3c2f908257ace39942a118217da7a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where a person is prosecuted on indictment and convicted of one or more s. 380(1) offences whose total subject-matter value exceeds one million dollars, the court shall impose a minimum punishment of imprisonment for a term of two years.",
+    "formal_gate": "prosecutedOnIndictment & overMillionTotal",
+    "scope": "Criminal Code s. 380(1.1) (CC-380-11). Typed condition before overrides. Test: prosecutedOnIndictment & overMillionTotal."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

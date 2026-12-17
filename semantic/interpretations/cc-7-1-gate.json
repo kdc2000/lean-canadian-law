@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-1-gate-v1",
+  "provision": "Criminal Code s. 7(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(1)",
+      "language": "en",
+      "text": "(1)Notwithstanding anything in this Act or any other Act, every one who(a)on or in respect of an aircraft(i)registered in Canada under regulations made under the Aeronautics Act, or(ii)leased without crew and operated by a person who is qualified under regulations made under the Aeronautics Act to be registered as owner of an aircraft registered in Canada under those regulations,while the aircraft is in flight, or(b)on any aircraft, while the aircraft is in flight if the flight terminated in Canada,commits an act or omission in or outside Canada that if committed in Canada would be an offence punishable by indictment shall be deemed to have committed that act or omission in Canada.",
+      "sha256": "c4490181759fe15c91ac952468675129e1a1b148b2875be2f870d93a66946aee"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(1)",
+      "language": "fr",
+      "text": "(1)Nonobstant les autres dispositions de la présente loi ou toute autre loi, quiconque :a)soit à bord d’un aéronef ou relativement à un aéronef :(i)ou bien immatriculé au Canada en vertu des règlements d’application de la Loi sur l’aéronautique,(ii)ou bien loué sans équipage et mis en service par une personne remplissant, aux termes des règlements d’application de la Loi sur l’aéronautique, les conditions d’inscription comme propriétaire d’un aéronef immatriculé au Canada en vertu de ces règlements,pendant que l’aéronef est en vol;b)soit à bord de tout aéronef, pendant que celui-ci est en vol, si le vol s’est terminé au Canada,commet dans les limites du Canada ou à l’étranger une action ou omission qui, si elle était commise au Canada, constituerait une infraction punissable sur acte d’accusation, est réputé avoir commis cette action ou omission au Canada.",
+      "sha256": "cc92cba4f4a8d51948f61831725e86c0139097352f0579c08b59d6c0857f8dd3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding anything in the Criminal Code or any other Act, anyone who commits an indictable act or omission in or outside Canada (a) on or in respect of a Canadian-registered or Canadian-qualified dry-leased aircraft while in flight, or (b) on any aircraft while in flight if the flight terminated in Canada, is deemed to have committed it in Canada. External gap: Aeronautics Act regulations. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "indictable & inFlight & (canadianAircraftNexus | (onAircraft & endsInCanada))",
+    "scope": "Criminal Code s. 7(1) (CC-7-1). Declared-finding interpretation of the definition before overrides. Test: indictable & inFlight & (canadianAircraftNexus | (onAircraft & endsInCanada))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

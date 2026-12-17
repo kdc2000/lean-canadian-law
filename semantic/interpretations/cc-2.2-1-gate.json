@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-2.2-1-gate-v1",
+  "provision": "Criminal Code s. 2.2(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:2.2(1)",
+      "language": "en",
+      "text": "(1)For the purposes of sections 606, 672.5, 715.37, 722, 737.1 and 745.63, any of the following individuals may act on the victim’s behalf if the victim is dead or incapable of acting on their own behalf:(a)the victim’s spouse, or if the victim is dead, their spouse at the time of death;(b)the victim’s common-law partner, or if the victim is dead, their common-law partner at the time of death;(c)a relative or dependant of the victim;(d)an individual who has in law or fact custody, or is responsible for the care or support, of the victim; and(e)an individual who has in law or fact custody, or is responsible for the care or support, of a dependant of the victim.",
+      "sha256": "6b2eeeaeda48f4e6bfffea90fec4ddd6984bd00e8b71ccdfaa02b77a60894989"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:2.2(1)",
+      "language": "fr",
+      "text": "(1)Pour l’application des articles 606, 672.5, 715.37, 722, 737.1 et 745.63, l’un ou l’autre des particuliers ci-après peut agir pour le compte de la victime, si celle-ci est décédée ou incapable d’agir pour son propre compte :a)l’époux de la victime ou la personne qui l’était au moment de son décès;b)son conjoint de fait ou la personne qui l’était au moment de son décès;c)un parent ou une personne à sa charge;d)le particulier qui en a, en droit ou en fait, la garde ou aux soins duquel elle est confiée ou qui est chargé de son entretien;e)le particulier qui a, en droit ou en fait, la garde ou qui est chargé de l’entretien d’une personne à la charge de la victime, ou aux soins duquel cette personne est confiée.",
+      "sha256": "1620c52ca45e1f63c856cb63b7338c2c791584e385c72625e8ef2b354c9c41a3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the purposes of sections 606, 672.5, 715.37, 722, 737.1 and 745.63, any of the following individuals may act on the victim's behalf if the victim is dead or incapable of acting on their own behalf: (a) the victim's spouse, or if the victim is dead, their spouse at the time of death; (b) the victim's common-law partner, or if the victim is dead, their common-law partner at the time of death; (c) a relative or dependant of the victim; (d) an individual who has in law or fact custody, or is responsible for the care or support, of the victim; and (e) an individual who has in law or fact custody, or is responsible for the care or support, of a dependant of the victim. External gaps: 'spouse' has no s. 2 definition and is not encoded; 'victim' and 'common-law partner' are encoded in this slice (CC-2-VICTIM, CC-2-CLP). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "provisionInListedVictimSections & victimDeadOrIncapable",
+    "scope": "Criminal Code s. 2.2(1) (CC-2.2-1). Typed condition before overrides. Test: provisionInListedVictimSections & victimDeadOrIncapable."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

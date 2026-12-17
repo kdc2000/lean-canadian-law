@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oasp-4.1-gate",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "bef3deed63747e9c253ccd34e5774d7bb18f3c4604ffdeb3fc5831cd8e19711b",
+    "interpretation_sha256": "e6e8cf424eae3982ea9a23ae2a975896edf10d28f06005618323e6a92fd3dc90",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "f3e2ec124f49072e2f83eccfc01315c31b523e93e6d01522f780ed1e52ebcc56"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oasp-4.1-gate",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "c4eff506cc7e6c1a8105c3b5bbec2ba3208d8709365d49aa46fd57e3e6e8c946",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oasp-4.1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "cc491f428013201595771e099a5d4a7fb1d67b72158faf116d185e9e37a29914",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "bd513ce84eb541532890b86fd64cea84d87e480194770aa1e1ca56762627e852",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oasp-4.1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.reference x",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "ministerIntendsToWaiveApplicationUnderS5_4": "x.facts.contains .ministerIntendsToWaiveApplicationUnderS5_4 = true",
+      "availableInfoIncludesPrescribedInfo": "x.facts.contains .availableInfoIncludesPrescribedInfo = true",
+      "noEvidenceToTheContrary": "x.facts.contains .noEvidenceToTheContrary = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_4_d1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Old Age Security Act s. 4.1 (OASP-4.1). Typed condition before overrides. Test: ministerIntendsToWaiveApplicationUnderS5_4 & availableInfoIncludesPrescribedInfo & noEvidenceToTheContrary."
+  },
+  "envelope_id": "6661a8ed2e4e02bd20a5f5233889296468917b5675ccd09c13c3d241eaad59ba"
+}

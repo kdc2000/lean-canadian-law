@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-2.33-gate-v1",
+  "provision": "Criminal Code s. 7(2.33)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.33)",
+      "language": "en",
+      "text": "Consent of Attorney General of Canada(2.33)No proceedings in relation to an offence referred to in subsection (2.3) or (2.31) may be instituted without the consent of the Attorney General of Canada.",
+      "sha256": "a881442d77d89721a62bfbb6e0f70678f68b8384050da8d9cee1cad580762a1a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.33)",
+      "language": "fr",
+      "text": "Consentement du procureur général du Canada(2.33)Les poursuites pour une infraction visée aux paragraphes (2.3) ou (2.31) ne peuvent être intentées qu’avec le consentement du procureur général du Canada.",
+      "sha256": "7ed7287590f7cf1a1de16776d788a00c001b161db0173598b466eef9f6820c6d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No proceedings in relation to an offence referred to in s. 7(2.3) or 7(2.31) may be instituted without the consent of the Attorney General of Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(canadianCrewOffence | partnerCrewOffence) & !canadianAGConsent",
+    "scope": "Criminal Code s. 7(2.33) (CC-7-2.33). Declared-finding interpretation of the prohibition before overrides. Test: (canadianCrewOffence | partnerCrewOffence) & !canadianAGConsent."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

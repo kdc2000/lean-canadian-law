@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-4-1-gate-v1",
+  "provision": "Criminal Code s. 4(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:4(1)",
+      "language": "en",
+      "text": "(1)For the purposes of this Act, a postal card or stamp referred to in paragraph (c) of the definition property in section 2 shall be deemed to be a chattel and to be equal in value to the amount of the postage, rate or duty expressed on its face.",
+      "sha256": "7ddcf6c9aadebe5d22c5f74e63293a0a1824262117ca8c504bf13469c7705fc0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:4(1)",
+      "language": "fr",
+      "text": "(1)Pour l’application de la présente loi, une carte postale ou un timbre mentionné à l’alinéa c) de la définition de biens ou propriété à l’article 2 est censé un bien meuble et d’une valeur égale au montant du port, de la taxe ou du droit exprimé à sa face.",
+      "sha256": "c243748cdd9e3cd93765403446ef6b5c9c5a01b20dc362bbf548d78fcbdd178c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the purposes of this Act, a postal card or stamp referred to in paragraph (c) of the definition property in section 2 shall be deemed to be a chattel and to be equal in value to the amount of the postage, rate or duty expressed on its face. The deeming is carried as an override edge, per docs/rule-shape.md.",
+    "formal_gate": "postalCardOrStamp & coveredByPropertyParagraphC",
+    "scope": "Criminal Code s. 4(1) (CC-4-1). Declared-finding interpretation of the definition before overrides. Test: postalCardOrStamp & coveredByPropertyParagraphC."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-5-gate-v1",
+  "provision": "Criminal Code s. 5",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:5",
+      "language": "en",
+      "text": "Canadian Forces not affected5Nothing in this Act affects any law relating to the government of the Canadian Forces.R.S., c. C-34, s. 4",
+      "sha256": "5dd0f40d0428b71241ea14518300d056fdde8a961a781a8066379a77a0205d25"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:5",
+      "language": "fr",
+      "text": "Aucun effet sur les Forces canadiennes5La présente loi n’a pas pour effet de porter atteinte à l’une des lois relatives à l’administration des Forces canadiennes.S.R., ch. C-34, art. 4",
+      "sha256": "5b051731a6dbafc0db8eb8edb3e1003e6d66da77ce0eadcb906cb15ce00d0615"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Nothing in this Act affects any law relating to the government of the Canadian Forces. A saving: the provision preserves the Canadian Forces law from this Act, carried with an exception edge naming the preserved law, per docs/rule-shape.md. Bilingual note: the French text preserves laws 'relatives à l'administration des Forces canadiennes' (administration) where the English text says 'relating to the government of the Canadian Forces'; the meaning is shared, and the English text is encoded.",
+    "formal_gate": "lawGovernsCanadianForces & proposedCodeDisplacement",
+    "scope": "Criminal Code s. 5 (CC-5). Declared-finding interpretation of the saving before overrides. Test: lawGovernsCanadianForces & proposedCodeDisplacement."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Language and interpretation limits recorded in the rule: Nothing in this Act affects any law relating to the government of the Canadian Forces. A saving: the provision preserves the Canadian Forces law from this Act, carried with an exception edge naming the preserved law, per docs/rule-shape.md. Bilingual note: the French text preserves laws 'relatives à l'administration des Forces canadiennes' (administration) where the English text says 'relating to the government of the Canadian Forces'; the meaning is shared, and the English text is encoded."
+  ],
+  "authorities": []
+}

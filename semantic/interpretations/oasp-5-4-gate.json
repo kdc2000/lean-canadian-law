@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5-4-gate-v1",
+  "provision": "Old Age Security Act s. 5(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(4)",
+      "language": "en",
+      "text": "Waiver of application(4)The Minister may, on the day on which a person attains 65 years of age, waive the requirement referred to in subsection (1) for an application if the Minister is satisfied, based on information that is available to him or her under this Act, that the person is qualified under subsection 3(1) or (2) for the payment of a pension.",
+      "sha256": "33f4df0a0282997f15260fdea685bd112ba513868fb06d94f215d67d3dabe8c1"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(4)",
+      "language": "fr",
+      "text": "Dispense(4)Le ministre peut dispenser une personne de l’obligation de présenter la demande visée au paragraphe (1) si, le jour où la personne atteint l’âge de soixante-cinq ans, il est convaincu, d’après les renseignements dont il dispose en vertu de la présente loi, qu’elle a droit au paiement de la pension aux termes des paragraphes 3(1) ou (2).",
+      "sha256": "63303a585df3b759e6887d5c2210e6c693e8a6dfeb768888592e454d5957f6a2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On the day on which a person attains age 65, the Minister may waive the subsection 5(1) requirement for an application if the Minister is satisfied on that day, based on information available under the Act, that the person is qualified under subsection 3(1) or (2) for payment of a pension. Bilingual note (R. v. Daoust, Layer 6 escalation): EN attaches the age-65 date to the act of waiving ('The Minister may, on the day on which a person attains 65 years of age, waive... if the Minister is satisfied'), whereas FR attaches the age-65 date to the Minister's satisfaction ('Le ministre peut dispenser ... si, le jour où la personne atteint l’âge de soixante-cinq ans, il est convaincu', paralleling EN and FR s. 11(3.1) for GIS). Under R. v. Daoust Step 1, the narrower shared intersection requires both waiver execution and Ministerial satisfaction on the person's 65th birthday (aligning with pre-65 deadlines in ss. 5(6)–(8) and the deemed waiver-day application date in s. 26.1); whether a waiver executed before or after the 65th birthday is valid where satisfaction held on the 65th birthday is escalated for Layer 6 adjudication. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "waiverExercisedOnDayAttains65 & ministerSatisfiedOnDayAttains65OfQualification",
+    "scope": "Old Age Security Act s. 5(4) (OASP-5-4). Encoded same-day waiver gate. Whether a later waiver is possible remains open. Test: waiverExercisedOnDayAttains65 & ministerSatisfiedOnDayAttains65OfQualification."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: On the day on which a person attains age 65, the Minister may waive the subsection 5(1) requirement for an application if the Minister is satisfied on that day, based on information available under the Act, that the person is qualified under subsection 3(1) or (2) for payment of a pension. Bilingual note (R. v. Daoust, Layer 6 escalation): EN attaches the age-65 date to the act of waiving ('The Minister may, on the day on which a person attains 65 years of age, waive... if the Minister is satisfied'), whereas FR attaches the age-65 date to the Minister's satisfaction ('Le ministre peut dispenser ... si, le jour où la personne atteint l’âge de soixante-cinq ans, il est convaincu', paralleling EN and FR s. 11(3.1) for GIS). Under R. v. Daoust Step 1, the narrower shared intersection requires both waiver execution and Ministerial satisfaction on the person's 65th birthday (aligning with pre-65 deadlines in ss. 5(6)–(8) and the deemed waiver-day application date in s. 26.1); whether a waiver executed before or after the 65th birthday is valid where satisfaction held on the 65th birthday is escalated for Layer 6 adjudication. Prose conditions remain Design Plan v2 marked debt.",
+    "Scope limitation: Encoded same-day waiver gate. Whether a later waiver is possible remains open."
+  ],
+  "authorities": []
+}

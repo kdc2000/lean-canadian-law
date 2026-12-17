@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cwb-d-cohab-1226-gate",
+  "declaration": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate",
+  "module": "CaLaw.Semantics.CanadaWorkersBenefitGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2a94a31fc395abc21f082579cf9182c6d90b8c213bce139f1702db902bbb27bd",
+    "interpretation_sha256": "70f0203f9a0cc19c0e4e86158dd111e0dec891a65178a7e3a935810f663339bd",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "047db3ab8853854d8eca4419d2e385427c641828130345f1b0b1c0bc7d19f1e3"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cwb-d-cohab-1226-gate",
+    "declaration": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate",
+    "theorem": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "b78e35cc5662dd3b20b3d63c9e9a5b91b74adf666d94cace352ace1b7fac3ea3",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings), (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x) ↔ (CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-cohab-1226-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CanadaWorkersBenefitGates",
+    "declaration": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.6",
+        "revision": "855cdfc",
+        "sha256": "76d05da9e102166449fb7d6e4ee1a2d22b03cf61392874b0e3aecac2a191d010",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.6",
+        "revision": "855cdfc",
+        "sha256": "78921c114457c7a66a2ac5265149bcefdeaaab578c581629c66140346ee598ee",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-cohab-1226-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.Findings",
+      "proposition": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.reference x",
+      "target": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "spouseOrPartner": "x.spouseOrPartner = true",
+      "apartDueToBreakdown": "x.apartDueToBreakdown = true",
+      "qualifying90DayInterval": "x.qualifying90DayInterval = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CanadaWorkersBenefitGates.CWB_D_COHAB_1226.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Income Tax Act s. 122.6 (CWB-D-COHAB-1226). Declared-finding interpretation of the definition before overrides. Test: spouseOrPartner & !(apartDueToBreakdown & qualifying90DayInterval)."
+  },
+  "envelope_id": "295e96afa1d486011bee5c7c33d57874ec96d78a6dd925b37b2c1a2e42dd7ed6"
+}

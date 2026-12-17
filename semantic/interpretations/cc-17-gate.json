@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-17-gate-v1",
+  "provision": "Criminal Code s. 17",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:17",
+      "language": "en",
+      "text": "Compulsion by threats17A person who commits an offence under compulsion by threats of immediate death or bodily harm from a person who is present when the offence is committed is excused for committing the offence if the person believes that the threats will be carried out and if the person is not a party to a conspiracy or association whereby the person is subject to compulsion, but this section does not apply where the offence that is committed is high treason or treason, murder, piracy, attempted murder, sexual assault, sexual assault with a weapon, threats to a third party or causing bodily harm, aggravated sexual assault, forcible abduction, hostage taking, robbery, assault with a weapon or causing bodily harm, aggravated assault, unlawfully causing bodily harm, arson or an offence under sections 280 to 283 (abduction and detention of young persons).R.S., 1985, c. C-46, s. 17; R.S., 1985, c. 27 (1st Supp.), s. 40",
+      "sha256": "254174a14b9b1de96c2e2d935755a46ca78bf4d7b2f32420b160afb2ca1d631e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:17",
+      "language": "fr",
+      "text": "Contrainte par menaces17Une personne qui commet une infraction, sous l’effet de la contrainte exercée par des menaces de mort immédiate ou de lésions corporelles de la part d’une personne présente lorsque l’infraction est commise, est excusée d’avoir commis l’infraction si elle croit que les menaces seront mises à exécution et si elle ne participe à aucun complot ou aucune association par laquelle elle est soumise à la contrainte. Toutefois, le présent article ne s’applique pas si l’infraction commise est la haute trahison ou la trahison, le meurtre, la piraterie, la tentative de meurtre, l’agression sexuelle, l’agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles, l’agression sexuelle grave, le rapt, la prise d’otage, le vol qualifié, l’agression armée ou infliction de lésions corporelles, les voies de fait graves, l’infliction illégale de lésions corporelles, le crime d’incendie ou l’une des infractions visées aux articles 280 à 283 (enlèvement et séquestration d’une jeune personne).L.R. (1985), ch. C-46, art. 17; L.R. (1985), ch. 27 (1er suppl.), art. 40",
+      "sha256": "66f41b719c8cf6c14de79d04eba38d3130bdff0151ac7daf30fd96ba492ad4aa"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person who commits an offence under compulsion by threats of immediate death or bodily harm from a person who is present when the offence is committed is excused for committing the offence if the person believes that the threats will be carried out and if the person is not a party to a conspiracy or association whereby the person is subject to compulsion; but this section does not apply where the offence committed is one of the excluded offences the section lists: high treason or treason, murder, piracy, attempted murder, sexual assault, sexual assault with a weapon, threats to a third party or causing bodily harm, aggravated sexual assault, forcible abduction, hostage taking, robbery, assault with a weapon or causing bodily harm, aggravated assault, unlawfully causing bodily harm, arson, or an offence under sections 280 to 283 (abduction and detention of young persons). The excluded-offence limit is carried in the conditions, where the provision's own text puts it. External gap: 'bodily harm' is an s. 2 term used here and not encoded in this slice. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "compulsionByThreatsFromPresentPerson & believesThreatsWillBeCarriedOut & !partyToConspiracyOrAssociationSubjectToCompulsion & !offenceIsExcludedFromS17",
+    "scope": "Criminal Code s. 17 (CC-17). Typed condition before overrides. Test: compulsionByThreatsFromPresentPerson & believesThreatsWillBeCarriedOut & !partyToConspiracyOrAssociationSubjectToCompulsion & !offenceIsExcludedFromS17."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

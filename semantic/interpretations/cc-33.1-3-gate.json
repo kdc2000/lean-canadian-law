@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-33.1-3-gate-v1",
+  "provision": "Criminal Code s. 33.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:33.1(3)",
+      "language": "en",
+      "text": "Offences(3)This section applies in respect of an offence under this Act or any other Act of Parliament that includes as an element an assault or any other interference or threat of interference by a person with the bodily integrity of another person.",
+      "sha256": "662e11c873f9e654707ac331f7e646057a8194e70c0394699a012410d2444729"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:33.1(3)",
+      "language": "fr",
+      "text": "Infractions visées(3)Le présent article s’applique aux infractions créées par la présente loi ou toute autre loi fédérale dont l’un des éléments constitutifs est l’atteinte ou la menace d’atteinte à l’intégrité physique d’une personne, ou toute forme de voies de fait.",
+      "sha256": "f4fce61b9b4a0739a8d0ccbfae627a9b520970329430e5c3c06af1b1767e4595"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 33.1 applies in respect of an offence under the Criminal Code or any other Act of Parliament that includes as an element an assault or any other interference or threat of interference by a person with the bodily integrity of another person. This is a scope provision, carried as a definition under docs/rule-shape.md.",
+    "formal_gate": "federalOffence & (assaultElement | interferenceElement | threatElement)",
+    "scope": "Criminal Code s. 33.1(3) (CC-33.1-3). Declared-finding interpretation of the definition before overrides. Test: federalOffence & (assaultElement | interferenceElement | threatElement)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

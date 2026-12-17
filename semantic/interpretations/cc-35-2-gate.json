@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-35-2-gate-v1",
+  "provision": "Criminal Code s. 35(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:35(2)",
+      "language": "en",
+      "text": "No defence(2)Subsection (1) does not apply if the person who believes on reasonable grounds that they are, or who is believed on reasonable grounds to be, in peaceable possession of the property does not have a claim of right to it and the other person is entitled to its possession by law.",
+      "sha256": "aaeef171e60fd5ee2b88e4baffc77ca73afc5b4d841d67f6c76c416c9ac52529"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:35(2)",
+      "language": "fr",
+      "text": "Exception(2)Le paragraphe (1) ne s’applique pas si la personne qui croit, pour des motifs raisonnables, avoir la possession paisible du bien — ou celle que l’on croit, pour des motifs raisonnables, en avoir la possession paisible —, n’invoque pas de droit sur le bien et que l’autre personne a légalement droit à sa possession.",
+      "sha256": "7212370598ac429c74acbc603dad0e0d934deeec31839c07eaaf9c124034903c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The s. 35(1) defence does not apply if the person who believes on reasonable grounds that they are, or who is believed on reasonable grounds to be, in peaceable possession of the property does not have a claim of right to it and the other person is entitled to its possession by law. The provision gates the s. 35(1) defence and is carried as a definition of the gated rule's reach, per docs/rule-shape.md, with the gate carried as the subjectTo edge. The pilot carries the mirror provision s. 34(3) as a prohibition (CC-34-3); the difference between the slices is recorded here. Bilingual escalation: where the English text reads 'does not have a claim of right to it', the French text reads “n'invoque pas de droit sur le bien” (does not invoke a right), which is not the same fact; the English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "possessorHasNoClaimOfRight & otherEntitledToPossessionByLaw",
+    "scope": "Criminal Code s. 35(2) (CC-35-2). English absence of claim of right. Not invoking a right under the French text is a separate question. Test: possessorHasNoClaimOfRight & otherEntitledToPossessionByLaw."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: The s. 35(1) defence does not apply if the person who believes on reasonable grounds that they are, or who is believed on reasonable grounds to be, in peaceable possession of the property does not have a claim of right to it and the other person is entitled to its possession by law. The provision gates the s. 35(1) defence and is carried as a definition of the gated rule's reach, per docs/rule-shape.md, with the gate carried as the subjectTo edge. The pilot carries the mirror provision s. 34(3) as a prohibition (CC-34-3); the difference between the slices is recorded here. Bilingual escalation: where the English text reads 'does not have a claim of right to it', the French text reads “n'invoque pas de droit sur le bien” (does not invoke a right), which is not the same fact; the English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+    "Scope limitation: English absence of claim of right. Not invoking a right under the French text is a separate question."
+  ],
+  "authorities": []
+}

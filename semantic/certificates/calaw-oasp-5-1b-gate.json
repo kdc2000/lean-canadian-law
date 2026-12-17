@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oasp-5-1b-gate",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "b00c4c157a0d82516f9eb800e2d12fab3d30d45665f4c7c4cc28190a7e0a7938",
+    "interpretation_sha256": "f1b80ca846ae270a05059fd41eebc44e0ef1326a24fff56832d049662ebc50a4",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "57b557d9b12119bd7acdda23e3f4c487889f26f7c3f09d1309f8f1d8ed69600d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oasp-5-1b-gate",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "af294e37ded72a773c88d4fb1c3ede8df0d8096b54de6e97f154e9f27c4cb256",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oasp-5-1b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPensionEligibilityAmountGates",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "d8d37cb7049d36cc2760548692da8376521cd0a7ce664b6d34d7ec6f38d26097",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(1)",
+        "revision": "855cdfc",
+        "sha256": "995585083175a21eedd43a3e23f1bab5d2a8076d72415cb7de4993584949d812",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oasp-5-1b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.reference x",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1B x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "priorPeriod": "19000101 ≤ x.periodYyyymmdd ∧ x.periodYyyymmdd < x.approvalYyyymmdd",
+      "statutoryExceptionAuthorizesPriorPayment": "x.facts.contains .statutoryExceptionAuthorizesPriorPayment = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPensionEligibilityAmountGates.OASP_5_1B.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Old Age Security Act s. 5(1) (OASP-5-1B). Typed condition before overrides. Test: priorPeriod & !statutoryExceptionAuthorizesPriorPayment."
+  },
+  "envelope_id": "079de909f2d0b464e527dad27e0384749594dbf04863258f28d7996fd4fbc9ad"
+}

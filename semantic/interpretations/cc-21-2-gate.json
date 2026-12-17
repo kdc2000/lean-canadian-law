@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-21-2-gate-v1",
+  "provision": "Criminal Code s. 21(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:21(2)",
+      "language": "en",
+      "text": "Common intention(2)Where two or more persons form an intention in common to carry out an unlawful purpose and to assist each other therein and any one of them, in carrying out the common purpose, commits an offence, each of them who knew or ought to have known that the commission of the offence would be a probable consequence of carrying out the common purpose is a party to that offence.",
+      "sha256": "815b3886f705af9c838974fda1391d829d6904881df8da0374f27366db80f57c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:21(2)",
+      "language": "fr",
+      "text": "Intention commune(2)Quand deux ou plusieurs personnes forment ensemble le projet de poursuivre une fin illégale et de s’y entraider et que l’une d’entre elles commet une infraction en réalisant cette fin commune, chacune d’elles qui savait ou devait savoir que la réalisation de l’intention commune aurait pour conséquence probable la perpétration de l’infraction, participe à cette infraction.",
+      "sha256": "b231e846dff258610974e0d12db57d60b93c2e1bd7b46db9ffe222ec675c0f0c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where two or more persons form a common intention to carry out an unlawful purpose and to assist each other in it, each of them who knew or ought to have known that an offence committed by one of them in carrying out the purpose would be a probable consequence is a party to that offence.",
+    "formal_gate": "commonUnlawfulIntention & offenceCommittedInCommonPurpose & knewOrOughtToKnowProbableConsequence",
+    "scope": "Criminal Code s. 21(2) (CC-21-2). Typed condition before overrides. Test: commonUnlawfulIntention & offenceCommittedInCommonPurpose & knewOrOughtToKnowProbableConsequence."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

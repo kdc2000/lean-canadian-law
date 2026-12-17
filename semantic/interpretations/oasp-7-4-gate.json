@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-7-4-gate-v1",
+  "provision": "Old Age Security Act s. 7(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:7(4)",
+      "language": "en",
+      "text": "Effect of reduction in Consumer Price Index(4)Where, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter,(a)no pension adjustment shall be made pursuant to subsection (2) in respect of that payment quarter; and(b)no pension adjustment shall be made pursuant to that subsection in respect of any subsequent payment quarter until, in relation to a subsequent payment quarter, the Consumer Price Index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the Consumer Price Index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a), in which case the second adjustment quarter that relates to the payment quarter referred to in that paragraph shall be deemed to be the second adjustment quarter that relates to that subsequent payment quarter.",
+      "sha256": "3667ce96b3c7d6c57ee48f45cf0febc809e72f3570a269d3b427384d5d0c5e8d"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:7(4)",
+      "language": "fr",
+      "text": "Baisse de l’indice(4)Si, pour un trimestre de paiement donné, l’indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles suivantes s’appliquent :a)la pension n’est pas rajustée pour le trimestre de paiement en question;b)le rajustement ne commence que pour le trimestre de paiement où l’indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l’alinéa a), ce second trimestre de rajustement étant réputé constituer le second trimestre de rajustement par rapport au trimestre de paiement où commence le rajustement.",
+      "sha256": "444eb2919cd6ca67787562ba253129427703e2ca49a0aab308640d48a3001f5f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where the Consumer Price Index for the first adjustment quarter is strictly lower than for the second adjustment quarter, (a) no pension adjustment under subsection 7(2) is made for that payment quarter, and (b) no adjustment under subsection 7(2) is made for any subsequent payment quarter until a subsequent payment quarter's first adjustment quarter CPI is strictly higher than the second adjustment quarter CPI for the initial drop quarter in paragraph (a), in which case that pre-drop second adjustment quarter is deemed to be the second adjustment quarter for the recovery quarter. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "(positiveFirst & firstBelowSecond) | (baselineSet & !(baselineSet & aboveBaseline))",
+    "scope": "Old Age Security Act s. 7(4) (OASP-7-4). Typed condition before overrides. Test: (positiveFirst & firstBelowSecond) | (baselineSet & !(baselineSet & aboveBaseline))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

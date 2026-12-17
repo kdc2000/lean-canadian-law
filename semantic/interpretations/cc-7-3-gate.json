@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-3-gate-v1",
+  "provision": "Criminal Code s. 7(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(3)",
+      "language": "en",
+      "text": "Offence against internationally protected person(3)Notwithstanding anything in this Act or any other Act, every one who, outside Canada, commits an act or omission against the person of an internationally protected person or against any property referred to in section 431 used by that person that, if committed in Canada, would be an offence against any of sections 235, 236, 266, 267, 268, 269, 269.1, 271, 272, 273, 279, 279.1, 280 to 283, 424 and 431 is deemed to commit that act or omission in Canada if(a)the act or omission is committed on a ship that is registered or licensed, or for which an identification number has been issued, pursuant to any Act of Parliament;(b)the act or omission is committed on an aircraft(i)registered in Canada under regulations made under the Aeronautics Act, or(ii)leased without crew and operated by a person who is qualified under regulations made under the Aeronautics Act to be registered as owner of an aircraft in Canada under those regulations;(c)the person who commits the act or omission is a Canadian citizen or is, after the act or omission has been committed, present in Canada; or(d)the act or omission is against(i)a person who enjoys the status of an internationally protected person by virtue of the functions that person performs on behalf of Canada, or(ii)a member of the family of a person described in subparagraph (i) who qualifies under paragraph (b) or (d) of the definition internationally protected person in section 2.",
+      "sha256": "54a41661f3d5c354dc8b7af8331fc1a6ed7f2981045e0798891137cfc0bb1766"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(3)",
+      "language": "fr",
+      "text": "Infraction contre une personne jouissant d’une protection internationale(3)Malgré toute autre disposition de la présente loi ou toute autre loi, tout acte commis par action ou omission, à l’étranger, contre une personne jouissant d’une protection internationale ou contre un bien qu’elle utilise, visé à l’article 431, et qui, s’il était commis au Canada, constituerait une infraction à l’un des articles 235, 236, 266, 267, 268, 269, 269.1, 271, 272, 273, 279, 279.1, 280 à 283, 424 et 431 est réputé commis au Canada dans les cas suivants :a)cet acte est commis à bord d’un navire qui est immatriculé en conformité avec une loi fédérale, ou à l’égard duquel un permis ou un numéro d’identification a été délivré en conformité avec une telle loi;b)cet acte est commis à bord d’un aéronef :(i)soit immatriculé au Canada en vertu des règlements d’application de la Loi sur l’aéronautique,(ii)soit loué sans équipage et mis en service par une personne remplissant, aux termes des règlements d’application de la Loi sur l’aéronautique, les conditions d’inscription comme propriétaire d’un aéronef immatriculé au Canada en vertu de ces règlements;c)l’auteur de l’acte ou de l’omission a la citoyenneté canadienne ou se trouve au Canada après la commission de l’acte ou de l’omission;d)l’acte est commis :(i)soit contre une personne jouissant d’une protection internationale en raison des fonctions qu’elle exerce pour le compte du Canada,(ii)soit contre tout membre de la famille d’une personne visée au sous-alinéa (i) remplissant les conditions prévues aux alinéas b) ou d) de la définition de personne jouissant d’une protection internationale, à l’article 2.",
+      "sha256": "c4eeba7456d7661178a0ca82c5f6c0daf3a67568dec72fde1ca9e47559f7154f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding anything in the Criminal Code or any other Act, anyone who commits outside Canada against an internationally protected person or s. 431 property an offence against ss. 235, 236, 266-269.1, 271-273, 279, 279.1, 280-283, 424 or 431 is deemed to commit it in Canada if (a) on a Canadian ship, (b) on a Canadian-registered or Canadian-qualified dry-leased aircraft, (c) committed by a Canadian citizen or person later present in Canada, or (d) against a person enjoying internationally protected status on behalf of Canada or a qualifying family member. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignProtectedPersonOrPropertyOffence & (canadianShip | canadianAircraft | citizen | laterPresent | canadianFunctionOrFamily)",
+    "scope": "Criminal Code s. 7(3) (CC-7-3). Declared-finding interpretation of the definition before overrides. Test: foreignProtectedPersonOrPropertyOffence & (canadianShip | canadianAircraft | citizen | laterPresent | canadianFunctionOrFamily)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

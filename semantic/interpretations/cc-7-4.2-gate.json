@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-4.2-gate-v1",
+  "provision": "Criminal Code s. 7(4.2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.2)",
+      "language": "en",
+      "text": "Offence outside Canada(4.2)Despite anything in this Act or any other Act, a person who commits an act or omission outside Canada that, if committed in Canada, would be an offence under section 240.1 is deemed to commit that act or omission in Canada if the person is a Canadian citizen or a permanent resident within the meaning of subsection 2(1) of the Immigration and Refugee Protection Act.",
+      "sha256": "d667c25fe33077c67034614f75192b81edb667bb2a9e49496d21f89884e518e8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.2)",
+      "language": "fr",
+      "text": "Infraction commise à l’étranger(4.2)Malgré les autres dispositions de la présente loi ou toute autre loi, le citoyen canadien ou le résident permanent au sens du paragraphe 2(1) de la Loi sur l’immigration et la protection des réfugiés qui, à l’étranger, est l’auteur d’un fait — acte ou omission — qui, s’il était commis au Canada, constituerait une infraction à l’article 240.1 est réputé l’avoir commis au Canada.",
+      "sha256": "b82954c29085061bc068b5db5b07a99b20ee693d5f496aeca016b0260201aae2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite anything in the Criminal Code or any other Act, a Canadian citizen or IRPA permanent resident who commits outside Canada an organ-trafficking offence under s. 240.1 is deemed to commit it in Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignOrganOffence & (citizen | permanentResident)",
+    "scope": "Criminal Code s. 7(4.2) (CC-7-4.2). Declared-finding interpretation of the definition before overrides. Test: foreignOrganOffence & (citizen | permanentResident)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

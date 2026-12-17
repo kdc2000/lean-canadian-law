@@ -1,0 +1,154 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.FoundationsGeneralGates.CC_3.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-3-gate",
+  "declaration": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate",
+  "module": "CaLaw.Semantics.FoundationsGeneralGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "4d0426f1f428794d7e5ac2c5617512af0cc04ad926b5ef4b70a00bac0d79f03d",
+    "interpretation_sha256": "3669549a0c05f13d2a62ba24a05f617af2c257136d798677fb08442e721553b6",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "179d28dedce7d092a6a1a188b8229670de7287b88ee5c446902a83153fefa29b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-3-gate",
+    "declaration": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate",
+    "theorem": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "9f09e1dc9f20d1628eeb2709bbf6b36fc0443a974ca8e557dcda95e251a99ca9",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.FoundationsGeneralGates.CC_3.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings), (CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x) ↔ (CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-3-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.FoundationsGeneralGates",
+    "declaration": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:3",
+        "revision": "855cdfc",
+        "sha256": "4328137155f515db0a7cc29f271215a2067c833c96d5d396dc9e881e872aeff0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:3",
+        "revision": "855cdfc",
+        "sha256": "5b206c0068eb8df2fc412ef39aefd1b6e074a093646da2d76e875d244415d1ab",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-3-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.FoundationsGeneralGates.CC_3.Findings",
+      "proposition": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.reference x",
+      "target": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "provisionReference": "x.provisionReference = true",
+      "parentheticalDescription": "x.parentheticalDescription = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.FoundationsGeneralGates.CC_3.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 3 (CC-3). Declared-finding interpretation of the definition before overrides. Test: provisionReference & parentheticalDescription."
+  },
+  "envelope_id": "569fceb160ad2f049296c17c658647ffca79b1ebeada256f6b7001adf296018c"
+}

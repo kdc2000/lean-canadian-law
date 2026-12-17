@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-35-3-gate-v1",
+  "provision": "Criminal Code s. 35(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:35(3)",
+      "language": "en",
+      "text": "No defence(3)Subsection (1) does not apply if the other person is doing something that they are required or authorized by law to do in the administration or enforcement of the law, unless the person who commits the act that constitutes the offence believes on reasonable grounds that the other person is acting unlawfully.",
+      "sha256": "770b93341c44121855c1262671bb9606b81bbc4811f1987f6ac4b98c4f1d84ca"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:35(3)",
+      "language": "fr",
+      "text": "Exception(3)Le paragraphe (1) ne s’applique pas si l’autre personne accomplit un acte qu’elle a l’obligation ou l’autorisation légale d’accomplir pour l’exécution ou le contrôle d’application de la loi, sauf si l’auteur de l’acte constituant l’infraction croit, pour des motifs raisonnables, qu’elle n’agit pas de façon légitime.",
+      "sha256": "c330b2a3fc76094d78be4abe55623f65aeba03792a4c218263bdd0031c638376"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The s. 35(1) defence does not apply if the other person is doing something that they are required or authorized by law to do in the administration or enforcement of the law, unless the person who commits the act that constitutes the offence believes on reasonable grounds that the other person is acting unlawfully. The provision gates the s. 35(1) defence and is carried as a definition of the gated rule's reach, per docs/rule-shape.md, with the gate carried as the subjectTo edge. This rule mirrors s. 34(3), which the pilot carries as a prohibition (CC-34-3, pilot-cc); the difference between the slices is recorded here. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "otherActingUnderLawInAdministrationOrEnforcement & !beliefOnReasonableGroundsOtherActingUnlawfully",
+    "scope": "Criminal Code s. 35(3) (CC-35-3). Typed condition before overrides. Test: otherActingUnderLawInAdministrationOrEnforcement & !beliefOnReasonableGroundsOtherActingUnlawfully."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

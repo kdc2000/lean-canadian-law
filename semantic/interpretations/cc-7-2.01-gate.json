@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-2.01-gate-v1",
+  "provision": "Criminal Code s. 7(2.01)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.01)",
+      "language": "en",
+      "text": "Offences in relation to cultural property(2.01)Despite anything in this Act or any other Act, a person who commits an act or omission outside Canada that if committed in Canada would constitute an offence under section 322, 341, 344, 380, 430 or 434 in relation to cultural property as defined in Article 1 of the Convention, or a conspiracy or an attempt to commit such an offence, or being an accessory after the fact or counselling in relation to such an offence, is deemed to have committed that act or omission in Canada if the person(a)is a Canadian citizen;(b)is not a citizen of any state and ordinarily resides in Canada; or(c)is a permanent resident within the meaning of subsection 2(1) of the Immigration and Refugee Protection Act and is, after the commission of the act or omission, present in Canada.",
+      "sha256": "823b0d4014c85dbd192bd7cba0193498d70169f60c3ec203c178495b750b9762"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.01)",
+      "language": "fr",
+      "text": "Infractions à l’égard d’un bien culturel(2.01)Malgré toute autre disposition de la présente loi ou toute autre loi, quiconque commet à l’étranger un acte — action ou omission — qui, s’il était commis au Canada, constituerait une infraction visée à l’un des articles 322, 341, 344, 380, 430 et 434 à l’égard d’un bien culturel au sens de l’article premier de la convention ou, relativement à une telle infraction, un complot ou une tentative ou un cas de complicité après le fait ou d’encouragement à la perpétration, est réputé commettre l’acte au Canada si, selon le cas :a)il a la citoyenneté canadienne;b)il n’a la citoyenneté d’aucun État et réside habituellement au Canada;c)il est un résident permanent au sens du paragraphe 2(1) de la Loi sur l’immigration et la protection des réfugiés et se trouve au Canada après la commission de l’acte.",
+      "sha256": "8c19cb5a505606d2ad56ae34a8bcdf851693c011917fcbd22aa43d77fa9fc768"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite anything in the Criminal Code or any other Act, a person who commits outside Canada an act or omission constituting an offence under s. 322, 341, 344, 380, 430 or 434 in relation to Article 1 cultural property (or conspiracy, attempt, accessory after the fact, or counselling) is deemed to have committed it in Canada if the person is (a) a Canadian citizen, (b) stateless and ordinarily resident in Canada, or (c) an IRPA permanent resident present in Canada after the commission. External gaps: IRPA s. 2(1), Hague Convention Art. 1. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignListedCulturalOffence & (citizen | statelessOrdinaryResident | (permanentResident & laterPresent))",
+    "scope": "Criminal Code s. 7(2.01) (CC-7-2.01). Declared-finding interpretation of the definition before overrides. Test: foreignListedCulturalOffence & (citizen | statelessOrdinaryResident | (permanentResident & laterPresent))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

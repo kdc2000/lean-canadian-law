@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-264-1-gate-v1",
+  "provision": "Criminal Code s. 264(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:264(1)",
+      "language": "en",
+      "text": "(1)Everyone commits an offence who, with intent to harass another person or knowing that, or being reckless as to whether, they would be harassing another person, engages without lawful authority in conduct referred to in subsection (2) if, in all the circumstances, the conduct could reasonably be expected to cause that other person to believe that the other person’s safety, or the safety of anyone known to the other person, is threatened.",
+      "sha256": "53491f819b61ea0fe6f5971cb312a08d96efe9afbe42c270f5ffd232ff519e8b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:264(1)",
+      "language": "fr",
+      "text": "(1)Commet une infraction quiconque, sauf autorisation légitime, commet un acte interdit à l’égard d’une personne soit avec l’intention de la harceler, soit en sachant ou sans se soucier qu’il pourrait la harceler, dans le cas où il est raisonnable de s’attendre, compte tenu du contexte, à ce que l’acte fasse croire à cette personne que sa sécurité, ou celle d’une de ses connaissances, est en danger.",
+      "sha256": "7b6f25e3e22c66bc2f9700fe1bb1ce6029e39c104db385cfd0e2a4eb42da4f33"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Everyone commits the offence of criminal harassment who, with intent to harass another person, or knowing or being reckless as to whether they are harassing them, engages without lawful authority in conduct listed in subsection (2) that could reasonably be expected to cause that other person to believe that their safety, or the safety of a person known to them, is threatened.",
+    "formal_gate": "(intentToHarass | knowsWouldHarass | recklessAsToHarassment) & !hasLawfulAuthority & prohibitedHarassmentConduct & conductReasonablyExpectedToCauseSafetyBelief",
+    "scope": "Criminal Code s. 264(1) (CC-264-1). Typed condition before overrides. Test: (intentToHarass | knowsWouldHarass | recklessAsToHarassment) & !hasLawfulAuthority & prohibitedHarassmentConduct & conductReasonablyExpectedToCauseSafetyBelief."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

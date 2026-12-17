@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-3.1-2-gate-v1",
+  "provision": "Criminal Code s. 3.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:3.1(2)",
+      "language": "en",
+      "text": "Clerk of the court(2)Unless otherwise provided or ordered, if anything is done from the bench by a court, justice or judge and it is reduced to writing, the clerk of the court may sign the writing.",
+      "sha256": "67e17da231bd01f58758641cc377e355860ce7976f896988d4477aebb02a6f19"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:3.1(2)",
+      "language": "fr",
+      "text": "Greffier du tribunal(2)Lorsqu’elle est consignée, toute action prise séance tenante par un tribunal, un juge ou un juge de paix peut être signée par le greffier du tribunal, sauf disposition ou décision contraires.",
+      "sha256": "55ac5da974e99c09cf8a0199f102510523445979cc4950b5f37b4f315d893cf3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Unless otherwise provided or ordered, if anything is done from the bench by a court, justice or judge and it is reduced to writing, the clerk of the court may sign the writing. External gap: 'clerk of the court' is an s. 2 term used here and not encoded in this slice.",
+    "formal_gate": "!otherwiseProvidedOrOrdered & doneFromBenchAndReducedToWriting",
+    "scope": "Criminal Code s. 3.1(2) (CC-3.1-2). Typed condition before overrides. Test: !otherwiseProvidedOrOrdered & doneFromBenchAndReducedToWriting."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

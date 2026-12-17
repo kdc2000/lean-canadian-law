@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oasp-3-4-gate-v1",
+  "provision": "Old Age Security Act s. 3(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:3(4)",
+      "language": "en",
+      "text": "Rounding of aggregate period(4)For the purpose of calculating the amount of a partial monthly pension under subsection (3), the aggregate period described in that subsection shall be rounded to the lower multiple of a year when it is not a multiple of a year.",
+      "sha256": "0b1c00a001f09d5d9b27110257bf627e89e9d39a6370717591ebbbd6ac05bc26"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:3(4)",
+      "language": "fr",
+      "text": "Arrondissement(4)Le nombre total d’années de résidence au Canada est arrondi au chiffre inférieur.",
+      "sha256": "50f93a4579d6818aab5c52de230dd6d111c47706147fa0e883850985bb2e48b7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For calculating a partial monthly pension under subsection 3(3), the aggregate period of Canadian residence is rounded down to the next lower whole multiple of a year whenever it is not already a whole multiple of a year (integer floor). Bilingual note (R. v. Daoust): EN specifies 'to the lower multiple of a year when it is not a multiple of a year', whereas FR states concisely 'est arrondi au chiffre inférieur'; shared meaning is the integer floor function (an exact integer year count is unchanged). Floor truncation is not expressible in CaLaw.Rules.Expr and stays in prose.",
+    "formal_gate": "calculatingPartialPensionUnderS3_3 & partialYear",
+    "scope": "Old Age Security Act s. 3(4) (OASP-3-4). Trigger for discarding fractional residence years, before calculating a pension. Test: calculatingPartialPensionUnderS3_3 & partialYear."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: For calculating a partial monthly pension under subsection 3(3), the aggregate period of Canadian residence is rounded down to the next lower whole multiple of a year whenever it is not already a whole multiple of a year (integer floor). Bilingual note (R. v. Daoust): EN specifies 'to the lower multiple of a year when it is not a multiple of a year', whereas FR states concisely 'est arrondi au chiffre inférieur'; shared meaning is the integer floor function (an exact integer year count is unchanged). Floor truncation is not expressible in CaLaw.Rules.Expr and stays in prose.",
+    "Scope limitation: Trigger for discarding fractional residence years, before calculating a pension."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-23.1-fgc-gate-v1",
+  "provision": "Criminal Code s. 23.1",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:23.1",
+      "language": "en",
+      "text": "Where one party cannot be convicted23.1For greater certainty, sections 21 to 23 apply in respect of an accused notwithstanding the fact that the person whom the accused aids or abets, counsels or procures or receives, comforts or assists cannot be convicted of the offence.R.S., 1985, c. 24 (2nd Supp.), s. 45",
+      "sha256": "a3088ad236beeb669f476514dbacec1527e3d4db79d9a22ee2cf285d5ae22d3f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:23.1",
+      "language": "fr",
+      "text": "Cas d’immunité d’un coauteur23.1Il demeure entendu que les articles 21 à 23 s’appliquent à un accusé même si la personne qu’il a aidée, encouragée, conseillée, amenée, reçue ou assistée ne peut être déclarée coupable de l’infraction.L.R. (1985), ch. 24 (2e suppl.), art. 45",
+      "sha256": "3f322f8a5b0998bf13d92e035275b2fc2137b980267dcdf561060b70fb72e315"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For greater certainty, sections 21 to 23 (parties to offences, counselling, and accessory after the fact, encoded in pilot-cc and in this slice) apply in respect of an accused even though the person whom the accused aids or abets, counsels or procures, or receives, comforts or assists cannot be convicted of the offence. A scope provision, carried as a definition under docs/rule-shape.md. The non-conviction fact is carried in the notwithstanding edge, not as a condition: the sections apply generally, and the fact does not defeat them.",
+    "formal_gate": "coveredPartyConduct & (principalConvictable | !principalConvictable)",
+    "scope": "Criminal Code s. 23.1 (CC-23.1-FGC). Declared-finding interpretation of the definition before overrides. Test: coveredPartyConduct & (principalConvictable | !principalConvictable)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

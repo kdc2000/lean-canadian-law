@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-228-gate-v1",
+  "provision": "Criminal Code s. 228",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:228",
+      "language": "en",
+      "text": "Killing by influence on the mind228No person commits culpable homicide where he causes the death of a human being(a)by any influence on the mind alone, or(b)by any disorder or disease resulting from influence on the mind alone,but this section does not apply where a person causes the death of a child or sick person by wilfully frightening him.R.S., c. C-34, s. 211",
+      "sha256": "4c4e90a08fd440c84a2acde9264e78a5d95907b438e60eb40618dc371cd8225d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:228",
+      "language": "fr",
+      "text": "Homicide par influence sur l’esprit228Nul ne commet un homicide coupable lorsqu’il cause la mort d’un être humain :a)soit par une influence sur l’esprit seulement;b)soit par un désordre ou une maladie résultant d’une influence sur l’esprit seulement.Toutefois, le présent article ne s’applique pas lorsqu’une personne cause la mort d’un enfant ou d’une personne malade en l’effrayant volontairement.S.R., ch. C-34, art. 211",
+      "sha256": "85eb59df61b6584781a3f397f0962bee90037b38eaef56bd3c2c98bef7ee0dae"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person commits culpable homicide where causing the death of a human being (a) by any influence on the mind alone, or (b) by any disorder or disease resulting from influence on the mind alone, except that section 228 does not apply where a person causes the death of a child or sick person by wilfully frightening them (preserving s. 222(5)(d)). External gap: 'child' (s. 214 repealed). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "causesDeathOfHumanBeing & (byInfluenceOnMindAlone | byDisorderOrDiseaseFromMindAlone) & !(byWilfullyFrightening & victimIsChildOrSickPerson)",
+    "scope": "Criminal Code s. 228 (CC-228). Typed condition before overrides. Test: causesDeathOfHumanBeing & (byInfluenceOnMindAlone | byDisorderOrDiseaseFromMindAlone) & !(byWilfullyFrightening & victimIsChildOrSickPerson)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

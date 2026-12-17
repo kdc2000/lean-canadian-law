@@ -1,0 +1,156 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-33.1-3-gate",
+  "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate",
+  "module": "CaLaw.Semantics.PartiesDefencesGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "61a27d4092e2c208ca0c6d13e68bb8fc6828f790306f4f36b846b78c1cbc0ffb",
+    "interpretation_sha256": "30c93355422021aa786a2d93f634160033c636e025a7e68528aa68756a66739f",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "34c1855e6a03392eb0b9dba5c49fb982511edd6f7958898eaea4c0d002f4f4b9"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-33.1-3-gate",
+    "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate",
+    "theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "15ab9f810d0787c99f02e2139c7d93db8ae6b1ebca75ae88db788b62f2554f80",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-33.1-3-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.PartiesDefencesGates",
+    "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:33.1(3)",
+        "revision": "855cdfc",
+        "sha256": "662e11c873f9e654707ac331f7e646057a8194e70c0394699a012410d2444729",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:33.1(3)",
+        "revision": "855cdfc",
+        "sha256": "f4fce61b9b4a0739a8d0ccbfae627a9b520970329430e5c3c06af1b1767e4595",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-33.1-3-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.Findings",
+      "proposition": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.reference x",
+      "target": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "federalOffence": "x.federalOffence = true",
+      "assaultElement": "x.assaultElement = true",
+      "interferenceElement": "x.interferenceElement = true",
+      "threatElement": "x.threatElement = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_33_1_3.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 33.1(3) (CC-33.1-3). Declared-finding interpretation of the definition before overrides. Test: federalOffence & (assaultElement | interferenceElement | threatElement)."
+  },
+  "envelope_id": "aca7bd3058009eed2ae595038de6c1087ed302d6edce35c8e3ab23be6875f4fd"
+}

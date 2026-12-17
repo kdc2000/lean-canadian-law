@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-2.2-2-gate-v1",
+  "provision": "Criminal Code s. 2.2(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:2.2(2)",
+      "language": "en",
+      "text": "Exception(2)An individual is not entitled to act on a victim’s behalf if the individual is an accused in relation to the offence or alleged offence that resulted in the victim suffering harm or loss or is an individual who is found guilty of that offence or who is found not criminally responsible on account of mental disorder or unfit to stand trial in respect of that offence.",
+      "sha256": "231f9ab264dc72e75a8e5c373a208a8ecaf5a75d485abcb9113023ed8e5ecd39"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:2.2(2)",
+      "language": "fr",
+      "text": "Exception(2)N’a pas le droit d’agir pour le compte de la victime le particulier qui est accusé de l’infraction ou de la prétendue infraction à l’origine des dommages ou pertes subis par la victime, qui est déclaré coupable de l’infraction ou qui est déclaré inapte à subir son procès ou non responsable criminellement pour cause de troubles mentaux à l’égard de l’infraction.",
+      "sha256": "03b6803c10801b2215744418e65c94bd972e551e2d308e2628a8a0b5f8b864e7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An individual is not entitled to act on a victim's behalf if the individual is an accused in relation to the offence or alleged offence that resulted in the victim suffering harm or loss, or is an individual who is found guilty of that offence or who is found not criminally responsible on account of mental disorder or unfit to stand trial in respect of that offence. The exclusion is carried as an exemption from the s. 2.2(1) entitlement, with the exception edge on this rule. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. 'Unfit to stand trial' is an s. 2 term used here and not encoded in this slice. Bilingual note: the French text reverses the order of the last two disqualifiers (unfit to stand trial before not criminally responsible on account of mental disorder); the set of disqualifiers and the effect are the same, and the English text is encoded. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isAccusedInRelationToOffence | foundGuiltyOfOffence | foundNotCriminallyResponsibleMentalDisorder | foundUnfitToStandTrial",
+    "scope": "Criminal Code s. 2.2(2) (CC-2.2-2). Typed condition before overrides. Test: isAccusedInRelationToOffence | foundGuiltyOfOffence | foundNotCriminallyResponsibleMentalDisorder | foundUnfitToStandTrial."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: An individual is not entitled to act on a victim's behalf if the individual is an accused in relation to the offence or alleged offence that resulted in the victim suffering harm or loss, or is an individual who is found guilty of that offence or who is found not criminally responsible on account of mental disorder or unfit to stand trial in respect of that offence. The exclusion is carried as an exemption from the s. 2.2(1) entitlement, with the exception edge on this rule. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. 'Unfit to stand trial' is an s. 2 term used here and not encoded in this slice. Bilingual note: the French text reverses the order of the last two disqualifiers (unfit to stand trial before not criminally responsible on account of mental disorder); the set of disqualifiers and the effect are the same, and the English text is encoded. Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

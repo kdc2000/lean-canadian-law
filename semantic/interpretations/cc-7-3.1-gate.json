@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-3.1-gate-v1",
+  "provision": "Criminal Code s. 7(3.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(3.1)",
+      "language": "en",
+      "text": "Offence of hostage taking(3.1)Notwithstanding anything in this Act or any other Act, every one who, outside Canada, commits an act or omission that if committed in Canada would be an offence against section 279.1 shall be deemed to commit that act or omission in Canada if(a)the act or omission is committed on a ship that is registered or licensed, or for which an identification number has been issued, pursuant to any Act of Parliament;(b)the act or omission is committed on an aircraft(i)registered in Canada under regulations made under the Aeronautics Act, or(ii)leased without crew and operated by a person who is qualified under regulations made under the Aeronautics Act to be registered as owner of an aircraft in Canada under such regulations;(c)the person who commits the act or omission(i)is a Canadian citizen, or(ii)is not a citizen of any state and ordinarily resides in Canada;(d)the act or omission is committed with intent to induce Her Majesty in right of Canada or of a province to commit or cause to be committed any act or omission;(e)a person taken hostage by the act or omission is a Canadian citizen; or(f)the person who commits the act or omission is, after the commission thereof, present in Canada.",
+      "sha256": "c7169fff313d1820f61f9d1738738649a30572550ceed064eba78f3fbb9033bb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(3.1)",
+      "language": "fr",
+      "text": "Infraction concernant les prises d’otages(3.1)Nonobstant les autres dispositions de la présente loi ou toute autre loi, tout acte commis par action ou omission, à l’étranger, et qui, s’il était commis au Canada, constituerait une infraction à l’article 279.1 est réputé commis au Canada dans les cas suivants :a)cet acte est commis à bord d’un navire qui est immatriculé en conformité avec une loi fédérale, ou à l’égard duquel un permis ou un numéro d’identification a été délivré en conformité avec une telle loi;b)cet acte est commis à bord d’un aéronef :(i)soit immatriculé au Canada en vertu des règlements d’application de la Loi sur l’aéronautique,(ii)soit loué sans équipage et mis en service par une personne remplissant, aux termes des règlements d’application de la Loi sur l’aéronautique, les conditions d’inscription comme propriétaire d’un aéronef immatriculé au Canada en vertu de ces règlements;c)l’auteur de l’acte :(i)soit a la citoyenneté canadienne,(ii)soit n’a la citoyenneté d’aucun État et réside habituellement au Canada;d)l’acte est commis avec l’intention d’inciter Sa Majesté du chef du Canada ou d’une province à commettre ou à faire faire un acte par action ou omission;e)la personne prise en otage à la suite d’un acte commis par action ou omission a la citoyenneté canadienne;f)l’auteur de l’acte ou de l’omission se trouve au Canada après la commission du geste.",
+      "sha256": "c1b171c6148e260b207df2fc9ae683d09ca75b4bf146e57b4dce8e8c27962b40"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding anything in the Criminal Code or any other Act, anyone who commits outside Canada a hostage-taking offence against s. 279.1 is deemed to commit it in Canada if any nexus in paras. (a)-(f) is met (Canadian ship, Canadian aircraft, Canadian citizen or stateless ordinary resident in Canada, intent to induce Canada or a province, Canadian citizen hostage, or offender later present in Canada). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignHostageTaking & (canadianShip | canadianAircraft | citizen | statelessResident | induceGovernment | canadianHostage | laterPresent)",
+    "scope": "Criminal Code s. 7(3.1) (CC-7-3.1). Declared-finding interpretation of the definition before overrides. Test: foreignHostageTaking & (canadianShip | canadianAircraft | citizen | statelessResident | induceGovernment | canadianHostage | laterPresent)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

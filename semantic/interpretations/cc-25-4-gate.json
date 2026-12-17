@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-25-4-gate-v1",
+  "provision": "Criminal Code s. 25(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:25(4)",
+      "language": "en",
+      "text": "When protected(4)A peace officer, and every person lawfully assisting the peace officer, is justified in using force that is intended or is likely to cause death or grievous bodily harm to a person to be arrested, if(a)the peace officer is proceeding lawfully to arrest, with or without warrant, the person to be arrested;(b)the offence for which the person is to be arrested is one for which that person may be arrested without warrant;(c)the person to be arrested takes flight to avoid arrest;(d)the peace officer or other person using the force believes on reasonable grounds that the force is necessary for the purpose of protecting the peace officer, the person lawfully assisting the peace officer or any other person from imminent or future death or grievous bodily harm; and(e)the flight cannot be prevented by reasonable means in a less violent manner.",
+      "sha256": "3d37c0eb93474ac589904510121925a713f2b55b551a9e06f35c29d827b9decb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:25(4)",
+      "language": "fr",
+      "text": "Usage de la force en cas de fuite(4)L’agent de la paix, ainsi que toute personne qui l’aide légalement, est fondé à employer contre une personne à arrêter une force qui est soit susceptible de causer la mort de celle-ci ou des lésions corporelles graves, soit employée dans l’intention de les causer, si les conditions suivantes sont réunies :a)il procède légalement à l’arrestation avec ou sans mandat;b)il s’agit d’une infraction pour laquelle cette personne peut être arrêtée sans mandat;c)cette personne s’enfuit afin d’éviter l’arrestation;d)lui-même ou la personne qui emploie la force estiment, pour des motifs raisonnables, cette force nécessaire pour leur propre protection ou celle de toute autre personne contre la mort ou des lésions corporelles graves — imminentes ou futures;e)la fuite ne peut être empêchée par des moyens raisonnables d’une façon moins violente.",
+      "sha256": "11f1815296be72e7cdd1c373e9560d0e1ba8e0d68baa960693c051df04608bcf"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A peace officer, and every person lawfully assisting the officer, is justified in using force intended or likely to cause death or grievous bodily harm to a person to be arrested, where the five conditions in the provision all hold.",
+    "formal_gate": "(isPeaceOfficer | isLawfullyAssistingPeaceOfficer) & proceedingLawfullyToArrest & offenceArrestableWithoutWarrant & personTakesFlightToAvoidArrest & believesForceNecessaryFromImminentOrFutureGBH & lessViolentMeansUnavailable",
+    "scope": "Criminal Code s. 25(4) (CC-25-4). Typed condition before overrides. Test: (isPeaceOfficer | isLawfullyAssistingPeaceOfficer) & proceedingLawfullyToArrest & offenceArrestableWithoutWarrant & personTakesFlightToAvoidArrest & believesForceNecessaryFromImminentOrFutureGBH & lessViolentMeansUnavailable."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

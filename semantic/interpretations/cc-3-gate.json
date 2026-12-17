@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-3-gate-v1",
+  "provision": "Criminal Code s. 3",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:3",
+      "language": "en",
+      "text": "Descriptive cross-references3Where, in any provision of this Act, a reference to another provision of this Act or a provision of any other Act is followed by words in parenthesis that are or purport to be descriptive of the subject-matter of the provision referred to, the words in parenthesis form no part of the provision in which they occur but shall be deemed to have been inserted for convenience of reference only.1976-77, c. 53, s. 2",
+      "sha256": "4328137155f515db0a7cc29f271215a2067c833c96d5d396dc9e881e872aeff0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:3",
+      "language": "fr",
+      "text": "Renvois descriptifs3Dans la présente loi, les mots entre parenthèses qui, dans un but purement descriptif d’une matière donnée, suivent un renvoi à une autre disposition de la présente loi ou de toute autre loi ne font pas partie de la disposition où ils apparaissent et sont réputés y avoir été insérés pour la seule commodité de la consultation.1976-77, ch. 53, art. 2",
+      "sha256": "5b206c0068eb8df2fc412ef39aefd1b6e074a093646da2d76e875d244415d1ab"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where, in any provision of this Act, a reference to another provision of this Act or a provision of any other Act is followed by words in parenthesis that are or purport to be descriptive of the subject-matter of the provision referred to, the words in parenthesis form no part of the provision in which they occur but shall be deemed to have been inserted for convenience of reference only. A construction rule, carried as a definition under docs/rule-shape.md; the deeming is carried as an override edge.",
+    "formal_gate": "provisionReference & parentheticalDescription",
+    "scope": "Criminal Code s. 3 (CC-3). Declared-finding interpretation of the definition before overrides. Test: provisionReference & parentheticalDescription."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

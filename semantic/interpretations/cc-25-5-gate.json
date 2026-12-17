@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-25-5-gate-v1",
+  "provision": "Criminal Code s. 25(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:25(5)",
+      "language": "en",
+      "text": "Power in case of escape from penitentiary(5)A peace officer is justified in using force that is intended or is likely to cause death or grievous bodily harm against an inmate who is escaping from a penitentiary within the meaning of subsection 2(1) of the Corrections and Conditional Release Act, if(a)the peace officer believes on reasonable grounds that any of the inmates of the penitentiary poses a threat of death or grievous bodily harm to the peace officer or any other person; and(b)the escape cannot be prevented by reasonable means in a less violent manner.",
+      "sha256": "2af2fe2fe00c9bbc9d24a30fd000ce6ff3640fc59249d7c95f9186f8eb750c0c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:25(5)",
+      "language": "fr",
+      "text": "Usage de la force en cas d’évasion d’un pénitencier(5)L’agent de la paix est fondé à employer contre un détenu qui tente de s’évader d’un pénitencier — au sens du paragraphe 2(1) de la Loi sur le système correctionnel et la mise en liberté sous condition — une force qui est soit susceptible de causer la mort de celui-ci ou des lésions corporelles graves, soit employée dans l’intention de les causer, si les conditions suivantes sont réunies :a)il estime, pour des motifs raisonnables, que ce détenu ou tout autre détenu représente une menace de mort ou de lésions corporelles graves pour lui-même ou toute autre personne;b)l’évasion ne peut être empêchée par des moyens raisonnables d’une façon moins violente.",
+      "sha256": "099597c0ef050f02a710eabcb9c2c99462bb148c2b024b5a6697337b0430518b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A peace officer is justified in using force intended or likely to cause death or grievous bodily harm against an inmate escaping from a penitentiary, where the officer believes on reasonable grounds that an inmate poses a threat of death or grievous bodily harm and the escape cannot be prevented by reasonable means in a less violent manner.",
+    "formal_gate": "isPeaceOfficer & inmateEscapingPenitentiary & believesInmatePosesDeathOrGBHThreat & lessViolentMeansUnavailable",
+    "scope": "Criminal Code s. 25(5) (CC-25-5). Typed condition before overrides. Test: isPeaceOfficer & inmateEscapingPenitentiary & believesInmatePosesDeathOrGBHThreat & lessViolentMeansUnavailable."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-4-6-gate-v1",
+  "provision": "Criminal Code s. 4(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:4(6)",
+      "language": "en",
+      "text": "Proof of notifications and service of documents(6)For the purposes of this Act, the service of any document and the giving or sending of any notice may be proved(a)by oral evidence given under oath by, or by the affidavit or solemn declaration of, the person claiming to have served, given or sent it; or(b)in the case of a peace officer, by a statement in writing certifying that the document was served or the notice was given or sent by the peace officer, and such a statement is deemed to be a statement made under oath.",
+      "sha256": "461f4c6fb58578ba1464b62f720f4ca175e806be93355e376c0825e21827c46c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:4(6)",
+      "language": "fr",
+      "text": "Preuve de signification(6)Pour l’application de la présente loi, la signification de tout document ou la remise ou l’envoi de tout avis peut être prouvé :a)oralement sous serment ou par l’affidavit ou la déclaration solennelle de la personne qui l’a effectué;b)par la déclaration écrite d’un agent de la paix portant qu’il a signifié le document ou remis ou envoyé l’avis, cette déclaration étant réputée être faite sous serment.",
+      "sha256": "05897987af0ed21b51cbc29a2f08389ce283a0025a0057cb0e520b8acfd502c4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the purposes of this Act, the service of any document and the giving or sending of any notice may be proved (a) by oral evidence given under oath by, or by the affidavit or solemn declaration of, the person claiming to have served, given or sent it; or (b) in the case of a peace officer, by a statement in writing certifying that the document was served or the notice was given or sent by the peace officer, and such a statement is deemed to be a statement made under oath. The deeming is carried as an override edge, per docs/rule-shape.md. External gap: 'peace officer' is an s. 2 term used here and not encoded in this slice (slated for cc-authority-peace-officers).",
+    "formal_gate": "claimedServiceOrNotice & (swornOral | affidavit | solemnDeclaration | (peaceOfficer & certifiedWriting))",
+    "scope": "Criminal Code s. 4(6) (CC-4-6). Declared-finding interpretation of the permission before overrides. Test: claimedServiceOrNotice & (swornOral | affidavit | solemnDeclaration | (peaceOfficer & certifiedWriting))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

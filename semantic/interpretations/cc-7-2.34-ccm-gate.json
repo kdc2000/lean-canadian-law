@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-2.34-ccm-gate-v1",
+  "provision": "Criminal Code s. 7(2.34)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.34)",
+      "language": "en",
+      "text": "Definitions(2.34)The definitions in this subsection apply in this subsection and in subsections (2.3) and (2.31).Agreement has the same meaning as in section 2 of the Civil International Space Station Agreement Implementation Act. (Accord)Canadian crew member means a crew member of the Space Station who is(a)a Canadian citizen; or(b)a citizen of a foreign state, other than a Partner State, who is authorized by Canada to act as a crew member for a space flight on, or in relation to, a flight element. (membre d’équipage canadien)crew member of a Partner State means a crew member of the Space Station who is(a)a citizen of a Partner State; or(b)a citizen of a state, other than Canada or a Partner State, who is authorized by a Partner State to act as a crew member for a space flight on, or in relation to, a flight element. (membre d’équipage d’un État partenaire)flight element means a Space Station element provided by Canada or by a Partner State under the Agreement and under any memorandum of understanding or other implementing arrangement entered into to carry out the Agreement. (élément de vol)Partner State means a State, other than Canada, who contracted to enter into the Agreement and for which the Agreement has entered into force in accordance with article 25 of the Agreement. (État partenaire)space flight means the period that begins with the launching of a crew member of the Space Station, continues during their stay in orbit and ends with their landing on earth. (vol spatial)Space Station means the civil international Space Station that is a multi-use facility in low-earth orbit, with flight elements and dedicated ground elements provided by, or on behalf of, Canada or the Partner States. (station spatiale)",
+      "sha256": "a47ca59e85de99c490d129acbef845f2e65c46e8880c87a4d08d234155520ed6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.34)",
+      "language": "fr",
+      "text": "Définitions(2.34)Les définitions qui suivent s’appliquent au présent paragraphe et aux paragraphes (2.3) et (2.31).Accord S’entend au sens de la définition de ce terme à l’article 2 de la Loi de mise en oeuvre de l’Accord sur la Station spatiale internationale civile. (Agreement)élément de vol Élément de la station spatiale fourni par le Canada ou un État partenaire dans le cadre de l’Accord et de tout mémorandum d’accord ou arrangement d’exécution conclu pour la mise en oeuvre de l’Accord. (flight element)État partenaire Chaque partie contractante, sauf le Canada, pour laquelle l’Accord est entré en vigueur en conformité avec son article 25. (Partner State)membre d’équipage canadien Tout membre de l’équipage de la station spatiale qui est :a)soit un citoyen canadien;b)soit un citoyen étranger ressortissant d’un État autre qu’un État partenaire qui est habilité par le Canada à agir au cours d’un vol spatial en tant que membre d’équipage à bord d’un élément de vol ou relativement à tel élément. (Canadian crew member)membre d’équipage d’un État partenaire Tout membre de l’équipage de la station spatiale qui est :a)soit un citoyen d’un État partenaire;b)soit un citoyen ressortissant d’un État autre que le Canada ou un État partenaire qui est habilité par celui-ci à agir au cours d’un vol spatial en tant que membre d’équipage à bord d’un élément de vol ou relativement à tel élément. (crew member of a Partner State)station spatiale La Station spatiale internationale civile, une installation polyvalente placée sur orbite terrestre basse et composée d’éléments de vol et d’éléments au sol spécifiques fournis par le Canada ou les États partenaires ou pour leur compte. (Space Station)vol spatial La période commençant au moment du lancement d’un membre d’équipage de la station spatiale, se poursuivant pendant son séjour en orbite et se terminant au moment de son retour sur terre. (space flight)",
+      "sha256": "5ccfaa27edf4be0ea0357025f6a2c6fa07c9469122117c079b7f8cb33e236df3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In ss. 7(2.3), (2.31) and (2.34), Canadian crew member means a crew member of the Space Station who is (a) a Canadian citizen, or (b) a citizen of a foreign state other than a Partner State authorized by Canada to act as a crew member for a space flight on or in relation to a flight element. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "stationCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada))",
+    "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-CCM). Declared-finding interpretation of the definition before overrides. Test: stationCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 54,
-    "bindings": 56
+    "verified": 265,
+    "bindings": 267
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -31,7 +31,7 @@
     },
     "Criminal Code (C-46)": {
       "encoded": 2468,
-      "verified": 13
+      "verified": 171
     },
     "Employment Insurance Act (E-5.6)": {
       "encoded": 693,
@@ -43,11 +43,11 @@
     },
     "Income Tax Act (I-3.3)": {
       "encoded": 1966,
-      "verified": 27
+      "verified": 42
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
-      "verified": 10
+      "verified": 48
     },
     "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)": {
       "encoded": 65,
@@ -239,7 +239,7 @@
       "act": "Criminal Code (C-46)",
       "block": "cc-extraterritorial-jurisdiction",
       "encoded": 49,
-      "verified": 1
+      "verified": 49
     },
     {
       "act": "Criminal Code (C-46)",
@@ -257,7 +257,7 @@
       "act": "Criminal Code (C-46)",
       "block": "cc-foundations-general",
       "encoded": 43,
-      "verified": 1
+      "verified": 43
     },
     {
       "act": "Criminal Code (C-46)",
@@ -269,7 +269,7 @@
       "act": "Criminal Code (C-46)",
       "block": "cc-homicide-causation",
       "encoded": 19,
-      "verified": 3
+      "verified": 19
     },
     {
       "act": "Criminal Code (C-46)",
@@ -407,7 +407,7 @@
       "act": "Criminal Code (C-46)",
       "block": "cc-parties-defences",
       "encoded": 22,
-      "verified": 1
+      "verified": 22
     },
     {
       "act": "Criminal Code (C-46)",
@@ -863,7 +863,7 @@
       "act": "Income Tax Act (I-3.3)",
       "block": "ita-cwb",
       "encoded": 42,
-      "verified": 27
+      "verified": 42
     },
     {
       "act": "Income Tax Act (I-3.3)",
@@ -947,7 +947,7 @@
       "act": "Old Age Security Act (O-9)",
       "block": "oas-pension-eligibility-amount",
       "encoded": 48,
-      "verified": 10
+      "verified": 48
     },
     {
       "act": "Old Age Security Act (O-9)",
@@ -971,7 +971,7 @@
       "act": "Criminal Code (C-46)",
       "block": "pilot-cc",
       "encoded": 32,
-      "verified": 1
+      "verified": 32
     },
     {
       "act": "Income Tax Act (I-3.3)",
@@ -1593,6 +1593,2506 @@
         "How the month in which a person attains 75 years of age is determined from a date of birth.",
         "Which payment quarter a month belongs to.",
         "Rounding of the monthly amount to cents for payment. The proof keeps the exact fraction."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-222-2-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-222-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 222(2) (CC-222-2). Consistency of the proposed culpability classification given a finding of death and a finding of culpability. Test: causedDeath & (proposedCulpable == culpabilityFound).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Consistency of the proposed culpability classification given a finding of death and a finding of culpability."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-222-3-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-222-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 222(3) (CC-222-3). Typed condition before overrides. Test: causesDeathOfHumanBeing & !homicideIsCulpable.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-222-4-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-222-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 222(4) (CC-222-4). Residual manslaughter classification for a culpable homicide after excluding murder and infanticide. Assumes the three categories are exhaustive and mutually exclusive. Test: culpable & !murder & !infanticide.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Residual manslaughter classification for a culpable homicide after excluding murder and infanticide. Assumes the three categories are exhaustive and mutually exclusive."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-223-1-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-223-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 223(1) (CC-223-1). Typed condition before overrides. Test: childCompletelyProceededLivingFromMother.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-223-2-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-223-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 223(2) (CC-223-2). Typed condition before overrides. Test: causesPreOrDuringBirthInjuryToChild & childDiesAfterBecomingHumanBeingFromInjury.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-224-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-224",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 224 (CC-224). Typed condition before overrides. Test: actOrOmissionResultsInDeathOfHumanBeing.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-225-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-225",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 225 (CC-225). Dangerous injury causing death, restricted to the good-faith treatment setting in section 225. Test: causesDangerousBodilyInjury & deathResultsFromBodilyInjury.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Scope limitation: Dangerous injury causing death, restricted to the good-faith treatment setting in section 225."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-226-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-226",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 226 (CC-226). Typed condition before overrides. Test: causesBodilyInjury & deathResultsFromBodilyInjury.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-1-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(1) (CC-227-1). Typed condition before overrides. Test: (isMedicalPractitioner | isNursePractitioner) & providesMaidInAccordanceWithS241_2.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-2-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(2) (CC-227-2). Typed condition before overrides. Test: aidsPractitionerProvidingMaidUnderS241_2.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-3-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(3) (CC-227-3). Typed condition before overrides. Test: invokesS227_1Or2Exemption & (allExemptionFactsTrue | hasReasonableMistakenBeliefOfExemptionFact).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-4-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(4) (CC-227-4). Typed condition before overrides. Test: consentsToMaidProvidedUnderS241_2.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-5-maid-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-5-MAID",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(5) (CC-227-5-MAID). Declared-finding interpretation of the definition before overrides. Test: section227Context & maidUnder241_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-5-mp-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-5-MP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(5) (CC-227-5-MP). Declared-finding interpretation of the definition before overrides. Test: section227Context & physicianUnder241_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-227-5-np-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-227-5-NP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 227(5) (CC-227-5-NP). Declared-finding interpretation of the definition before overrides. Test: section227Context & nursePractitionerUnder241_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-228-gate",
+      "block": "cc-homicide-causation",
+      "rule": "CC-228",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 228 (CC-228). Typed condition before overrides. Test: causesDeathOfHumanBeing & (byInfluenceOnMindAlone | byDisorderOrDiseaseFromMindAlone) & !(byWilfullyFrightening & victimIsChildOrSickPerson).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-org-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-2-ORG",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-ORG). Declared-finding interpretation of the definition before overrides. Test: listedBody | (association & commonPurpose & operationalStructure & publicHoldingOut).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-rep-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-2-REP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-REP). Declared-finding interpretation of the definition before overrides. Test: director | partner | employee | member | agent | contractor.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-so-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-2-SO",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-SO). Declared-finding interpretation of the definition before overrides. Test: representative & (policyRole | managesImportantAspect | listedCorporateOfficer).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-wpn-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-2-WPN",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-WPN). Declared-finding interpretation of the definition before overrides. Test: firearm | ((used | designed | intended) & (deathOrInjury | threatOrIntimidation)) | specifiedSectionRestraint.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-22.1-negl-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-22.1-NEGL",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 22.1 (CC-22.1-NEGL). English representative and standard of care findings. The French formulation of participation remains unresolved. Test: offenceRequiresProofOfNegligence & representativePartyWithinAuthority & seniorOfficerMarkedlyDepartsStandardOfCare.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: In respect of an offence that requires the prosecution to prove negligence, an organization is a party to the offence if a representative (or two or more representatives whose combined conduct would make one representative a party) is a party to the offence acting within the scope of their authority, and the senior officer responsible for the relevant aspect of the organization's activities departs, or the senior officers collectively depart, markedly from the standard of care that could reasonably be expected to prevent a representative of the organization from being a party to the offence. Party attribution is carried as a definition, following the pilot's convention for ss. 21 and 22; no separate attribution kind exists. Bilingual escalation: the French text restructures the attribution test (a representative's conduct, taken individually or collectively, that “vaut participation à sa perpétration”, and a standard of care “pour empêcher la participation à l'infraction”, without the English text's 'a representative of the organization'); the English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+        "Scope limitation: English representative and standard of care findings. The French formulation of participation remains unresolved."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-22.2-fault-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-22.2-FAULT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 22.2 (CC-22.2-FAULT). English branch findings including the mental state and reasonable measures. French measures and participation language remain open. Test: offenceRequiresProofOfFaultOtherThanNegligence & intentAtLeastInPartToBenefitOrganization & (seniorOfficerPartyWithinAuthority | seniorOfficerDirectsWorkOfRepresentatives | seniorOfficerFailsToStopRepresentative).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: In respect of an offence that requires the prosecution to prove fault other than negligence, an organization is a party to the offence if, with the intent at least in part to benefit the organization, one of its senior officers, acting within the scope of their authority, is a party to the offence; or, having the mental state required to be a party to the offence and acting within the scope of their authority, directs the work of other representatives of the organization so that they do the act or make the omission specified in the offence; or, knowing that a representative of the organization is or is about to be a party to the offence, does not take all reasonable measures to stop them from being a party to the offence. Party attribution is carried as a definition, following the pilot's convention for ss. 21 and 22; no separate attribution kind exists. Bilingual escalation: the French text of branch (b) has the senior officer make “un agent” do “le fait — action ou omission — constituant l'élément matériel de l'infraction” (a singular agent and an added actus reus qualifier the English text does not state); branch (b)'s mental state reads “l'état d'esprit requis par la définition de l'infraction” where the English text reads 'the mental state required to be a party to the offence'; and branch (c) reads “les mesures voulues” where the English text reads 'all reasonable measures'; the English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+        "Scope limitation: English branch findings including the mental state and reasonable measures. French measures and participation language remain open."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-23-1-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-23-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 23(1) (CC-23-1). English accessory gate. The scope of comforts compared with aide ou assiste remains open. Test: knowsOtherHasBeenPartyToOffence & receivesComfortsOrAssistsToEnableEscape.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: An accessory after the fact to an offence is a person who, knowing that another person has been a party to the offence, receives, comforts or assists that person for the purpose of enabling that person to escape. Subsection 23(2) is repealed and carries no rule. Bilingual escalation: where the English text reads 'receives, comforts or assists', the French text reads “la reçoit, l'aide ou assiste”; 'comforts' has no exact French counterpart. The English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+        "Scope limitation: English accessory gate. The scope of comforts compared with aide ou assiste remains open."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-23.1-fgc-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-23.1-FGC",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 23.1 (CC-23.1-FGC). Declared-finding interpretation of the definition before overrides. Test: coveredPartyConduct & (principalConvictable | !principalConvictable).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-24-1-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-24-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 24(1) (CC-24-1). Typed condition before overrides. Test: intentToCommitOffence & actOrOmissionToCarryOutIntention.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-24-2-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-24-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 24(2) (CC-24-2). Declared-finding interpretation of the definition before overrides. Test: intentToCommit & proximityQuestion.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-33.1-1-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-33.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 33.1(1) (CC-33.1-1). Typed condition before overrides. Test: offenceWithin33_1_3 & lacksGeneralIntentOrVoluntarinessByExtremeIntoxication & allOtherElementsOfOffencePresent & markedDepartureBeforeExtremeIntoxication.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-33.1-2-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-33.1-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 33.1(2) (CC-33.1-2). Declared-finding interpretation of the duty before overrides. Test: assessingMarkedDeparture & consumptionRiskInquiry.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-33.1-3-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-33.1-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 33.1(3) (CC-33.1-3). Declared-finding interpretation of the definition before overrides. Test: federalOffence & (assaultElement | interferenceElement | threatElement).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-33.1-4-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-33.1-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 33.1(4) (CC-33.1-4). Declared-finding interpretation of the definition before overrides. Test: intoxication & (unawareOfConduct | cannotControlConduct).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-34-2-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-34-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 34(2) (CC-34-2). Declared-finding interpretation of the duty before overrides. Test: assessingDefensiveReasonableness & relevantCircumstance.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-35-1-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-35-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 35(1) (CC-35-1). Typed condition before overrides. Test: beliefOnReasonableGroundsPeaceablePossession & beliefOnReasonableGroundsOtherEnteringTakingOrDamaging & actForPurposeOfPreventingOrRetaking & actReasonableInCircumstances.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-35-2-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-35-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 35(2) (CC-35-2). English absence of claim of right. Not invoking a right under the French text is a separate question. Test: possessorHasNoClaimOfRight & otherEntitledToPossessionByLaw.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: The s. 35(1) defence does not apply if the person who believes on reasonable grounds that they are, or who is believed on reasonable grounds to be, in peaceable possession of the property does not have a claim of right to it and the other person is entitled to its possession by law. The provision gates the s. 35(1) defence and is carried as a definition of the gated rule's reach, per docs/rule-shape.md, with the gate carried as the subjectTo edge. The pilot carries the mirror provision s. 34(3) as a prohibition (CC-34-3); the difference between the slices is recorded here. Bilingual escalation: where the English text reads 'does not have a claim of right to it', the French text reads “n'invoque pas de droit sur le bien” (does not invoke a right), which is not the same fact; the English text is encoded and the divergence is marked pending adjudication. Prose conditions marked debt (Design Plan v2).",
+        "Scope limitation: English absence of claim of right. Not invoking a right under the French text is a separate question."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-35-3-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-35-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 35(3) (CC-35-3). Typed condition before overrides. Test: otherActingUnderLawInAdministrationOrEnforcement & !beliefOnReasonableGroundsOtherActingUnlawfully.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-43-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-43",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 43 (CC-43). Typed condition before overrides. Test: forceUsedByWayOfCorrection & forceTowardPupilOrChildUnderCare & forceDoesNotExceedReasonable.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-45-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-45",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 45 (CC-45). Typed condition before overrides. Test: operationForBenefitOfPerson & operationWithReasonableCareAndSkill & reasonableToPerformOperation.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-46-4-gate",
+      "block": "cc-parties-defences",
+      "rule": "CC-46-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 46(4) (CC-46-4). Typed condition before overrides. Test: treasonToConspire.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-ag-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-AG",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-AG). Provincial proceedings branch only, assuming all federal and territorial exceptions have been checked. Test: provincialProceeding & !federalCarveOut & (provincialAG | provincialSolicitorGeneral | lawfulDeputy).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Provincial proceedings branch only, assuming all federal and territorial exceptions have been checked."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-cf-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-CF",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-CF). Declared-finding interpretation of the definition before overrides. Test: crownArmedForces & raisedByCanada.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-clp-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-CLP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-CLP). Declared-finding interpretation of the definition before overrides. Test: conjugalCohabitation & continuousYear.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-prop-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-PROP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-PROP). Declared-finding interpretation of the definition before overrides. Test: realProperty | personalProperty | convertedProceeds | listedPostalItem.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-victim-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-VICTIM",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-VICTIM). Direct victim branch only. Extended statutory purposes are outside this gate. Test: (actualOffenceAgainst | allegedOffenceAgainst) & (resultingHarm | allegedResultingHarm).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Direct victim branch only. Extended statutory purposes are outside this gate."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-vs-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2-VS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-VS). Declared-finding interpretation of the definition before overrides. Test: listedFinancialInstrument | listedTitleDocument | listedEvidenceOfRight.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.1 (CC-2.1). Declared-finding interpretation of the definition before overrides. Test: listedFirearmsTerm & meaningUnder84_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.2-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.2-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.2(1) (CC-2.2-1). Typed condition before overrides. Test: provisionInListedVictimSections & victimDeadOrIncapable.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.2-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.2-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.2(2) (CC-2.2-2). Typed condition before overrides. Test: isAccusedInRelationToOffence | foundGuiltyOfOffence | foundNotCriminallyResponsibleMentalDisorder | foundUnfitToStandTrial.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: An individual is not entitled to act on a victim's behalf if the individual is an accused in relation to the offence or alleged offence that resulted in the victim suffering harm or loss, or is an individual who is found guilty of that offence or who is found not criminally responsible on account of mental disorder or unfit to stand trial in respect of that offence. The exclusion is carried as an exemption from the s. 2.2(1) entitlement, with the exception edge on this rule. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. 'Unfit to stand trial' is an s. 2 term used here and not encoded in this slice. Bilingual note: the French text reverses the order of the last two disqualifiers (unfit to stand trial before not criminally responsible on account of mental disorder); the set of disqualifiers and the effect are the same, and the English text is encoded. Prose conditions marked debt (Design Plan v2)."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.3-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.3-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.3(1) (CC-2.3-1). Declared-finding interpretation of the definition before overrides. Test: listedProceeding | terrorismProceeding | otherEnumeratedProceeding.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.3-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.3-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.3(2) (CC-2.3-2). Typed condition before overrides. Test: proceedingArisesFromRelatedConduct | proceedingArisesFromActThatWouldBeOffenceInCanada.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: For greater certainty, the Attorney General of Canada or his or her lawful deputy may, in respect of an offence referred to in subsection 2.3(1) or an offence under any Act of Parliament, other than this Act or the Canada Elections Act, or any regulation made under such an Act, exercise all the powers and perform all the duties and functions assigned to the Attorney General by or under this Act; those powers include the power to commence and to conduct (a) a proceeding for conspiring or attempting to commit such an offence or for being an accessory after the fact or counselling a person to be a party to such an offence; (b) a proceeding in relation to a criminal organization offence that arises out of conduct that relates, in whole or in part, to any offence for which he or she has the power to commence and to conduct a proceeding; (c) a proceeding in relation to an offence referred to in section 354, 355.2, 355.4 or 462.31 that arises out of conduct that relates, in whole or in part, to any offence for which he or she has the power to commence and to conduct a proceeding or out of any act or omission that, if it had occurred in Canada, would have constituted such an offence; (d) a proceeding for the breach of any court order made in the course of a proceeding commenced or conducted by him or her; (e) a proceeding for the failure to comply with any condition associated with the release of a person by a peace officer or other competent authority, including a condition to appear at a specified time and place, in relation to any offence for which he or she has the power to commence and to conduct a proceeding; and (f) any ancillary proceedings in relation to any offence for which he or she has the power to commence and to conduct a proceeding. Bilingual note: the French text of paragraph (f) renders 'any ancillary proceedings' without the 'ancillary' qualifier; the reach is the same in context, and the English text is encoded. Prose conditions marked debt (Design Plan v2)."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2.3-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-2.3-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2.3(3) (CC-2.3-3). Typed condition before overrides. Test: subjectToDppAct.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 3 (CC-3). Declared-finding interpretation of the definition before overrides. Test: provisionReference & parentheticalDescription.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-3.1-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-3.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 3.1(1) (CC-3.1-1). Typed condition before overrides. Test: !otherwiseProvidedOrOrdered.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-3.1-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-3.1-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 3.1(2) (CC-3.1-2). Typed condition before overrides. Test: !otherwiseProvidedOrOrdered & doneFromBenchAndReducedToWriting.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(1) (CC-4-1). Declared-finding interpretation of the definition before overrides. Test: postalCardOrStamp & coveredByPropertyParagraphC.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(2) (CC-4-2). Typed condition before overrides. Test: valueOfValuableSecurityIsMaterial.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(3) (CC-4-3). Declared-finding interpretation of the definition before overrides. Test: personalPossession | (knowledge & (custodyByAnother | placeForUseOrBenefit)) | jointKnowingConsent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-4-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(4) (CC-4-4). Typed condition before overrides. Test: offenceRelatesToSubjectDealtWithInAnotherAct.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-5-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(5) (CC-4-5). Declared-finding interpretation of the definition before overrides. Test: penetration & (moreThanSlight | !moreThanSlight).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: For the purposes of this Act, sexual intercourse is complete on penetration to even the slightest degree, notwithstanding that seed is not emitted. The term 'sexual intercourse' is defined by this provision itself. The 'notwithstanding' is concessive over a fact (non-emission), not over a provision, and is carried as a fact-based notwithstanding edge, on the precedent of CC-23.1-FGC in cc-parties-defences. Bilingual note: the French text is concessive without the override word ('bien qu'il n'y ait pas émission de semence'); the effect is the same, and the English text is encoded."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-6-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(6) (CC-4-6). Declared-finding interpretation of the permission before overrides. Test: claimedServiceOrNotice & (swornOral | affidavit | solemnDeclaration | (peaceOfficer & certifiedWriting)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-61-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-61",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(6.1) (CC-4-61). Declared-finding interpretation of the permission before overrides. Test: documentService & conformsToProvincialOffenceLaw.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-7-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-7",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(7) (CC-4-7). Declared-finding interpretation of the power before overrides. Test: apparentSignatory & (affidavit | declaration | writtenStatement) & proofIssue.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-4-8-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-4-8",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 4(8) (CC-4-8). Declared-finding interpretation of the definition before overrides. Test: (expressCommunication | impliedCommunication) & !meansSpecified.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-5-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 5 (CC-5). Declared-finding interpretation of the saving before overrides. Test: lawGovernsCanadianForces & proposedCodeDisplacement.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: Nothing in this Act affects any law relating to the government of the Canadian Forces. A saving: the provision preserves the Canadian Forces law from this Act, carried with an exception edge naming the preserved law, per docs/rule-shape.md. Bilingual note: the French text preserves laws 'relatives à l'administration des Forces canadiennes' (administration) where the English text says 'relating to the government of the Canadian Forces'; the meaning is shared, and the English text is encoded."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-6-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-6-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 6(1) (CC-6-1). Typed condition before overrides. Test: enactmentCreatesOffenceAndAuthorizesPunishment.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-6-1b-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-6-1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 6(1) (CC-6-1B). Typed condition before overrides. Test: enactmentCreatesOffenceAndAuthorizesPunishment.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-6-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-6-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 6(2) (CC-6-2). Declared-finding interpretation of the prohibition before overrides. Test: outsideCanada & !parliamentaryException & (conviction | discharge730).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: Subject to this Act or any other Act of Parliament, no person shall be convicted or discharged under section 730 of an offence committed outside Canada. Bilingual note: the French text reads 'sous réserve des autres dispositions de la présente loi ou de toute autre loi fédérale' (the other provisions of this Act or any other federal Act) where the English text reads 'Subject to this Act or any other Act of Parliament'; the subordinating effect is the same, and the English text is encoded."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-6-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-6-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 6(3) (CC-6-3). English enactment gate. The French federal regulation branch is distinguished by federalRegulationGap, pending review. Test: federalAct | provincialPartXXVIIAct | regulationUnderThatProvinceAct.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: In section 6, “enactment” means (a) an Act of Parliament, or (b) an Act of the legislature of a province that creates an offence to which Part XXVII applies, or any regulation made thereunder. The term is defined by this provision itself, for section 6 only. Bilingual escalation: the French text of paragraph (a) includes a regulation made under a federal Act within 'disposition' ('une loi fédérale ou un règlement d'application de celle-ci'), where the English paragraph (a) names an Act of Parliament only and puts the regulation limb in paragraph (b), for provincial Acts. A federal regulation is an enactment for s. 6 on the French text and not on the English text; the English text is encoded and the divergence is marked pending adjudication.",
+        "Scope limitation: English enactment gate. The French federal regulation branch is distinguished by federalRegulationGap, pending review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-10-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-10-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 10(1) (CC-10-1). Typed condition before overrides. Test: summaryContemptInFaceOfCourt & punishmentImposed.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-10-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-10-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 10(2) (CC-10-2). Typed condition before overrides. Test: summaryContemptNotInFaceOfCourt & punishmentImposed.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-10-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-10-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 10(3) (CC-10-3). Declared-finding interpretation of the applicationGate before overrides. Test: section10Appeal & provinceOfProceedings.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-11-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-11",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 11 (CC-11). Declared-finding interpretation of the saving before overrides. Test: civilRemedy & criminalOffence & soleGroundForSuspension.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-12-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-12",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 12 (CC-12). Typed condition before overrides. Test: offenceUnderMoreThanOneAct & !contraryIntentionAppears.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-14-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-14",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 14 (CC-14). Declared-finding interpretation of the prohibition before overrides. Test: consentToInflictedDeath & !maidCarveOut.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-15-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-15",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 15 (CC-15). Typed condition before overrides. Test: actInObedienceToDeFactoSovereignLaws.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-16-1-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-16-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 16(1) (CC-16-1). Typed condition before overrides. Test: sufferingFromMentalDisorder & (incapableOfAppreciatingNatureAndQuality | incapableOfKnowingActWasWrong).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: No person is criminally responsible for an act committed or an omission made while suffering from a mental disorder that rendered the person incapable of appreciating the nature and quality of the act or omission or of knowing that it was wrong. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. What makes an act or omission wrong in a given case is case-law content the text does not state and is not encoded. Bilingual note: the French text reads 'de savoir que l'acte ou l'omission était mauvais' where the English text reads 'knowing that it was wrong'; 'mauvais' is wider on its face, the two are read together in practice, and the English text is encoded. Prose conditions marked debt (Design Plan v2)."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-16-2-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-16-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 16(2) (CC-16-2). Declared-finding interpretation of the definition before overrides. Test: exemptionIssue & !contraryOnBalance.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-16-3-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-16-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 16(3) (CC-16-3). Declared-finding interpretation of the definition before overrides. Test: disorderExemptionRaised & partyRaisesIssue.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-17-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-17",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 17 (CC-17). Typed condition before overrides. Test: compulsionByThreatsFromPresentPerson & believesThreatsWillBeCarriedOut & !partyToConspiracyOrAssociationSubjectToCompulsion & !offenceIsExcludedFromS17.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-18-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-18",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 18 (CC-18). Declared-finding interpretation of the definition before overrides. Test: married & offenceCommitted & inferenceFromMarriageAlone.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-20-gate",
+      "block": "cc-foundations-general",
+      "rule": "CC-20",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 20 (CC-20). Declared-finding interpretation of the permission before overrides. Test: codeAuthorised & listedInstrument & holiday.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-1-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(1) (CC-7-1). Declared-finding interpretation of the definition before overrides. Test: indictable & inFlight & (canadianAircraftNexus | (onAircraft & endsInCanada)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2) (CC-7-2). Declared-finding interpretation of the definition before overrides. Test: foreignListedAviationConduct & laterPresentInCanada.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.01-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.01",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.01) (CC-7-2.01). Declared-finding interpretation of the definition before overrides. Test: foreignListedCulturalOffence & (citizen | statelessOrdinaryResident | (permanentResident & laterPresent)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.02-conv-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.02-CONV",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.02) (CC-7-2.02-CONV). Declared-finding interpretation of the definition before overrides. Test: culturalPropertyInquiry & hague1954Convention.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.1-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.1) (CC-7-2.1). Declared-finding interpretation of the definition before overrides. Test: foreignCoveredMaritimeConduct & (shelfNexus | canadianShip | citizen | statelessResident | laterPresent | citizenHarmedOrThreatened | compelCanada).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.2-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.2) (CC-7-2.2). Declared-finding interpretation of the definition before overrides. Test: foreignOtherMaritimeConduct & paragraphBtoGNexus & foundInOtherTreatyState.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.21-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.21",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.21) (CC-7-2.21). Declared-finding interpretation of the definition before overrides. Test: foreignNuclearConduct & (canadianShip | canadianAircraft | citizen | laterPresent).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.3-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.3) (CC-7-2.3). Declared-finding interpretation of the definition before overrides. Test: canadianCrew & foreignIndictableDuringStationFlight & (stationElement | transport).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.31-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.31",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.31) (CC-7-2.31). Declared-finding interpretation of the definition before overrides. Test: partnerCrew & foreignIndictableStationFlightNexus & (threatToCanadianCrew | canadianElementNexus).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.33-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.33",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.33) (CC-7-2.33). Declared-finding interpretation of the prohibition before overrides. Test: (canadianCrewOffence | partnerCrewOffence) & !canadianAGConsent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-agr-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-AGR",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-AGR). Declared-finding interpretation of the definition before overrides. Test: stationContext & agreementInStationImplementationActSection2.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-ccm-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-CCM",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-CCM). Declared-finding interpretation of the definition before overrides. Test: stationCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-cmps-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-CMPS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-CMPS). Declared-finding interpretation of the definition before overrides. Test: stationCrew & (partnerNational | (thirdStateNational & authorisedByPartner)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-fe-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-FE",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-FE). Declared-finding interpretation of the definition before overrides. Test: stationElement & (providedByCanada | providedByPartner) & underAgreementAndApplicableMemorandum.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-ps-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-PS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-PS). Declared-finding interpretation of the definition before overrides. Test: !canada & contracted & inForceUnderArticle25.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-sf-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-SF",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-SF). Declared-finding interpretation of the definition before overrides. Test: stationCrewLaunched & !pastEarthLanding.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.34-ss-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.34-SS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.34) (CC-7-2.34-SS). Declared-finding interpretation of the definition before overrides. Test: civilMultiUseStation & lowEarthOrbit & qualifyingFlightAndGroundElements.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.35-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.35",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.35) (CC-7-2.35). Declared-finding interpretation of the definition before overrides. Test: canadianCrew & foreignIndictableDuringGatewayFlight & (gatewayElement | transport | moonSurface).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.36-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.36",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.36) (CC-7-2.36). Declared-finding interpretation of the definition before overrides. Test: partnerCrew & foreignIndictableGatewayFlightNexus & (threatToCanadianCrew | canadianElementNexus).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.37-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.37",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.37) (CC-7-2.37). Declared-finding interpretation of the prohibition before overrides. Test: (canadianGatewayOffence | partnerGatewayOffence) & !canadianAGConsent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-agr-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-AGR",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-AGR). Declared-finding interpretation of the definition before overrides. Test: gatewayContext & agreementInGatewayImplementationActSection2.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-ccm-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-CCM",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-CCM). Declared-finding interpretation of the definition before overrides. Test: gatewayCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-cmps-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-CMPS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-CMPS). Declared-finding interpretation of the definition before overrides. Test: gatewayCrew & (partnerNational | (thirdStateNational & authorisedByPartner)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-fe-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-FE",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-FE). Declared-finding interpretation of the definition before overrides. Test: gatewayElement & (providedByCanada | providedByPartner) & underAgreementAndApplicableMemorandum.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-lg-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-LG",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-LG). Declared-finding interpretation of the definition before overrides. Test: civilMultiUseGateway & lunarOrbit & qualifyingFlightAndGroundElements.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-ps-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-PS",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-PS). Declared-finding interpretation of the definition before overrides. Test: !canada & gatewayPartnerArticle3_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-2.38-sf-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-2.38-SF",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-SF). Declared-finding interpretation of the definition before overrides. Test: gatewayCrewLaunched & !pastEarthLanding.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3) (CC-7-3). Declared-finding interpretation of the definition before overrides. Test: foreignProtectedPersonOrPropertyOffence & (canadianShip | canadianAircraft | citizen | laterPresent | canadianFunctionOrFamily).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.1-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.1) (CC-7-3.1). Declared-finding interpretation of the definition before overrides. Test: foreignHostageTaking & (canadianShip | canadianAircraft | citizen | statelessResident | induceGovernment | canadianHostage | laterPresent).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.7-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.7",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.7) (CC-7-3.7). Declared-finding interpretation of the definition before overrides. Test: foreignTortureConduct & (canadianShip | canadianAircraft | citizen | canadianComplainant | laterPresent).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.71-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.71",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.71) (CC-7-3.71). Declared-finding interpretation of the definition before overrides. Test: foreignUNConduct & (canadianShip | canadianAircraft | citizen | statelessResident | laterPresent | canadianVictim | compelGovernment).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.72-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.72",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.72) (CC-7-3.72). Declared-finding interpretation of the definition before overrides. Test: foreignExplosiveDeviceConduct & (canadianShip | canadianOrGovernmentAircraft | citizen | statelessResident | laterPresent | canadianVictim | compelGovernment | canadianFacilityAbroad).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.73-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.73",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.73) (CC-7-3.73). Declared-finding interpretation of the definition before overrides. Test: foreignFinancingConduct & (canadianShip | canadianAircraft | citizen | statelessResident | laterPresent | coveredCompulsionPurpose | coveredFacilityPurpose | coveredCanadaOrCitizenPurpose).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.74-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.74",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.74) (CC-7-3.74). Declared-finding interpretation of the definition before overrides. Test: foreignSpecifiedTerrorismOffence & (citizen | statelessResident | (permanentResident & laterPresent)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-3.75-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-3.75",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(3.75) (CC-7-3.75). Declared-finding interpretation of the definition before overrides. Test: foreignIndictable & terroristActivityParagraphB & (canadianVictim | canadianFacilityAbroad | compelGovernment).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-4-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(4) (CC-7-4). Declared-finding interpretation of the definition before overrides. Test: publicServiceEmployeeAbroad & localOffenceAtEmploymentLocation & indictableInCanada.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-4.1-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-4.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(4.1) (CC-7-4.1). Declared-finding interpretation of the definition before overrides. Test: foreignListedSexualOffence & victimUnder18 & (citizen | permanentResident).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-4.11-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-4.11",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(4.11) (CC-7-4.11). Declared-finding interpretation of the definition before overrides. Test: foreignTraffickingOffence & (citizen | permanentResident).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-4.2-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-4.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(4.2) (CC-7-4.2). Declared-finding interpretation of the definition before overrides. Test: foreignOrganOffence & (citizen | permanentResident).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-4.3-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-4.3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(4.3) (CC-7-4.3). Declared-finding interpretation of the prohibition before overrides. Test: (deemedUnder4_1 | deemedUnder4_2) & !agConsent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-5-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(5) (CC-7-5). Declared-finding interpretation of the permission before overrides. Test: allegedSection7Offence & (presentInCanada | !presentInCanada).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-5.1-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-5.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(5.1) (CC-7-5.1). Declared-finding interpretation of the definition before overrides. Test: proceedingsUnderSubsection5 & (appearanceRequirement | presenceRequirement | applicableException).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-6-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(6) (CC-7-6). Declared-finding interpretation of the definition before overrides. Test: allegedSection7Offence & foreignTrial & (equivalentAcquittal | equivalentConviction | equivalentPardon | equivalentExpungement).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-8-flight-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-8-FLIGHT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(8) (CC-7-8-FLIGHT). Declared-finding interpretation of the definition before overrides. Test: listedContext & (flying | movingThroughAir).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-8-inflight-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-8-INFLIGHT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(8) (CC-7-8-INFLIGHT). Declared-finding interpretation of the definition before overrides. Test: doorsClosedAfterEmbarkation & (!pastDoorOpening | pendingForcedLandingHandover).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-9-inservice-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-9-INSERVICE",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(9) (CC-7-9-INSERVICE). Declared-finding interpretation of the definition before overrides. Test: preparationBegun & (beforeApplicableCancellation | withinLandingWindow | stillInFlight).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-10-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-10",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(10) (CC-7-10). Declared-finding interpretation of the definition before overrides. Test: codeProceeding & foreignAffairsCertificate & protectedStatusFact & !contraryEvidence.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-7-11-gate",
+      "block": "cc-extraterritorial-jurisdiction",
+      "rule": "CC-7-11",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 7(11) (CC-7-11). Declared-finding interpretation of the definition before overrides. Test: foreignAffairsCertificate & (conflictFact | treatyFact | acceptanceFact).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-md-gate",
+      "block": "pilot-cc",
+      "rule": "CC-2-MD",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-MD). Declared-finding interpretation of the definition before overrides. Test: codeContext & diseaseOfMind.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-mv-gate",
+      "block": "pilot-cc",
+      "rule": "CC-2-MV",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-MV). Typed condition before overrides. Test: drawnByNonMuscularPower & !isRailwayEquipment.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-2-ind-gate",
+      "block": "pilot-cc",
+      "rule": "CC-2-IND",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 2 (CC-2-IND). Declared-finding interpretation of the definition before overrides. Test: information | countInInformation | pleading | record.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-8-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-8-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 8(1) (CC-8-1). Declared-finding interpretation of the definition before overrides. Test: inCanada & !(territory & inconsistentOrganicAct).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-8-2-gate",
+      "block": "pilot-cc",
+      "rule": "CC-8-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 8(2) (CC-8-2). Declared-finding interpretation of the definition before overrides. Test: englishCriminalLawInProvinceBeforeApril1955 & !affectedByFederalLaw.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-8-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-8-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 8(3) (CC-8-3). Declared-finding interpretation of the permission before overrides. Test: federalProceeding & (justification | excuse | defence) & !altered & !inconsistent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-9-gate",
+      "block": "pilot-cc",
+      "rule": "CC-9",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 9 (CC-9). Declared-finding interpretation of the prohibition before overrides. Test: (conviction | discharge730) & (commonLaw | listedUKLaw | preUnionLaw) & !savedContemptPower.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-21-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-21-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 21(1) (CC-21-1). Declared-finding interpretation of the definition before overrides. Test: commits | purposeAids | abets.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-21-2-gate",
+      "block": "pilot-cc",
+      "rule": "CC-21-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 21(2) (CC-21-2). Typed condition before overrides. Test: commonUnlawfulIntention & offenceCommittedInCommonPurpose & knewOrOughtToKnowProbableConsequence.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-22-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-22-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 22(1) (CC-22-1). Typed condition before overrides. Test: counselledOtherToBeParty & personCounselledIsParty.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-22-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-22-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 22(3) (CC-22-3). Declared-finding interpretation of the definition before overrides. Test: procures | solicits | incites.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-25-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-25-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 25(1) (CC-25-1). Typed condition before overrides. Test: requiredOrAuthorizedByLaw & actsOnReasonableGrounds & forceNoMoreThanNecessary.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-25-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-25-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 25(3) (CC-25-3). Typed condition before overrides. Test: forceIntendedOrLikelyDeathOrGBH & !believesForceNecessaryForPreservation.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-25-4-gate",
+      "block": "pilot-cc",
+      "rule": "CC-25-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 25(4) (CC-25-4). Typed condition before overrides. Test: (isPeaceOfficer | isLawfullyAssistingPeaceOfficer) & proceedingLawfullyToArrest & offenceArrestableWithoutWarrant & personTakesFlightToAvoidArrest & believesForceNecessaryFromImminentOrFutureGBH & lessViolentMeansUnavailable.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-25-5-gate",
+      "block": "pilot-cc",
+      "rule": "CC-25-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 25(5) (CC-25-5). Typed condition before overrides. Test: isPeaceOfficer & inmateEscapingPenitentiary & believesInmatePosesDeathOrGBHThreat & lessViolentMeansUnavailable.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-34-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-34-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 34(1) (CC-34-1). Typed condition before overrides. Test: believesForceUsedOrThreatened & purposeToDefendOrProtect & actReasonableInCircumstances.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-34-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-34-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 34(3) (CC-34-3). Typed condition before overrides. Test: otherPersonLawEnforcementAct & !believesOtherActingUnlawfully.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-46-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-46-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 46(1) (CC-46-1). Typed condition before overrides. Test: doneInCanada & highTreasonAct.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-46-2-gate",
+      "block": "pilot-cc",
+      "rule": "CC-46-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 46(2) (CC-46-2). Typed condition before overrides. Test: doneInCanada & treasonAct.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-46-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-46-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 46(3) (CC-46-3). Typed condition before overrides. Test: (isCanadianCitizen | owesAllegianceToCrown) & (highTreasonAct | treasonAct).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-47-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-47-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 47(1) (CC-47-1). Declared-finding interpretation of the penalty before overrides. Test: highTreasonConviction & proposedLifeSentence.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-47-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-47-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 47(3) (CC-47-3). Typed condition before overrides. Test: singleWitnessOnly & !corroboratedInMaterialParticular.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-235-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-235-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 235(1) (CC-235-1). Declared-finding interpretation of the penalty before overrides. Test: (firstDegreeMurder | secondDegreeMurder) & proposedLifeSentence.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-264-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-264-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 264(1) (CC-264-1). Typed condition before overrides. Test: (intentToHarass | knowsWouldHarass | recklessAsToHarassment) & !hasLawfulAuthority & prohibitedHarassmentConduct & conductReasonablyExpectedToCauseSafetyBelief.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-264-3-gate",
+      "block": "pilot-cc",
+      "rule": "CC-264-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 264(3) (CC-264-3). Declared-finding interpretation of the penalty before overrides. Test: harassment & (summaryRoute | (indictment & withinTenYearMaximum)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-264-6-gate",
+      "block": "pilot-cc",
+      "rule": "CC-264-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 264(6) (CC-264-6). Declared-finding interpretation of the definition before overrides. Test: section264Inquiry & psychologicalSafety.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-380-1-gate",
+      "block": "pilot-cc",
+      "rule": "CC-380-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 380(1) (CC-380-1). Typed condition before overrides. Test: byFraudulentMeans & defraudsOfCoveredSubjectMatter.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-380-1a-gate",
+      "block": "pilot-cc",
+      "rule": "CC-380-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 380(1)(a) (CC-380-1A). Typed condition before overrides. Test: isTestamentaryInstrument | overFiveThousand.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-380-1b-gate",
+      "block": "pilot-cc",
+      "rule": "CC-380-1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 380(1)(b) (CC-380-1B). Value gate only. Resolve overlap with testamentary instruments under paragraph (a) separately. Test: atMostFiveThousand.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Scope limitation: Value gate only. Resolve overlap with testamentary instruments under paragraph (a) separately."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-380-11-gate",
+      "block": "pilot-cc",
+      "rule": "CC-380-11",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 380(1.1) (CC-380-11). Typed condition before overrides. Test: prosecutedOnIndictment & overMillionTotal.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cc-718-gate",
+      "block": "pilot-cc",
+      "rule": "CC-718",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Criminal Code s. 718 (CC-718). Declared-finding interpretation of the definition before overrides. Test: justSanction & (denounce | deter | separateWhenNecessary | rehabilitate | repair | responsibility).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-allowance-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-ALLOWANCE",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-ALLOWANCE). Declared-finding interpretation of the definition before overrides. Test: allowance & authorisedUnderPartIII.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-applicant-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-APPLICANT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-APPLICANT). English applicant status. Deemed receipt under the French provision is not independently decided. Test: applied | deemedApplied | applicationWaived.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: “applicant” means a person who has applied, or is deemed to have applied, for a benefit, or with respect to whom an application for a benefit has been waived. Bilingual note (R. v. Daoust): EN refers to a person who 'is deemed to have applied', whereas FR ('dont la demande de prestation est réputée reçue') refers to a person whose application is deemed received; both capture persons covered by statutory application-deeming provisions such as ss. 5(2) and 26.1.",
+        "Scope limitation: English applicant status. Deemed receipt under the French provision is not independently decided."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-application-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-APPLICATION",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-APPLICATION). English-only defined term. The French text is pinned for context. Test: applicationMade & forBenefit.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: “application” means an application for a benefit. Bilingual note: English-only defined term ('Version anglaise seulement'); the French text expresses 'demande de pension' or 'demande de prestation' in context without a separate s. 2 entry.",
+        "Scope limitation: English-only defined term. The French text is pinned for context."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-benefit-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-BENEFIT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-BENEFIT). Declared-finding interpretation of the definition before overrides. Test: pension | supplement | allowance.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-cpi-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-CPI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-CPI). Declared-finding interpretation of the definition before overrides. Test: adjustmentQuarter & monthlyCanadaIndices & publishedByStatisticsCanada & usesQuarterAverage.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-first-adj-q-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-FIRST-ADJ-Q",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-FIRST-ADJ-Q). Input gate for a specified quarter only. Does not select the first adjustment quarter. Test: quarterSpecified.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Scope limitation: Input gate for a specified quarter only. Does not select the first adjustment quarter."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-minister-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-MINISTER",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-MINISTER). Declared-finding interpretation of the definition before overrides. Test: ministerOfEmploymentAndSocialDevelopment & actContext.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-payment-period-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PAYMENT-PERIOD",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-PAYMENT-PERIOD). Period branch availability on valid calendar months from January 1900. Does not compute start or end dates. Test: beforeApril98 | transitionPeriod | afterJune99.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Scope limitation: Period branch availability on valid calendar months from January 1900. Does not compute start or end dates."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-payment-quarter-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PAYMENT-QUARTER",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-PAYMENT-QUARTER). Declared-finding interpretation of the definition before overrides. Test: threeMonths & firstDay & (january | april | july | october) & inPaymentPeriod.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-pension-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PENSION",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-PENSION). Declared-finding interpretation of the definition before overrides. Test: monthlyPension & authorisedUnderPartI.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-pensioner-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PENSIONER",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-PENSIONER). Declared-finding interpretation of the definition before overrides. Test: pensionApplicationApproved & (paymentStarted | !paymentStarted).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-prescribed-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-PRESCRIBED",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-PRESCRIBED). English prescription by regulation. The French drafting convention remains separate. Test: prescribedByRegulation & actContext.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: “prescribed” means prescribed by the regulations. Bilingual note: English-only defined term ('Version anglaise seulement'); the French text expresses 'prévus par règlement' or 'réglementaires' directly. The Old Age Security Regulations (C.R.C., c. 1246) are outside this block.",
+        "Scope limitation: English prescription by regulation. The French drafting convention remains separate."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-second-adj-q-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-SECOND-ADJ-Q",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-SECOND-ADJ-Q). Input gate for a specified quarter only. Does not select the second adjustment quarter. Test: quarterSpecified.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Scope limitation: Input gate for a specified quarter only. Does not select the second adjustment quarter."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2-supplement-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2-SUPPLEMENT",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2 (OASP-2-SUPPLEMENT). Declared-finding interpretation of the definition before overrides. Test: monthlyGuaranteedIncomeSupplement & authorisedUnderPartII.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-2.1-1-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 2.1(1) (OASP-2.1-1). Typed condition before overrides. Test: fullPensionCalculatedUnderSection7 & fullAmountExcludesS7_1DeferralIncrease.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-1a-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(1)(a) (OASP-3-1A). Typed condition before overrides. Test: wasPensionerOn19770701.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Subject to the Act and the regulations, a full monthly pension may be paid to every person who was a pensioner on July 1, 1977. Bilingual note (R. v. Daoust): EN uses permissive phrasing ('may be paid'), whereas FR uses entitlement phrasing ('la pleine pension est payable ... Sous réserve des autres dispositions de la présente loi'); shared meaning confers full-pension eligibility subject to the rest of the Act and regulations. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-1b-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(1)(b) (OASP-3-1B). Typed condition before overrides. Test: !wasPensionerOn19770701 & age25In1977 & (residedInCanadaOn19770701 | residedInCanadaAfter18Before19770701 | heldValidImmigrationVisaOn19770701) & age65 & (residedInCanada10YearsPrecedingApproval | (triplePresence & residedInCanada1YearPrecedingApproval)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Subject to the Act and the regulations, a full monthly pension may be paid to every person who (i) on July 1, 1977 was not a pensioner, had attained age 25, and either resided in Canada, had previously resided in Canada for any period after age 18, or possessed a valid immigration visa; (ii) has attained age 65; and (iii) has resided in Canada for the 10 years immediately preceding approval, OR has been present in Canada after age 18 prior to those 10 years for an aggregate period at least 3 times the aggregate periods of absence during those 10 years and has resided in Canada for at least 1 year immediately preceding approval. Bilingual note (R. v. Daoust): EN 'may be paid' vs FR 'est payable' (same entitlement shared meaning as s. 3(1)(a)). 'Resided in Canada', 'present in Canada' (OAS Regs s. 21 under s. 34(h)), and 'valid immigration visa' (immigration legislation) are outside this block. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-1c-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1C",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(1)(c) (OASP-3-1C). Typed condition before overrides. Test: !wasPensionerOn19770701 & age65 & fortyYears.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Subject to the Act and the regulations, a full monthly pension may be paid to every person who (i) was not a pensioner on July 1, 1977, (ii) has attained age 65, and (iii) has resided in Canada after attaining age 18 and prior to the day on which their application is approved for an aggregate period of at least 40 years. Bilingual note (R. v. Daoust): EN 'may be paid' vs FR 'est payable' (chapeau). 'Resided in Canada' (OAS Regs s. 21 under s. 34(h)) is outside this block. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-2-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(2) (OASP-3-2). Typed condition before overrides. Test: !eligibleForFullPensionUnderS3_1 & age65 & tenYears & underForty & (twentyYears | residentInCanadaOnDayPrecedingApproval).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Subject to the Act and the regulations, a partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection 3(1), has attained age 65, and has resided in Canada after age 18 and prior to approval for an aggregate period of at least 10 years but less than 40 years, provided that if the aggregate period is less than 20 years the person was resident in Canada on the day preceding approval. Bilingual note (R. v. Daoust): EN uses 'may be paid for any month in a payment quarter' and cites 'under subsection (1)', whereas FR uses 'une pension partielle est payable' without repeating 'for any month in a payment quarter' or the subsection citation; shared meaning covers monthly partial pension entitlement in any payment quarter for persons ineligible for a full pension. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-4-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(4) (OASP-3-4). Trigger for discarding fractional residence years, before calculating a pension. Test: calculatingPartialPensionUnderS3_3 & partialYear.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: For calculating a partial monthly pension under subsection 3(3), the aggregate period of Canadian residence is rounded down to the next lower whole multiple of a year whenever it is not already a whole multiple of a year (integer floor). Bilingual note (R. v. Daoust): EN specifies 'to the lower multiple of a year when it is not a multiple of a year', whereas FR states concisely 'est arrondi au chiffre inférieur'; shared meaning is the integer floor function (an exact integer year count is unchanged). Floor truncation is not expressible in CaLaw.Rules.Expr and stays in prose.",
+        "Scope limitation: Trigger for discarding fractional residence years, before calculating a pension."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-3-5-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 3(5) (OASP-3-5). Typed condition before overrides. Test: partialPensionApplicationApproved & increaseBasedOnPostApprovalResidence.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Once a person's application for a partial monthly pension has been approved, the monthly pension payable to that person under Part I may not be increased on the basis of subsequent periods of residence in Canada. Bilingual note (R. v. Daoust): EN bars increases 'on the basis of subsequent periods of residence in Canada', whereas FR states 'Les années de résidence postérieures à l’agrément ... ne peuvent influer sur le montant de celle-ci' (omitting 'under this Part' and using 'années' / 'influer'); shared meaning prohibits post-approval Canadian residence from increasing an approved partial pension. Note: 'pensioner' appears only in the EN marginal note (not enacted text per Interpretation Act s. 14) and is intentionally excluded from defLinks. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-4-1-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 4(1) (OASP-4-1). Typed condition before overrides. Test: !wasPensionerOn19770701 & (citizenOnDayPrecedingApproval | legallyResidentInCanadaOnDayPrecedingApproval | citizenOnDayPrecedingCeasingResidence | legallyResidentInCanadaOnDayPrecedingCeasingResidence).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: A person who was not a pensioner on July 1, 1977 is eligible for a pension under Part I only if they are a Canadian citizen or legally resident in Canada on the day preceding approval (paragraph (a)), or were a Canadian citizen or legally resident in Canada on the day preceding the day they ceased to reside in Canada (paragraph (b)). Carried as an application gate on ss. 3(1)(b), 3(1)(c), and 3(2); July 1, 1977 pensioners under s. 3(1)(a) are carved out. Bilingual note: EN embeds the July 1, 1977 carve-out in the subject ('A person who was not a pensioner on July 1, 1977...'), while FR opens with an explicit exception ('Sauf en ce qui concerne les personnes qui avaient la qualité de pensionné au 1er juillet 1977'); substantive effect is identical. 'Canadian citizen' (Citizenship Act, C-29) and 'legal residence' (OAS Regs s. 22 under s. 4(2)) are outside this block. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-4-2-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 4(2) (OASP-4-2). Typed condition before overrides. Test: regulationsMadeForS4_1Purposes.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: The Governor in Council may make regulations respecting the meaning of legal residence for the purposes of subsection 4(1). Bilingual note: EN refers to 'the meaning of legal residence' whereas FR says 'définir par règlement résident légal' (matching FR s. 4(1)); substantive regulatory power is identical. The resulting regulation (OAS Regulations s. 22) is outside this block."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-4.1-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 4.1 (OASP-4.1). Typed condition before overrides. Test: ministerIntendsToWaiveApplicationUnderS5_4 & availableInfoIncludesPrescribedInfo & noEvidenceToTheContrary.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-1a-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(1) (OASP-5-1A). Typed condition before overrides. Test: !qualifiedUnderS3_1OrS3_2 | !applicationMadeOrDeemedOrWaived | !applicationApproved.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: No pension may be paid to any person unless the person is qualified under subsection 3(1) or (2), an application for a pension has been made by or on behalf of the person (or deemed made under s. 5(2) or waived under s. 5(4)), and the application has been approved. Bilingual note (R. v. Daoust): EN states a payment prohibition ('No pension may be paid to any person unless...'), whereas FR states an affirmative prerequisite for the recipient ('Pour toucher la pension, la personne qui y a droit ... doit faire agréer la demande...'); both impose the same three cumulative prerequisites before pension payment. Encoded as prohibition (actor: the Crown) with negation-polarity trigger conditions. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-1b-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(1) (OASP-5-1B). Typed condition before overrides. Test: priorPeriod & !statutoryExceptionAuthorizesPriorPayment.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Except as provided in the Act (such as retroactive approval under s. 8(1)–(2) in sibling block oas-pension-payment), no pension may be paid to any person in respect of any period prior to the day on which that person's application is approved. Bilingual note (R. v. Daoust): EN explicitly anchors non-retroactivity to 'any period prior to the day on which that person’s application is approved', whereas FR states concisely 'Le paiement de la pension n’est rétroactif que dans la mesure prévue par la présente loi'; under R. v. Daoust, EN supplies the explicit benchmark date (approval day) consistent with s. 8(1)–(2). Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-2-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(2) (OASP-5-2). Typed condition before overrides. Test: allowanceCeasedPayableUnderPartIII & cessationByReasonOfAttaining65.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-3-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(3) (OASP-5-3). Typed condition before overrides. Test: beyondFirstMonth & (federalPenitentiarySentence | (above90Days & provincialAgreementUnderDesdaS41)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-4-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(4) (OASP-5-4). Encoded same-day waiver gate. Whether a later waiver is possible remains open. Test: waiverExercisedOnDayAttains65 & ministerSatisfiedOnDayAttains65OfQualification.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: On the day on which a person attains age 65, the Minister may waive the subsection 5(1) requirement for an application if the Minister is satisfied on that day, based on information available under the Act, that the person is qualified under subsection 3(1) or (2) for payment of a pension. Bilingual note (R. v. Daoust, Layer 6 escalation): EN attaches the age-65 date to the act of waiving ('The Minister may, on the day on which a person attains 65 years of age, waive... if the Minister is satisfied'), whereas FR attaches the age-65 date to the Minister's satisfaction ('Le ministre peut dispenser ... si, le jour où la personne atteint l’âge de soixante-cinq ans, il est convaincu', paralleling EN and FR s. 11(3.1) for GIS). Under R. v. Daoust Step 1, the narrower shared intersection requires both waiver execution and Ministerial satisfaction on the person's 65th birthday (aligning with pre-65 deadlines in ss. 5(6)–(8) and the deemed waiver-day application date in s. 26.1); whether a waiver executed before or after the 65th birthday is valid where satisfaction held on the 65th birthday is escalated for Layer 6 adjudication. Prose conditions remain Design Plan v2 marked debt.",
+        "Scope limitation: Encoded same-day waiver gate. Whether a later waiver is possible remains open."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-5-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(5) (OASP-5-5). Typed condition before overrides. Test: ministerIntendsToWaiveApplicationUnderS5_4.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-6-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(6) (OASP-5-6). Typed condition before overrides. Test: beforeDayAttains65 & inaccuraciesInMinisterInfoUnderS5_5.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-7-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-7",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(7) (OASP-5-7). Typed condition before overrides. Test: beforeDayAttains65 & personDeclinesWaiverInWriting.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5-8-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-8",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5(8) (OASP-5-8). Typed condition before overrides. Test: beforeDayAttains65.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5.1-1-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5.1(1) (OASP-5.1-1). Typed condition before overrides. Test: writtenWithdrawalNoticeGivenToMinister & beforePensionPaymentCommences.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-5.1-2-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5.1-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 5.1(2) (OASP-5.1-2). Typed condition before overrides. Test: applicationWithdrawnUnderS5_1_1 & proposedUseAfterWithdrawal & useIsEligibilityDetermination.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-6-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 6 (OASP-6). Typed condition before overrides. Test: requestToAscertainAgeOfPensionerOrApplicant & censusOlderThan30 & oasRegulationConditionsSatisfied.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Subject to conditions specified in the regulations, the Minister is entitled, for ascertaining the age of any pensioner or applicant for a pension, to obtain from Statistics Canada on request any age information contained in the returns of any census taken more than 30 years before the date of the request. Bilingual note (R. v. Daoust): three EN/FR divergences resolve to the narrower and clearer EN text — (1) EN restricts records to age information 'contained in the returns of any census' rather than broader FR 'tous les renseignements pertinents recueillis lors de recensements'; (2) EN limits scope to 'any applicant for a pension' (confirmed by Part III s. 26(1) separately extending s. 6 to allowances) rather than unqualified FR 'd’un demandeur'; and (3) EN anchors the 30-year cutoff unambiguously to 'the date of the request' (Minister's request to Statistics Canada) rather than ambiguous FR 'la date de la demande'. Regulatory conditions and the Statistics Act are outside this block. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-7-4-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-7-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 7(4) (OASP-7-4). Typed condition before overrides. Test: (positiveFirst & firstBelowSecond) | (baselineSet & !(baselineSet & aboveBaseline)).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oasp-7.1-4-gate",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-7.1-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Old Age Security Act s. 7.1(4) (OASP-7.1-4). Typed condition before overrides. Test: beforeJuly13 | after70Month | monthWouldBeUnpaidOrSuspendedIfPensioner.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "Language and interpretation limits recorded in the rule: Despite subsections 7.1(1) and (2), the amount of a pension is not increased for any month (a) before July 2013, (b) after the month in which the person attains age 70 (effectively capping deferral at 60 months / +36% for a person qualified at age 65), or (c) in which the person's pension would not be paid under subsection 5(3) (incarceration) or would be suspended under subsection 9(1) or (3) (absence/non-residence) if the person were a pensioner. Bilingual note (R. v. Daoust): EN paragraph (c) states the counterfactual explicitly ('if the person were a pensioner'), whereas FR writes 'dans le cas d’un pensionné, au cours desquels la pension ne serait pas versée ... ou ... serait suspendu'; because a deferring applicant is not yet a pensioner, under R. v. Daoust the EN counterfactual harmonizes with the FR conditional mood ('ne serait pas versée' / 'serait suspendu') to exclude hypothetical incarceration/suspension months during deferral. Subsections 9(1) and 9(3) live in sibling sub-block oas-pension-payment. Prose conditions remain Design Plan v2 marked debt."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-ani-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-ANI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-ANI). Admissible exclusions in the hypothetical income calculation, without computing an amount. Test: hypotheticalYearIncome & !listed56Inclusions & !section79Gain & !gain40_3_21 & !listed20Or60Deductions.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Admissible exclusions in the hypothetical income calculation, without computing an amount."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-cohab-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-COHAB",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-COHAB). Declared-finding interpretation of the definition before overrides. Test: section122_7Inquiry & spouseOrPartnerUnder122_6.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-dei-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-DEI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-DEI). Declared-finding interpretation of the definition before overrides. Test: section122_7Inquiry & designatedUnder118_6_1.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-edep-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-EDEP",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-EDEP). Declared-finding interpretation of the definition before overrides. Test: child & coresidentYearEnd & under19YearEnd & !eligibleIndividual.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-espouse-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-ESPOUSE",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-ESPOUSE). Declared-finding interpretation of the definition before overrides. Test: !ineligible & residentThroughout & cohabitingAtYearEnd.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-iind-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-IIND",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-IIND). Student weeks are cumulative on the English reading. Continuity under the French wording remains unresolved. Test: listed149Status | (fullTimeOver13Weeks & !eligibleDependant) | confinedAtLeast90Days.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Language and interpretation limits recorded in the rule: An ineligible individual for a taxation year is an individual who is described in paragraph 149(1)(a) or (b) at any time in the year, or who — except where the individual has an eligible dependant for the year — was enrolled as a full-time student at a designated educational institution for a total of more than 13 weeks in the year, or who was confined to a prison or similar institution for a period of at least 90 days during the year. Any one branch suffices. Bilingual divergence (R. v. Daoust): English paragraph (b) counts cumulative weeks (\"for a total of more than 13 weeks in the taxation year\"), whereas French paragraph b) omits \"total\" and reads \"pendant une période de plus de treize semaines comprise dans l’année\" (contrasting with paragraph (c), which uses \"a period\"/\"une période\" in both languages); provisional encoding follows the English cumulative text pending adjudication.",
+        "Scope limitation: Student weeks are cumulative on the English reading. Continuity under the French wording remains unresolved."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-wi-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-WI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1) (CWB-D-WI). Component membership for one amount only. Totals and monetary arithmetic are outside scope. Test: employmentWithoutSection8 | listed56Amount | (businessIncome & !specifiedMember).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Component membership for one amount only. Totals and monetary arithmetic are outside scope."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-cohab-1226-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-COHAB-1226",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.6 (CWB-D-COHAB-1226). Declared-finding interpretation of the definition before overrides. Test: spouseOrPartner & !(apartDueToBreakdown & qualifying90DayInterval).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-dei-1186-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-DEI-1186",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 118.6(1) (CWB-D-DEI-1186). Declared-finding interpretation of the definition before overrides. Test: (canadian & (designated | certified)) | foreignUniversityDegreeCourseThreeWeeks | qualifyingUSCommuterCollege.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-qstud-1186-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-QSTUD-1186",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 118.6(1) (CWB-D-QSTUD-1186). Declared-finding interpretation of the definition before overrides. Test: (qualifyingFullTime | specifiedAtLeast12Hours) & (!certificateRequested | certificateProvided) & occupationalConditionsMet & borderConditionsMet.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-child-252-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-CHILD-252",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 252(1) (CWB-D-CHILD-252). Declared-finding interpretation of the definition before overrides. Test: legalChild | (whollyDependent & custodyNowOrBefore19) | partnersChild | childsPartner.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-parent-252-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-D-PARENT-252",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 252(2)(a) (CWB-D-PARENT-252). Declared-finding interpretation of the definition before overrides. Test: currentParent | formerDependencyParent | partnersParent.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-122.7-1.1-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-122.7-1.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1.1) (CWB-122.7-1.1). Persons whose adjusted net income must use the same exclusions after the working income election. Test: workingIncomeElection & (individual | applicableSpouse).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review.",
+        "Scope limitation: Persons whose adjusted net income must use the same exclusions after the working income election."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-122.7-1.2-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-122.7-1.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.7(1.2) (CWB-122.7-1.2). Declared-finding interpretation of the saving before overrides. Test: coveredDefinition & qualifyingGovernmentSupport & soleGround & !specialAllowance.",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-122.71-gate",
+      "block": "ita-cwb",
+      "rule": "CWB-122.71",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Income Tax Act s. 122.71 (CWB-122.71). Declared-finding interpretation of the power before overrides. Test: provincialAgreement & eligible & residentInProvinceYearEnd & (basicCalculation | disabilityCalculation).",
+      "unresolved": [
+        "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+        "The translation from prose to findings requires independent bilingual review."
       ]
     },
     {

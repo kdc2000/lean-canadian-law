@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-23.1-fgc-gate",
+  "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate",
+  "module": "CaLaw.Semantics.PartiesDefencesGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "d8d23f4076fb74c36f8d831e5ed28ed0c59fac6eb0aa0f3a6d700af65416a371",
+    "interpretation_sha256": "26ed394ba8e450f6b51b218500ff85ea61349917d94302b9437a3298acf80550",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d413e122a38ad180ba0e427665bf92736921f1fecb4a50d004005e23ee78ec54"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-23.1-fgc-gate",
+    "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate",
+    "theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "a2e9876b571fa3b39bd57e668bb5b8b8871b931b8f000fd797996b408937a5c8",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings), (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x) ↔ (CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-23.1-fgc-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.PartiesDefencesGates",
+    "declaration": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:23.1",
+        "revision": "855cdfc",
+        "sha256": "a3088ad236beeb669f476514dbacec1527e3d4db79d9a22ee2cf285d5ae22d3f",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:23.1",
+        "revision": "855cdfc",
+        "sha256": "3f322f8a5b0998bf13d92e035275b2fc2137b980267dcdf561060b70fb72e315",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-23.1-fgc-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.Findings",
+      "proposition": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.reference x",
+      "target": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "coveredPartyConduct": "x.coveredPartyConduct = true",
+      "principalConvictable": "x.principalConvictable = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_23_1_FGC.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 23.1 (CC-23.1-FGC). Declared-finding interpretation of the definition before overrides. Test: coveredPartyConduct & (principalConvictable | !principalConvictable)."
+  },
+  "envelope_id": "9b7c2d78a4c289a212789c7fc770dfc217eb44906e1242032bce3f409bf2d87c"
+}

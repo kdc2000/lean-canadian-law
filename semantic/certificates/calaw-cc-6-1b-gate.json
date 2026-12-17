@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-6-1b-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcFgCond",
+  "module": "CaLaw.Semantics.FoundationsGeneralGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcFgCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "be94133d41d9ea86d920f51db1be63a1b778607f1406338ec7e7968fff75f32f",
+    "interpretation_sha256": "ed1a787cb6972a0520130aaa591d2d19a4901e0b229bb9f88139d0377340bc6e",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b653a3b9638cf2ded3f47f112a1edbcf3756118425a64b3a2f74d84ebe9d727d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-6-1b-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcFgCond",
+    "theorem": "CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "af8d66bea35670f3bd58b278db752185790572d71c54a56f0a9da399d00dec8a",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcFgCase), (CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x) ↔ (CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-6-1b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.FoundationsGeneralGates",
+    "declaration": "CaLaw.Rules.evalRuleCcFgCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:6(1)",
+        "revision": "855cdfc",
+        "sha256": "3b368bd63ab8ad9345b1389f08d5c87ab6346338d0f69e18ad8d07f6efff8df3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:6(1)",
+        "revision": "855cdfc",
+        "sha256": "20dbb1d4eed7c5731056bbcf486a7407768e31f5c0b6016e0302c869c14cd7c5",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-6-1b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcFgCase",
+      "proposition": "CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.reference x",
+      "target": "CaLaw.Rules.evalRuleCcFgCond CaLaw.Rules.FoundationsGeneral.rule_CC_6_1B x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "enactmentCreatesOffenceAndAuthorizesPunishment": "x.facts.contains .enactmentCreatesOffenceAndAuthorizesPunishment = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.FoundationsGeneralGates.CC_6_1B.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 6(1) (CC-6-1B). Typed condition before overrides. Test: enactmentCreatesOffenceAndAuthorizesPunishment."
+  },
+  "envelope_id": "b70c808a7b9768920b9f993539a6568c2653906c1c3b30956f372effd6fd5c3c"
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-2.35-gate-v1",
+  "provision": "Criminal Code s. 7(2.35)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.35)",
+      "language": "en",
+      "text": "Lunar Gateway — Canadian crew members(2.35)Despite anything in this Act or any other Act, a Canadian crew member who, during a space flight, commits an act or omission outside Canada that if committed in Canada would constitute an indictable offence is deemed to have committed that act or omission in Canada, if that act or omission is committed(a)on, or in relation to, a flight element of the Lunar Gateway;(b)on any means of transportation to or from the Lunar Gateway; or(c)on the surface of the Moon.",
+      "sha256": "78eb9007657e4454e528507624150cc92d1ab282ebe70fbf60db4919763dea9f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.35)",
+      "language": "fr",
+      "text": "Station lunaire Gateway : membres d’équipage canadiens(2.35)Malgré les autres dispositions de la présente loi ou de toute autre loi, le membre d’équipage canadien qui est l’auteur, hors du Canada et au cours d’un vol spatial soit à bord d’un élément de vol de la station lunaire Gateway ou relativement à tel élément, soit à bord d’un moyen de transport spatial effectuant la navette avec la station, soit sur la surface de la Lune, d’un fait — acte ou omission — qui, s’il était commis au Canada, constituerait un acte criminel, est réputé avoir commis ce fait au Canada.",
+      "sha256": "81a30de22f2cdede0a7a4f25de5286b3ef0d6a3b62fd05c8bf0a14eaf37e4ebb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite anything in the Criminal Code or any other Act, a Canadian crew member who during a space flight commits outside Canada an indictable act or omission (a) on or in relation to a flight element of the Lunar Gateway, (b) on any means of transportation to or from the Lunar Gateway, or (c) on the surface of the Moon, is deemed to have committed it in Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "canadianCrew & foreignIndictableDuringGatewayFlight & (gatewayElement | transport | moonSurface)",
+    "scope": "Criminal Code s. 7(2.35) (CC-7-2.35). Declared-finding interpretation of the definition before overrides. Test: canadianCrew & foreignIndictableDuringGatewayFlight & (gatewayElement | transport | moonSurface)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

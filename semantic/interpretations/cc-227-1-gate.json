@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-227-1-gate-v1",
+  "provision": "Criminal Code s. 227(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:227(1)",
+      "language": "en",
+      "text": "(1)No medical practitioner or nurse practitioner commits culpable homicide if they provide a person with medical assistance in dying in accordance with section 241.2.",
+      "sha256": "881e6f2ad07a89e75250ac120c1ce5e0c442936f739061a3cfd8b2a049408338"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:227(1)",
+      "language": "fr",
+      "text": "(1)Ne commet pas un homicide coupable le médecin ou l’infirmier praticien qui fournit l’aide médicale à mourir à une personne en conformité avec l’article 241.2.",
+      "sha256": "83d1e0cc214b65e1a0206bedd439419273ae9b81509de96f2ce9b5c8bd343fc1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No medical practitioner or nurse practitioner commits culpable homicide if they provide a person with medical assistance in dying in accordance with section 241.2. External gap: s. 241.2 eligibility and safeguards (proposed cc-maid-suicide-organs). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(isMedicalPractitioner | isNursePractitioner) & providesMaidInAccordanceWithS241_2",
+    "scope": "Criminal Code s. 227(1) (CC-227-1). Typed condition before overrides. Test: (isMedicalPractitioner | isNursePractitioner) & providesMaidInAccordanceWithS241_2."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

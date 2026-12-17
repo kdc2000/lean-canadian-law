@@ -1,0 +1,157 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-7-2.01-gate",
+  "declaration": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate",
+  "module": "CaLaw.Semantics.ExtraterritorialJurisdictionGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "ec31cd7ec5538ec7dbfcdc720e729463f6e49bf1759763c9c8ab116387437142",
+    "interpretation_sha256": "11fb083eb1f1d4b0d6db10661e2c8c2547eb9c93555905971995508bb34394b5",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "5ce66e235150cbbff2f80ff772e9115206917bb9c1d17adb6707eb3207c1cd4d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-7-2.01-gate",
+    "declaration": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate",
+    "theorem": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "06d686d0d09bda673bf35b423ce6ce18b38a7d0e494e1a9356755ab3ae8c7a66",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings), (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x) ↔ (CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-7-2.01-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ExtraterritorialJurisdictionGates",
+    "declaration": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:7(2.01)",
+        "revision": "855cdfc",
+        "sha256": "823b0d4014c85dbd192bd7cba0193498d70169f60c3ec203c178495b750b9762",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:7(2.01)",
+        "revision": "855cdfc",
+        "sha256": "8c19cb5a505606d2ad56ae34a8bcdf851693c011917fcbd22aa43d77fa9fc768",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-7-2.01-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.Findings",
+      "proposition": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.reference x",
+      "target": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "foreignListedCulturalOffence": "x.foreignListedCulturalOffence = true",
+      "citizen": "x.citizen = true",
+      "statelessOrdinaryResident": "x.statelessOrdinaryResident = true",
+      "permanentResident": "x.permanentResident = true",
+      "laterPresent": "x.laterPresent = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ExtraterritorialJurisdictionGates.CC_7_2_01.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 7(2.01) (CC-7-2.01). Declared-finding interpretation of the definition before overrides. Test: foreignListedCulturalOffence & (citizen | statelessOrdinaryResident | (permanentResident & laterPresent))."
+  },
+  "envelope_id": "2092cfb8a203781edabff0e5600f25e59ef28ea162ac5e55b4ddf42f8e51ef14"
+}

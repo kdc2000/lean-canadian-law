@@ -62,8 +62,9 @@ Each generated rule record is identified by block and ID. The report matches
 the ID sets in results against both Rules and CaLaw/Rules, including the two
 F6 pilot files. A second theorem on the same record adds no coverage.
 The two section 222(6) checks count once, and the ordinary causation findings
-model contributes no separate encoded rule. Section 222(4) is not credited
-for checking a list of possible classifications.
+model contributes no separate encoded rule. The classification list alone gives no credit for section 222(4).
+Its [gate](interpretations/cc-222-4-gate.json) checks the residual manslaughter
+case on supplied findings. See [gate scope and boundary cases](gates.md).
 
 The instrument denominator uses one language in results/counts.json to
 avoid counting translations twice. Act groupings come from the registry.

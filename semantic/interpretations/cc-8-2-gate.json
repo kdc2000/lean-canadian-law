@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-8-2-gate-v1",
+  "provision": "Criminal Code s. 8(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:8(2)",
+      "language": "en",
+      "text": "Application of criminal law of England(2)The criminal law of England that was in force in a province immediately before April 1, 1955 continues in force in the province except as altered, varied, modified or affected by this Act or any other Act of the Parliament of Canada.",
+      "sha256": "0c806b60bf393cbe40a45b0ea401f82fc3736fa724e2b258994e76e3cd2b2853"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:8(2)",
+      "language": "fr",
+      "text": "Application du droit criminel d’Angleterre(2)Le droit criminel d’Angleterre qui était en vigueur dans une province immédiatement avant le 1er avril 1955 demeure en vigueur dans la province, sauf en tant qu’il est changé, modifié ou atteint par la présente loi ou toute autre loi fédérale.",
+      "sha256": "12b529b800e230c515ad75892796b6999a8143ae7abaaa044b68894984552d8d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The criminal law of England that was in force in a province immediately before April 1, 1955 continues in force in the province, except as altered, varied, modified or affected by the Criminal Code or any other Act of Parliament.",
+    "formal_gate": "englishCriminalLawInProvinceBeforeApril1955 & !affectedByFederalLaw",
+    "scope": "Criminal Code s. 8(2) (CC-8-2). Declared-finding interpretation of the definition before overrides. Test: englishCriminalLawInProvinceBeforeApril1955 & !affectedByFederalLaw."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

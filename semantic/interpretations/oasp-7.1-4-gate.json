@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oasp-7.1-4-gate-v1",
+  "provision": "Old Age Security Act s. 7.1(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:7.1(4)",
+      "language": "en",
+      "text": "Limitation(4)Despite subsections (1) and (2), the amount of a pension is not increased for any month(a)before July 2013;(b)after the month in which the person attains 70 years of age; or(c)in which the person’s pension would not be paid by virtue of subsection 5(3), or would be suspended under subsection 9(1) or (3), if the person were a pensioner.",
+      "sha256": "243b3891d065b1e80f48c6715d2452d9215b37e8d7022ee1e993566f6a840190"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:7.1(4)",
+      "language": "fr",
+      "text": "Restrictions(4)Malgré les paragraphes (1) et (2), le montant de la pension n’est pas majoré pour les mois :a)précédant juillet 2013;b)suivant le mois où la personne atteint l’âge de soixante-dix ans;c)dans le cas d’un pensionné, au cours desquels la pension ne serait pas versée par l’effet du paragraphe 5(3) ou le service de la pension serait suspendu par l’effet des paragraphes 9(1) ou (3).",
+      "sha256": "d14ce0090670dc8c60cac37fd794e5b9d452e3af0cb9062c029a9c74b73df299"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite subsections 7.1(1) and (2), the amount of a pension is not increased for any month (a) before July 2013, (b) after the month in which the person attains age 70 (effectively capping deferral at 60 months / +36% for a person qualified at age 65), or (c) in which the person's pension would not be paid under subsection 5(3) (incarceration) or would be suspended under subsection 9(1) or (3) (absence/non-residence) if the person were a pensioner. Bilingual note (R. v. Daoust): EN paragraph (c) states the counterfactual explicitly ('if the person were a pensioner'), whereas FR writes 'dans le cas d’un pensionné, au cours desquels la pension ne serait pas versée ... ou ... serait suspendu'; because a deferring applicant is not yet a pensioner, under R. v. Daoust the EN counterfactual harmonizes with the FR conditional mood ('ne serait pas versée' / 'serait suspendu') to exclude hypothetical incarceration/suspension months during deferral. Subsections 9(1) and 9(3) live in sibling sub-block oas-pension-payment. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "beforeJuly13 | after70Month | monthWouldBeUnpaidOrSuspendedIfPensioner",
+    "scope": "Old Age Security Act s. 7.1(4) (OASP-7.1-4). Typed condition before overrides. Test: beforeJuly13 | after70Month | monthWouldBeUnpaidOrSuspendedIfPensioner."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: Despite subsections 7.1(1) and (2), the amount of a pension is not increased for any month (a) before July 2013, (b) after the month in which the person attains age 70 (effectively capping deferral at 60 months / +36% for a person qualified at age 65), or (c) in which the person's pension would not be paid under subsection 5(3) (incarceration) or would be suspended under subsection 9(1) or (3) (absence/non-residence) if the person were a pensioner. Bilingual note (R. v. Daoust): EN paragraph (c) states the counterfactual explicitly ('if the person were a pensioner'), whereas FR writes 'dans le cas d’un pensionné, au cours desquels la pension ne serait pas versée ... ou ... serait suspendu'; because a deferring applicant is not yet a pensioner, under R. v. Daoust the EN counterfactual harmonizes with the FR conditional mood ('ne serait pas versée' / 'serait suspendu') to exclude hypothetical incarceration/suspension months during deferral. Subsections 9(1) and 9(3) live in sibling sub-block oas-pension-payment. Prose conditions remain Design Plan v2 marked debt."
+  ],
+  "authorities": []
+}

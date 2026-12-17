@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-235-1-gate-v1",
+  "provision": "Criminal Code s. 235(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:235(1)",
+      "language": "en",
+      "text": "(1)Every one who commits first degree murder or second degree murder is guilty of an indictable offence and shall be sentenced to imprisonment for life.",
+      "sha256": "2e44a74fb9922442a0473d47cec6ac000cece5782d6f845d2d49cc3535226b44"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:235(1)",
+      "language": "fr",
+      "text": "(1)Quiconque commet un meurtre au premier degré ou un meurtre au deuxième degré est coupable d’un acte criminel et doit être condamné à l’emprisonnement à perpétuité.",
+      "sha256": "12e180b2616120ce9d54867a04814cf2e4bcddbc2a2bd5dc7f8ee9d02f803909"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who commits first degree murder or second degree murder is guilty of an indictable offence and shall be sentenced to imprisonment for life.",
+    "formal_gate": "(firstDegreeMurder | secondDegreeMurder) & proposedLifeSentence",
+    "scope": "Criminal Code s. 235(1) (CC-235-1). Declared-finding interpretation of the penalty before overrides. Test: (firstDegreeMurder | secondDegreeMurder) & proposedLifeSentence."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

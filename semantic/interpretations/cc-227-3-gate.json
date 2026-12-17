@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-227-3-gate-v1",
+  "provision": "Criminal Code s. 227(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:227(3)",
+      "language": "en",
+      "text": "Reasonable but mistaken belief(3)For greater certainty, the exemption set out in subsection (1) or (2) applies even if the person invoking it has a reasonable but mistaken belief about any fact that is an element of the exemption.",
+      "sha256": "438f2e99a617f1c7a101192f86cbf2dbecbb0c7bc4d6ded080aed1bb40623def"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:227(3)",
+      "language": "fr",
+      "text": "Croyance raisonnable mais erronée(3)Il est entendu que l’exemption prévue aux paragraphes (1) ou (2) s’applique même si la personne qui l’invoque a une croyance raisonnable, mais erronée, à l’égard de tout fait qui en est un élément constitutif.",
+      "sha256": "d02e10ec346786a7fb1d8339c77b0230902b1c08337eaa26b6f07a7f0022496f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For greater certainty, the exemption in subsection 227(1) or 227(2) applies even if the person invoking it has a reasonable but mistaken belief about any fact that is an element of the exemption. External gap: case-law standard for 'reasonable but mistaken belief'. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "invokesS227_1Or2Exemption & (allExemptionFactsTrue | hasReasonableMistakenBeliefOfExemptionFact)",
+    "scope": "Criminal Code s. 227(3) (CC-227-3). Typed condition before overrides. Test: invokesS227_1Or2Exemption & (allExemptionFactsTrue | hasReasonableMistakenBeliefOfExemptionFact)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

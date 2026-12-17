@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.PartiesDefencesGates.CC_35_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-35-2-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcPdCond",
+  "module": "CaLaw.Semantics.PartiesDefencesGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcPdCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "0f70d0710a673dd4dddb14b3da38e13e793d8f778aa56e97618ef03e81eadc87",
+    "interpretation_sha256": "2e938c82aeea7e6729e79817307cdadd2a82f17d7a871f01eb8b53872fda51ac",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d1efbb92849ac1dad06b940d9d41244156a41e1ab1639132f44a633ab89cb80a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-35-2-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcPdCond",
+    "theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_35_2.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "10e35f22f3d1eefc51a5be6529faee02bff839a8b19879df2e093e0a6ea2d857",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.PartiesDefencesGates.CC_35_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcPdCase), (CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x) ↔ (CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-35-2-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.PartiesDefencesGates",
+    "declaration": "CaLaw.Rules.evalRuleCcPdCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:35(2)",
+        "revision": "855cdfc",
+        "sha256": "aaeef171e60fd5ee2b88e4baffc77ca73afc5b4d841d67f6c76c416c9ac52529",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:35(2)",
+        "revision": "855cdfc",
+        "sha256": "7212370598ac429c74acbc603dad0e0d934deeec31839c07eaaf9c124034903c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-35-2-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcPdCase",
+      "proposition": "CaLaw.Semantics.PartiesDefencesGates.CC_35_2.reference x",
+      "target": "CaLaw.Rules.evalRuleCcPdCond CaLaw.Rules.PartiesDefences.rule_CC_35_2 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "possessorHasNoClaimOfRight": "x.facts.contains .possessorHasNoClaimOfRight = true",
+      "otherEntitledToPossessionByLaw": "x.facts.contains .otherEntitledToPossessionByLaw = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.PartiesDefencesGates.CC_35_2.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 35(2) (CC-35-2). English absence of claim of right. Not invoking a right under the French text is a separate question. Test: possessorHasNoClaimOfRight & otherEntitledToPossessionByLaw."
+  },
+  "envelope_id": "62b878a6b79e3e2155f5b59ab3db97e23d3ce0d1aa048a29e539cb68eb6ab275"
+}

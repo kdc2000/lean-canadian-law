@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-4-7-gate-v1",
+  "provision": "Criminal Code s. 4(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:4(7)",
+      "language": "en",
+      "text": "Attendance for examination(7)Despite subsection (6) or (6.1), the court may require the person who appears to have signed an affidavit, a solemn declaration or a statement in accordance with that subsection to appear before it for examination or cross-examination in respect of the issue of proof of service or of the giving or sending of any notice.",
+      "sha256": "a891ecdac4f6f4674bab2aa725751755bc3576b0ed13e3bc9b5bd32bb5a90736"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:4(7)",
+      "language": "fr",
+      "text": "Présence pour interrogatoire(7)Malgré les paragraphes (6) et (6.1), le tribunal peut demander à la personne qui semble avoir signé un affidavit, une déclaration solennelle ou une déclaration écrite conforme à l’un de ces paragraphes d’être présente pour interrogatoire ou contre-interrogatoire sur la preuve de la signification ou de la remise ou de l’envoi de l’avis.",
+      "sha256": "ca53d80ef867403a705629d01c2f0284ecd2f11ad9b2294bd0e935f8f8ccb804"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite subsections 4(6) and 4(6.1), the court may require the person who appears to have signed an affidavit, a solemn declaration or a statement in accordance with that subsection to appear before it for examination or cross-examination in respect of the issue of proof of service or of the giving or sending of any notice.",
+    "formal_gate": "apparentSignatory & (affidavit | declaration | writtenStatement) & proofIssue",
+    "scope": "Criminal Code s. 4(7) (CC-4-7). Declared-finding interpretation of the power before overrides. Test: apparentSignatory & (affidavit | declaration | writtenStatement) & proofIssue."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-11-gate-v1",
+  "provision": "Criminal Code s. 11",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:11",
+      "language": "en",
+      "text": "Civil remedy not suspended11No civil remedy for an act or omission is suspended or affected by reason that the act or omission is a criminal offence.R.S., c. C-34, s. 10",
+      "sha256": "324b08bc37a517224b72b83d261d2d4ffaaa5519b71c33db2838c7794db75310"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:11",
+      "language": "fr",
+      "text": "Recours civil non suspendu11Aucun recours civil pour un acte ou une omission n’est suspendu ou atteint du fait que l’acte ou omission constitue une infraction criminelle.S.R., ch. C-34, art. 10",
+      "sha256": "adcb4f68ddc88d50e659c87f9883f2fc5d0c18dc5f16aad096852279f47ffe3b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No civil remedy for an act or omission is suspended or affected by reason that the act or omission is a criminal offence. A saving: the provision preserves the civil remedy from the criminal character of the act, carried with an exception edge naming the preserved remedy, per docs/rule-shape.md.",
+    "formal_gate": "civilRemedy & criminalOffence & soleGroundForSuspension",
+    "scope": "Criminal Code s. 11 (CC-11). Declared-finding interpretation of the saving before overrides. Test: civilRemedy & criminalOffence & soleGroundForSuspension."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

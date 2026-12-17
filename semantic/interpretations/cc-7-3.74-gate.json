@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-3.74-gate-v1",
+  "provision": "Criminal Code s. 7(3.74)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(3.74)",
+      "language": "en",
+      "text": "Terrorism offence committed outside Canada(3.74)Notwithstanding anything in this Act or any other Act, every one who commits an act or omission outside Canada that, if committed in Canada, would be a terrorism offence, other than an offence under section 83.02 or an offence referred to in paragraph (a) of the definition terrorist activity in subsection 83.01(1), is deemed to have committed that act or omission in Canada if the person(a)is a Canadian citizen;(b)is not a citizen of any state and ordinarily resides in Canada; or(c)is a permanent resident within the meaning of subsection 2(1) of the Immigration and Refugee Protection Act and is, after the commission of the act or omission, present in Canada.",
+      "sha256": "a2efb0d1cc986b4856fd6b2dbc97ccc2b56397255c6a59ca5b50bdb6007bc533"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(3.74)",
+      "language": "fr",
+      "text": "Infraction de terrorisme commise à l’étranger(3.74)Malgré toute autre disposition de la présente loi ou toute autre loi, quiconque commet à l’étranger un acte — action ou omission — qui, s’il était commis au Canada, constituerait une infraction de terrorisme — à l’exception de l’infraction prévue à l’article 83.02 et de l’infraction visée à l’alinéa a) de la définition de activité terroriste, au paragraphe 83.01(1) — est réputé commettre l’acte au Canada si, selon le cas :a)il a la citoyenneté canadienne;b)il n’a la citoyenneté d’aucun État et réside habituellement au Canada;c)il est un résident permanent au sens du paragraphe 2(1) de la Loi sur l’immigration et la protection des réfugiés et se trouve au Canada après la commission de l’acte.",
+      "sha256": "a3963a0fe2e3deed97b715b339a5eab7cb4bc991b8a50ee481b4acd9312308ec"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding anything in the Criminal Code or any other Act, anyone who commits outside Canada a terrorism offence (other than s. 83.02 or a s. 83.01(1)(a) terrorist activity offence) is deemed to have committed it in Canada if (a) a Canadian citizen, (b) stateless and ordinarily resident in Canada, or (c) an IRPA permanent resident present in Canada after the commission. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignSpecifiedTerrorismOffence & (citizen | statelessResident | (permanentResident & laterPresent))",
+    "scope": "Criminal Code s. 7(3.74) (CC-7-3.74). Declared-finding interpretation of the definition before overrides. Test: foreignSpecifiedTerrorismOffence & (citizen | statelessResident | (permanentResident & laterPresent))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

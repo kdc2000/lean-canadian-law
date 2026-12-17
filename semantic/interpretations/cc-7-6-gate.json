@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-6-gate-v1",
+  "provision": "Criminal Code s. 7(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(6)",
+      "language": "en",
+      "text": "If previously tried outside Canada(6)If a person is alleged to have committed an act or omission that is an offence by virtue of this section and that person has been tried and dealt with outside Canada in respect of the offence in such a manner that, if that person had been tried and dealt with in Canada, they would be able to plead autrefois acquit,autrefois convict, pardon or an expungement order under the Expungement of Historically Unjust Convictions Act, that person shall be deemed to have been so tried and dealt with in Canada.",
+      "sha256": "a0f2f32bd670c835d146433cbf4203ddf404d7e9d52618dc3a929b0c550baa8c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(6)",
+      "language": "fr",
+      "text": "Cas d’un jugement antérieur rendu à l’étranger(6)Lorsqu’il est allégué qu’une personne a commis, par action ou omission, un acte ou un fait constituant une infraction en raison du présent article et que cette personne a subi son procès et a été traitée à l’étranger à l’égard de l’infraction de manière que, si elle avait subi son procès ou avait été traitée au Canada, elle pourrait invoquer les moyens de défense d’autrefois acquit, d’autrefois convict, de pardon ou relatif à une ordonnance de radiation rendue au titre de la Loi sur la radiation de condamnations constituant des injustices historiques, elle est réputée avoir subi son procès et avoir été traitée au Canada.",
+      "sha256": "cb902f79bfae680283bfab89e930d96420afbaf417fa01d2595088302e19dc4c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If a person alleged to have committed an offence by virtue of s. 7 has been tried and dealt with outside Canada in a manner that, if in Canada, would allow pleading autrefois acquit, autrefois convict, pardon, or an expungement order under the Expungement of Historically Unjust Convictions Act, the person is deemed to have been so tried and dealt with in Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "allegedSection7Offence & foreignTrial & (equivalentAcquittal | equivalentConviction | equivalentPardon | equivalentExpungement)",
+    "scope": "Criminal Code s. 7(6) (CC-7-6). Declared-finding interpretation of the definition before overrides. Test: allegedSection7Offence & foreignTrial & (equivalentAcquittal | equivalentConviction | equivalentPardon | equivalentExpungement)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

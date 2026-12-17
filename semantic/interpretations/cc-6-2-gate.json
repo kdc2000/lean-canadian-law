@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-6-2-gate-v1",
+  "provision": "Criminal Code s. 6(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:6(2)",
+      "language": "en",
+      "text": "Offences outside Canada(2)Subject to this Act or any other Act of Parliament, no person shall be convicted or discharged under section 730 of an offence committed outside Canada.",
+      "sha256": "f48d6de14dfd181a7ac7e2486b86c491667c382f9efb4b003969ddd0d824bc26"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:6(2)",
+      "language": "fr",
+      "text": "Infraction commise à l’étranger(2)Sous réserve des autres dispositions de la présente loi ou de toute autre loi fédérale, nul ne doit être déclaré coupable d’une infraction commise à l’étranger ou absous en vertu de l’article 730 à l’égard de celle-ci.",
+      "sha256": "a321ab4055bba0d4edf861178d51f486ba06518b3736f457655576a573a7c842"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to this Act or any other Act of Parliament, no person shall be convicted or discharged under section 730 of an offence committed outside Canada. Bilingual note: the French text reads 'sous réserve des autres dispositions de la présente loi ou de toute autre loi fédérale' (the other provisions of this Act or any other federal Act) where the English text reads 'Subject to this Act or any other Act of Parliament'; the subordinating effect is the same, and the English text is encoded.",
+    "formal_gate": "outsideCanada & !parliamentaryException & (conviction | discharge730)",
+    "scope": "Criminal Code s. 6(2) (CC-6-2). Declared-finding interpretation of the prohibition before overrides. Test: outsideCanada & !parliamentaryException & (conviction | discharge730)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Language and interpretation limits recorded in the rule: Subject to this Act or any other Act of Parliament, no person shall be convicted or discharged under section 730 of an offence committed outside Canada. Bilingual note: the French text reads 'sous réserve des autres dispositions de la présente loi ou de toute autre loi fédérale' (the other provisions of this Act or any other federal Act) where the English text reads 'Subject to this Act or any other Act of Parliament'; the subordinating effect is the same, and the English text is encoded."
+  ],
+  "authorities": []
+}

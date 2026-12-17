@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5.1-1-gate-v1",
+  "provision": "Old Age Security Act s. 5.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5.1(1)",
+      "language": "en",
+      "text": "(1)An applicant may withdraw an application for a pension by giving a written notice of their withdrawal to the Minister at any time before payment of the pension commences.",
+      "sha256": "554232ef0e0271cb63ba98ec82fc2268f9da3a810904e03b55ba74f8043be970"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5.1(1)",
+      "language": "fr",
+      "text": "(1)Le demandeur peut retirer la demande de pension en avisant le ministre par écrit avant le début du paiement de la pension.",
+      "sha256": "97cd3c763c565ee1bf03092d91c425f59b19c4cd1afdbff8e133890c4aeff420"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An applicant may withdraw an application for a pension by giving written notice of withdrawal to the Minister at any time before payment of the pension commences. Commencement of payment (s. 8) and post-commencement cancellation (s. 9.3) live in sibling sub-block oas-pension-payment. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "writtenWithdrawalNoticeGivenToMinister & beforePensionPaymentCommences",
+    "scope": "Old Age Security Act s. 5.1(1) (OASP-5.1-1). Typed condition before overrides. Test: writtenWithdrawalNoticeGivenToMinister & beforePensionPaymentCommences."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

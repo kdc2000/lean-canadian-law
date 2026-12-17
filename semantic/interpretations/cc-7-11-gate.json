@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-11-gate-v1",
+  "provision": "Criminal Code s. 7(11)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(11)",
+      "language": "en",
+      "text": "Idem(11)A certificate purporting to have been issued by or under the authority of the Minister of Foreign Affairs stating(a)that at a certain time any state was engaged in an armed conflict against Canada or was allied with Canada in an armed conflict,(b)that at a certain time any convention, treaty or other international agreement was or was not in force and that Canada was or was not a party thereto, or(c)that Canada agreed or did not agree to accept and apply the provisions of any convention, treaty or other international agreement in an armed conflict in which Canada was involved,is admissible in evidence in any proceedings without proof of the signature or authority of the person appearing to have issued it, and is proof of the facts so stated.",
+      "sha256": "01e6e81f8fe58702104b5dc8622775681b0f45cb7fd0f0b35ac50022952b8884"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(11)",
+      "language": "fr",
+      "text": "Idem(11)Est admissible en preuve sans qu’il soit nécessaire de prouver l’authenticité de la signature qui y est apposée ou la qualité officielle du signataire, et fait foi de son contenu le certificat censé délivré par le ministre des Affaires étrangères ou en son nom, attestant la participation d’un État à un conflit armé contre le Canada ou son alliance avec celui-ci dans un conflit armé à une époque donnée, l’application ou non au Canada d’une convention, d’un traité ou d’une autre entente internationale à une époque donnée, la participation ou non du Canada à ceux-ci, ou la décision ou non du Canada de les appliquer dans un conflit armé auquel il a participé.",
+      "sha256": "2e15a1f7d4fc1e217f13c3807f9659ebf5dfc811cc4507fffb84025b9e19f1a0"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A certificate purporting to be issued by or under the authority of the Minister of Foreign Affairs stating (a) armed conflict against or alliance with Canada, (b) whether a convention, treaty or international agreement was in force and whether Canada was a party, or (c) whether Canada agreed to accept and apply a convention/treaty in an armed conflict, is admissible in any proceedings without proof of signature or authority and is proof of the facts stated. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignAffairsCertificate & (conflictFact | treatyFact | acceptanceFact)",
+    "scope": "Criminal Code s. 7(11) (CC-7-11). Declared-finding interpretation of the definition before overrides. Test: foreignAffairsCertificate & (conflictFact | treatyFact | acceptanceFact)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-34-1-gate-v1",
+  "provision": "Criminal Code s. 34(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:34(1)",
+      "language": "en",
+      "text": "(1)A person is not guilty of an offence if(a)they believe on reasonable grounds that force is being used against them or another person or that a threat of force is being made against them or another person;(b)the act that constitutes the offence is committed for the purpose of defending or protecting themselves or the other person from that use or threat of force; and(c)the act committed is reasonable in the circumstances.",
+      "sha256": "776417527c9d40f7b9845eda886219d53f5bfd2f7e0998a9f96539fb6ed09c44"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:34(1)",
+      "language": "fr",
+      "text": "(1)N’est pas coupable d’une infraction la personne qui, à la fois :a)croit, pour des motifs raisonnables, que la force est employée contre elle ou une autre personne ou qu’on menace de l’employer contre elle ou une autre personne;b)commet l’acte constituant l’infraction dans le but de se défendre ou de se protéger — ou de défendre ou de protéger une autre personne — contre l’emploi ou la menace d’emploi de la force;c)agit de façon raisonnable dans les circonstances.",
+      "sha256": "d3a080a0981e70172d8e91a698916865d25acc7a8e4ec92107e0326c992dc354"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person is not guilty of an offence if they believe on reasonable grounds that force is being used, or threatened, against them or another person, the act is done to defend or protect against that force or threat, and the act is reasonable in the circumstances. The exemption is the self-defence defence; s. 34(2)'s factor list goes to the third condition and is not separately encoded.",
+    "formal_gate": "believesForceUsedOrThreatened & purposeToDefendOrProtect & actReasonableInCircumstances",
+    "scope": "Criminal Code s. 34(1) (CC-34-1). Typed condition before overrides. Test: believesForceUsedOrThreatened & purposeToDefendOrProtect & actReasonableInCircumstances."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

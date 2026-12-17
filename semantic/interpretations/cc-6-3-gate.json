@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-6-3-gate-v1",
+  "provision": "Criminal Code s. 6(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:6(3)",
+      "language": "en",
+      "text": "Definition of enactment(3)In this section, enactment means(a)an Act of Parliament, or(b)an Act of the legislature of a province that creates an offence to which Part XXVII applies,or any regulation made thereunder.",
+      "sha256": "c11c1a9ba0d98ae475b2f53e97810784a9b7bba77ac86f80fe0a3d3fdf297175"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:6(3)",
+      "language": "fr",
+      "text": "Définition de disposition(3)Au présent article, disposition désigne :a)une loi fédérale ou un règlement d’application de celle-ci;b)une loi de la législature d’une province qui crée une infraction à laquelle s’applique la partie XXVII, ou un règlement d’application de celle-ci.",
+      "sha256": "29cdcf2000fb94735877c83b3af4a7402b03d072dd985287cae2956d3801b52a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In section 6, “enactment” means (a) an Act of Parliament, or (b) an Act of the legislature of a province that creates an offence to which Part XXVII applies, or any regulation made thereunder. The term is defined by this provision itself, for section 6 only. Bilingual escalation: the French text of paragraph (a) includes a regulation made under a federal Act within 'disposition' ('une loi fédérale ou un règlement d'application de celle-ci'), where the English paragraph (a) names an Act of Parliament only and puts the regulation limb in paragraph (b), for provincial Acts. A federal regulation is an enactment for s. 6 on the French text and not on the English text; the English text is encoded and the divergence is marked pending adjudication.",
+    "formal_gate": "federalAct | provincialPartXXVIIAct | regulationUnderThatProvinceAct",
+    "scope": "Criminal Code s. 6(3) (CC-6-3). English enactment gate. The French federal regulation branch is distinguished by federalRegulationGap, pending review. Test: federalAct | provincialPartXXVIIAct | regulationUnderThatProvinceAct."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Language and interpretation limits recorded in the rule: In section 6, “enactment” means (a) an Act of Parliament, or (b) an Act of the legislature of a province that creates an offence to which Part XXVII applies, or any regulation made thereunder. The term is defined by this provision itself, for section 6 only. Bilingual escalation: the French text of paragraph (a) includes a regulation made under a federal Act within 'disposition' ('une loi fédérale ou un règlement d'application de celle-ci'), where the English paragraph (a) names an Act of Parliament only and puts the regulation limb in paragraph (b), for provincial Acts. A federal regulation is an enactment for s. 6 on the French text and not on the English text; the English text is encoded and the divergence is marked pending adjudication.",
+    "Scope limitation: English enactment gate. The French federal regulation branch is distinguished by federalRegulationGap, pending review."
+  ],
+  "authorities": []
+}

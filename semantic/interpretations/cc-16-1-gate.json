@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-16-1-gate-v1",
+  "provision": "Criminal Code s. 16(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:16(1)",
+      "language": "en",
+      "text": "(1)No person is criminally responsible for an act committed or an omission made while suffering from a mental disorder that rendered the person incapable of appreciating the nature and quality of the act or omission or of knowing that it was wrong.",
+      "sha256": "aa88b633a70dc009b7041a2dd6d3963c7b033a993b3e60ced1b307c1c7c44523"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:16(1)",
+      "language": "fr",
+      "text": "(1)La responsabilité criminelle d’une personne n’est pas engagée à l’égard d’un acte ou d’une omission de sa part survenu alors qu’elle était atteinte de troubles mentaux qui la rendaient incapable de juger de la nature et de la qualité de l’acte ou de l’omission, ou de savoir que l’acte ou l’omission était mauvais.",
+      "sha256": "cbd521966bb641a1900cfa6300033971be5444b67de053531690496edd058509"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is criminally responsible for an act committed or an omission made while suffering from a mental disorder that rendered the person incapable of appreciating the nature and quality of the act or omission or of knowing that it was wrong. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. What makes an act or omission wrong in a given case is case-law content the text does not state and is not encoded. Bilingual note: the French text reads 'de savoir que l'acte ou l'omission était mauvais' where the English text reads 'knowing that it was wrong'; 'mauvais' is wider on its face, the two are read together in practice, and the English text is encoded. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "sufferingFromMentalDisorder & (incapableOfAppreciatingNatureAndQuality | incapableOfKnowingActWasWrong)",
+    "scope": "Criminal Code s. 16(1) (CC-16-1). Typed condition before overrides. Test: sufferingFromMentalDisorder & (incapableOfAppreciatingNatureAndQuality | incapableOfKnowingActWasWrong)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: No person is criminally responsible for an act committed or an omission made while suffering from a mental disorder that rendered the person incapable of appreciating the nature and quality of the act or omission or of knowing that it was wrong. 'Mental disorder' is encoded in pilot-cc (CC-2-MD) and relied on, not duplicated. What makes an act or omission wrong in a given case is case-law content the text does not state and is not encoded. Bilingual note: the French text reads 'de savoir que l'acte ou l'omission était mauvais' where the English text reads 'knowing that it was wrong'; 'mauvais' is wider on its face, the two are read together in practice, and the English text is encoded. Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

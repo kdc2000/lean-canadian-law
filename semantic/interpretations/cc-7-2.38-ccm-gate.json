@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-2.38-ccm-gate-v1",
+  "provision": "Criminal Code s. 7(2.38)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.38)",
+      "language": "en",
+      "text": "Definitions(2.38)The definitions in this subsection apply in this subsection and in subsections (2.35) and (2.36).Agreement has the same meaning as in section 2 of the Civil Lunar Gateway Agreement Implementation Act. (Accord)Canadian crew member means a crew member of the Lunar Gateway who is (a)a Canadian citizen; or(b)a citizen of a foreign state, other than a Partner State, who is authorized by Canada to act as a crew member for a space flight on, or in relation to, a flight element. (membre d’équipage canadien)crew member of a Partner State means a crew member of the Lunar Gateway who is (a)a citizen of a Partner State; or(b)a citizen of a state, other than Canada or a Partner State, who is authorized by a Partner State to act as a crew member for a space flight on, or in relation to, a flight element. (membre d’équipage d’un État partenaire)flight element means a Lunar Gateway element provided by Canada or by a Partner State under the Agreement and under any memorandum of understanding or implementing arrangement entered into to carry out the Agreement. (élément de vol)Lunar Gateway means the civil Lunar Gateway that is a multi-use facility in orbit around the Moon, with flight elements and dedicated ground elements provided by, or on behalf of, Canada or the Partner States. (station lunaire Gateway)Partner State means a State, other than Canada, that is a Gateway Partner as defined in Article 3.1 of the Agreement. (État partenaire)space flight means a flight that spans the period beginning with the launching of a crew member of the Lunar Gateway, continuing during their stay in orbit around or on the surface of the Moon and ending with their landing on earth. (vol spatial)",
+      "sha256": "5ba7baa94c2ecd0e5422a2b329f081a805bcf577fc046ccceb2e6ef9b387953b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(2.38)",
+      "language": "fr",
+      "text": "Définitions(2.38)Les définitions qui suivent s’appliquent au présent paragraphe et aux paragraphes (2.35) et (2.36).Accord S’entend au sens de la définition de ce terme à l’article 2 de la Loi de mise en oeuvre de l’Accord sur la station lunaire civile Gateway. (Agreement)élément de vol Élément de la station lunaire Gateway fourni par le Canada ou par un État partenaire dans le cadre de l’Accord et de tout mémorandum d’accord ou arrangement d’exécution conclu pour la mise en oeuvre de l’Accord. (flight element)État partenaire État, autre que le Canada, qui est un partenaire de la station lunaire Gateway au sens de l’article 3.1 de l’Accord. (Partner State)membre d’équipage canadien Tout membre de l’équipage de la station lunaire Gateway qui est :a)soit un citoyen canadien;b)soit un citoyen étranger ressortissant d’un État autre qu’un État partenaire qui est habilité par le Canada à agir, au cours d’un vol spatial, en tant que membre d’équipage à bord d’un élément de vol ou relativement à tel élément. (Canadian crew member)membre d’équipage d’un État partenaire Tout membre de l’équipage de la station lunaire Gateway qui est :a)soit un citoyen d’un État partenaire;b)soit un citoyen ressortissant d’un État autre que le Canada ou un État partenaire et qui est habilité par celui-ci à agir, au cours d’un vol spatial, en tant que membre d’équipage à bord d’un élément de vol ou relativement à tel élément. (crew member of a Partner State)station lunaire Gateway La station spatiale lunaire civile Gateway, une installation polyvalente placée en orbite de la Lune et composée d’éléments de vol et d’éléments au sol spécifiques fournis par le Canada ou les États partenaires ou pour leur compte. (Lunar Gateway)vol spatial Vol couvrant la période commençant au moment du lancement d’un membre d’équipage de la station lunaire Gateway, se poursuivant pendant son séjour en orbite de la Lune ou sur sa surface et se terminant au moment de son retour sur terre. (space flight)",
+      "sha256": "2dbe66023c2619a1e34c2d2f71d71b763834ce68d2241e43aed9d66a6d430359"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In ss. 7(2.35), (2.36) and (2.38), Canadian crew member means a crew member of the Lunar Gateway who is (a) a Canadian citizen, or (b) a citizen of a foreign state other than a Partner State authorized by Canada to act as a crew member for a space flight on or in relation to a flight element. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "gatewayCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada))",
+    "scope": "Criminal Code s. 7(2.38) (CC-7-2.38-CCM). Declared-finding interpretation of the definition before overrides. Test: gatewayCrew & (citizen | (nonPartnerForeignNational & authorisedByCanada))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

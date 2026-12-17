@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-2.1-1-gate-v1",
+  "provision": "Old Age Security Act s. 2.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:2.1(1)",
+      "language": "en",
+      "text": "(1)In this Act, a reference to the amount of a full monthly pension means the amount of a full monthly pension, as it is calculated in accordance with section 7, that has not been increased under subsection 7.1(1) or (2).",
+      "sha256": "4f70c5a189c9239e64878920a6ad486be6ee2a9f54d42246952f53196507e557"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:2.1(1)",
+      "language": "fr",
+      "text": "(1)Dans la présente loi, le montant de la pleine pension s’entend du montant de la pleine pension calculé conformément à l’article 7, mais non majoré au titre des paragraphes 7.1(1) ou (2).",
+      "sha256": "1ab13c3d1f9e3f29f2004baaa997f5adff961d3e8381e29f2505bc360b6d7b2c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In this Act, a reference to the “amount of a full monthly pension” means the amount of a full monthly pension as calculated in accordance with section 7 (including the s. 7(5) age-75 10% enhancement where applicable) that has not been increased under subsection 7.1(1) or (2).",
+    "formal_gate": "fullPensionCalculatedUnderSection7 & fullAmountExcludesS7_1DeferralIncrease",
+    "scope": "Old Age Security Act s. 2.1(1) (OASP-2.1-1). Typed condition before overrides. Test: fullPensionCalculatedUnderSection7 & fullAmountExcludesS7_1DeferralIncrease."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

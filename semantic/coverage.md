@@ -1,6 +1,6 @@
 # Federal semantic coverage
 
-**54 of 8,774 encoded rules** have a proof at the stated scope across 56 verified bindings. Each block and rule ID counts once. Shared definitions in different modules count separately. Findings alone add no rule.
+**265 of 8,774 encoded rules** have a proof at the stated scope across 267 verified bindings. Each block and rule ID counts once. Shared definitions in different modules count separately. Findings alone add no rule.
 
 Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Each instrument counts once across languages. Presence does not imply complete encoding. PCMLTFR blocks appear under the parent Act and include SOR/2002-184.
 
@@ -14,11 +14,11 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | Canada Labour Code (L-2) | 4 | 4 |
 | Canada Pension Plan (C-8) | 0 | 582 |
 | Canada Student Financial Assistance Act (S-22.7) | 0 | 161 |
-| Criminal Code (C-46) | 13 | 2468 |
+| Criminal Code (C-46) | 171 | 2468 |
 | Employment Insurance Act (E-5.6) | 0 | 693 |
 | Excise Tax Act (E-15) | 0 | 1599 |
-| Income Tax Act (I-3.3) | 27 | 1966 |
-| Old Age Security Act (O-9) | 10 | 431 |
+| Income Tax Act (I-3.3) | 42 | 1966 |
+| Old Age Security Act (O-9) | 48 | 431 |
 | Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501) | 0 | 65 |
 
 ## By block
@@ -55,12 +55,12 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | cc-duties-negligence | 0 | 22 |
 | cc-extraordinary-remedies-entry | 6 | 6 |
 | cc-extraordinary-remedies-review | 0 | 28 |
-| cc-extraterritorial-jurisdiction | 1 | 49 |
+| cc-extraterritorial-jurisdiction | 49 | 49 |
 | cc-false-pretences | 0 | 23 |
 | cc-forgery-documents | 0 | 55 |
-| cc-foundations-general | 1 | 43 |
+| cc-foundations-general | 43 | 43 |
 | cc-hate-conversion-therapy | 0 | 61 |
-| cc-homicide-causation | 3 | 19 |
+| cc-homicide-causation | 19 | 19 |
 | cc-kidnapping-trafficking-abduction | 0 | 40 |
 | cc-maid-suicide-organs | 0 | 70 |
 | cc-maritime-property-boundaries | 0 | 24 |
@@ -83,7 +83,7 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | cc-mischief-general | 0 | 44 |
 | cc-murder-manslaughter | 0 | 39 |
 | cc-part-xi-protected-premises-recording | 0 | 23 |
-| cc-parties-defences | 1 | 22 |
+| cc-parties-defences | 22 | 22 |
 | cc-recognizances-default-enforcement | 0 | 23 |
 | cc-records-admissibility | 0 | 36 |
 | cc-records-production | 0 | 65 |
@@ -159,7 +159,7 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | ita-cca | 0 | 33 |
 | ita-ccb | 0 | 57 |
 | ita-corp-basics | 0 | 61 |
-| ita-cwb | 27 | 42 |
+| ita-cwb | 42 | 42 |
 | ita-dividends-integration | 0 | 223 |
 | ita-gst-credit | 0 | 51 |
 | ita-income-basics | 0 | 84 |
@@ -173,9 +173,9 @@ Some rules are encoded in **10 of 973 Acts** and **1 of 4,901 regulations**. Eac
 | oas-allowance | 0 | 127 |
 | oas-general-recovery | 0 | 120 |
 | oas-gis | 0 | 105 |
-| oas-pension-eligibility-amount | 10 | 48 |
+| oas-pension-eligibility-amount | 48 | 48 |
 | oas-pension-payment | 0 | 31 |
 | pcmltfr-msb-vasp-reporting-a | 0 | 44 |
 | pcmltfr-msb-vasp-reporting-b | 0 | 21 |
-| pilot-cc | 1 | 32 |
+| pilot-cc | 32 | 32 |
 | pilot-ita | 0 | 31 |

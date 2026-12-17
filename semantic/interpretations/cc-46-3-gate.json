@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-46-3-gate-v1",
+  "provision": "Criminal Code s. 46(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:46(3)",
+      "language": "en",
+      "text": "Canadian citizen(3)Notwithstanding subsection (1) or (2), a Canadian citizen or a person who owes allegiance to Her Majesty in right of Canada,(a)commits high treason if, while in or out of Canada, he does anything mentioned in subsection (1); or(b)commits treason if, while in or out of Canada, he does anything mentioned in subsection (2).",
+      "sha256": "f1e9723ae5d81b08941fb4a4350c6e40586478a2864b7842419fbc429f1a65bf"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:46(3)",
+      "language": "fr",
+      "text": "Citoyen canadien(3)Nonobstant les paragraphes (1) ou (2), un citoyen canadien ou un individu qui doit allégeance à Sa Majesté du chef du Canada et qui, se trouvant au Canada ou à l’étranger, accomplit une chose mentionnée :a)au paragraphe (1), commet une haute trahison;b)au paragraphe (2), commet une trahison.",
+      "sha256": "d78fc49c1417a51a04e33dcb23b1a6f47e74f457fba537aae2bcb56a0653f331"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Notwithstanding subsections (1) and (2), a Canadian citizen or a person who owes allegiance to Her Majesty in right of Canada commits high treason, or treason, by doing anything mentioned in subsection (1) or (2) while in or out of Canada. Encoded as a prohibition, the same operative kind as ss. 46(1) and (2) with the in-Canada limit displaced: the first encoding carried it as a definition of the offences' reach, and the second reading judged that this hid an operative rule.",
+    "formal_gate": "(isCanadianCitizen | owesAllegianceToCrown) & (highTreasonAct | treasonAct)",
+    "scope": "Criminal Code s. 46(3) (CC-46-3). Typed condition before overrides. Test: (isCanadianCitizen | owesAllegianceToCrown) & (highTreasonAct | treasonAct)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-4.1-gate-v1",
+  "provision": "Criminal Code s. 7(4.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.1)",
+      "language": "en",
+      "text": "Offence in relation to sexual offences against children(4.1)Despite anything in this Act or any other Act, every one who, outside Canada, commits an act or omission against a person who is under the age of 18, that, if committed in Canada, would be an offence under section 151, 152, 153 or 155, subsection 160(2) or (3), section 163.1, 170, 171, 171.1, 172.1, 172.2, 173, 271, 272 or 273 or subsection 286.1(2) shall be deemed to commit that act or omission in Canada if the person who commits the act or omission is a Canadian citizen or a permanent resident as defined in subsection 2(1) of the Immigration and Refugee Protection Act.",
+      "sha256": "365b61858650b6bb8d9f5f93737600821c8d1ac99141e3e7a2fb01730e23940c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(4.1)",
+      "language": "fr",
+      "text": "Infraction relative aux infractions d’ordre sexuel impliquant des enfants(4.1)Malgré les autres dispositions de la présente loi ou toute autre loi, le citoyen canadien ou le résident permanent au sens du paragraphe 2(1) de la Loi sur l’immigration et la protection des réfugiés qui, à l’étranger, commet contre une personne âgée de moins de dix-huit ans un acte par action ou omission qui, s’il était commis au Canada, constituerait une infraction aux articles 151, 152, 153 ou 155, aux paragraphes 160(2) ou (3), aux articles 163.1, 170, 171, 171.1, 172.1, 172.2, 173, 271, 272 ou 273 ou au paragraphe 286.1(2) est réputé l’avoir commis au Canada.",
+      "sha256": "d504f93b30f4524455803971b3c4f1a73df1cc018a2d0ca22a025ab936356e6a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite anything in the Criminal Code or any other Act, a Canadian citizen or IRPA permanent resident who commits outside Canada against a person under 18 a listed sexual offence (ss. 151, 152, 153, 155, 160(2), 160(3), 163.1, 170, 171, 171.1, 172.1, 172.2, 173, 271, 272, 273 or 286.1(2)) is deemed to commit it in Canada. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "foreignListedSexualOffence & victimUnder18 & (citizen | permanentResident)",
+    "scope": "Criminal Code s. 7(4.1) (CC-7-4.1). Declared-finding interpretation of the definition before overrides. Test: foreignListedSexualOffence & victimUnder18 & (citizen | permanentResident)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

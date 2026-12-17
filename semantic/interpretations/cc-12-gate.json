@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-12-gate-v1",
+  "provision": "Criminal Code s. 12",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:12",
+      "language": "en",
+      "text": "Offence punishable under more than one Act12Where an act or omission is an offence under more than one Act of Parliament, whether punishable by indictment or on summary conviction, a person who does the act or makes the omission is, unless a contrary intention appears, subject to proceedings under any of those Acts, but is not liable to be punished more than once for the same offence.R.S., c. C-34, s. 11",
+      "sha256": "06e657bc1989bfe27747afe5273a39beefc9aed7291e9bfcae27c3967a9ab9f1"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:12",
+      "language": "fr",
+      "text": "Infraction punissable en vertu de plusieurs lois12Lorsqu’un acte ou une omission constitue une infraction visée par plusieurs lois fédérales, qu’elle soit punissable sur acte d’accusation ou déclaration de culpabilité par procédure sommaire, une personne qui accomplit l’acte ou fait l’omission devient, à moins que l’intention contraire ne soit manifeste, assujettie aux procédures que prévoit l’une ou l’autre de ces lois, mais elle n’est pas susceptible d’être punie plus d’une fois pour la même infraction.S.R., ch. C-34, art. 11",
+      "sha256": "2ac213656dc4212f5ea093ba12721b2fbf3d2ad199efe0c2cc3c02d7aa9408a2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where an act or omission is an offence under more than one Act of Parliament, whether punishable by indictment or on summary conviction, a person who does the act or makes the omission is, unless a contrary intention appears, subject to proceedings under any of those Acts, but is not liable to be punished more than once for the same offence. The rule is carried as a prohibition on the strength of the double-punishment bar; the subjection to proceedings under any of the Acts is the provision's first limb and rides in the same rule, because the two limbs share the one condition (an act or omission that is an offence under more than one Act). 'Indictment' is encoded in pilot-cc (CC-2-IND) and relied on, not duplicated. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "offenceUnderMoreThanOneAct & !contraryIntentionAppears",
+    "scope": "Criminal Code s. 12 (CC-12). Typed condition before overrides. Test: offenceUnderMoreThanOneAct & !contraryIntentionAppears."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

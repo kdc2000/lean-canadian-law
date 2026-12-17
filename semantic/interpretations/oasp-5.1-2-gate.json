@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5.1-2-gate-v1",
+  "provision": "Old Age Security Act s. 5.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5.1(2)",
+      "language": "en",
+      "text": "Effect of withdrawal(2)If an application for a pension is withdrawn under subsection (1), the withdrawn application shall not after that time be used for the purpose of determining the applicant’s eligibility for a pension.",
+      "sha256": "ed45f17de852b7916ee197798936414aeee16bf9654eda1f21a13d76b7c9c853"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5.1(2)",
+      "language": "fr",
+      "text": "Effet du retrait(2)La demande de pension ainsi retirée ne peut, par la suite, servir à déterminer l’admissibilité du demandeur à une pension.",
+      "sha256": "dc06adb3209a1a76fd9c149c6321f57baad8b0755c97dd5c345e8af58daf819c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If an application for a pension is withdrawn under subsection 5.1(1), the withdrawn application shall not after that time be used to determine the applicant's eligibility for a pension. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "applicationWithdrawnUnderS5_1_1 & proposedUseAfterWithdrawal & useIsEligibilityDetermination",
+    "scope": "Old Age Security Act s. 5.1(2) (OASP-5.1-2). Typed condition before overrides. Test: applicationWithdrawnUnderS5_1_1 & proposedUseAfterWithdrawal & useIsEligibilityDetermination."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

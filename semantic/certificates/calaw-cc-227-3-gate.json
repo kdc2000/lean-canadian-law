@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.HomicideCausationGates.CC_227_3.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-227-3-gate",
+  "declaration": "CaLaw.Rules.evalRuleHomicideCond",
+  "module": "CaLaw.Semantics.HomicideCausationGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleHomicideCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e1029653f889641894cc9fd3d2925c4a2b3796d563250410052cd1a3ea7d2a9c",
+    "interpretation_sha256": "9f2ba582e48992bf2dabd707ac06cdbfb4454417ab3541990caba881898864ab",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "9ce7691c45624120b416cc8c9038f203c50337de76aec5c9ac4563d5d7dd40b9"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-227-3-gate",
+    "declaration": "CaLaw.Rules.evalRuleHomicideCond",
+    "theorem": "CaLaw.Semantics.HomicideCausationGates.CC_227_3.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "90db1c1325481474f4f82de6c75cd610bb697af96a7f3d4683a4bdea22dadc53",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.HomicideCausationGates.CC_227_3.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.HomicideCase), (CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x) ↔ (CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-227-3-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.HomicideCausationGates",
+    "declaration": "CaLaw.Rules.evalRuleHomicideCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:227(3)",
+        "revision": "855cdfc",
+        "sha256": "438f2e99a617f1c7a101192f86cbf2dbecbb0c7bc4d6ded080aed1bb40623def",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:227(3)",
+        "revision": "855cdfc",
+        "sha256": "d02e10ec346786a7fb1d8339c77b0230902b1c08337eaa26b6f07a7f0022496f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-227-3-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.HomicideCase",
+      "proposition": "CaLaw.Semantics.HomicideCausationGates.CC_227_3.reference x",
+      "target": "CaLaw.Rules.evalRuleHomicideCond CaLaw.Rules.HomicideCausation.rule_CC_227_3 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "invokesS227_1Or2Exemption": "x.facts.contains .invokesS227_1Or2Exemption = true",
+      "allExemptionFactsTrue": "x.facts.contains .allExemptionFactsTrue = true",
+      "hasReasonableMistakenBeliefOfExemptionFact": "x.facts.contains .hasReasonableMistakenBeliefOfExemptionFact = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.HomicideCausationGates.CC_227_3.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 227(3) (CC-227-3). Typed condition before overrides. Test: invokesS227_1Or2Exemption & (allExemptionFactsTrue | hasReasonableMistakenBeliefOfExemptionFact)."
+  },
+  "envelope_id": "a521f71ffc5c3421ea8ec9e36a293986f3959779b9677c2e9cf45dc1a6aa7ec9"
+}

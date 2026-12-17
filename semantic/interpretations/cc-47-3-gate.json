@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-47-3-gate-v1",
+  "provision": "Criminal Code s. 47(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:47(3)",
+      "language": "en",
+      "text": "Corroboration(3)No person shall be convicted of high treason or treason on the evidence of only one witness, unless the evidence of that witness is corroborated in a material particular by evidence that implicates the accused.",
+      "sha256": "40579fa0c92ddbdef8dc15ac6401f89b4b26aed1f6b88ed3802ffc45b33ad7ac"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:47(3)",
+      "language": "fr",
+      "text": "Corroboration(3)Nul ne peut être déclaré coupable de haute trahison sur la déposition d’un seul témoin, à moins que ce témoignage ne soit corroboré, sous quelque rapport essentiel, par une preuve qui implique l’accusé.",
+      "sha256": "85d7af52fcbe9e50b61f9088690b5c70fe2f5adf5c1a4be19c89c59ec50634c4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person may be convicted of high treason or treason on the evidence of only one witness, unless that witness's evidence is corroborated in a material particular by evidence that implicates the accused.",
+    "formal_gate": "singleWitnessOnly & !corroboratedInMaterialParticular",
+    "scope": "Criminal Code s. 47(3) (CC-47-3). Typed condition before overrides. Test: singleWitnessOnly & !corroboratedInMaterialParticular."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

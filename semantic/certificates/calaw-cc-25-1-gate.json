@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CriminalCodeGates.CC_25_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-25-1-gate",
+  "declaration": "CaLaw.Semantics.CriminalCodeGates.evaluate",
+  "module": "CaLaw.Semantics.CriminalCodeGates",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CriminalCodeGates.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "dcd4fd0c5974687ef94c58f9889a1544ca5e863cb2a37385569ea88fad87c2fe",
+    "interpretation_sha256": "e879d4ae0b802def2a7ddde4ebe37e40dbe3fe75bc20426dbab351a8f2beb789",
+    "declaration_fingerprint": "5ab6071c79b3561abda91d006c7243a8f763629e431eeb6873e70b3cd2599ef0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "76cf4d715cf706d2c1d7963630c246ad795ee7830655e867699b6ee33c161a8d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-25-1-gate",
+    "declaration": "CaLaw.Semantics.CriminalCodeGates.evaluate",
+    "theorem": "CaLaw.Semantics.CriminalCodeGates.CC_25_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "55ea2228ff322ed441bfa47dccb8a5a12e408bb6de5de7bad6b7fec2525e37d9",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CriminalCodeGates.CC_25_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CriminalCase), (CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x) ↔ (CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-25-1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CriminalCodeGates",
+    "declaration": "CaLaw.Semantics.CriminalCodeGates.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:25(1)",
+        "revision": "855cdfc",
+        "sha256": "6ef5fdfe131deb5617ccd18226829ef21933c94d6a7d314bf50ab1352e8e12f9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:25(1)",
+        "revision": "855cdfc",
+        "sha256": "5ca4c815be830b0c3201f58ca4f8bf2b23e9f79adaf810fcbe7f0062237a862c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-25-1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CriminalCase",
+      "proposition": "CaLaw.Semantics.CriminalCodeGates.CC_25_1.reference x",
+      "target": "CaLaw.Semantics.CriminalCodeGates.evaluate rule_CC_25_1 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "requiredOrAuthorizedByLaw": "x.accused.requiredOrAuthorizedByLaw = true",
+      "actsOnReasonableGrounds": "x.mensRea.actsOnReasonableGrounds = true",
+      "forceNoMoreThanNecessary": "x.actusReus.forceNoMoreThanNecessary = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CriminalCodeGates.CC_25_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code s. 25(1) (CC-25-1). Typed condition before overrides. Test: requiredOrAuthorizedByLaw & actsOnReasonableGrounds & forceNoMoreThanNecessary."
+  },
+  "envelope_id": "bd28ca7a034ec4c48deb51d2a38c107599932ed287b7d377dc7cd6720bbb8405"
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-46-4-gate-v1",
+  "provision": "Criminal Code s. 46(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:46(4)",
+      "language": "en",
+      "text": "Overt act(4)Where it is treason to conspire with any person, the act of conspiring is an overt act of treason.",
+      "sha256": "e1d293e6aaa6ac9a1c477cf94bd78172b6f5f3fbc3ef6225f69212d3699d3a4d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:46(4)",
+      "language": "fr",
+      "text": "Acte manifeste(4)Lorsqu’une conspiration avec toute personne constitue une trahison, le fait de conspirer est un acte manifeste de trahison.",
+      "sha256": "a9fc3e26add3c6d15d643b05cbf0b4fece8abc5e21a8897d268a202ac0b43276"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where it is treason to conspire with any person, the act of conspiring is an overt act of treason: the provision deems conspiring to be an overt act of treason, where conspiring is treason. Conspiring is treason under s. 46(2)(c) and under the conspiracy limb of s. 46(2)(e). The s. 46 rules are encoded in pilot-cc (CC-46-1, CC-46-2, CC-46-3). The deeming is carried as an override edge, per docs/rule-shape.md. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "treasonToConspire",
+    "scope": "Criminal Code s. 46(4) (CC-46-4). Typed condition before overrides. Test: treasonToConspire."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

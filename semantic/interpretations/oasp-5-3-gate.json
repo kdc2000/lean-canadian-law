@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5-3-gate-v1",
+  "provision": "Old Age Security Act s. 5(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(3)",
+      "language": "en",
+      "text": "Incarcerated persons(3)No pension may be paid in respect of a period of incarceration — exclusive of the first month of that period — to a person who is subject to a sentence of imprisonment(a)that is to be served in a penitentiary by virtue of any Act of Parliament; or(b)that exceeds 90 days and is to be served in a prison, as defined in subsection 2(1) of the Prisons and Reformatories Act, if the government of the province in which the prison is located has entered into an agreement under section 41 of the Department of Employment and Social Development Act.",
+      "sha256": "e992fd7a4608bf46c9ebc908eb039ab3cada5a5cc4c04ea603240d9993c0b2ff"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(3)",
+      "language": "fr",
+      "text": "Personnes incarcérées(3)Il ne peut être versé de pension à une personne assujettie à l’une des peines ci-après à l’égard de toute période pendant laquelle elle est incarcérée, exclusion faite du premier mois :a)une peine d’emprisonnement à purger dans un pénitencier en vertu d’une loi fédérale;b)si un accord a été conclu avec le gouvernement d’une province en vertu de l’article 41 de la Loi sur le ministère de l’Emploi et du Développement social, une peine d’emprisonnement de plus de quatre-vingt-dix jours à purger dans une prison, au sens du paragraphe 2(1) de la Loi sur les prisons et les maisons de correction, située dans cette province.",
+      "sha256": "32e7352e544b22a9119e60cba4e7040a0604ea90366ff27d42bef420f6997cf4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No pension may be paid in respect of a period of incarceration, exclusive of the first month of that period, to a person subject to a sentence of imprisonment (a) to be served in a federal penitentiary by virtue of any Act of Parliament, or (b) exceeding 90 days to be served in a provincial prison (as defined in Prisons and Reformatories Act s. 2(1)) where the provincial government has entered into an agreement under DESDA s. 41. Note: 'subject to a sentence of imprisonment' (FR 'assujettie à l’une des peines') is a factual status condition, not a statutory override edge. External definitions ('penitentiary' under CCRA, 'prison' under PRA, DESDA s. 41 agreements) and post-release resumption (s. 9.2, oas-pension-payment) are outside this block. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "beyondFirstMonth & (federalPenitentiarySentence | (above90Days & provincialAgreementUnderDesdaS41))",
+    "scope": "Old Age Security Act s. 5(3) (OASP-5-3). Typed condition before overrides. Test: beyondFirstMonth & (federalPenitentiarySentence | (above90Days & provincialAgreementUnderDesdaS41))."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

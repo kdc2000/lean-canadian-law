@@ -9,10 +9,10 @@ workspace protocols remain v1. The consumer stays on Lean 4.23.0.
 
 ## Current coverage
 
-The [Labour Code pilot](../semantic/labour.md) adds four route C checks to
-the migration baseline. The inventory now has 38 bindings (29 route B and
-nine route C), 31 interpretation bundles and 42 distinct text snapshots.
-It covers 36 distinct encoded rules. The pilot uses the pinned LawLib
+The [coverage report](../semantic/coverage.md) counts distinct rule IDs with
+a proved correspondence at a stated scope. See [the gate inventory](../semantic/gates.md)
+for the difference between a typed condition and an interpretation of a prose rule.
+The [Labour Code pilot](../semantic/labour.md) uses the pinned LawLib
 sources listed in the [module manifest](../vendor/lawlib.json).
 
 ## Migration record

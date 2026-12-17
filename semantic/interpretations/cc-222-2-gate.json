@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-222-2-gate-v1",
+  "provision": "Criminal Code s. 222(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:222(2)",
+      "language": "en",
+      "text": "Kinds of homicide(2)Homicide is culpable or not culpable.",
+      "sha256": "edbf4226952ff4a2cba2b63614cea02e509f2a410d1c889c90302143753588ca"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:222(2)",
+      "language": "fr",
+      "text": "Sortes d’homicides(2)L’homicide est coupable ou non coupable.",
+      "sha256": "27927f6cfe9f88926581499d48979f176ba07cd9d40d2c8f1022206559fe7ca4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Homicide is classified as either culpable or not culpable.",
+    "formal_gate": "causedDeath & (proposedCulpable == culpabilityFound)",
+    "scope": "Criminal Code s. 222(2) (CC-222-2). Consistency of the proposed culpability classification given a finding of death and a finding of culpability. Test: causedDeath & (proposedCulpable == culpabilityFound)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Scope limitation: Consistency of the proposed culpability classification given a finding of death and a finding of culpability."
+  ],
+  "authorities": []
+}

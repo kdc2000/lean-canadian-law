@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cwb-122.7-1.1-gate-v1",
+  "provision": "Income Tax Act s. 122.7(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+      "language": "en",
+      "text": "Optional amounts(1.1)An individual may determine the total amount for the definition working income for both the individual and the individual’s eligible spouse, if applicable, for a taxation year as if the Act were read without reference to paragraph 81(1)(a) and subsection 81(4) and if so, the individual shall determine the total amount for the definition adjusted net income for both the individual and the individual’s eligible spouse, if applicable, for the taxation year as if the Act were read without reference to paragraph 81(1)(a) and subsection 81(4).",
+      "sha256": "63b05c4226ead7b23130700c4ef5d013d76f1dcb8b9cecb67ff7bbf09f7703ac"
+    },
+    {
+      "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+      "language": "fr",
+      "text": "Choix — sommes(1.1)Un particulier peut établir la somme totale pour la définition de revenu de travail pour lui-même, et pour son conjoint admissible s’il en a un, pour une année d’imposition comme si la présente loi s’appliquait compte non tenu de l’alinéa 81(1)a) et du paragraphe 81(4). Le cas échéant, le particulier doit établir la somme totale pour la définition de revenu net rajusté pour lui-même, et pour son conjoint admissible s’il en a un, pour l’année comme si la présente loi s’appliquait compte non tenu de ces mêmes dispositions.",
+      "sha256": "e7328c309e66ee6de7677a1bcb866ed0110327da3217ab8db45f9c3555b8c92c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An individual may determine the total amount for the definition working income for both the individual and the individual's eligible spouse, if applicable, for a taxation year as if the Act were read without reference to paragraph 81(1)(a) and subsection 81(4); if the individual does so, the individual shall determine the total amount for the definition adjusted net income for both the individual and the eligible spouse, if applicable, for the year on the same basis, as if the Act were read without reference to paragraph 81(1)(a) and subsection 81(4). The election is all-or-nothing across both definitions and both spouses.",
+    "formal_gate": "workingIncomeElection & (individual | applicableSpouse)",
+    "scope": "Income Tax Act s. 122.7(1.1) (CWB-122.7-1.1). Persons whose adjusted net income must use the same exclusions after the working income election. Test: workingIncomeElection & (individual | applicableSpouse)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review.",
+    "Scope limitation: Persons whose adjusted net income must use the same exclusions after the working income election."
+  ],
+  "authorities": []
+}

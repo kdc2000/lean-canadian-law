@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-7-9-inservice-gate-v1",
+  "provision": "Criminal Code s. 7(9)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:7(9)",
+      "language": "en",
+      "text": "Definition of in service(9)For the purposes of this section and section 77, an aircraft shall be deemed to be in service from the time when pre-flight preparation of the aircraft by ground personnel or the crew thereof begins for a specific flight until(a)the flight is cancelled before the aircraft is in flight,(b)twenty-four hours after the aircraft, having commenced the flight, lands, or(c)the aircraft, having commenced the flight, ceases to be in flight,whichever is the latest.",
+      "sha256": "d2bf48727ff6d8104f665d2ab44200e12ef89bf7f9bc9beb49c9df29916662d9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:7(9)",
+      "language": "fr",
+      "text": "Définition de en service(9)Pour l’application du présent article et de l’article 77, un aéronef est réputé être en service depuis le moment où le personnel non navigant ou son équipage commence les préparatifs pour un vol déterminé de l’appareil jusqu’au moment où se réalise le plus éloigné des événements suivants :a)le vol est annulé avant que l’aéronef ne soit en vol;b)vingt-quatre heures se sont écoulées après que l’aéronef, ayant commencé le vol, atterrit;c)l’aéronef, ayant commencé le vol, cesse d’être en vol.",
+      "sha256": "a2bdb7cc6b49c1e443447e26778de8301992e5aec2fd702622cddaec7041344c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For s. 7 and s. 77, an aircraft is deemed to be in service from when pre-flight preparation by ground personnel or crew begins for a specific flight until the latest of (a) cancellation before the aircraft is in flight, (b) 24 hours after landing, or (c) when the aircraft ceases to be in flight. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "preparationBegun & (beforeApplicableCancellation | withinLandingWindow | stillInFlight)",
+    "scope": "Criminal Code s. 7(9) (CC-7-9-INSERVICE). Declared-finding interpretation of the definition before overrides. Test: preparationBegun & (beforeApplicableCancellation | withinLandingWindow | stillInFlight)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}

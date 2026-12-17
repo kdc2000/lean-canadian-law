@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oasp-4-1-gate-v1",
+  "provision": "Old Age Security Act s. 4(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:4(1)",
+      "language": "en",
+      "text": "(1)A person who was not a pensioner on July 1, 1977 is eligible for a pension under this Part only if(a)on the day preceding the day on which that person’s application is approved that person is a Canadian citizen or, if not, is legally resident in Canada; or(b)on the day preceding the day that person ceased to reside in Canada that person was a Canadian citizen or, if not, was legally resident in Canada.",
+      "sha256": "3b8d1a56be517c808f4a0d2a319ed7412ae147b233943e8af77724489eb22c87"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:4(1)",
+      "language": "fr",
+      "text": "(1)Sauf en ce qui concerne les personnes qui avaient la qualité de pensionné au 1er juillet 1977, il faut, pour bénéficier de la pension :a)soit avoir le statut de citoyen canadien ou de résident légal du Canada la veille de l’agrément de la demande;b)soit avoir eu ce statut la veille du jour où a cessé la résidence au Canada.",
+      "sha256": "1da8748a7a14dba7226270ae84e13b3a97c9cd3f09d93e91413abf3dbceef9b7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person who was not a pensioner on July 1, 1977 is eligible for a pension under Part I only if they are a Canadian citizen or legally resident in Canada on the day preceding approval (paragraph (a)), or were a Canadian citizen or legally resident in Canada on the day preceding the day they ceased to reside in Canada (paragraph (b)). Carried as an application gate on ss. 3(1)(b), 3(1)(c), and 3(2); July 1, 1977 pensioners under s. 3(1)(a) are carved out. Bilingual note: EN embeds the July 1, 1977 carve-out in the subject ('A person who was not a pensioner on July 1, 1977...'), while FR opens with an explicit exception ('Sauf en ce qui concerne les personnes qui avaient la qualité de pensionné au 1er juillet 1977'); substantive effect is identical. 'Canadian citizen' (Citizenship Act, C-29) and 'legal residence' (OAS Regs s. 22 under s. 4(2)) are outside this block. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "!wasPensionerOn19770701 & (citizenOnDayPrecedingApproval | legallyResidentInCanadaOnDayPrecedingApproval | citizenOnDayPrecedingCeasingResidence | legallyResidentInCanadaOnDayPrecedingCeasingResidence)",
+    "scope": "Old Age Security Act s. 4(1) (OASP-4-1). Typed condition before overrides. Test: !wasPensionerOn19770701 & (citizenOnDayPrecedingApproval | legallyResidentInCanadaOnDayPrecedingApproval | citizenOnDayPrecedingCeasingResidence | legallyResidentInCanadaOnDayPrecedingCeasingResidence)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: A person who was not a pensioner on July 1, 1977 is eligible for a pension under Part I only if they are a Canadian citizen or legally resident in Canada on the day preceding approval (paragraph (a)), or were a Canadian citizen or legally resident in Canada on the day preceding the day they ceased to reside in Canada (paragraph (b)). Carried as an application gate on ss. 3(1)(b), 3(1)(c), and 3(2); July 1, 1977 pensioners under s. 3(1)(a) are carved out. Bilingual note: EN embeds the July 1, 1977 carve-out in the subject ('A person who was not a pensioner on July 1, 1977...'), while FR opens with an explicit exception ('Sauf en ce qui concerne les personnes qui avaient la qualité de pensionné au 1er juillet 1977'); substantive effect is identical. 'Canadian citizen' (Citizenship Act, C-29) and 'legal residence' (OAS Regs s. 22 under s. 4(2)) are outside this block. Prose conditions remain Design Plan v2 marked debt."
+  ],
+  "authorities": []
+}

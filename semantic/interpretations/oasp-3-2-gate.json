@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oasp-3-2-gate-v1",
+  "provision": "Old Age Security Act s. 3(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:3(2)",
+      "language": "en",
+      "text": "Payment of partial pension(2)Subject to this Act and the regulations, a partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection (1) and(a)has attained sixty-five years of age; and(b)has resided in Canada after attaining eighteen years of age and prior to the day on which that person’s application is approved for an aggregate period of at least ten years but less than forty years and, where that aggregate period is less than twenty years, was resident in Canada on the day preceding the day on which that person’s application is approved.",
+      "sha256": "1a0eb00322cd9fce3c7d7953054784cbbbd2261c035906d7ac95de8a434333b9"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:3(2)",
+      "language": "fr",
+      "text": "Pension partielle(2)Sous réserve des autres dispositions de la présente loi et de ses règlements, une pension partielle est payable aux personnes qui ne peuvent bénéficier de la pleine pension et qui, à la fois :a)ont au moins soixante-cinq ans;b)ont, après l’âge de dix-huit ans, résidé en tout au Canada pendant au moins dix ans mais moins de quarante ans avant la date d’agrément de leur demande et, si la période totale de résidence est inférieure à vingt ans, résidaient au Canada le jour précédant la date d’agrément de leur demande.",
+      "sha256": "c4d83d490365e1112fc8fcccbd1df03a6a296537a0a5721f553d05d93f089765"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to the Act and the regulations, a partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection 3(1), has attained age 65, and has resided in Canada after age 18 and prior to approval for an aggregate period of at least 10 years but less than 40 years, provided that if the aggregate period is less than 20 years the person was resident in Canada on the day preceding approval. Bilingual note (R. v. Daoust): EN uses 'may be paid for any month in a payment quarter' and cites 'under subsection (1)', whereas FR uses 'une pension partielle est payable' without repeating 'for any month in a payment quarter' or the subsection citation; shared meaning covers monthly partial pension entitlement in any payment quarter for persons ineligible for a full pension. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "!eligibleForFullPensionUnderS3_1 & age65 & tenYears & underForty & (twentyYears | residentInCanadaOnDayPrecedingApproval)",
+    "scope": "Old Age Security Act s. 3(2) (OASP-3-2). Typed condition before overrides. Test: !eligibleForFullPensionUnderS3_1 & age65 & tenYears & underForty & (twentyYears | residentInCanadaOnDayPrecedingApproval)."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: Subject to the Act and the regulations, a partial monthly pension may be paid for any month in a payment quarter to every person who is not eligible for a full monthly pension under subsection 3(1), has attained age 65, and has resided in Canada after age 18 and prior to approval for an aggregate period of at least 10 years but less than 40 years, provided that if the aggregate period is less than 20 years the person was resident in Canada on the day preceding approval. Bilingual note (R. v. Daoust): EN uses 'may be paid for any month in a payment quarter' and cites 'under subsection (1)', whereas FR uses 'une pension partielle est payable' without repeating 'for any month in a payment quarter' or the subsection citation; shared meaning covers monthly partial pension entitlement in any payment quarter for persons ineligible for a full pension. Prose conditions remain Design Plan v2 marked debt."
+  ],
+  "authorities": []
+}

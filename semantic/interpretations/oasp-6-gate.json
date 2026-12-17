@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oasp-6-gate-v1",
+  "provision": "Old Age Security Act s. 6",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:6",
+      "language": "en",
+      "text": "Census statistics6Subject to the conditions specified in the regulations, the Minister is entitled, for the purpose of ascertaining the age of any pensioner or any applicant for a pension, to obtain from Statistics Canada, on request, any information respecting the age of a pensioner or applicant that is contained in the returns of any census taken more than thirty years before the date of the request.R.S., c. O-6, s. 3; 1970-71-72, c. 15, s. 39",
+      "sha256": "376ad9ca5fa6b38555f0c4829047f335f9ded5a3ca3f3572e96d57853c997abe"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:6",
+      "language": "fr",
+      "text": "Données de recensement6Sous réserve des conditions réglementaires, le ministre a le droit, pour vérifier l’âge d’un pensionné ou d’un demandeur, de s’adresser à Statistique Canada pour obtenir tous les renseignements pertinents recueillis lors de recensements antérieurs aux trente ans précédant la date de la demande.S.R., ch. O-6, art. 3; 1970-71-72, ch. 15, art. 39",
+      "sha256": "6475422b00000c45ffa02fe72ec94dbaf715c057ad44c2379c31481180c4767b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to conditions specified in the regulations, the Minister is entitled, for ascertaining the age of any pensioner or applicant for a pension, to obtain from Statistics Canada on request any age information contained in the returns of any census taken more than 30 years before the date of the request. Bilingual note (R. v. Daoust): three EN/FR divergences resolve to the narrower and clearer EN text — (1) EN restricts records to age information 'contained in the returns of any census' rather than broader FR 'tous les renseignements pertinents recueillis lors de recensements'; (2) EN limits scope to 'any applicant for a pension' (confirmed by Part III s. 26(1) separately extending s. 6 to allowances) rather than unqualified FR 'd’un demandeur'; and (3) EN anchors the 30-year cutoff unambiguously to 'the date of the request' (Minister's request to Statistics Canada) rather than ambiguous FR 'la date de la demande'. Regulatory conditions and the Statistics Act are outside this block. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "requestToAscertainAgeOfPensionerOrApplicant & censusOlderThan30 & oasRegulationConditionsSatisfied",
+    "scope": "Old Age Security Act s. 6 (OASP-6). Typed condition before overrides. Test: requestToAscertainAgeOfPensionerOrApplicant & censusOlderThan30 & oasRegulationConditionsSatisfied."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "Language and interpretation limits recorded in the rule: Subject to conditions specified in the regulations, the Minister is entitled, for ascertaining the age of any pensioner or applicant for a pension, to obtain from Statistics Canada on request any age information contained in the returns of any census taken more than 30 years before the date of the request. Bilingual note (R. v. Daoust): three EN/FR divergences resolve to the narrower and clearer EN text — (1) EN restricts records to age information 'contained in the returns of any census' rather than broader FR 'tous les renseignements pertinents recueillis lors de recensements'; (2) EN limits scope to 'any applicant for a pension' (confirmed by Part III s. 26(1) separately extending s. 6 to allowances) rather than unqualified FR 'd’un demandeur'; and (3) EN anchors the 30-year cutoff unambiguously to 'the date of the request' (Minister's request to Statistics Canada) rather than ambiguous FR 'la date de la demande'. Regulatory conditions and the Statistics Act are outside this block. Prose conditions remain Design Plan v2 marked debt."
+  ],
+  "authorities": []
+}

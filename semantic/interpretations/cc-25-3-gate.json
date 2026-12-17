@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-25-3-gate-v1",
+  "provision": "Criminal Code s. 25(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:25(3)",
+      "language": "en",
+      "text": "When not protected(3)Subject to subsections (4) and (5), a person is not justified for the purposes of subsection (1) in using force that is intended or is likely to cause death or grievous bodily harm unless the person believes on reasonable grounds that it is necessary for the self-preservation of the person or the preservation of any one under that person’s protection from death or grievous bodily harm.",
+      "sha256": "d5690e5d43aa4660e4b5fe7eeba142fbf1cde2459c973e4a9a9db7cfa73d20eb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:25(3)",
+      "language": "fr",
+      "text": "Quand une personne n’est pas protégée(3)Sous réserve des paragraphes (4) et (5), une personne n’est pas justifiée, pour l’application du paragraphe (1), d’employer la force avec l’intention de causer, ou de nature à causer la mort ou des lésions corporelles graves, à moins qu’elle n’estime, pour des motifs raisonnables, que cette force est nécessaire afin de se protéger elle-même ou de protéger toute autre personne sous sa protection, contre la mort ou contre des lésions corporelles graves.",
+      "sha256": "67f422a01c691ffa48d8b439f0cb9b880e63081aae159a69025185bdc18176e4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person is not justified under s. 25(1) in using force intended or likely to cause death or grievous bodily harm, unless the person believes on reasonable grounds that it is necessary for their self-preservation or for the preservation of a person under their protection from death or grievous bodily harm. This limit is subject to subsections (4) and (5).",
+    "formal_gate": "forceIntendedOrLikelyDeathOrGBH & !believesForceNecessaryForPreservation",
+    "scope": "Criminal Code s. 25(3) (CC-25-3). Typed condition before overrides. Test: forceIntendedOrLikelyDeathOrGBH & !believesForceNecessaryForPreservation."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

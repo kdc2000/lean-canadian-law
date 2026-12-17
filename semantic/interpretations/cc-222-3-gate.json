@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-222-3-gate-v1",
+  "provision": "Criminal Code s. 222(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:222(3)",
+      "language": "en",
+      "text": "Non culpable homicide(3)Homicide that is not culpable is not an offence.",
+      "sha256": "bca4bc5a87be7d63a524d9599c9e01b9239229d1c0d32528712824206b608c5a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:222(3)",
+      "language": "fr",
+      "text": "Homicide non coupable(3)L’homicide non coupable ne constitue pas une infraction.",
+      "sha256": "6e4e099b4e4a0c5e73d3a08ddf7ba7be78ff94e235f6371b43a43d8a89cfde56"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Homicide that is not culpable is not an offence (scope boundary excluding non-culpable homicide from criminal offence status). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "causesDeathOfHumanBeing & !homicideIsCulpable",
+    "scope": "Criminal Code s. 222(3) (CC-222-3). Typed condition before overrides. Test: causesDeathOfHumanBeing & !homicideIsCulpable."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-oasp-5-7-gate-v1",
+  "provision": "Old Age Security Act s. 5(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:5(7)",
+      "language": "en",
+      "text": "Declining waiver(7)The person may, before the day on which they attain 65 years of age, decline a waiver of the requirement for an application by notifying the Minister in writing of their decision to do so.",
+      "sha256": "13b115f4a3d1a42a964c0e3e2bf74843b3bb7d584a09beb098ca8191f76419aa"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:5(7)",
+      "language": "fr",
+      "text": "Refus(7)Elle peut, avant le jour où elle atteint l’âge de soixante-cinq ans, refuser d’être dispensée de l’obligation de présenter une demande, auquel cas elle en avise le ministre par écrit.",
+      "sha256": "36898ab8b8ccd61f15f9f68f67f3dbf4f5a6be2658c201b51d66dffd9b2f3afe"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Before the day on which they attain age 65, a person notified under subsection 5(5) may decline a waiver of the application requirement by notifying the Minister in writing of their decision to do so. Prose conditions remain Design Plan v2 marked debt.",
+    "formal_gate": "beforeDayAttains65 & personDeclinesWaiverInWriting",
+    "scope": "Old Age Security Act s. 5(7) (OASP-5-7). Typed condition before overrides. Test: beforeDayAttains65 & personDeclinesWaiverInWriting."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-10-3-gate-v1",
+  "provision": "Criminal Code s. 10(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:10(3)",
+      "language": "en",
+      "text": "Part XXI applies(3)An appeal under this section lies to the court of appeal of the province in which the proceedings take place, and, for the purposes of this section, the provisions of Part XXI apply, with such modifications as the circumstances require.",
+      "sha256": "2e292ef95c6d11a108470af25d0069cc457ceb0e379f7e09d44070b54402ef7e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:10(3)",
+      "language": "fr",
+      "text": "La partie XXI s’applique(3)Appel en vertu du présent article peut être interjeté à la cour d’appel de la province où les procédures sont exercées, et, pour l’application du présent article, la partie XXI s’applique, compte tenu des adaptations de circonstance.",
+      "sha256": "2406ffaa0a56d21408acb3db3abfc69af2c67da0b6ff4d2f9e229a25b7be4dad"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An appeal under section 10 lies to the court of appeal of the province in which the proceedings take place, and, for the purposes of section 10, the provisions of Part XXI apply, with such modifications as the circumstances require. The provision gates the application of Part XXI to a s. 10 appeal and is carried as an applicationGate, per docs/rule-shape.md, with the gate carried as the exception edge. External gap: 'court of appeal' is an s. 2 term used here and not encoded in this slice.",
+    "formal_gate": "section10Appeal & provinceOfProceedings",
+    "scope": "Criminal Code s. 10(3) (CC-10-3). Declared-finding interpretation of the applicationGate before overrides. Test: section10Appeal & provinceOfProceedings."
+  },
+  "assumptions": [
+    "All findings are supplied for the same subject, provision and relevant period. Any referenced tests are supplied as findings.",
+    "Condition operators: & means both, | means either or both, ! means negation, == means equality.",
+    "The generated rule is prose. The adapter accepts the pinned statement and kind and implements the specified reading on named findings."
+  ],
+  "unresolved": [
+    "Assessment of the input facts, linked provisions, overrides and the ultimate outcome.",
+    "The translation from prose to findings requires independent bilingual review."
+  ],
+  "authorities": []
+}
