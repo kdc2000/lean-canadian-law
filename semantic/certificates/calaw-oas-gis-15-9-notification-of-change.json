@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisConditions.notificationOfChange_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-15-9-notification-of-change",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "55c15c12ddf8ef7e099b0d8467a733d2233f3c85f3ddd18a649a59b9c4e575f8",
+    "interpretation_sha256": "ef5daad57e5d93a6d0c8eb119d651d280e9e1d42673352d445ea27c20b9e1daa",
+    "declaration_fingerprint": "4eab74b6f7d503dd019a0d5fac1a9074eea9789a958291713aa6f1e9f7d0c834",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c576e3f7b96f42061b4490181182b45e76bf469e15c21c93adf2eef78d156260"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-15-9-notification-of-change",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisConditions.notificationOfChange_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "4b2da77321569e1ba39ec97c83f9b0e4274323f1542547920513199c00362000",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisConditions.notificationOfChange_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-9-notification-of-change",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(9)",
+        "revision": "855cdfc",
+        "sha256": "5a6120700f4e1b941094ac0571fa4e2de9176597ae90d5e2dc23a7698b3c04a8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(9)",
+        "revision": "855cdfc",
+        "sha256": "b27a645fffc5fab4284d5527c57b36062d5553033a9f1acfc9a80e0e409b3608",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-9-notification-of-change-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the applicant separates from a spouse or common-law partner": "c.facts.contains .separatedFromSpouseOrPartner",
+      "the applicant ceases to have a spouse or common-law partner": "c.facts.contains .ceasedToHaveSpouseOrPartner",
+      "the applicant had a spouse or common-law partner at the beginning of a month and not at the beginning of the previous month": "c.facts.contains .hadSpouseAtMonthStartWithoutPriorMonthSpouse"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.notificationOfChange_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(9): the duty to inform the Minister arises on any of three supplied findings. Not what 'without delay' requires."
+  },
+  "envelope_id": "c1f2db2c4470b76f4b6acce4cf0f02158537ff3e6aa818f3af603c7238830bc1"
+}

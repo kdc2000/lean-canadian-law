@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisFindings.earlierRetirementStatement_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-14-5-additional-statement-earlier-retirement",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisFindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "9fd3f784df1d181525aa4b40446b1f606b0043fa5660989e95154f949f2147c4",
+    "interpretation_sha256": "eb7d13ecb43ff3c093cb1d357581b30b2a787f8db67513d50c7ae8a9af95d177",
+    "declaration_fingerprint": "4eab74b6f7d503dd019a0d5fac1a9074eea9789a958291713aa6f1e9f7d0c834",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "e123bda0b426d7bfe8d693f665d7af19d1ae4bd06cf9bc80e57a5632bc55ddd0"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-14-5-additional-statement-earlier-retirement",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisFindings.earlierRetirementStatement_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "6d0b12cbad5d224eb874a740de2c7afd74fb0fecb5db3f6047c95fdfaed32228",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisFindings.earlierRetirementStatement_iff proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-5-additional-statement-earlier-retirement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(5)",
+        "revision": "855cdfc",
+        "sha256": "8c4e1f90664d69d3f26bcd34a1b7a0da0afb0ed549b8b951e1f8dedfd8f8ee8a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(5)",
+        "revision": "855cdfc",
+        "sha256": "2d4fca54ce8f216a060353df69e507805b0f64a7111c53a2e9436e36fc50ae99",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-5-additional-statement-earlier-retirement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person ceased in the last calendar year ending before the payment period, or in a later month before the payment period": "c.facts.contains .ceasedInPriorYearOrBetweenYearAndPeriod",
+      "the statement is filed not later than the end of the payment period immediately after the current payment period": "c.facts.contains .filedWithinOnePaymentPeriodAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.earlierRetirementStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(5): an additional statement of estimated income may be filed on a cessation before the current payment period, within one payment period, on three supplied findings. Not the estimate."
+  },
+  "envelope_id": "c30dd77763dc0a3a8c2d171c3953151f0d1ef071d1f91140db1698531b31093d"
+}

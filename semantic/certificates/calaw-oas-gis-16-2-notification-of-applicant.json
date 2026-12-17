@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-16-2-notification-of-applicant",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "cf8688a83124ca7102d2539f66104843235ec4a118106859cd3dde7ff9ffcc8b",
+    "interpretation_sha256": "e34a2b25dcc1e12973392fd0f04fcdf208c3d01a42ef5316cc957659dd3a97a0",
+    "declaration_fingerprint": "4eab74b6f7d503dd019a0d5fac1a9074eea9789a958291713aa6f1e9f7d0c834",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "df23a2465cd484be0a664f7146540595e3c5af75c139352b87ed36872b22a7a4"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-16-2-notification-of-applicant",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "66e26bbe952eaaa2de221903b7d46a8581e59e03f88cf2960842411a7aff43c5",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-16-2-notification-of-applicant",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:16(2)",
+        "revision": "855cdfc",
+        "sha256": "7db477b17474194e6d718ac7369fbc0550364ea2acd406676599b6760b767999",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:16(2)",
+        "revision": "855cdfc",
+        "sha256": "5f0d821d7707d98e708c969a4132d5f8b854943c17e5bb4d0643b554156ce1fa",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-16-2-notification-of-applicant-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the applicant requests particulars of the basis on which the amount was fixed": "c.facts.contains .applicantRequestsBasisParticulars",
+      "the Minister determines that no supplement may be paid to the applicant": "c.facts.contains .ministerDeterminesNoSupplementPayable"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 16(2): the Minister's duty to notify the applicant arises on either of two supplied findings. Not the form or timing of the notice."
+  },
+  "envelope_id": "7849ebc73345800b013b6b946f8b0086c157d9fdbf6807a81b873633dec99e62"
+}

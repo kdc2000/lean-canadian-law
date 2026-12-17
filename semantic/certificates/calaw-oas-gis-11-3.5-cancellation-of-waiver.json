@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-11-3.5-cancellation-of-waiver",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "baa88388e771cbdd6ac968a3998961196b733e4f42625eb4e53445c0853e2190",
+    "interpretation_sha256": "9ab3fb2fd156dad4f86116579efebffcb08efb130174b3ed4f3e619d955fd889",
+    "declaration_fingerprint": "4eab74b6f7d503dd019a0d5fac1a9074eea9789a958291713aa6f1e9f7d0c834",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "3920f8cf4b69dba11f996cca3be3e267846bedb777555eb33aa7600e0cb8e909"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-11-3.5-cancellation-of-waiver",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "6472dcf937277f260143a18ff3e0c3c9ce8296c415c6a2998a595b8c76725443",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.5-cancellation-of-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.5)",
+        "revision": "855cdfc",
+        "sha256": "b6b317451e04ed5da6823d7fd00d2b69f404eb5573b34658fba140256f5cfce9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.5)",
+        "revision": "855cdfc",
+        "sha256": "c8cb6c7ca62e2c8775196e4c92e0820a97216a6281dc0f581492692711dff0eb",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.5-cancellation-of-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's age in completed years": "c.ageYears",
+      "the Minister notifies the person in writing that an application is required": "c.facts.contains .ministerNotifiesInWritingOfAppRequirement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.5): the Minister requires an application, with written notice, before the person attains 65, on the supplied age and one supplied finding."
+  },
+  "envelope_id": "db5522e2d7f4abbffe00af85830e5f46e888e59d5845be70f6b5cad436811810"
+}

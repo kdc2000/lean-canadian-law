@@ -12306,5 +12306,2312 @@
     "route": "C",
     "dependencies": [],
     "expected_scope": "Section 9.3(2)(b): the pension is deemed not to have been payable during the period in question when the cancellation request is granted and the amounts are repaid in time, on two supplied findings. Not the effect of the deeming."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-common-law-partner",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-common-law-partner-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.commonLawPartnerReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_COMMON_LAW_PARTNER c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person is cohabiting with the individual in a conjugal relationship at the relevant time": "c.facts.contains .cohabitingInConjugalRelationship",
+      "months of continuous cohabitation": "c.cohabitationMonths"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.commonLawPartner_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, common-law partner: present cohabitation in a conjugal relationship and at least twelve months of it, on one supplied finding and one supplied count. Not continuity or the relevant time."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-specially-qualified-individual",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-specially-qualified-individual-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.speciallyQualifiedReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_SQI c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "aggregate years of residence in Canada after attaining eighteen": "c.canadaResYearsAfter18",
+      "a pension or allowance was payable for March 1996 or an earlier month": "c.facts.contains .pensionOrAllowancePayableByMarch1996",
+      "a pension or allowance was payable for January 2001 or an earlier month": "c.facts.contains .pensionOrAllowancePayableByJan2001",
+      "before March 7, 1996 the person was residing in Canada as a Canadian citizen or permanent resident": "c.facts.contains .residedInCanadaAsCitizenOrPrBefore19960307"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.speciallyQualified_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, specially qualified individual: fewer than ten years of residence after eighteen and neither exception, on a supplied count and three supplied findings. Not residence itself."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2.1-1-full-monthly-pension",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(1)",
+        "revision": "855cdfc",
+        "sha256": "4f70c5a189c9239e64878920a6ad486be6ee2a9f54d42246952f53196507e557",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(1)",
+        "revision": "855cdfc",
+        "sha256": "1ab13c3d1f9e3f29f2004baaa997f5adff961d3e8381e29f2505bc360b6d7b2c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2.1-1-full-monthly-pension-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.fullMonthlyPensionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the amount is calculated in accordance with section 7": "c.facts.contains .calculatedUnderS7",
+      "the amount has been increased under subsection 7.1(1) or (2)": "c.facts.contains .increasedUnderS7_1Deferral"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.fullMonthlyPension_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2.1(1): an amount is the amount of a full monthly pension when it is calculated under section 7 and carries no deferral increase, on two supplied findings. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2.1-2-monthly-pension",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(2)",
+        "revision": "855cdfc",
+        "sha256": "caad0b6c1be68e40aa7655aef8bb565e5f006ddc7a877e23d39568cefc2982f3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(2)",
+        "revision": "855cdfc",
+        "sha256": "d706dc33a0754eda47a0a61a06419ce6535c4776c29e55a09b0a124e3bd43620",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2.1-2-monthly-pension-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.monthlyPensionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_1_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pension has been increased under subsection 7.1(1) or (2)": "c.facts.contains .increasedUnderS7_1Deferral"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.monthlyPension_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2.1(2): the two terms mean a pension that carries no deferral increase, on one supplied finding. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-2-application-required",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(2)",
+        "revision": "855cdfc",
+        "sha256": "a062000a1e64c592de19ecaa2dff25704ec6284bcb7e0daece0ee089f4fd1ef9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(2)",
+        "revision": "855cdfc",
+        "sha256": "c2dc66c362b8c4a6917a86550bfb254bc226c5e3d12484158a21e3b66082fedb",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-2-application-required-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.applicationRequiredReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an application for payment of a supplement has been made by the pensioner": "c.facts.contains .pensionerAppliedForSupplement",
+      "payment of the supplement has been approved under Part II": "c.facts.contains .supplementApprovedUnderPartII"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.applicationRequired_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(2): the bar on payment applies exactly when the application or the approval is missing, on two supplied findings. Not the waivers of subsections (3.1) and (4)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3-deemed-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3)",
+        "revision": "855cdfc",
+        "sha256": "4ce2a385021c8c63f927cbd9a87f250acebbc4baf0ffe4e41b6b597645fe16df",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3)",
+        "revision": "855cdfc",
+        "sha256": "596b1008cfc088467a89cb864ba07c217078972df93a3d702b3deb06a1c36efa",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3-deemed-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.deemedApplicationReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an allowance ceased to be payable by reason of the person having reached sixty-five": "c.facts.contains .allowanceCeasedDueToAge65",
+      "the person's age in completed years": "c.ageYears"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.deemedApplication_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3): the power to deem an application made and approved is open when an allowance ended at 65 and the person has reached 65, on one supplied finding and the supplied age. Not the day of deeming."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.1-waiver-at-65",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.1)",
+        "revision": "855cdfc",
+        "sha256": "1e54963432a224bc17f8801287bbefa33db6ec3f18233686054a4aa9046605c2",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.1)",
+        "revision": "855cdfc",
+        "sha256": "cd597e200a522e7479173d61d4af4dc586fe3659d5e03001db4ff408bc485873",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.1-waiver-at-65-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.waiverAtSixtyFiveReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's age in completed years": "c.ageYears",
+      "on the day the person attains 65 the Minister is satisfied that the person is qualified under section 11": "c.facts.contains .ministerSatisfiedQualifiedUnderS11AtAge65"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.waiverAtSixtyFive_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.1): the power to waive the application is open when the person has reached 65 and the Minister was satisfied on that day, on the supplied age and one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.3-inaccuracies",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.3)",
+        "revision": "855cdfc",
+        "sha256": "4342055ff1cc20268de2df18f8c6da2cca46657fd1c179dacdcf710a74dc08ee",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.3)",
+        "revision": "855cdfc",
+        "sha256": "39038299504cae3d83d6e752dae346b2838f6555aa84078fc7e8e76ce4d47752",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.3-inaccuracies-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.correctionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's age in completed years": "c.ageYears",
+      "the information provided by the Minister under subsection (3.2) contains inaccuracies": "c.facts.contains .inaccuraciesInS11_3_2Info"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.correction_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.3): the duty to correct is live before the person attains 65 when the information has inaccuracies, on the supplied age and one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.4-declining-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.4)",
+        "revision": "855cdfc",
+        "sha256": "abb721f82161ed4d326719ce8218209b68f54d4b48faf565413764fec1ccb333",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.4)",
+        "revision": "855cdfc",
+        "sha256": "43f4191bedbf7a6d9ef4377c380f5c8d8ff255cabe579d44d8b6a6abb8c32424",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.4-declining-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.decliningWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's age in completed years": "c.ageYears",
+      "the person notifies the Minister in writing of the decision to decline the waiver": "c.facts.contains .notifiedMinisterInWritingOfDecline"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.decliningWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.4): a waiver is declined when the person gives written notice before attaining 65, on the supplied age and one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.5-cancellation-of-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.5)",
+        "revision": "855cdfc",
+        "sha256": "b6b317451e04ed5da6823d7fd00d2b69f404eb5573b34658fba140256f5cfce9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.5)",
+        "revision": "855cdfc",
+        "sha256": "c8cb6c7ca62e2c8775196e4c92e0820a97216a6281dc0f581492692711dff0eb",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.5-cancellation-of-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's age in completed years": "c.ageYears",
+      "the Minister notifies the person in writing that an application is required": "c.facts.contains .ministerNotifiesInWritingOfAppRequirement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.cancellationOfWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.5): the Minister requires an application, with written notice, before the person attains 65, on the supplied age and one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-5-notice-of-subsequent-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(5)",
+        "revision": "855cdfc",
+        "sha256": "78d4645fca19f512e7c19f44ee235238481ffcec67655a6c446758f5c663faf0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(5)",
+        "revision": "855cdfc",
+        "sha256": "be8e714b6c11c23b4cf536c3d53572e555e6c798db10779c9ff72ea206c48608",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-5-notice-of-subsequent-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.subsequentApplicationNoticeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the application requirement was waived under subsection (4)": "c.facts.contains .requirementWaivedUnderS11_4",
+      "an application is required for a subsequent month or months in the payment period": "c.facts.contains .appRequiredForSubsequentMonthsInPeriod",
+      "days of notice before the first subsequent month": "c.daysNoticeBeforeMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.subsequentApplicationNotice_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(5): the notice duty is met when the waiver was given, a later application is required and the notice comes fifteen or more days ahead, on two supplied findings and a supplied count of days."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-6-cancellation-notice",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(6)",
+        "revision": "855cdfc",
+        "sha256": "9eea9b44d853a562c18ab3701f0c0f502a03dbc9e815d679ea01c7518d2f055d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(6)",
+        "revision": "855cdfc",
+        "sha256": "3a8dd45ea1ff11b32e3c4fedb6620c4fbe15ba27e85dcef3344aeea7b09fe57f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-6-cancellation-notice-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.cancellationNoticeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_6 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "days of notice before the month, or the first of the months": "c.daysNoticeBeforeMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.cancellationNotice_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(6): the notice is in time when it comes fifteen or more days before the first month, on a supplied count of days. Not the waiver or the requirement."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-7-limitations",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(7)",
+        "revision": "855cdfc",
+        "sha256": "d02ff198d7704f59c6a4663ecd7f00b965f737dfbb1c6c27ce39bb6516476237",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(7)",
+        "revision": "855cdfc",
+        "sha256": "27726bf36513cd174dc9103a0e71764971bf6a4398a3731ebf771cc0bce88662",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-7-limitations-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.noSupplementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_7 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "months before the month of receipt, deeming or waiver": "c.monthsBeforeAppOrWaiver",
+      "a pension may be paid to the pensioner for the month": "c.facts.contains .pensionPayableForMonth",
+      "the pensioner is absent from Canada throughout the month": "c.facts.contains .absentFromCanadaThroughoutMonth",
+      "consecutive months outside Canada before the month, not counting the month of departure": "c.consecutiveAbsenceMonthsPrior",
+      "the pensioner is not resident in Canada throughout the month": "c.facts.contains .notResidentInCanadaThroughoutMonth",
+      "months since the pensioner ceased to reside in Canada": "c.monthsSinceCeasedResidence",
+      "a sponsor's undertaking under the Immigration and Refugee Protection Act is in effect during the month": "c.facts.contains .irpaSponsorUndertakingInEffect"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.noSupplement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(7): no supplement may be paid for a month that any of paragraphs (a) to (e) describes, on four supplied findings and three supplied counts. Not the exception of subsection (8)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-8-sponsorship-exception",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(8)",
+        "revision": "855cdfc",
+        "sha256": "f1a1a99041d5854ebfd89e135daa446efcfefed9d386f2a51b2b842bba25f44a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(8)",
+        "revision": "855cdfc",
+        "sha256": "bb2215e276fb93e96e116785aaf81777260e1a9aa06155863d61a0fa2fdc6f8a",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-8-sponsorship-exception-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.sponsorshipExceptionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_8 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person was qualified to receive a pension or an allowance immediately before paragraph (8)(a) came into force": "c.facts.contains .qualifiedBeforeS11_8_aInForce",
+      "an event as provided by the regulations has occurred": "c.facts.contains .prescribedEventUnderRegsOccurred"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.sponsorshipException_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(8): the sponsorship bar is lifted when either of two supplied findings holds. Not the prescribed events."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-12.1-3-indexation-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:12.1(3)",
+        "revision": "855cdfc",
+        "sha256": "77ad1d55018d3216a7f6afac42c13be2d2bb71e598d85bc2d36d359114d1e439",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:12.1(3)",
+        "revision": "855cdfc",
+        "sha256": "329f9ad266e991ca5029a77764d23a50c78a75b16475ee13fc3999e6e8748bca",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-12.1-3-indexation-gate-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.indexationQuarterReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_12_1_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment quarter, YYYYMM": "c.paymentQuarterStartYyyymm"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.indexationQuarter_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 12.1(3): indexation applies to a payment quarter whose first month is October 2011 or later, on one supplied month. Not the indexed amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-7-estimate-payment-bar",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(7)",
+        "revision": "855cdfc",
+        "sha256": "baa6d918d49b405c8a7c5cd6a3d076231158d5c705dc4bc348d0c48deb5ac273",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(7)",
+        "revision": "855cdfc",
+        "sha256": "d31e8df3636439911689a542637d995918ed32ddae4260adbbbaa7b436351530",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-7-estimate-payment-bar-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.estimatePaymentBarReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_7 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "a statement of estimated income was filed under subsection (2), (3) or (4)": "c.facts.contains .estimatedIncomeStatementFiledUnderS14_2To4",
+      "the month is before the month immediately following the month of cessation shown in the statement": "c.facts.contains .monthBeforeMonthFollowingCessationMonth",
+      "the month is before the month of loss shown in the statement": "c.facts.contains .monthBeforePensionLossMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.estimatePaymentBar_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(7): no supplement based on the estimate may be paid for a month before the estimate takes effect, on three supplied findings. Not which paragraph fits which statement."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-2-application-on-hold",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(2)",
+        "revision": "855cdfc",
+        "sha256": "7e4eeaa72bd80201edba774036900f42bbdc9a6c75092ea1f68ce38228387ee6",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(2)",
+        "revision": "855cdfc",
+        "sha256": "6ae83acb82da4d7a510601ea40d177219c21ade748e730733176a7a44b3fea6a",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-2-application-on-hold-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.applicationOnHoldReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person has or had a spouse or common-law partner during the payment period or in the month before its first month": "c.facts.contains .hasOrHadSpouseInPeriodOrPriorMonth",
+      "the spouse or common-law partner filed a statement of income for the base calendar year": "c.facts.contains .spouseFiledIncomeStatement",
+      "an application for a supplement for the current payment period was received from the spouse or common-law partner": "c.facts.contains .spouseAppliedForSupplement",
+      "the income of the spouse or common-law partner was estimated under subsection 14(1.1)": "c.facts.contains .spouseIncomeEstimatedUnderS14_1_1"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.applicationOnHold_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(2): the application is on hold while the applicant has or had a spouse or common-law partner and none of the three steps has happened, on four supplied findings. Not the exceptions in subsections (3), (4.1) and (4.2)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-2.4-spouse-inaccuracies",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.4)",
+        "revision": "855cdfc",
+        "sha256": "e8aeb84a389e318e4096be3e08647c5171f716a716c8c00abf08830f5bbf20e6",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.4)",
+        "revision": "855cdfc",
+        "sha256": "fa9aa61a11274fc38e49ac2bb757720a09661f4a0c58cd330392672699e4fac6",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-2.4-spouse-inaccuracies-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.spouseCorrectionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_2_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the age in completed years of the person whose application may be waived": "c.ageYears",
+      "the information provided by the Minister under subsection (2.3) contains inaccuracies": "c.facts.contains .inaccuraciesInS15_2_3Info"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.spouseCorrection_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(2.4): the partner's duty to correct is live before the person attains 65 when the information has inaccuracies, on the supplied age and one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-3-direction",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(3)",
+        "revision": "855cdfc",
+        "sha256": "ec3e5fb78c0ccb3f51d73028913c32205c815726919bd5ac72e43035261ea58b",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(3)",
+        "revision": "855cdfc",
+        "sha256": "5a4b09bbfca558a9823b40b1d5c4b13094fef44534a2c514aec35f6abfd1341e",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-3-direction-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.directionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an application for a supplement for the payment period has been made by the person": "c.facts.contains .supplementAppMadeForPeriod",
+      "the Minister is satisfied the person was involuntarily living apart from the spouse or common-law partner when the application was made": "c.facts.contains .ministerSatisfiedInvoluntarilyLivingApartAtAppTime",
+      "the spouse or common-law partner filed a statement of income for the base calendar year": "c.facts.contains .spouseFiledIncomeStatement",
+      "an application for a supplement for the current payment period was received from the spouse or common-law partner": "c.facts.contains .spouseAppliedForSupplement",
+      "the income of the spouse or common-law partner was estimated under subsection 14(1.1)": "c.facts.contains .spouseIncomeEstimatedUnderS14_1_1"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.direction_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(3): the power to direct that the application be dealt with as though the person had no spouse or common-law partner is open in the two listed cases, on five supplied findings. Not the investigation."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-3.2-incarcerated-spouse-direction",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.2)",
+        "revision": "855cdfc",
+        "sha256": "555db2f6d9682376ddf4c9ab04385d2fdebe6168d6a4c14605493dfc1909fa3c",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.2)",
+        "revision": "855cdfc",
+        "sha256": "0ea9506470e248185b4603f3d3768a53c49073f647d7f865252c1cbb379b3747",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-3.2-incarcerated-spouse-direction-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.incarceratedSpouseDirectionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_3_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "at some time during the preceding month the applicant was the spouse or common-law partner of an incarcerated person described in subsection 5(3)": "c.facts.contains .spouseIncarceratedS5_3DuringPrecedingMonth",
+      "the month is the month in which the spouse or common-law partner is released": "c.facts.contains .monthOfSpouseRelease"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.incarceratedSpouseDirection_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(3.2): the power to direct is open for a month after a month of the partner's incarceration, except the month of release, on two supplied findings. Not the investigation."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-4.1-separated-spouses",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(4.1)",
+        "revision": "855cdfc",
+        "sha256": "73ec700db7859f21698c28d18583ae5278692ff0762222e60a78b729d5202313",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(4.1)",
+        "revision": "855cdfc",
+        "sha256": "7746f16ba286931da039b4aa780291bf65c02ef9b2820e5dfa5c5fa9074375cd",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-4.1-separated-spouses-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.separationDirectionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_4_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "months of continuous separation, not counting the month of separation": "c.separationMonths"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.separationDirection_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(4.1): the direction is required for a payment period starting July 1999 or later once the separation has lasted three counted months, on a supplied month and a supplied count. Not the Minister's satisfaction."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-4.2-partner-lost-otherwise-than-by-death",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(4.2)",
+        "revision": "855cdfc",
+        "sha256": "fa727d06bb03a18c6f8e47748385965e1365588ab7f64af9022dd317b0d97bbb",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(4.2)",
+        "revision": "855cdfc",
+        "sha256": "9558b8ddb86552960fe2bef5180eed282255000c01fd035dd3ecf9b8bcf1c584",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-4.2-partner-lost-otherwise-than-by-death-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.partnerLostReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_4_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "in the payment period the person ceased to have a common-law partner otherwise than by death": "c.facts.contains .ceasedCommonLawPartnerNotByDeath",
+      "number of the month among the months following the month of cessation": "c.separationMonths"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.partnerLost_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(4.2): the supplement is calculated as though there was no common-law partner for months after the third month following the cessation, on a supplied month, one supplied finding and a supplied count. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-5-review-before-july-1999",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(5)",
+        "revision": "855cdfc",
+        "sha256": "406d523a57d6b43c1b94feadbbcd7c7bc9053dc9bfde850755421a8d67f0d3c0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(5)",
+        "revision": "855cdfc",
+        "sha256": "27276f2ecf3bb42867d7440b26faeb3192d34f7cd884862d9e568bd876e6cc43",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-5-review-before-july-1999-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.reviewBeforeJuly1999Reference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "last month of the payment period, YYYYMM": "c.paymentPeriodEndYyyymm",
+      "the Minister has made a direction under subsection (3)": "c.facts.contains .priorS15_3DirectionMade",
+      "afterwards a statement or application described in subsection (2) is filed by or received from the spouse or common-law partner": "c.facts.contains .subsequentS15_2SpousalStatementOrApp"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.reviewBeforeJuly1999_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(5): the power to review an earlier direction is open for a payment period ending June 1999 or earlier when the partner's statement or application arrives later, on a supplied month and two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-5.1-review-after-june-1999",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(5.1)",
+        "revision": "855cdfc",
+        "sha256": "640cfdc2236247e4ad8c9e4961cb0f5dcafe1ef33f24618f3589d94624f00752",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(5.1)",
+        "revision": "855cdfc",
+        "sha256": "89645fa28bb0064a510fade845161083dcb6670e6132d6b5f63c84a4618f9e0f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-5.1-review-after-june-1999-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.reviewAfterJune1999Reference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_5_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "the Minister has made a direction under subsection (3) based on paragraph (3)(a)": "c.facts.contains .priorS15_3_aDirectionMade",
+      "afterwards a statement or application described in subsection (2) is filed by or received from the spouse or common-law partner": "c.facts.contains .subsequentS15_2SpousalStatementOrApp",
+      "there is some other reason for a direction under subsection (3)": "c.facts.contains .otherS15_3DirectionReasonExists"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.reviewAfterJune1999_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(5.1): the duty to review and redirect arises for a payment period starting July 1999 or later when the partner's statement or application arrives after a paragraph (3)(a) direction and no other ground exists, on a supplied month and three supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-6.1-partner-gained",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(6.1)",
+        "revision": "855cdfc",
+        "sha256": "a3a003360aaae0346e2dc13c5c01353eb2f7f3496eb9bd5e2e3577e2ebacb548",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(6.1)",
+        "revision": "855cdfc",
+        "sha256": "88feb196bec2913fab67dfc3042eff57572a07716cb2dfcfd8fcf65acb4c026d",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-6.1-partner-gained-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.partnerGainedReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_6_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "the person had no spouse or common-law partner immediately before a month in the payment period but has one at the end of it": "c.facts.contains .acquiredSpouseDuringMonth",
+      "the person is under a direction based on paragraph (3)(b) and no longer meets its conditions": "c.facts.contains .ceasedToMeetS15_3_bConditions",
+      "the person is one described in subsection (4.1) who ceases to be separated from the spouse": "c.facts.contains .ceasedToBeSeparatedUnderS15_4_1",
+      "the month is after the month of the triggering change": "c.facts.contains .monthAfterTriggerMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.partnerGained_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(6.1): the supplement is calculated as though there was a spouse or common-law partner for months after the triggering month in the three listed cases, on a supplied month and four supplied findings. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-7.1-spouse-lost",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(7.1)",
+        "revision": "855cdfc",
+        "sha256": "83304e8f771681dee15e6e9919a4cb230b14f51998004ad94e6fca812d9bc880",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(7.1)",
+        "revision": "855cdfc",
+        "sha256": "ef5284623a30c922ee083db77c84fbc74269b22601ef24bd06fba3fabd0412b9",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-7.1-spouse-lost-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.spouseLostReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_7_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "at some time in the payment period the person ceases to have a spouse": "c.facts.contains .ceasedToHaveSpouseInPeriod",
+      "the month is after the month in which the person ceased to have a spouse": "c.facts.contains .monthAfterCessationMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.spouseLost_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(7.1): the supplement is calculated as though there was no spouse for months after the month the spouse was lost, on a supplied month and two supplied findings. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-7.2-partner-died",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(7.2)",
+        "revision": "855cdfc",
+        "sha256": "99cc33c993353a21805a8ba3f7109f42abeec2383e1d4abf52718138be75d0ec",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(7.2)",
+        "revision": "855cdfc",
+        "sha256": "f360ad1b178ea6daa6e908a73e3345b3341e2ed96495c510bd2c29276ca89c60",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-7.2-partner-died-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.partnerDiedReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_7_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "first month of the payment period, YYYYMM": "c.paymentPeriodStartYyyymm",
+      "at some time in the payment period the person ceases to have a common-law partner by reason of the partner's death": "c.facts.contains .ceasedCommonLawPartnerByDeathInPeriod",
+      "the month is after the month in which the common-law partner died": "c.facts.contains .monthAfterDeathMonth"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.partnerDied_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(7.2): the supplement is calculated as though there was no common-law partner for months after the month of the partner's death, on a supplied month and two supplied findings. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-9-notification-of-change",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(9)",
+        "revision": "855cdfc",
+        "sha256": "5a6120700f4e1b941094ac0571fa4e2de9176597ae90d5e2dc23a7698b3c04a8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(9)",
+        "revision": "855cdfc",
+        "sha256": "b27a645fffc5fab4284d5527c57b36062d5553033a9f1acfc9a80e0e409b3608",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-9-notification-of-change-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.notificationOfChangeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_9 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the applicant separates from a spouse or common-law partner": "c.facts.contains .separatedFromSpouseOrPartner",
+      "the applicant ceases to have a spouse or common-law partner": "c.facts.contains .ceasedToHaveSpouseOrPartner",
+      "the applicant had a spouse or common-law partner at the beginning of a month and not at the beginning of the previous month": "c.facts.contains .hadSpouseAtMonthStartWithoutPriorMonthSpouse"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.notificationOfChange_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(9): the duty to inform the Minister arises on any of three supplied findings. Not what 'without delay' requires."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-16-2-notification-of-applicant",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:16(2)",
+        "revision": "855cdfc",
+        "sha256": "7db477b17474194e6d718ac7369fbc0550364ea2acd406676599b6760b767999",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:16(2)",
+        "revision": "855cdfc",
+        "sha256": "5f0d821d7707d98e708c969a4132d5f8b854943c17e5bb4d0643b554156ce1fa",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-16-2-notification-of-applicant-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisConditions.notificationOfApplicantReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_16_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the applicant requests particulars of the basis on which the amount was fixed": "c.facts.contains .applicantRequestsBasisParticulars",
+      "the Minister determines that no supplement may be paid to the applicant": "c.facts.contains .ministerDeterminesNoSupplementPayable"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisConditions.notificationOfApplicant_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 16(2): the Minister's duty to notify the applicant arises on either of two supplied findings. Not the form or timing of the notice."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-income",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-income-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.incomeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_INCOME c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the amount is the person's income for the year computed under the Income Tax Act with the adjustments of the definition": "c.facts.contains .computedUnderItaWithS2Adjustments"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.income_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, income: an amount is income when it is computed under the Income Tax Act with the listed adjustments, on that one supplied finding. No adjustment is computed."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-1-supplement-payable",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(1)",
+        "revision": "855cdfc",
+        "sha256": "507d0b51bbc703366b3bfef32df093a4847c5eb233a0b6ff6076a1d3c02c58d0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(1)",
+        "revision": "855cdfc",
+        "sha256": "7e95a6b6680d187890a77d8e13caa89581a8f052ce963a15e5f2c456977a2424",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-1-supplement-payable-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.supplementPayableReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the recipient is a pensioner": "c.facts.contains .recipientIsPensioner",
+      "the month is a month in a payment period": "c.facts.contains .monthInPaymentPeriod"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.supplementPayable_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(1): a supplement may be paid to a pensioner for a month in a payment period, on two supplied findings. Not the rest of Part II."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-3.2-notice-of-intent",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.2)",
+        "revision": "855cdfc",
+        "sha256": "5d41c8d841697d1d8f0a5815593fe5c909914f25f7862f72fa035b1820275a64",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(3.2)",
+        "revision": "855cdfc",
+        "sha256": "fcaf75c05983c71c9aaa0ca5d62f81960a253fc0cc236162565913ea36ee9066",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-3.2-notice-of-intent-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.noticeOfIntentReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_3_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Minister intends to waive the application requirement under subsection (3.1)": "c.facts.contains .ministerIntendsToWaiveUnderS11_3_1"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.noticeOfIntent_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(3.2): the Minister's duty to notify arises when the Minister intends to waive the application under subsection (3.1), on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-11-4-waiver-on-earlier-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:11(4)",
+        "revision": "855cdfc",
+        "sha256": "7712bc41e6b1894a7df74075fb3f24ced8d4f6548d087d1990d949e957db5111",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:11(4)",
+        "revision": "855cdfc",
+        "sha256": "392aac5dd37589ee5e344188e3aa7ebe9894a47c5e57b21c2d28aeb9877e6e9a",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-11-4-waiver-on-earlier-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.waiverOnEarlierApplicationReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_11_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an application for a supplement was made for an earlier payment period": "c.facts.contains .supplementAppMadeForEarlierPaymentPeriod"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.waiverOnEarlierApplication_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 11(4): the power to waive the application is open when an application was made for an earlier payment period, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-12-4-no-adjustment-on-fall",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:12(4)",
+        "revision": "855cdfc",
+        "sha256": "a385435e6d3a1322296daa1776e00705c04f0b1f488f3696467d78ada006b237",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:12(4)",
+        "revision": "855cdfc",
+        "sha256": "77c39b7e2733194199b235d65d8e138351839c5474f79cd40794c296bf2f0bb5",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-12-4-no-adjustment-on-fall-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.noSupplementAdjustmentReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_12_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Consumer Price Index for the first adjustment quarter is lower than that for the second adjustment quarter": "c.facts.contains .cpiFirstAdjustmentQuarterLowerThanSecond"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.noSupplementAdjustment_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 12(4): no supplement adjustment is made for a payment quarter in which the index for the first adjustment quarter is lower, on that one supplied finding. Not the later quarters of paragraph (b)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-12.1-5-no-adjustment-on-fall",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:12.1(5)",
+        "revision": "855cdfc",
+        "sha256": "b949a33e855d4ff79b3c4807c0d757df120d5d580b1e817a2ac884c039d55e1e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:12.1(5)",
+        "revision": "855cdfc",
+        "sha256": "1604187645788c7f3e53ec4f58cfb5f0612ab8a1ca30c540160b4d6faae5ff28",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-12.1-5-no-adjustment-on-fall-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.noAmountAdjustmentReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_12_1_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Consumer Price Index for the first adjustment quarter is lower than that for the second adjustment quarter": "c.facts.contains .cpiFirstAdjustmentQuarterLowerThanSecond"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.noAmountAdjustment_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 12.1(5): no adjustment to the amount A is made for a payment quarter in which the index for the first adjustment quarter is lower, on that one supplied finding. Not the later quarters of paragraph (b)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-1.01-waiver-of-statement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.01)",
+        "revision": "855cdfc",
+        "sha256": "c0cf97f140b41e8aff6fdcd3631f3d7b0270a96538e51fb4de1c81d0f9ac95d2",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.01)",
+        "revision": "855cdfc",
+        "sha256": "67df33a79b32a34ac2da5a14e91584c3ba754f8589fd0860a4a880e094a5e92b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-1.01-waiver-of-statement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.statementWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_1_01 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the income information has been made available to the Minister under the Act": "c.facts.contains .incomeInfoMadeAvailableUnderAct"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.statementWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(1.01): the power to waive the statement of income is open when the information has been made available under the Act, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-1.1-estimate-of-income",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.1)",
+        "revision": "855cdfc",
+        "sha256": "7186d54d4a683965d1d85eef464bd6c255c83e20f4ab79de445909d5b9455f29",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.1)",
+        "revision": "855cdfc",
+        "sha256": "1cc4613ef3908f9b3f020f26af80680336f6f4ee3b625359f9ede10c5ea56f01",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-1.1-estimate-of-income-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.estimateOfIncomeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the application requirement has been waived under subsection 11(3.1) or (4)": "c.facts.contains .appWaivedUnderS11_3_1OrS11_4"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.estimateOfIncome_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(1.1): the power to estimate income is open when the application has been waived under subsection 11(3.1) or (4), on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-1.2-statement-after-estimate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.2)",
+        "revision": "855cdfc",
+        "sha256": "0f6740ff12c3dc95978f73aaaf2fa6e0a5e99025d2a05c3a89f22fd182976a03",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(1.2)",
+        "revision": "855cdfc",
+        "sha256": "ba079100dffe8e5bd93413f8f57a28179ad2b4889412ae62abd7fe3091bf6e79",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-1.2-statement-after-estimate-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.statementAfterEstimateReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_1_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person's income for a base calendar year has been estimated under subsection (1.1)": "c.facts.contains .incomeEstimatedUnderS14_1_1"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.statementAfterEstimate_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(1.2): the power to require a statement of income is open when the person's income has been estimated under subsection (1.1), on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-2-additional-statement-retirement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(2)",
+        "revision": "855cdfc",
+        "sha256": "5700b9bda8176c31ade2de535969fdb2946f21a3ee8a4e25ba958e841df601da",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(2)",
+        "revision": "855cdfc",
+        "sha256": "c7f6ae1c74dbbefcb0b7c4f58c3aaeeec154b3bc4d0eb33919f82e758b21eb16",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-2-additional-statement-retirement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.retirementStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "in the current payment period the person ceased to hold an office or employment or to carry on a business": "c.facts.contains .ceasedEmploymentOrBusinessInCurrentPeriod",
+      "the statement is filed not later than the end of the second payment period after the current payment period": "c.facts.contains .filedWithinTwoPaymentPeriodsAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.retirementStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(2): an additional statement of estimated income may be filed on a cessation in the current payment period, within two payment periods, on three supplied findings. Not the estimate."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-3-additional-statement-last-month",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(3)",
+        "revision": "855cdfc",
+        "sha256": "5a42995acf1230fdade76a5e4ed695ab317f523f7c63067a756f5dc811aa84d8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(3)",
+        "revision": "855cdfc",
+        "sha256": "ba8301c0ffbf1f017e73b43420129023c16c1b594ac59d062875e3159204481d",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-3-additional-statement-last-month-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.lastMonthRetirementStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person ceased in the last month of a calendar year that ends in the current payment period": "c.facts.contains .ceasedEmploymentOrBusinessInLastMonthOfYearEndingInPeriod",
+      "the statement is filed not later than the end of the second payment period after the current payment period": "c.facts.contains .filedWithinTwoPaymentPeriodsAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.lastMonthRetirementStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(3): an additional statement of estimated income for the following year may be filed on a cessation in the last month of the calendar year, within two payment periods, on three supplied findings. Not the estimate."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-4-additional-statement-pension-loss",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(4)",
+        "revision": "855cdfc",
+        "sha256": "356d841834d591b391ca507cdc3be704b9bb18dcdf2bb6ed086f1c7f34f2d29c",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(4)",
+        "revision": "855cdfc",
+        "sha256": "5a599c32c383f63dce70337106aef0e665f108b8efba987009faefeabb901074",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-4-additional-statement-pension-loss-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.pensionLossStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "in the current payment period the person suffered a loss of income due to termination of or reduction in pension income": "c.facts.contains .sufferedPensionIncomeLossInCurrentPeriod",
+      "the statement is filed not later than the end of the second payment period after the current payment period": "c.facts.contains .filedWithinTwoPaymentPeriodsAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.pensionLossStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(4): an additional statement of estimated income may be filed on a loss of pension income in the current payment period, within two payment periods, on three supplied findings. Not the estimate."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-5-additional-statement-earlier-retirement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(5)",
+        "revision": "855cdfc",
+        "sha256": "8c4e1f90664d69d3f26bcd34a1b7a0da0afb0ed549b8b951e1f8dedfd8f8ee8a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(5)",
+        "revision": "855cdfc",
+        "sha256": "2d4fca54ce8f216a060353df69e507805b0f64a7111c53a2e9436e36fc50ae99",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-5-additional-statement-earlier-retirement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.earlierRetirementStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person ceased in the last calendar year ending before the payment period, or in a later month before the payment period": "c.facts.contains .ceasedInPriorYearOrBetweenYearAndPeriod",
+      "the statement is filed not later than the end of the payment period immediately after the current payment period": "c.facts.contains .filedWithinOnePaymentPeriodAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.earlierRetirementStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(5): an additional statement of estimated income may be filed on a cessation before the current payment period, within one payment period, on three supplied findings. Not the estimate."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-14-6-additional-statement-earlier-pension-loss",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:14(6)",
+        "revision": "855cdfc",
+        "sha256": "393d15e0953639abbe0126fc5e4f7c7fa06c24f9c70742e95fa64f9abd2fccbc",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:14(6)",
+        "revision": "855cdfc",
+        "sha256": "c88b63ae142680c7f67fa966d751daad8f3b459700290ca6b760756172f7c241",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-14-6-additional-statement-earlier-pension-loss-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.earlierPensionLossStatementReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_14_6 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the person suffered the loss of pension income in the last calendar year ending before the payment period, or in a later month before the payment period": "c.facts.contains .sufferedPensionLossInPriorYearOrBetweenYearAndPeriod",
+      "the statement is filed not later than the end of the payment period immediately after the current payment period": "c.facts.contains .filedWithinOnePaymentPeriodAfterCurrent",
+      "the statement is filed in addition to the statement required by subsection (1) or described in paragraph 15(2)(a)": "c.facts.contains .filedInAdditionToS14_1OrS15_2_aStatement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.earlierPensionLossStatement_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 14(6): an additional statement of estimated income may be filed on a loss of pension income before the current payment period, within one payment period, on three supplied findings. Not the estimate."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-1.1-statement-if-application-waived",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(1.1)",
+        "revision": "855cdfc",
+        "sha256": "f8e1965fcebdae3fdf896c16ce07b1fe4bb176d2f24068c1114c0ffeae2d2d44",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(1.1)",
+        "revision": "855cdfc",
+        "sha256": "3e342fb26eb0c7449073cbcc12db55b37afabdafe7669f8d2d456a462dd60087",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-1.1-statement-if-application-waived-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.changeOfStatusNoticeReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the application requirement has been waived under subsection 11(4)": "c.facts.contains .requirementWaivedUnderS11_4",
+      "the person had no spouse or common-law partner immediately before the last payment period paid or applied for": "c.facts.contains .noSpouseBeforeLastPaidOrAppliedPeriod",
+      "the person has a spouse or common-law partner immediately before the current payment period": "c.facts.contains .hasSpouseBeforeCurrentPeriod"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.changeOfStatusNotice_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(1.1): the duty to notify the Minister of a new spouse or common-law partner arises on three supplied findings. Not the content of the notice."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-2.1-waiver-joint-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.1)",
+        "revision": "855cdfc",
+        "sha256": "9cfa2091d967e193e9b17aea0ef5a0588558059d53a3a45a8547df51d59c3626",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.1)",
+        "revision": "855cdfc",
+        "sha256": "a62fa65ea495592b638722aa7d439af18342deb68af2a58a91e604eddb2dc749",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-2.1-waiver-joint-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.jointApplicationWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_2_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the subsection (1) information was submitted in a joint application referred to in subsection 19(4)": "c.facts.contains .s15_1InfoSubmittedInJointS19_4App"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.jointApplicationWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(2.1): the power to waive the subsection (1) information is open when it was submitted in a joint application, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-2.2-waiver-of-partner-statement",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.2)",
+        "revision": "855cdfc",
+        "sha256": "14d13c9779234768628e269e814d05eeabadbd0793efacef2e30beb8fcd7d7e1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.2)",
+        "revision": "855cdfc",
+        "sha256": "e0f36d089b52e88309764fa85fd1aef2b7881ec7065d74ceea1da8ca6b3b5f67",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-2.2-waiver-of-partner-statement-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.partnerStatementWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_2_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the partner's income information has been made available to the Minister under the Act": "c.facts.contains .spousalIncomeInfoMadeAvailableUnderAct"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.partnerStatementWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(2.2): the power to waive the partner's statement is open when the information has been made available under the Act, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-2.3-notice-of-intent-to-partner",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.3)",
+        "revision": "855cdfc",
+        "sha256": "d6a7fd9894fe9f7e55c467a3e2d95a16e5f82a03843f620bf258812541ca25c4",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(2.3)",
+        "revision": "855cdfc",
+        "sha256": "4ba96406ff4dc8c8b57a46d6f66d4f6786a8150fbc80dd82b8e3022cb05237ba",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-2.3-notice-of-intent-to-partner-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.partnerNoticeOfIntentReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_2_3 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the Minister intends to waive the application requirement under subsection 11(3.1)": "c.facts.contains .ministerIntendsToWaiveUnderS11_3_1",
+      "the person has a spouse or common-law partner": "c.facts.contains .hasSpouseOrCommonLawPartner"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.partnerNoticeOfIntent_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(2.3): the Minister's duty to notify the partner arises when the Minister intends to waive the application and the person has a spouse or common-law partner, on two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-3.1-cancel-direction",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.1)",
+        "revision": "855cdfc",
+        "sha256": "94fb75a6ecefe4ddb158da848c37e0d947c558f0b25ed990d2d55d66f0e85a7b",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.1)",
+        "revision": "855cdfc",
+        "sha256": "1b56a0ebb71f9e18366ff173f1051a9bca9ee7982179d51c077df99ea4f38a73",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-3.1-cancel-direction-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cancelDirectionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_3_1B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the cancellation comes after the investigation of the circumstances that the Minister considers necessary": "c.facts.contains .afterMinisterInvestigation"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cancelDirection_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(3.1), second branch: the power to cancel a subsection (3) direction is open after the Minister's investigation, on that one supplied finding. Not that a direction exists."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-15-3.3-cancel-direction",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.3)",
+        "revision": "855cdfc",
+        "sha256": "fed205d988546250d2c13489c82fd3226f45d47eca75d540f0e205c42010d8b8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:15(3.3)",
+        "revision": "855cdfc",
+        "sha256": "b8d66b3da962ca76f0cb11bf2890264e9853dc1c3248dc62e580daae86a399b7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-15-3.3-cancel-direction-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cancelIncarcerationDirectionReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_15_3_3B c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the cancellation comes after the investigation of the circumstances that the Minister considers necessary": "c.facts.contains .afterMinisterInvestigation"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cancelIncarcerationDirection_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 15(3.3), second branch: the power to cancel a subsection (3.2) direction is open after the Minister's investigation, on that one supplied finding. Not that a direction exists."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-17-payment-in-arrears-exception",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:17",
+        "revision": "855cdfc",
+        "sha256": "21e22bb1e57d31d932e5ed80702bd32f5175deabc71482a90c3783aeb33d5742",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:17",
+        "revision": "855cdfc",
+        "sha256": "a803a3862be1f9ee41a735934544120770b462da0eae9ef1529b99c0b99e97d3",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-17-payment-in-arrears-exception-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.lateApprovalReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_17 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "payment is approved after the end of the month for which the first payment may be made": "c.facts.contains .approvedAfterFirstPayableMonthEnd"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.lateApproval_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 17: the late-approval exception to payment in arrears applies when approval comes after the end of the first payable month, on that one supplied finding."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-18.1-cessation-on-request",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:18.1",
+        "revision": "855cdfc",
+        "sha256": "d9b9f33490f7e469285bd1560a7f276585253b8a00926529bcb315f903c99e4d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:18.1",
+        "revision": "855cdfc",
+        "sha256": "6270766617a8daf5e4a737164c09c32f94faddb5cb89a50db051f8bea0f37215",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-18.1-cessation-on-request-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cessationOnRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "a pensioner has made a written request that the supplement cease to be payable": "c.facts.contains .pensionerRequestedSupplementCessationInWriting",
+      "the Minister has approved the request": "c.facts.contains .ministerApprovedCessationRequest"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cessationOnRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 18.1: the supplement ceases to be payable when a pensioner's written request has been approved by the Minister, on two supplied findings. Not the day of cessation or the resumption."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-18.2-1-request-for-cancellation",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(1)",
+        "revision": "855cdfc",
+        "sha256": "22e51cf7e6e6fa9f7ae1acb067163d600fda9d97b0734689ed1681d09b075e9a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(1)",
+        "revision": "855cdfc",
+        "sha256": "735115ac74b7f6e032ca67ff7268ba19248bf9cba2639d1e0fae46e526471c14",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-18.2-1-request-for-cancellation-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cancellationRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request is made in the prescribed manner": "c.facts.contains .cancellationInPrescribedManner",
+      "the request is made within the prescribed time after payment of the supplement has commenced": "c.facts.contains .cancellationWithinPrescribedTimeAfterCommencement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cancellationRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 18.2(1): a request for cancellation is open when it is made in the prescribed manner and within the prescribed time, on two supplied findings. Not the regulations."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-18.2-2-effect-of-cancellation",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(2)",
+        "revision": "855cdfc",
+        "sha256": "9ba73626b3bd7c0af7fc9ce73eed9e0fe56a0334d73929bc3a7844e7e9d9e702",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(2)",
+        "revision": "855cdfc",
+        "sha256": "15c743ab085c829c59356e7a7a088769070acbe2f414537bd75cac824fe7ba91",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-18.2-2-effect-of-cancellation-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cancellationEffectReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request for cancellation is granted": "c.facts.contains .cancellationRequestGranted",
+      "the supplement and related allowance are repaid within the prescribed time": "c.facts.contains .supplementAndAllowanceRepaidWithinPrescribedTime"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cancellationEffect_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 18.2(2): the two deemed results of cancellation follow when the request is granted and the amounts are repaid in time, on two supplied findings. Not the prescribed time."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-first-adjustment-quarter",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-adjustment-quarters-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.quarterCommencesOnListedDay c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_FIRST_ADJ_Q c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month in which the payment quarter commences": "c.paymentQuarter"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.firstAdjustmentQuarter_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, first adjustment quarter: the definition applies when the payment quarter commences on the first day of April, July, October or January. Not which three-month period results."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-second-adjustment-quarter",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-adjustment-quarters-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.quarterCommencesOnListedDay c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_SECOND_ADJ_Q c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month in which the payment quarter commences": "c.paymentQuarter"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.secondAdjustmentQuarter_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, second adjustment quarter: the definition applies when the payment quarter commences on the first day of April, July, October or January. Not which three-month period results."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-2-payment-period",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-2-payment-period-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.paymentPeriodReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_2_PAYMENT_PERIOD c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the month in question, YYYYMM": "c.yyyymm"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.paymentPeriod_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, payment period: a supplied month falls under exactly one of the three paragraphs of the definition. Not which payment period that is."
   }
 ]

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-15-6.1-partner-gained-v1",
+  "provision": "Old Age Security Act s. 15(6.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:15(6.1)",
+      "language": "en",
+      "text": "Application for supplement in certain cases(6.1)Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by(a)a person who did not have a spouse or common-law partner immediately before a particular month in the payment period but has a spouse or common-law partner at the end of that month,(b)a person in respect of whom a direction is made under subsection (3) based on paragraph (3)(b) who no longer meets the conditions set out in that paragraph, or(c)a person described in subsection (4.1) who ceases to be separated from the person’s spouse,the calculation of the supplement shall be made, for any month after the month in which the person began to have a spouse or common-law partner, as though the person had a spouse or common-law partner on the last day of the previous payment period.",
+      "sha256": "a3a003360aaae0346e2dc13c5c01353eb2f7f3496eb9bd5e2e3577e2ebacb548"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:15(6.1)",
+      "language": "fr",
+      "text": "Demande de supplément dans certains cas(6.1)Lorsqu’une demande de supplément est faite pour une période de paiement qui commence après juin 1999 par une personne visée aux alinéas a) à c), le supplément à verser à compter du mois suivant celui où elle devient époux ou conjoint de fait est calculé comme si cette personne avait eu un époux ou conjoint de fait le dernier jour de la période de paiement précédente :a)une personne qui devient l’époux ou conjoint de fait d’une autre au cours de la période de paiement;b)une personne qui est visée par un ordre fondé sur l’alinéa (3)b) mais ne satisfait plus aux conditions prévues à cet alinéa;c)la personne visée au paragraphe (4.1) qui reprend la vie commune au cours d’une période de paiement.",
+      "sha256": "88feb196bec2913fab67dfc3042eff57572a07716cb2dfcfd8fcf65acb4c026d"
+    }
+  ],
+  "readings": {
+    "en": "Where an application for a supplement in respect of a payment period that commences after June 30, 1999 is made by (a) a person who did not have a spouse or common-law partner immediately before a particular month in the payment period but has a spouse or common-law partner at the end of that month, (b) a person in respect of whom a direction is made under subsection (3) based on paragraph (3)(b) who no longer meets the conditions set out in that paragraph, or (c) a person described in subsection (4.1) who ceases to be separated from the person's spouse, the calculation of the supplement shall be made, for any month after the month in which the person began to have a spouse or common-law partner, as though the person had a spouse or common-law partner on the last day of the previous payment period. Formal term: paymentPeriodStart > 199906 and (gainedPartner or ceasedToMeet3b or ceasedToBeSeparated) and monthAfterTrigger.",
+    "fr": "The French says 'le supplément à verser à compter du mois suivant celui où elle devient époux ou conjoint de fait est calculé comme si cette personne avait eu un époux ou conjoint de fait le dernier jour de la période de paiement précédente : a) une personne qui devient l'époux ou conjoint de fait d'une autre au cours de la période de paiement; b) une personne qui est visée par un ordre fondé sur l'alinéa (3)b) mais ne satisfait plus aux conditions prévues à cet alinéa; c) la personne visée au paragraphe (4.1) qui reprend la vie commune au cours d'une période de paiement'.",
+    "joint": "Both versions change the calculation from the month after the person comes to have a spouse or common-law partner, in three cases. 'For any month after the month' and 'à compter du mois suivant' name the same months."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "paymentPeriodStart is the first month of the payment period, written YYYYMM. A payment period begins on the first day of a month, so it commences after June 30, 1999 exactly when its first month is July 1999 or later."
+  ],
+  "unresolved": [
+    "The text counts from the month in which the person 'began to have' a spouse or common-law partner. For paragraphs (b) and (c) the person had one all along, and the rule reads the month as the month of the triggering change. The text does not say so.",
+    "English paragraph (a) compares the time immediately before a month with the end of that month. French says the person 'devient' a spouse or common-law partner during the payment period.",
+    "The recalculated supplement. The evaluator reports only that the changed basis applies."
+  ],
+  "authorities": []
+}

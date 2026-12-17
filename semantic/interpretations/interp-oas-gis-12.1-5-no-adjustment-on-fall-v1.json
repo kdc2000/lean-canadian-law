@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-12.1-5-no-adjustment-on-fall-v1",
+  "provision": "Old Age Security Act s. 12.1(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:12.1(5)",
+      "language": "en",
+      "text": "Effect of reduction in Consumer Price Index(5)If, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter,(a)no adjustment to the amount determined for A shall be made under subsection (3) in respect of that payment quarter; and(b)no adjustment to the amount determined for A shall be made under subsection (3) in respect of any subsequent payment quarter until, in relation to a subsequent payment quarter, the Consumer Price Index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the Consumer Price Index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a), in which case the second adjustment quarter that relates to the payment quarter referred to in that paragraph is deemed to be the second adjustment quarter that relates to that subsequent payment quarter.",
+      "sha256": "b949a33e855d4ff79b3c4807c0d757df120d5d580b1e817a2ac884c039d55e1e"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:12.1(5)",
+      "language": "fr",
+      "text": "Baisse de l’indice(5)Si, pour un trimestre de paiement donné, l’indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles ci-après s’appliquent :a)la somme visée à l’élément A n’est pas rajustée pour le trimestre de paiement en question;b)le rajustement ne commence que pour le trimestre de paiement où l’indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l’alinéa a), ce second trimestre de rajustement étant réputé constituer le second trimestre de rajustement par rapport au trimestre de paiement où commence le rajustement.",
+      "sha256": "1604187645788c7f3e53ec4f58cfb5f0612ab8a1ca30c540160b4d6faae5ff28"
+    }
+  ],
+  "readings": {
+    "en": "If, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter, (a) no adjustment to the amount determined for A shall be made under subsection (3) in respect of that payment quarter; and (b) no adjustment to the amount determined for A shall be made under subsection (3) in respect of any subsequent payment quarter until the index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a). Formal term: firstQuarterIndexLower.",
+    "fr": "The French says 'Si, pour un trimestre de paiement donné, l'indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles ci-après s'appliquent : a) la somme visée à l'élément A n'est pas rajustée pour le trimestre de paiement en question'.",
+    "joint": "Both versions stop the indexation of the amount A for a quarter in which the index fell and keep it stopped until the index passes the level it fell from. The generated rule carries the fall as one finding."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "The comparison of the two indices is supplied as one finding. The evaluator does not read the index values."
+  ],
+  "unresolved": [
+    "Paragraph (b), which keeps the adjustment stopped in later quarters. The evaluator reports only the fall in the quarter in question.",
+    "The index values and the two adjustment quarters.",
+    "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+  ],
+  "authorities": []
+}

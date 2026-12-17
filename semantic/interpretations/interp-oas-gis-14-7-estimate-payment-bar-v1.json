@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-14-7-estimate-payment-bar-v1",
+  "provision": "Old Age Security Act s. 14(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:14(7)",
+      "language": "en",
+      "text": "Where statement filed under subsection (2), (3) or (4)(7)Where under subsection (2), (3) or (4) a statement of estimated income is filed by an applicant or an applicant’s spouse or common-law partner, no supplement calculated on the basis of that statement may be paid to the applicant for any month in the current payment period before(a)the month immediately following the month shown in the statement as the month in which the applicant or the applicant’s spouse or common-law partner, as the case may be, ceased to hold the office or employment or ceased to carry on the business, or(b)the month shown in the statement as the month in which the applicant or the applicant’s spouse or common-law partner, as the case may be, suffered the loss of income due to termination or reduction of pension income,whichever is applicable.",
+      "sha256": "baa6d918d49b405c8a7c5cd6a3d076231158d5c705dc4bc348d0c48deb5ac273"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:14(7)",
+      "language": "fr",
+      "text": "Déclaration produite en vertu du par. (2), (3) ou (4)(7)La production de la déclaration de revenu estimatif visée aux paragraphes (2), (3) ou (4) par le demandeur ou son époux ou conjoint de fait ne donne lieu, en ce qui concerne le premier, à aucun supplément quant aux mois suivants de la période de paiement en cours :a)en cas de cessation d’activité, le mois où celle-ci, selon la déclaration, a eu lieu et les mois précédents;b)en cas de perte de revenu consécutive à la suppression ou à la réduction du revenu perçu au titre du régime de pension, les mois précédant, selon la déclaration, le mois au cours duquel la perte a été subie.",
+      "sha256": "d31e8df3636439911689a542637d995918ed32ddae4260adbbbaa7b436351530"
+    }
+  ],
+  "readings": {
+    "en": "Where under subsection (2), (3) or (4) a statement of estimated income is filed by an applicant or an applicant's spouse or common-law partner, no supplement calculated on the basis of that statement may be paid to the applicant for any month in the current payment period before (a) the month immediately following the month shown in the statement as the month in which the person ceased to hold the office or employment or ceased to carry on the business, or (b) the month shown in the statement as the month in which the person suffered the loss of income due to termination or reduction of pension income, whichever is applicable. Formal term: statementFiled and (beforeMonthAfterCessation or beforeMonthOfLoss).",
+    "fr": "The French says 'ne donne lieu, en ce qui concerne le premier, à aucun supplément quant aux mois suivants de la période de paiement en cours : a) en cas de cessation d'activité, le mois où celle-ci, selon la déclaration, a eu lieu et les mois précédents; b) en cas de perte de revenu', 'les mois précédant, selon la déclaration, le mois au cours duquel la perte a été subie'.",
+    "joint": "Both versions bar a supplement based on the estimate for the early months of the current payment period. For a cessation the barred months run up to and including the month of cessation. For a loss of pension income they are the months before the month of loss. English counts 'before the month immediately following' and French counts the month of cessation 'et les mois précédents'. These are the same months."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+  ],
+  "unresolved": [
+    "'Whichever is applicable' ties paragraph (a) to a cessation statement and paragraph (b) to a loss statement. The generated rule accepts either month finding with any statement.",
+    "That the month is in the current payment period, and that the supplement is the one calculated on the statement.",
+    "The months shown in the statement, which are supplied through the two findings."
+  ],
+  "authorities": []
+}

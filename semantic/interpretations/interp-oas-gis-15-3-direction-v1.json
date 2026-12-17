@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-15-3-direction-v1",
+  "provision": "Old Age Security Act s. 15(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:15(3)",
+      "language": "en",
+      "text": "Direction by Minister where no statement filed by spouse or common-law partner or where spouses or common-law partners living apart(3)Where an application for a supplement in respect of any payment period has been made by a person, the Minister may, after any investigation of the circumstances that the Minister considers necessary, direct that the application be considered and dealt with as though the person did not have a spouse or common-law partner on the last day of the previous payment period, in any case where(a)no application or statement as described in subsection (2) has been filed by or received from the spouse or common-law partner of the person and no estimate of the income of the spouse or common-law partner of the person has been made under subsection 14(1.1); or(b)the Minister is satisfied that the person, as a result of circumstances not attributable to the person or the spouse or common-law partner, was not living with the spouse or common-law partner in a dwelling maintained by the person or the spouse or common-law partner at the time the application was made.",
+      "sha256": "ec3e5fb78c0ccb3f51d73028913c32205c815726919bd5ac72e43035261ea58b"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:15(3)",
+      "language": "fr",
+      "text": "Ordre du ministre(3)Le ministre peut, après l’enquête qu’il estime nécessaire sur les circonstances, ordonner que la demande soit considérée comme présentée par une personne sans époux ou conjoint de fait le dernier jour de la période de paiement précédente dans l’un ou l’autre des cas suivants :a)la demande ou la déclaration visées au paragraphe (2) n’ont pas été transmises par l’époux ou conjoint de fait ou reçues de lui et son revenu n’a pas été estimé en application du paragraphe 14(1.1);b)lui-même est convaincu que le demandeur, par suite de circonstances indépendantes de sa volonté et de celle de son époux ou conjoint de fait, n’habitait pas, à la date de la demande, avec celui-ci dans un logement entretenu par l’un ou l’autre.",
+      "sha256": "5a4b09bbfca558a9823b40b1d5c4b13094fef44534a2c514aec35f6abfd1341e"
+    }
+  ],
+  "readings": {
+    "en": "Where an application for a supplement in respect of any payment period has been made by a person, the Minister may, after any investigation of the circumstances that the Minister considers necessary, direct that the application be considered and dealt with as though the person did not have a spouse or common-law partner on the last day of the previous payment period, in any case where (a) no application or statement as described in subsection (2) has been filed by or received from the spouse or common-law partner and no estimate of their income has been made under subsection 14(1.1); or (b) the Minister is satisfied that the person, as a result of circumstances not attributable to the person or the spouse or common-law partner, was not living with the spouse or common-law partner in a dwelling maintained by either at the time the application was made. Formal term: applicationMade and ((not statementFiled and not applicationReceived and not incomeEstimated) or involuntarilyApart).",
+    "fr": "The French says 'Le ministre peut, après l'enquête qu'il estime nécessaire sur les circonstances, ordonner que la demande soit considérée comme présentée par une personne sans époux ou conjoint de fait le dernier jour de la période de paiement précédente dans l'un ou l'autre des cas suivants : a) la demande ou la déclaration visées au paragraphe (2) n'ont pas été transmises par l'époux ou conjoint de fait ou reçues de lui et son revenu n'a pas été estimé', 'b) lui-même est convaincu que le demandeur, par suite de circonstances indépendantes de sa volonté et de celle de son époux ou conjoint de fait, n'habitait pas, à la date de la demande, avec celui-ci dans un logement entretenu par l'un ou l'autre'.",
+    "joint": "Both versions open the direction in two cases: nothing has come from or been estimated for the spouse or common-law partner, or the two were living apart for reasons neither could help when the application was made. The reference states paragraph (a) as three things that have not happened. The generated rule negates their disjunction, and the proof shows these agree."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+  ],
+  "unresolved": [
+    "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+    "The investigation of the circumstances that the Minister considers necessary, which comes before a direction. The rule has no finding for it.",
+    "What makes circumstances 'not attributable' to either person, and what a dwelling maintained by one of them is. These sit inside the Minister's satisfaction, which is supplied."
+  ],
+  "authorities": []
+}

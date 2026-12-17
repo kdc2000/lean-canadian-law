@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-17-payment-in-arrears-exception-v1",
+  "provision": "Old Age Security Act s. 17",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:17",
+      "language": "en",
+      "text": "Payment of supplement to be made in arrears17Payment of a supplement for any month shall be made in arrears at the end of the month, except that where payment of a supplement in respect of months in any payment period is approved after the end of the month for which the first payment of the supplement may be made, payments of the supplement for the month in which payment of the supplement is approved and for months before that month may be made at the end of that month or at the end of the month immediately after that month.R.S., 1985, c. O-9, s. 17; 1998, c. 21, s. 112(E)",
+      "sha256": "21e22bb1e57d31d932e5ed80702bd32f5175deabc71482a90c3783aeb33d5742"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:17",
+      "language": "fr",
+      "text": "Paiement à terme échu17Le versement du supplément se fait mensuellement à terme échu; si l’agrément de la demande de supplément intervient après la fin du mois pour lequel pourrait être effectué le premier versement, les paiements pour le mois d’agrément et pour ceux qui le précèdent peuvent être faits à la fin de ce mois ou du mois suivant.L.R. (1985), ch. O-9, art. 17; 1998, ch. 21, art. 112(A)",
+      "sha256": "a803a3862be1f9ee41a735934544120770b462da0eae9ef1529b99c0b99e97d3"
+    }
+  ],
+  "readings": {
+    "en": "Payment of a supplement for any month shall be made in arrears at the end of the month, except that where payment of a supplement in respect of months in any payment period is approved after the end of the month for which the first payment of the supplement may be made, payments of the supplement for the month in which payment of the supplement is approved and for months before that month may be made at the end of that month or at the end of the month immediately after that month. Formal term: approvedAfterEndOfFirstPayableMonth.",
+    "fr": "The French says 'Le versement du supplément se fait mensuellement à terme échu; si l'agrément de la demande de supplément intervient après la fin du mois pour lequel pourrait être effectué le premier versement, les paiements pour le mois d'agrément et pour ceux qui le précèdent peuvent être faits à la fin de ce mois ou du mois suivant'.",
+    "joint": "Both versions pay the supplement in arrears at the end of each month and make one exception for a late approval. The generated rule is true when the exception applies."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+  ],
+  "unresolved": [
+    "The general rule of payment in arrears. The evaluator reports only the exception.",
+    "Which months the late payments cover and at which month end they are made.",
+    "English speaks of approval of payment. French speaks of 'l'agrément de la demande'.",
+    "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+  ],
+  "authorities": []
+}

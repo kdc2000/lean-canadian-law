@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-11-3.1-waiver-at-65-v1",
+  "provision": "Old Age Security Act s. 11(3.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:11(3.1)",
+      "language": "en",
+      "text": "Waiver of application(3.1)The Minister may, in respect of a person, waive the requirement referred to in subsection (2) for an application for payment of a supplement for any month or months in a payment period if, on the day on which the person attains 65 years of age, the Minister is satisfied, based on information available to him or her under this Act, that the person is qualified under this section for the payment of a supplement.",
+      "sha256": "1e54963432a224bc17f8801287bbefa33db6ec3f18233686054a4aa9046605c2"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:11(3.1)",
+      "language": "fr",
+      "text": "Dispense(3.1)Le ministre peut dispenser une personne de l’obligation prévue au paragraphe (2) de présenter une demande de supplément pour un ou plusieurs mois compris dans une période de paiement si, le jour où la personne atteint l’âge de soixante-cinq ans, il est convaincu, d’après les renseignements dont il dispose en vertu de la présente loi, qu’elle a droit au versement du supplément en vertu du présent article.",
+      "sha256": "cd597e200a522e7479173d61d4af4dc586fe3659d5e03001db4ff408bc485873"
+    }
+  ],
+  "readings": {
+    "en": "The Minister may, in respect of a person, waive the requirement referred to in subsection (2) for an application for payment of a supplement for any month or months in a payment period if, on the day on which the person attains 65 years of age, the Minister is satisfied, based on information available to him or her under this Act, that the person is qualified under this section for the payment of a supplement. Formal term: age >= 65 and ministerSatisfiedAt65.",
+    "fr": "The French says 'si, le jour où la personne atteint l'âge de soixante-cinq ans, il est convaincu, d'après les renseignements dont il dispose en vertu de la présente loi, qu'elle a droit au versement du supplément en vertu du présent article'.",
+    "joint": "Both versions open the waiver when the Minister is satisfied, on the day the person attains 65, that the person qualifies. The rule asks for that finding and for the person to have reached 65."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "ageYears is the person's age in completed years at the time in question. An age of 0 means none was supplied."
+  ],
+  "unresolved": [
+    "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+    "The Minister's satisfaction is fixed on the day the person attains 65. The evaluator tests that 65 has been reached and takes the timing of the satisfaction from the finding.",
+    "Subsections (3.4) and (3.5), under which the person may decline the waiver and the Minister may require an application after all."
+  ],
+  "authorities": []
+}
