@@ -57,6 +57,8 @@ REQUIRED = {
     "calaw-oas-5-8-cancellation-of-waiver",
     "calaw-oas-5.1-1-withdrawal",
     "calaw-oas-5.1-2-withdrawn-application",
+    "calaw-oas-2-first-adjustment-quarter",
+    "calaw-oas-2-second-adjustment-quarter",
     "calaw-cc-222-6-changes",
     "calaw-cwb-122.7-3a",
     "calaw-cwb-122.7-3b",

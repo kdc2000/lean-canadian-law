@@ -13,6 +13,10 @@ Each theorem states that the findings the pinned text names are
 exactly the findings the generated rule requires, no more and no
 fewer. That is the whole of what is proved for these rules. Whether a
 finding is true of a real person is not formalized.
+
+The last section covers the two adjustment-quarter definitions of
+s. 2, whose typed condition is that the payment quarter is one of the
+four listed.
 -/
 namespace CaLaw.Semantics.OasFindings
 
@@ -175,5 +179,36 @@ theorem withdrawnApplication_iff (c : OasPensionCase) :
     withdrawnApplicationReference c ↔ evalRuleOasPensionCond rule_OASP_5_1_2 c = true := by
   simp [withdrawnApplicationReference, found, evalRuleOasPensionCond, rule_OASP_5_1_2,
     evalOasPensionCond, oasPensionFactHolds, and_assoc]
+
+/-! ## Section 2: first and second adjustment quarters
+
+The two generated rules carry the four three-month periods as prose.
+Their typed condition is only that the payment quarter is one of the
+four the definitions list, and that is all that is proved here. -/
+
+/-- Reference only: the payment quarter commences on the first day of
+    April, July, October or January, the four cases each definition
+    lists. -/
+def quarterCommencesOnListedDay (c : OasPensionCase) : Prop :=
+  c.paymentQuarter = .april ∨ c.paymentQuarter = .july ∨
+    c.paymentQuarter = .october ∨ c.paymentQuarter = .january
+
+theorem firstAdjustmentQuarter_iff (c : OasPensionCase) :
+    quarterCommencesOnListedDay c ↔
+      evalRuleOasPensionCond rule_OASP_2_FIRST_ADJ_Q c = true := by
+  cases h : c.paymentQuarter <;>
+    simp [quarterCommencesOnListedDay, evalRuleOasPensionCond, rule_OASP_2_FIRST_ADJ_Q,
+      evalOasPensionCond, h]
+
+theorem secondAdjustmentQuarter_iff (c : OasPensionCase) :
+    quarterCommencesOnListedDay c ↔
+      evalRuleOasPensionCond rule_OASP_2_SECOND_ADJ_Q c = true := by
+  cases h : c.paymentQuarter <;>
+    simp [quarterCommencesOnListedDay, evalRuleOasPensionCond, rule_OASP_2_SECOND_ADJ_Q,
+      evalOasPensionCond, h]
+
+example : evalRuleOasPensionCond rule_OASP_2_FIRST_ADJ_Q { paymentQuarter := .july } = true := by
+  decide
+example : evalRuleOasPensionCond rule_OASP_2_SECOND_ADJ_Q { } = false := by decide
 
 end CaLaw.Semantics.OasFindings

@@ -3596,5 +3596,85 @@
     "route": "C",
     "dependencies": [],
     "expected_scope": "Section 5.1(2): the bar on using a withdrawn application to determine eligibility after the withdrawal, on three supplied findings. True means the bar applies."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-2-first-adjustment-quarter",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-2-adjustment-quarters-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.quarterCommencesOnListedDay c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_2_FIRST_ADJ_Q c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month in which the payment quarter commences": "c.paymentQuarter"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.firstAdjustmentQuarter_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, first adjustment quarter: the definition applies when the payment quarter commences on the first day of April, July, October or January. Not which three-month period results."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-2-second-adjustment-quarter",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "591b01764ff1d1437955d7f33b9b6450464be83d36bc03d959d01ebb768b45ef",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2",
+        "revision": "855cdfc",
+        "sha256": "a4fbb7d11f357af6c70cb33d722521e509a4587081f3b0b1b7d1b5e719d3f05b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-2-adjustment-quarters-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.quarterCommencesOnListedDay c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_2_SECOND_ADJ_Q c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "month in which the payment quarter commences": "c.paymentQuarter"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.secondAdjustmentQuarter_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2, second adjustment quarter: the definition applies when the payment quarter commences on the first day of April, July, October or January. Not which three-month period results."
   }
 ]
