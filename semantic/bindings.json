@@ -3065,5 +3065,536 @@
     "route": "C",
     "dependencies": [],
     "expected_scope": "Section 7.1(4): whether a month is excluded from the deferral increase, by date, by the month of attaining 70 or by a supplied finding under paragraph (c). True means the month does not count. Not the count of months or the increase."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-2.1-1-full-amount",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(1)",
+        "revision": "855cdfc",
+        "sha256": "4f70c5a189c9239e64878920a6ad486be6ee2a9f54d42246952f53196507e557",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:2.1(1)",
+        "revision": "855cdfc",
+        "sha256": "1ab13c3d1f9e3f29f2004baaa997f5adff961d3e8381e29f2505bc360b6d7b2c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-2.1-1-full-amount-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.fullAmountReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_2_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "amount calculated in accordance with section 7": "c.facts.contains .fullPensionCalculatedUnderSection7",
+      "amount not increased under subsection 7.1(1) or (2)": "c.facts.contains .fullAmountExcludesS7_1DeferralIncrease"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.fullAmount_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 2.1(1): an amount is 'the amount of a full monthly pension' when it is calculated under section 7 and not increased under subsection 7.1(1) or (2), on two supplied findings. Not the amount."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-1a-pensioner-1977",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "c92e9b4abf2bbc3c3c830e03f6caf3152793ad14624eb491c762c5bed7207cc1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(1)",
+        "revision": "855cdfc",
+        "sha256": "5b36b9052f4530b92112daaf0a7d1a3de4c3f539860e72a52d167af272be522f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-1a-pensioner-1977-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.pensioner1977Reference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_1A c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "was a pensioner on July 1, 1977": "c.facts.contains .wasPensionerOn19770701"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.pensioner1977_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(1)(a): a full pension for a person who was a pensioner on July 1, 1977, on that one supplied finding. Not the rest of the Act."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-3-5-later-residence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:3(5)",
+        "revision": "855cdfc",
+        "sha256": "266a00188567637670e40270aa85f61b131943f39fede5e8e78aae35209b2331",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:3(5)",
+        "revision": "855cdfc",
+        "sha256": "0ad11899723655f29027f98582bacf1bf540a8814f07c7372c9ddc9e7e62dd38",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-3-5-later-residence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.laterResidenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_3_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "application for a partial monthly pension has been approved": "c.facts.contains .partialPensionApplicationApproved",
+      "the increase is on the basis of periods of residence after approval": "c.facts.contains .increaseBasedOnPostApprovalResidence"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.laterResidence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 3(5): the bar on increasing an approved partial pension on the basis of later residence, on two supplied findings. True means the bar applies."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-4-2-legal-residence-regulations",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:4(2)",
+        "revision": "855cdfc",
+        "sha256": "072cd8f3a28d133d36905eba8242897db18a5b09fd3b627acae6db64de2a0c26",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:4(2)",
+        "revision": "855cdfc",
+        "sha256": "1717b74053021b0cab47827c79fb0fc7c41ec0670e601f37ddc4575b6383503a",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-4-2-legal-residence-regulations-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.legalResidenceRegulationsReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "regulations are made for the purposes of subsection (1)": "c.facts.contains .regulationsMadeForS4_1Purposes"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.legalResidenceRegulations_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 4(2): the power to make regulations on legal residence is used for the purposes of subsection (1), on that one supplied finding. Not the regulations."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-4.1-presumption",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "cc491f428013201595771e099a5d4a7fb1d67b72158faf116d185e9e37a29914",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "bd513ce84eb541532890b86fd64cea84d87e480194770aa1e1ca56762627e852",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-4.1-presumption-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.presumptionReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "Minister intends to waive the application under subsection 5(4)": "c.facts.contains .ministerIntendsToWaiveApplicationUnderS5_4",
+      "information available includes the prescribed information": "c.facts.contains .availableInfoIncludesPrescribedInfo",
+      "no evidence to the contrary": "c.facts.contains .noEvidenceToTheContrary"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.presumption_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 4.1: the presumption is in effect when the Minister intends to waive the application, holds the prescribed information and there is no evidence to the contrary, on three supplied findings. Not what is presumed."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-2-deemed-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(2)",
+        "revision": "855cdfc",
+        "sha256": "fe80b7037df08609740e9d2f697f5ea5f67c9dcd0ae3716668c1f8f814f69be8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(2)",
+        "revision": "855cdfc",
+        "sha256": "c77adb6f0ed88b2ffff1d4d1f60a3ff5453c566732c77cf715ace49f8cbd3811",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-2-deemed-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.deemedApplicationReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "an allowance ceases to be payable to the person": "c.facts.contains .allowanceCeasedPayableUnderPartIII",
+      "it ceases by reason of the person having reached 65": "c.facts.contains .cessationByReasonOfAttaining65"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.deemedApplication_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(2): the power to deem an application made and approved arises when an allowance ceases because the person reached 65, on two supplied findings. Not the effect of the deeming."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-4-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(4)",
+        "revision": "855cdfc",
+        "sha256": "33f4df0a0282997f15260fdea685bd112ba513868fb06d94f215d67d3dabe8c1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(4)",
+        "revision": "855cdfc",
+        "sha256": "63303a585df3b759e6887d5c2210e6c693e8a6dfeb768888592e454d5957f6a2",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-4-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.waiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the waiver is made on the day the person attains 65": "c.facts.contains .waiverExercisedOnDayAttains65",
+      "on that day the Minister is satisfied the person is qualified": "c.facts.contains .ministerSatisfiedOnDayAttains65OfQualification"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.waiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(4): the waiver of the application requirement, made on the day the person attains 65 with the Minister satisfied on that day, on two supplied findings. Not whether the person is qualified."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-5-notice-of-intent",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(5)",
+        "revision": "855cdfc",
+        "sha256": "0c1d100fb6e0aa309235a87708df61215c56239e67e6b025a539c8da71790ffe",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(5)",
+        "revision": "855cdfc",
+        "sha256": "264d90ce86cff1b910fc029419d36662c1fb2e7989ebd8b0dc9e638207b00766",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-5-notice-of-intent-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.noticeOfIntentReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_5 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "Minister intends to waive the requirement for an application": "c.facts.contains .ministerIntendsToWaiveApplicationUnderS5_4"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.noticeOfIntent_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(5): the Minister's duty to notify arises when the Minister intends to waive the application, on that one supplied finding. Not the content of the notice."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-6-inaccuracies",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(6)",
+        "revision": "855cdfc",
+        "sha256": "39c0605d4b61644af41d1c9d8d0e64a7c4e011c96a1aa9724c2d38a35c4e0324",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(6)",
+        "revision": "855cdfc",
+        "sha256": "c13a8500d7f05e051f25085cad8b1f558d201b756f89b0a4a99888003655fb95",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-6-inaccuracies-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.inaccuraciesReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_6 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "it is before the day the person attains 65": "c.facts.contains .beforeDayAttains65",
+      "the information provided under subsection (5) has inaccuracies": "c.facts.contains .inaccuraciesInMinisterInfoUnderS5_5"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.inaccuracies_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(6): the person's duty to correct inaccuracies is live before the day the person attains 65 when the Minister's information has inaccuracies, on two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-7-declining-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(7)",
+        "revision": "855cdfc",
+        "sha256": "13b115f4a3d1a42a964c0e3e2bf74843b3bb7d584a09beb098ca8191f76419aa",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(7)",
+        "revision": "855cdfc",
+        "sha256": "36898ab8b8ccd61f15f9f68f67f3dbf4f5a6be2658c201b51d66dffd9b2f3afe",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-7-declining-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.decliningWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_7 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "it is before the day the person attains 65": "c.facts.contains .beforeDayAttains65",
+      "the person notifies the Minister in writing of the decision to decline": "c.facts.contains .personDeclinesWaiverInWriting"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.decliningWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(7): a waiver is declined when the person gives written notice before the day the person attains 65, on two supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5-8-cancellation-of-waiver",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5(8)",
+        "revision": "855cdfc",
+        "sha256": "8c377b317c6a55fcf5b2254ad26c81b37ea8d64ef1edace4fc55755ff2194e8e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5(8)",
+        "revision": "855cdfc",
+        "sha256": "6955fa60ef03ce8c6e80769231a04eeb537b9a1d263e50ad20ded9946a2a8e91",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5-8-cancellation-of-waiver-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.cancellationOfWaiverReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_8 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "it is before the day the person attains 65": "c.facts.contains .beforeDayAttains65"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.cancellationOfWaiver_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5(8): the Minister's power to require an application is available before the day the person attains 65, on that one supplied finding. Not the duty to notify that follows."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5.1-1-withdrawal",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5.1(1)",
+        "revision": "855cdfc",
+        "sha256": "554232ef0e0271cb63ba98ec82fc2268f9da3a810904e03b55ba74f8043be970",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5.1(1)",
+        "revision": "855cdfc",
+        "sha256": "97cd3c763c565ee1bf03092d91c425f59b19c4cd1afdbff8e133890c4aeff420",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5.1-1-withdrawal-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.withdrawalReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "written notice of withdrawal is given to the Minister": "c.facts.contains .writtenWithdrawalNoticeGivenToMinister",
+      "the notice is given before payment of the pension commences": "c.facts.contains .beforePensionPaymentCommences"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.withdrawal_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5.1(1): an application is withdrawn by written notice to the Minister given before payment commences, on two supplied findings. Not when payment commences."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-5.1-2-withdrawn-application",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:5.1(2)",
+        "revision": "855cdfc",
+        "sha256": "ed45f17de852b7916ee197798936414aeee16bf9654eda1f21a13d76b7c9c853",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:5.1(2)",
+        "revision": "855cdfc",
+        "sha256": "dc06adb3209a1a76fd9c149c6321f57baad8b0755c97dd5c345e8af58daf819c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-5.1-2-withdrawn-application-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.withdrawnApplicationReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_5_1_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the application was withdrawn under subsection (1)": "c.facts.contains .applicationWithdrawnUnderS5_1_1",
+      "the use is after the withdrawal": "c.facts.contains .proposedUseAfterWithdrawal",
+      "the use is to determine the applicant's eligibility for a pension": "c.facts.contains .useIsEligibilityDetermination"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.withdrawnApplication_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 5.1(2): the bar on using a withdrawn application to determine eligibility after the withdrawal, on three supplied findings. True means the bar applies."
   }
 ]

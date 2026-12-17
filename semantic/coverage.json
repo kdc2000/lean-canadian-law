@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 60,
-    "bindings": 62
+    "verified": 73,
+    "bindings": 75
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -47,7 +47,7 @@
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
-      "verified": 22
+      "verified": 35
     },
     "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)": {
       "encoded": 65,
@@ -947,7 +947,7 @@
       "act": "Old Age Security Act (O-9)",
       "block": "oas-pension-eligibility-amount",
       "encoded": 48,
-      "verified": 22
+      "verified": 35
     },
     {
       "act": "Old Age Security Act (O-9)",
@@ -1758,6 +1758,177 @@
         "Paragraph (c) itself: whether the pension would not be paid under subsection 5(3) or would be suspended under subsection 9(1) or (3). English frames it as 'if the person were a pensioner' and French as 'dans le cas d'un pensionné'. The finding is supplied, so the proof does not turn on the difference.",
         "How the month in which a person attains 70 is determined from a date of birth.",
         "The count of deferral months and the increase itself, which subsections (1) and (2) give."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-2.1-1-full-amount",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-2.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 2.1(1): an amount is 'the amount of a full monthly pension' when it is calculated under section 7 and not increased under subsection 7.1(1) or (2), on two supplied findings. Not the amount.",
+      "unresolved": [
+        "The calculation under section 7 and the deferral increases under section 7.1, which are separate rules.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-1a-pensioner-1977",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(1)(a): a full pension for a person who was a pensioner on July 1, 1977, on that one supplied finding. Not the rest of the Act.",
+      "unresolved": [
+        "The opening words 'Subject to this Act and the regulations', which bring in the rest of the Act, including sections 4 and 5.",
+        "'May be paid' in English against 'est payable' in French. The proof covers who qualifies, not whether payment is a discretion or an entitlement.",
+        "Who was a pensioner on July 1, 1977.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-3-5-later-residence",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-3-5",
+      "competing": [
+        "French 'ne peuvent influer sur le montant' reaches any effect on the amount. English bars only an increase. The rule and the proof follow the English."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 3(5): the bar on increasing an approved partial pension on the basis of later residence, on two supplied findings. True means the bar applies.",
+      "unresolved": [
+        "Whether an increase rests on residence after approval.",
+        "Increases on other grounds, such as indexation or the increase at 75, which the subsection does not bar.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-4-2-legal-residence-regulations",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 4(2): the power to make regulations on legal residence is used for the purposes of subsection (1), on that one supplied finding. Not the regulations.",
+      "unresolved": [
+        "The regulations themselves and what they say legal residence means.",
+        "English 'respecting the meaning of legal residence' against French 'définir ... résident légal'.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-4.1-presumption",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-4.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 4.1: the presumption is in effect when the Minister intends to waive the application, holds the prescribed information and there is no evidence to the contrary, on three supplied findings. Not what is presumed.",
+      "unresolved": [
+        "Which requirements are presumed met. The evaluator reports that the presumption is in effect, not its content.",
+        "What the prescribed information is, and what counts as evidence to the contrary.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-2-deemed-application",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(2): the power to deem an application made and approved arises when an allowance ceases because the person reached 65, on two supplied findings. Not the effect of the deeming.",
+      "unresolved": [
+        "The allowance and when it ceases to be payable, which Part III governs.",
+        "The effect of the deeming, including the day on which the application is deemed made and approved.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-4-waiver",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-4",
+      "competing": [
+        "English ties 'on the day on which a person attains 65 years of age' to the waiver. French ties 'le jour où la personne atteint l'âge de soixante-cinq ans' to the Minister being satisfied. The rule requires both on that day and the proof follows the rule. A reading that required only one of them would be wider."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(4): the waiver of the application requirement, made on the day the person attains 65 with the Minister satisfied on that day, on two supplied findings. Not whether the person is qualified.",
+      "unresolved": [
+        "The difference between the two versions on what must happen on the day the person attains 65. See the competing reading recorded for this binding.",
+        "Whether the person is in fact qualified under subsection 3(1) or (2). The condition is the Minister's satisfaction.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-5-notice-of-intent",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(5): the Minister's duty to notify arises when the Minister intends to waive the application, on that one supplied finding. Not the content of the notice.",
+      "unresolved": [
+        "The content of the duty: written notice and the information to be provided. The evaluator reports that the duty arises.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-6-inaccuracies",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-6",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(6): the person's duty to correct inaccuracies is live before the day the person attains 65 when the Minister's information has inaccuracies, on two supplied findings.",
+      "unresolved": [
+        "The consequence of not filing the statement.",
+        "Whether the information has inaccuracies.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-7-declining-waiver",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-7",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(7): a waiver is declined when the person gives written notice before the day the person attains 65, on two supplied findings.",
+      "unresolved": [
+        "English makes written notice the way of declining. French states it as what the person does on declining. The rule requires the notice under either reading.",
+        "The effect of declining on a later application.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5-8-cancellation-of-waiver",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5-8",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5(8): the Minister's power to require an application is available before the day the person attains 65, on that one supplied finding. Not the duty to notify that follows.",
+      "unresolved": [
+        "The duty to notify the person in writing once the power is used. The evaluator reports only that the power is available.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5.1-1-withdrawal",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5.1(1): an application is withdrawn by written notice to the Minister given before payment commences, on two supplied findings. Not when payment commences.",
+      "unresolved": [
+        "When payment of the pension commences, which section 8 governs.",
+        "Cancellation after payment has commenced, which section 9.3 governs.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-5.1-2-withdrawn-application",
+      "block": "oas-pension-eligibility-amount",
+      "rule": "OASP-5.1-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 5.1(2): the bar on using a withdrawn application to determine eligibility after the withdrawal, on three supplied findings. True means the bar applies.",
+      "unresolved": [
+        "Whether the withdrawal under subsection (1) was valid, which is a separate rule.",
+        "Other uses of a withdrawn application, which the subsection does not bar.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
       ]
     }
   ]

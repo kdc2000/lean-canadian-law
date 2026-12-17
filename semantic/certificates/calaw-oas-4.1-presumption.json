@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasFindings.presumption_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-4.1-presumption",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasFindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "bef3deed63747e9c253ccd34e5774d7bb18f3c4604ffdeb3fc5831cd8e19711b",
+    "interpretation_sha256": "2c76c2a2e3ddd7927a51341f0ba4e8753473b504f70d03d8d07d1114c31025a9",
+    "declaration_fingerprint": "1ac8e75f77701ac18a469de8999448cab674f9add1c6706b4f79498d605dd105",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "27650e1a0f9a5a67d95f3458528bf9e4ef68800c9878b6ae9449203911e04515"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-4.1-presumption",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasFindings.presumption_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "e91ffb10390bd55d891799db5c99e4fe988d310288fff89c4de3b50e183cf7b3",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasFindings.presumption_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasFindings.presumptionReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-4.1-presumption",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "cc491f428013201595771e099a5d4a7fb1d67b72158faf116d185e9e37a29914",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:4.1",
+        "revision": "855cdfc",
+        "sha256": "bd513ce84eb541532890b86fd64cea84d87e480194770aa1e1ca56762627e852",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-4.1-presumption-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasFindings.presumptionReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionEligibilityAmount.rule_OASP_4_d1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "Minister intends to waive the application under subsection 5(4)": "c.facts.contains .ministerIntendsToWaiveApplicationUnderS5_4",
+      "information available includes the prescribed information": "c.facts.contains .availableInfoIncludesPrescribedInfo",
+      "no evidence to the contrary": "c.facts.contains .noEvidenceToTheContrary"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasFindings.presumption_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 4.1: the presumption is in effect when the Minister intends to waive the application, holds the prescribed information and there is no evidence to the contrary, on three supplied findings. Not what is presumed."
+  },
+  "envelope_id": "eb96245a2f6694c7af954d566dc79ecbe017d1121006361216f74befd51984ec"
+}
