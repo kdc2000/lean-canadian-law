@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasGisFindings.cancellationRequest_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-gis-18.2-1-request-for-cancellation",
+  "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+  "module": "CaLaw.Semantics.OasGisFindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasGisCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "9342625afa1ab611c51339d7c8df1ea8b735939f26a1e7853d26e53f38f221b7",
+    "interpretation_sha256": "c785437bc98123ac26a74f424917af75986aea95d09e086c8251abe8bdb666da",
+    "declaration_fingerprint": "615068cec985f1b951e4c5f2b17088760c145d8e995fb365a839e74d1aa83680",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d92f73a6736efa3788edf7117c51696ca48543e2aaccda8b81b638f2d43da94d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-gis-18.2-1-request-for-cancellation",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "theorem": "CaLaw.Semantics.OasGisFindings.cancellationRequest_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "feeb3c3cb1d24b5807c96a010831ab7299900042f96a87fdbc307c5774d4b0df",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasGisFindings.cancellationRequest_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasGisCase), (CaLaw.Semantics.OasGisFindings.cancellationRequestReference c) ↔ (CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-gis-18.2-1-request-for-cancellation",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasGisFindings",
+    "declaration": "CaLaw.Rules.evalRuleOasGisCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(1)",
+        "revision": "855cdfc",
+        "sha256": "22e51cf7e6e6fa9f7ae1acb067163d600fda9d97b0734689ed1681d09b075e9a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:18.2(1)",
+        "revision": "855cdfc",
+        "sha256": "735115ac74b7f6e032ca67ff7268ba19248bf9cba2639d1e0fae46e526471c14",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-gis-18.2-1-request-for-cancellation-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasGisCase",
+      "proposition": "CaLaw.Semantics.OasGisFindings.cancellationRequestReference c",
+      "target": "CaLaw.Rules.evalRuleOasGisCond CaLaw.Rules.OasGis.rule_OAS_18_2_1 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the request is made in the prescribed manner": "c.facts.contains .cancellationInPrescribedManner",
+      "the request is made within the prescribed time after payment of the supplement has commenced": "c.facts.contains .cancellationWithinPrescribedTimeAfterCommencement"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasGisFindings.cancellationRequest_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 18.2(1): a request for cancellation is open when it is made in the prescribed manner and within the prescribed time, on two supplied findings. Not the regulations."
+  },
+  "envelope_id": "ff9de421b3f2813512058e7d0348e1f515fe281e17f9acc9d28c06c50df5c9b3"
+}

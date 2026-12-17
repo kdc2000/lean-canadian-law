@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 124,
-    "bindings": 126
+    "verified": 148,
+    "bindings": 150
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -47,7 +47,7 @@
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
-      "verified": 86
+      "verified": 110
     },
     "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)": {
       "encoded": 65,
@@ -941,7 +941,7 @@
       "act": "Old Age Security Act (O-9)",
       "block": "oas-gis",
       "encoded": 105,
-      "verified": 29
+      "verified": 53
     },
     {
       "act": "Old Age Security Act (O-9)",
@@ -2604,6 +2604,328 @@
       "unresolved": [
         "English requires the notice 'forthwith in writing'. French has neither word.",
         "Which of the two notices is owed. The evaluator reports that one is, 'as the case may be'."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-2-income",
+      "block": "oas-gis",
+      "rule": "OAS-2-INCOME",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 2, income: an amount is income when it is computed under the Income Tax Act with the listed adjustments, on that one supplied finding. No adjustment is computed.",
+      "unresolved": [
+        "Every deduction and inclusion the paragraphs list. Several are separate rules of this block with formulas of their own, and they are not part of this binding.",
+        "Income under the Income Tax Act, which is outside this Act.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-11-1-supplement-payable",
+      "block": "oas-gis",
+      "rule": "OAS-11-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 11(1): a supplement may be paid to a pensioner for a month in a payment period, on two supplied findings. Not the rest of Part II.",
+      "unresolved": [
+        "The opening words, which bring in the rest of Part II and the regulations, including the application requirement and the limits of subsection (7).",
+        "'May be paid' in English against 'peut recevoir' in French. The proof covers who may receive a supplement, not whether payment is a discretion.",
+        "Who is a pensioner and what a payment period is, which are section 2 definitions.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-11-3.2-notice-of-intent",
+      "block": "oas-gis",
+      "rule": "OAS-11-3.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 11(3.2): the Minister's duty to notify arises when the Minister intends to waive the application under subsection (3.1), on that one supplied finding.",
+      "unresolved": [
+        "What the notice must contain and when it must be given.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-11-4-waiver-on-earlier-application",
+      "block": "oas-gis",
+      "rule": "OAS-11-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 11(4): the power to waive the application is open when an application was made for an earlier payment period, on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "Subsections (5) and (6), under which an application may be required again.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-12-4-no-adjustment-on-fall",
+      "block": "oas-gis",
+      "rule": "OAS-12-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 12(4): no supplement adjustment is made for a payment quarter in which the index for the first adjustment quarter is lower, on that one supplied finding. Not the later quarters of paragraph (b).",
+      "unresolved": [
+        "Paragraph (b), which keeps the adjustment stopped in later quarters and then deems an earlier quarter to be the second adjustment quarter. The evaluator reports only the fall in the quarter in question.",
+        "The index values and the two adjustment quarters.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-12.1-5-no-adjustment-on-fall",
+      "block": "oas-gis",
+      "rule": "OAS-12.1-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 12.1(5): no adjustment to the amount A is made for a payment quarter in which the index for the first adjustment quarter is lower, on that one supplied finding. Not the later quarters of paragraph (b).",
+      "unresolved": [
+        "Paragraph (b), which keeps the adjustment stopped in later quarters. The evaluator reports only the fall in the quarter in question.",
+        "The index values and the two adjustment quarters.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-1.01-waiver-of-statement",
+      "block": "oas-gis",
+      "rule": "OAS-14-1.01",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(1.01): the power to waive the statement of income is open when the information has been made available under the Act, on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "The deeming that follows a waiver. The evaluator reports only that the waiver is open.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-1.1-estimate-of-income",
+      "block": "oas-gis",
+      "rule": "OAS-14-1.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(1.1): the power to estimate income is open when the application has been waived under subsection 11(3.1) or (4), on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "Paragraph (b) reaches the partner's income only for an applicant described in subsection 15(2). The rule does not test that.",
+        "In French paragraph (b), 'ce dernier' can be read as the applicant or as the partner. English says the applicant.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-1.2-statement-after-estimate",
+      "block": "oas-gis",
+      "rule": "OAS-14-1.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(1.2): the power to require a statement of income is open when the person's income has been estimated under subsection (1.1), on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-2-additional-statement-retirement",
+      "block": "oas-gis",
+      "rule": "OAS-14-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(2): an additional statement of estimated income may be filed on a cessation in the current payment period, within two payment periods, on three supplied findings. Not the estimate.",
+      "unresolved": [
+        "How the estimated income is calculated, which is the total of the three amounts the subsection lists. The evaluator reports only that the statement may be filed.",
+        "That the person is the applicant, or the applicant's spouse or common-law partner who has filed a statement described in paragraph 15(2)(a). The rule does not test it.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-3-additional-statement-last-month",
+      "block": "oas-gis",
+      "rule": "OAS-14-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(3): an additional statement of estimated income for the following year may be filed on a cessation in the last month of the calendar year, within two payment periods, on three supplied findings. Not the estimate.",
+      "unresolved": [
+        "How the estimated income is calculated, which is the total of the three amounts the subsection lists. The evaluator reports only that the statement may be filed.",
+        "That the person is the applicant, or the applicant's spouse or common-law partner who has filed a statement described in paragraph 15(2)(a). The rule does not test it.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-4-additional-statement-pension-loss",
+      "block": "oas-gis",
+      "rule": "OAS-14-4",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(4): an additional statement of estimated income may be filed on a loss of pension income in the current payment period, within two payment periods, on three supplied findings. Not the estimate.",
+      "unresolved": [
+        "How the estimated income is calculated, which is the total of the three amounts the subsection lists. The evaluator reports only that the statement may be filed.",
+        "That the person is the applicant, or the applicant's spouse or common-law partner who has filed a statement described in paragraph 15(2)(a). The rule does not test it.",
+        "What pension income is, which section 14 defines elsewhere.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-5-additional-statement-earlier-retirement",
+      "block": "oas-gis",
+      "rule": "OAS-14-5",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(5): an additional statement of estimated income may be filed on a cessation before the current payment period, within one payment period, on three supplied findings. Not the estimate.",
+      "unresolved": [
+        "How the estimated income is calculated, which is the total of the three amounts the subsection lists. The evaluator reports only that the statement may be filed.",
+        "That the person is the applicant, or the applicant's spouse or common-law partner who has filed a statement described in paragraph 15(2)(a). The rule does not test it.",
+        "Which of the two windows applies, which decides how the estimate is calculated. The rule has one finding for both.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-14-6-additional-statement-earlier-pension-loss",
+      "block": "oas-gis",
+      "rule": "OAS-14-6",
+      "competing": [
+        "French subsection (6) opens 'Si la cessation d'une activité a eu lieu dans les cas visés aux alinéas a) ou b)', which read alone requires a cessation of activity as well as a loss of pension income. English requires only the loss, and the French paragraphs (a) and (b) themselves speak of 'la perte'. The generated rule takes the English reading."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 14(6): an additional statement of estimated income may be filed on a loss of pension income before the current payment period, within one payment period, on three supplied findings. Not the estimate.",
+      "unresolved": [
+        "How the estimated income is calculated, which is the total of the three amounts the subsection lists. The evaluator reports only that the statement may be filed.",
+        "That the person is the applicant, or the applicant's spouse or common-law partner who has filed a statement described in paragraph 15(2)(a). The rule does not test it.",
+        "The French opening words speak of 'la cessation d'une activité', although the subsection is about a loss of pension income and its paragraphs speak of 'la perte'. English has no such words. Read literally, French would add a cessation of activity as a condition. The rule does not carry one.",
+        "Which of the two windows applies. The rule has one finding for both.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-1.1-statement-if-application-waived",
+      "block": "oas-gis",
+      "rule": "OAS-15-1.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(1.1): the duty to notify the Minister of a new spouse or common-law partner arises on three supplied findings. Not the content of the notice.",
+      "unresolved": [
+        "What the notice must say, and what 'without delay' requires.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-2.1-waiver-joint-application",
+      "block": "oas-gis",
+      "rule": "OAS-15-2.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(2.1): the power to waive the subsection (1) information is open when it was submitted in a joint application, on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "The joint application of subsection 19(4), which is a rule of the allowance block.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-2.2-waiver-of-partner-statement",
+      "block": "oas-gis",
+      "rule": "OAS-15-2.2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(2.2): the power to waive the partner's statement is open when the information has been made available under the Act, on that one supplied finding.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "The deeming that follows a waiver. The evaluator reports only that the waiver is open.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-2.3-notice-of-intent-to-partner",
+      "block": "oas-gis",
+      "rule": "OAS-15-2.3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(2.3): the Minister's duty to notify the partner arises when the Minister intends to waive the application and the person has a spouse or common-law partner, on two supplied findings.",
+      "unresolved": [
+        "What the notice must contain and when it must be given.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-3.1-cancel-direction",
+      "block": "oas-gis",
+      "rule": "OAS-15-3.1B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(3.1), second branch: the power to cancel a subsection (3) direction is open after the Minister's investigation, on that one supplied finding. Not that a direction exists.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "That a direction exists to be cancelled. The generated rule has no finding for it.",
+        "What investigation the Minister considers necessary. The text leaves that to the Minister, and 'any investigation' may be none.",
+        "The first branch of the subsection, on how long a direction lasts, which is a separate rule.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-15-3.3-cancel-direction",
+      "block": "oas-gis",
+      "rule": "OAS-15-3.3B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 15(3.3), second branch: the power to cancel a subsection (3.2) direction is open after the Minister's investigation, on that one supplied finding. Not that a direction exists.",
+      "unresolved": [
+        "'May' leaves the Minister a discretion. The proof covers when the power is open, not how it is used.",
+        "That a direction exists to be cancelled. The generated rule has no finding for it.",
+        "What investigation the Minister considers necessary. The text leaves that to the Minister, and 'any investigation' may be none.",
+        "The first branch of the subsection, on how long a direction lasts, which is a separate rule.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-17-payment-in-arrears-exception",
+      "block": "oas-gis",
+      "rule": "OAS-17",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 17: the late-approval exception to payment in arrears applies when approval comes after the end of the first payable month, on that one supplied finding.",
+      "unresolved": [
+        "The general rule of payment in arrears. The evaluator reports only the exception.",
+        "Which months the late payments cover and at which month end they are made.",
+        "English speaks of approval of payment. French speaks of 'l'agrément de la demande'.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-18.1-cessation-on-request",
+      "block": "oas-gis",
+      "rule": "OAS-18.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 18.1: the supplement ceases to be payable when a pensioner's written request has been approved by the Minister, on two supplied findings. Not the day of cessation or the resumption.",
+      "unresolved": [
+        "The day of cessation and the month of resumption. The evaluator reports only that the supplement ceases.",
+        "English says the supplement 'shall not resume until' the later of two months. French says it 'peut reprendre' from then.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-18.2-1-request-for-cancellation",
+      "block": "oas-gis",
+      "rule": "OAS-18.2-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 18.2(1): a request for cancellation is open when it is made in the prescribed manner and within the prescribed time, on two supplied findings. Not the regulations.",
+      "unresolved": [
+        "The prescribed manner and the prescribed time, which are in the regulations.",
+        "That the person is a pensioner. The rule does not test it.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-gis-18.2-2-effect-of-cancellation",
+      "block": "oas-gis",
+      "rule": "OAS-18.2-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 18.2(2): the two deemed results of cancellation follow when the request is granted and the amounts are repaid in time, on two supplied findings. Not the prescribed time.",
+      "unresolved": [
+        "The prescribed time for repayment, which is in the regulations.",
+        "English speaks of 'any supplement and related allowance'. French says 'du supplément et de l'allocation'.",
+        "The two deemed results. The evaluator reports only that they follow.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
       ]
     }
   ]

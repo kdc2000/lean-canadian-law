@@ -11,6 +11,7 @@ import CaLaw.Semantics.OasFindings
 import CaLaw.Semantics.OasPaymentConditions
 import CaLaw.Semantics.OasPaymentFindings
 import CaLaw.Semantics.OasGisConditions
+import CaLaw.Semantics.OasGisFindings
 import CaLaw.Semantics.Criminal
 import CaLaw.Semantics.PartiesDefences
 import CaLaw.Semantics.FoundationsGeneral

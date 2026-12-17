@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-gis-12-4-no-adjustment-on-fall-v1",
+  "provision": "Old Age Security Act s. 12(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:12(4)",
+      "language": "en",
+      "text": "Effect of reduction in Consumer Price Index(4)Where, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter,(a)no supplement adjustment shall be made pursuant to subsection (2) in respect of that payment quarter; and(b)no supplement adjustment shall be made pursuant to that subsection in respect of any subsequent payment quarter until, in relation to a subsequent payment quarter, the Consumer Price Index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the Consumer Price Index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a), in which case the second adjustment quarter that relates to the payment quarter referred to in that paragraph shall be deemed to be the second adjustment quarter that relates to that subsequent payment quarter.",
+      "sha256": "a385435e6d3a1322296daa1776e00705c04f0b1f488f3696467d78ada006b237"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:12(4)",
+      "language": "fr",
+      "text": "Baisse de l’indice(4)Si, pour un trimestre de paiement donné, l’indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles suivantes s’appliquent :a)le montant du supplément n’est pas rajusté pour le trimestre de paiement en question;b)le rajustement ne commence que pour le trimestre de paiement où l’indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l’alinéa a), ce second trimestre de rajustement étant réputé constituer le second trimestre de rajustement par rapport au trimestre de paiement où commence le rajustement.",
+      "sha256": "77c39b7e2733194199b235d65d8e138351839c5474f79cd40794c296bf2f0bb5"
+    }
+  ],
+  "readings": {
+    "en": "Where, in relation to any payment quarter, the Consumer Price Index for the first adjustment quarter is lower than the Consumer Price Index for the second adjustment quarter, (a) no supplement adjustment shall be made pursuant to subsection (2) in respect of that payment quarter; and (b) no supplement adjustment shall be made in respect of any subsequent payment quarter until the index for the first adjustment quarter that relates to that subsequent payment quarter is higher than the index for the second adjustment quarter that relates to the payment quarter referred to in paragraph (a). Formal term: firstQuarterIndexLower.",
+    "fr": "The French says 'Si, pour un trimestre de paiement donné, l'indice des prix à la consommation du premier trimestre de rajustement est inférieur à celui du second, les règles suivantes s'appliquent : a) le montant du supplément n'est pas rajusté pour le trimestre de paiement en question; b) le rajustement ne commence que pour le trimestre de paiement où l'indice du premier trimestre de rajustement est supérieur à celui du trimestre qui constituait le second trimestre de rajustement par rapport au trimestre visé à l'alinéa a)'.",
+    "joint": "Both versions stop the adjustment for a quarter in which the index fell and keep it stopped until the index passes the level it fell from. The generated rule carries the fall as one finding."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "The comparison of the two indices is supplied as one finding. The evaluator does not read the index values."
+  ],
+  "unresolved": [
+    "Paragraph (b), which keeps the adjustment stopped in later quarters and then deems an earlier quarter to be the second adjustment quarter. The evaluator reports only the fall in the quarter in question.",
+    "The index values and the two adjustment quarters.",
+    "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+  ],
+  "authorities": []
+}
