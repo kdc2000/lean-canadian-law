@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 82,
-    "bindings": 84
+    "verified": 95,
+    "bindings": 97
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -47,7 +47,7 @@
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
-      "verified": 44
+      "verified": 57
     },
     "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)": {
       "encoded": 65,
@@ -953,7 +953,7 @@
       "act": "Old Age Security Act (O-9)",
       "block": "oas-pension-payment",
       "encoded": 31,
-      "verified": 7
+      "verified": 20
     },
     {
       "act": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act (P-24.501)",
@@ -2051,6 +2051,183 @@
         "A request in which the pensioner chooses no month. The chosen month is then not supplied and the evaluator returns false.",
         "The evaluator checks a supplied month of commencement. It does not produce one.",
         "Whether the request under subsection (3) was validly made, which is a separate rule."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-8-1-commencement",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-8-1A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 8(1), first branch: the duty to commence payment arises once the application has been approved, on that one supplied finding. Not the month of commencement.",
+      "unresolved": [
+        "The month in which payment commences. The evaluator reports only that the duty to commence payment has arisen.",
+        "The second branch of the subsection and subsections (2) and (2.1), which move the effective date or the first month and are separate rules.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-8-2.1-incarcerated-commencement",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-8-2.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 8(2.1): payment commences for the month of release for a person whose application was approved while incarcerated, once written notice is given, on four supplied findings.",
+      "unresolved": [
+        "Whether the person is described in subsection 5(3), which is a rule of the sibling block.",
+        "The meaning of release, which is a section 2 definition.",
+        "French says the notice is 'de sa libération'. English does not say what the notice is about.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9-1-resumption-on-return",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9-1B",
+      "competing": [
+        "English 'may be resumed with the month' permits. French 'ne peut reprendre que le mois' restricts resumption to that month. The proof covers the two conditions, which both versions share."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 9(1), closing words: payment suspended for absence may resume when the pensioner returns to Canada, on two supplied findings. Not the month of resumption.",
+      "unresolved": [
+        "English says payment 'may be resumed'. The proof covers when resumption is open, not whether it is a discretion.",
+        "The month with which payment resumes. The evaluator reports only that resumption is open.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9-3-resumption-on-residence",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9-3B",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9(3), closing words: payment suspended for non-residence may resume when the pensioner resumes residence in Canada, on two supplied findings. Not the month of resumption.",
+      "unresolved": [
+        "English says payment 'may be resumed'. The proof covers when resumption is open, not whether it is a discretion.",
+        "The month with which payment resumes. The evaluator reports only that resumption is open.",
+        "What counts as residence in Canada and as absence from Canada, which the regulations define.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9-5-non-compliance-suspension",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9-5A",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9(5), first branch: the power to suspend payment is available when the pensioner fails to comply with the Act or the regulations, on that one supplied finding.",
+      "unresolved": [
+        "Which provisions the pensioner failed to comply with, and whether there was a failure.",
+        "Whether the power is used. The evaluator reports that it is available.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9-5-resumption-on-compliance",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9-5B",
+      "competing": [
+        "English 'may be resumed when' permits. French 'ne peut alors reprendre qu'après' restricts. The proof covers the two conditions, which both versions share."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Section 9(5), second branch: payment suspended for failure to comply may resume when the pensioner has complied, on two supplied findings.",
+      "unresolved": [
+        "English says payment 'may be resumed'. The proof covers when resumption is open, not whether it is a discretion.",
+        "Whether the pensioner has complied with the provisions in question.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.1-1-cessation-request",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.1-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.1(1): a request that the pension cease to be payable is validly made when it is made to the Minister in writing, on that one supplied finding. Not that the person is a pensioner.",
+      "unresolved": [
+        "That the person making the request is a pensioner. The generated rule does not carry it as a condition.",
+        "The same finding, a written request to the Minister, also serves the reinstatement request of subsection (3). The case record does not separate the two requests.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.1-2-cessation",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.1-2",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.1(2): the pension ceases to be payable once the Minister approves a request under subsection (1), on that one supplied finding. Not the day it ceases.",
+      "unresolved": [
+        "The day on which the pension ceases to be payable. The evaluator reports only that it ceases.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.1-3-reinstatement-request",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.1-3",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.1(3): a request for reinstatement is validly made when the pension has ceased under subsection (2) and the request is made to the Minister in writing, on two supplied findings.",
+      "unresolved": [
+        "The written-request finding is the same one the subsection (1) rule uses. The case record does not separate a request to cease from a request to reinstate.",
+        "When reinstatement takes effect, which subsection (4) gives.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.2-resumption-after-release",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.2-RESUME",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.2: payment suspended for incarceration resumes for the month of release once written notice is given, on three supplied findings.",
+      "unresolved": [
+        "Whether payment was suspended by virtue of subsection 5(3), which is a rule of the sibling block.",
+        "The meaning of release, which is a section 2 definition.",
+        "French says the notice is 'de sa libération'. English does not say what the notice is about.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.3-1-cancellation-request",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.3-1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.3(1): a request for cancellation is validly made after payment has commenced, in the prescribed manner and time, on two supplied findings. Not the prescribed manner or time.",
+      "unresolved": [
+        "The prescribed manner and the prescribed time, which the regulations give.",
+        "Whether the request is granted, and its effect, which subsection (2) gives.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.3-2a-application-deemed-never-made",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.3-2-a",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.3(2)(a): the application is deemed never to have been made when the cancellation request is granted and the amounts are repaid in time, on two supplied findings. Not the effect of the deeming.",
+      "unresolved": [
+        "English says 'related supplement and allowance'. French says 'du supplément et de l'allocation' without 'related'. Repayment is a supplied finding, so the proof does not turn on the difference.",
+        "The prescribed time for repayment, which the regulations give.",
+        "The two deemed results themselves. The evaluator reports that the conditions for them are met.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+      ]
+    },
+    {
+      "semantic_id": "calaw-oas-9.3-2b-pension-deemed-not-payable",
+      "block": "oas-pension-payment",
+      "rule": "OASPAY-9.3-2-b",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Section 9.3(2)(b): the pension is deemed not to have been payable during the period in question when the cancellation request is granted and the amounts are repaid in time, on two supplied findings. Not the effect of the deeming.",
+      "unresolved": [
+        "English says 'related supplement and allowance'. French says 'du supplément et de l'allocation' without 'related'. Repayment is a supplied finding, so the proof does not turn on the difference.",
+        "The prescribed time for repayment, which the regulations give.",
+        "The two deemed results themselves. The evaluator reports that the conditions for them are met.",
+        "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
       ]
     }
   ]

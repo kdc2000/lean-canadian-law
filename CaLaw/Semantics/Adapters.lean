@@ -9,6 +9,7 @@ import CaLaw.Semantics.OasAmounts
 import CaLaw.Semantics.OasConditions
 import CaLaw.Semantics.OasFindings
 import CaLaw.Semantics.OasPaymentConditions
+import CaLaw.Semantics.OasPaymentFindings
 import CaLaw.Semantics.Criminal
 import CaLaw.Semantics.PartiesDefences
 import CaLaw.Semantics.FoundationsGeneral

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-9.3-2-cancellation-effect-v1",
+  "provision": "Old Age Security Act s. 9.3(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:9.3(2)",
+      "language": "en",
+      "text": "Effect of cancellation(2)If the request is granted and the amount of any pension and related supplement and allowance is repaid within the prescribed time,(a)the application for that pension is deemed never to have been made; and(b)the pension is deemed for the purposes of this Act not to have been payable during the period in question.",
+      "sha256": "42495b4a7e1572a4c41de40edd6f88a80be68fcb6449a51a91987cd6f53063fe"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:9.3(2)",
+      "language": "fr",
+      "text": "Effet de l’annulation(2)Si la demande est agréée et que les sommes versées au titre de la pension, du supplément et de l’allocation sont remboursées dans le délai prévu par règlement :a)la demande de pension est réputée n’avoir jamais été présentée;b)la pension est, pour l’application de la présente loi, réputée ne pas avoir été à payer pendant la période en cause.",
+      "sha256": "6e93f2bc5f6109b8431cbd0e3fbb3b5c03aed068d78ac8638240f800ec0bbf6c"
+    }
+  ],
+  "readings": {
+    "en": "If the request is granted and the amount of any pension and related supplement and allowance is repaid within the prescribed time, (a) the application for that pension is deemed never to have been made, and (b) the pension is deemed for the purposes of this Act not to have been payable during the period in question. Formal term: requestGranted and amountsRepaidInTime.",
+    "fr": "The French says 'Si la demande est agréée et que les sommes versées au titre de la pension, du supplément et de l'allocation sont remboursées dans le délai prévu par règlement', then 'la demande de pension est réputée n'avoir jamais été présentée' and 'la pension est, pour l'application de la présente loi, réputée ne pas avoir été à payer pendant la période en cause'.",
+    "joint": "Both versions attach the two deemed results to the same two conditions: the request is granted, and the amounts paid are repaid within the prescribed time. The generated rules for paragraphs (a) and (b) carry those two conditions, and each proof shows that."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct."
+  ],
+  "unresolved": [
+    "English says 'related supplement and allowance'. French says 'du supplément et de l'allocation' without 'related'. Repayment is a supplied finding, so the proof does not turn on the difference.",
+    "The prescribed time for repayment, which the regulations give.",
+    "The two deemed results themselves. The evaluator reports that the conditions for them are met.",
+    "The proof shows only that the generated rule asks for the findings the text names, no more and no fewer."
+  ],
+  "authorities": []
+}
