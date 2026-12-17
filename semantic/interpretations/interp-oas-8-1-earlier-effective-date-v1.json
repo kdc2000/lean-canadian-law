@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-oas-8-1-earlier-effective-date-v1",
+  "provision": "Old Age Security Act s. 8(1), second branch",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:8(1)",
+      "language": "en",
+      "text": "(1)Payment of pension to any person shall commence in the first month after the application therefor has been approved, but where an application is approved after the last day of the month in which it was received, the approval may be effective as of such earlier date, not prior to the day on which the application was received, as may be prescribed by regulation.",
+      "sha256": "45e7920516a15f32b6a19ff65f3546537d490c591ca0de7d178c7a9d68d4a4d9"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:8(1)",
+      "language": "fr",
+      "text": "(1)Le premier versement de la pension se fait au cours du mois qui suit l’agrément de la demande présentée à cette fin; si celle-ci est agréée après le dernier jour du mois de sa réception, l’effet de l’agrément peut être rétroactif au jour — non antérieur à celui de la réception de la demande — fixé par règlement.",
+      "sha256": "79acebea23b0f14072f95de7b2ec28fd30eff5a5f237e4c7080cb08a9cf23cb7"
+    }
+  ],
+  "readings": {
+    "en": "Where an application is approved after the last day of the month in which it was received, the approval may be effective as of such earlier date, not prior to the day on which the application was received, as may be prescribed by regulation. Formal term: approvedAfterMonthOfReceipt and prescribedDate and 19000101 <= receiptDay <= effectiveDate.",
+    "fr": "The French says 'si celle-ci est agréée après le dernier jour du mois de sa réception, l'effet de l'agrément peut être rétroactif au jour', 'non antérieur à celui de la réception de la demande', 'fixé par règlement'.",
+    "joint": "Both versions let an approval take effect on an earlier day fixed by regulation, never earlier than the day the application was received. The day of receipt itself is allowed."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "receiptDay is the day the application was received and effectiveDate is the earlier day on which the approval is to take effect, both written YYYYMMDD. Such numbers are in calendar order. A receipt day below 19000101 means none was supplied, and the rule then does not apply.",
+    "The finding that the application was approved after the last day of the month of receipt is supplied. It is not derived from the days."
+  ],
+  "unresolved": [
+    "The earlier date the regulations prescribe.",
+    "Whether the effective date is in fact earlier than the approval. The evaluator checks only the lower limit.",
+    "The first branch of the subsection, on when payment commences, which is a separate rule."
+  ],
+  "authorities": []
+}

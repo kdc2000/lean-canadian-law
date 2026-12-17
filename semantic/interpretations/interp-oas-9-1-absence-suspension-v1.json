@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-oas-9-1-absence-suspension-v1",
+  "provision": "Old Age Security Act s. 9(1), suspension",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:9(1)",
+      "language": "en",
+      "text": "(1)Where a pensioner, having left Canada either before or after becoming a pensioner, has remained outside Canada after becoming a pensioner for six consecutive months, exclusive of the month in which the pensioner left Canada, payment of the pension for any period the pensioner continues to be absent from Canada after those six months shall be suspended, but payment may be resumed with the month in which the pensioner returns to Canada.",
+      "sha256": "3ffd2a8561fd0ba91985237e21fef732493a2bac21138691a8dd0c05ad92060d"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:9(1)",
+      "language": "fr",
+      "text": "(1)Le service de la pension est suspendu après le sixième mois d’absence ininterrompue du Canada qui suit l’ouverture du droit à pension — le mois du départ n’étant pas compté et indépendamment du fait que celui-ci soit survenu avant ou après cette ouverture — et il ne peut reprendre que le mois où le pensionné revient au Canada.",
+      "sha256": "65e6394fe432623e31cdf758b7730e839c5ddff40e36f0073add28f2837ced18"
+    }
+  ],
+  "readings": {
+    "en": "Where a pensioner, having left Canada either before or after becoming a pensioner, has remained outside Canada after becoming a pensioner for six consecutive months, exclusive of the month in which the pensioner left Canada, payment of the pension for any period the pensioner continues to be absent from Canada after those six months shall be suspended. Formal term: leftCanada and monthsOutside >= 6 and continuesAbsent.",
+    "fr": "The French says 'Le service de la pension est suspendu après le sixième mois d'absence ininterrompue du Canada qui suit l'ouverture du droit à pension', 'le mois du départ n'étant pas compté et indépendamment du fait que celui-ci soit survenu avant ou après cette ouverture'.",
+    "joint": "Both versions count six unbroken months outside Canada after the person became a pensioner, leaving out the month of departure, and suspend payment for the absence that continues after them. Six months are enough and five are not."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "monthsOutside is the number of consecutive whole months the pensioner has remained outside Canada after becoming a pensioner, not counting the month in which the pensioner left Canada."
+  ],
+  "unresolved": [
+    "What counts as residence in Canada and as absence from Canada, which the regulations define.",
+    "The exception in subsection (2) for twenty years of residence, which is a separate rule. The evaluator for this rule returns true whether or not that exception applies.",
+    "Resumption on return to Canada, which is a separate rule."
+  ],
+  "authorities": []
+}

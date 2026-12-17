@@ -1,0 +1,165 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-9-4-twenty-years-non-residence",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPaymentConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "4d7bc449c0f63006c13fae8ea72d0e9d8c5756fe296311d8024b2d9b69c94f4d",
+    "interpretation_sha256": "2621ba6c31c710d5610564c70be50aeae62de921c4c1a4fd128c038a20867248",
+    "declaration_fingerprint": "5ee915d148844c8b812e0d69a26292ea07038fbc8d191694db701069c95d9e0d",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "bfad9c94d79e836be5f15809cc0b29c281b06c23da63aeadb92cd38bc0065844"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-9-4-twenty-years-non-residence",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "a9609b81dcbb1637554cf156d173724e90f73cb1beb136131db25d854ec42426",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-4-twenty-years-non-residence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "b5f0a95ba4f11487f9bee91cffbbcb3410837b03efd76a401eeda08ffc9f7a00",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(3)",
+        "revision": "855cdfc",
+        "sha256": "6b703a4a801f52a34676ec8b23a6dfcd14d1ede80228b0c9479ef83933a8d21c",
+        "language": "fr"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(4)",
+        "revision": "855cdfc",
+        "sha256": "af3a982394db7dbbeb19770c511c04e0c3e8f68f880e30671f3bc8c6b76ce264",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(4)",
+        "revision": "855cdfc",
+        "sha256": "c7ee9b3bb345ca04d6c44f4d2345240e6153b1e965155b7c040f4a0de5c2e775",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-4-twenty-years-non-residence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_4 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner ceases to reside in Canada, before or after becoming a pensioner": "c.facts.contains .pensionerCeasesToResideInCanada",
+      "months passed after the end of the month in which the pensioner ceased to reside in Canada": "c.monthsSinceCeasedResidence",
+      "the pensioner establishes twenty years of residence after eighteen at the time of ceasing to reside in Canada": "c.facts.contains .establishesResided20YearsAfter18WhenCeasedResidence"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsNonResidence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(4): the exception to the subsection (3) suspension for a pensioner who establishes twenty years of residence after eighteen when ceasing to reside in Canada, on supplied findings and a supplied count of months. Not the twenty years themselves."
+  },
+  "envelope_id": "9726d42b977d2e6cb9cd9036156adde6ee579058d079e79266a2f8a8a9d64995"
+}

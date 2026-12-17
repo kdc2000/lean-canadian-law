@@ -1,0 +1,166 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-oas-9-2-twenty-years-absence",
+  "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+  "module": "CaLaw.Semantics.OasPaymentConditions",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleOasPensionCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "afa7c0fbdc736a768cf9ebae389d2bac4be400b5f5644ab5de82cc1616e3a6aa",
+    "interpretation_sha256": "54c6df42d5156599ffa441a0fb095d8a3032f5cc3db48c8d2fad1d42af843cea",
+    "declaration_fingerprint": "5ee915d148844c8b812e0d69a26292ea07038fbc8d191694db701069c95d9e0d",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "7e1dfe248302800ef77decac08cddae65b27f8e58b4bb0760b2bd8148676ec12"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-oas-9-2-twenty-years-absence",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff",
+    "expected_statement": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "5733dbb7077bdcb20784bfbc52a8c43fda68e23190fd78b4c202aa606c5fe988",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (c : CaLaw.Rules.OasPensionCase), (CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c) ↔ (CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-oas-9-2-twenty-years-absence",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.OasPaymentConditions",
+    "declaration": "CaLaw.Rules.evalRuleOasPensionCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "3ffd2a8561fd0ba91985237e21fef732493a2bac21138691a8dd0c05ad92060d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(1)",
+        "revision": "855cdfc",
+        "sha256": "65e6394fe432623e31cdf758b7730e839c5ddff40e36f0073add28f2837ced18",
+        "language": "fr"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(2)",
+        "revision": "855cdfc",
+        "sha256": "14bccf0228fecfecceb27923960874450d0e0954897997cfab497e595a95424e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:O-9:9(2)",
+        "revision": "855cdfc",
+        "sha256": "25bcb47b1b43adf2a3b621e2a8153a4e071509f1213b87e4039e1259741eeb87",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-oas-9-2-twenty-years-absence-v1",
+    "reference_representation": {
+      "binder": "c : CaLaw.Rules.OasPensionCase",
+      "proposition": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsenceReference c",
+      "target": "CaLaw.Rules.evalRuleOasPensionCond CaLaw.Rules.OasPensionPayment.rule_OASPAY_9_2 c = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "the pensioner left Canada, before or after becoming a pensioner": "c.facts.contains .pensionerLeftCanada",
+      "consecutive months outside Canada after becoming a pensioner, month of leaving not counted": "c.monthsOutsideCanadaAfterPensioner",
+      "the pensioner continues to be absent from Canada after those six months": "c.facts.contains .pensionerContinuesAbsentFromCanada",
+      "the pensioner establishes twenty years of residence after eighteen at the time of leaving Canada": "c.facts.contains .establishesResided20YearsAfter18WhenLeftCanada"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.OasPaymentConditions.twentyYearsAbsence_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 9(2): the exception to the subsection (1) suspension for a pensioner who establishes twenty years of residence after eighteen when leaving Canada, on supplied findings and a supplied count of months. Not the twenty years themselves."
+  },
+  "envelope_id": "d2b97f2e7db1ad5ce7bb8ae1a074057c48b42cbaadbebf3b4b37073fffc4c7df"
+}

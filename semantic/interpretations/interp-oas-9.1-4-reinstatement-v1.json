@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-oas-9.1-4-reinstatement-v1",
+  "provision": "Old Age Security Act s. 9.1(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:O-9:9.1(4)",
+      "language": "en",
+      "text": "When reinstatement effective(4)A pension shall be reinstated and payment shall commence in the month following the month in which the Minister receives a request under subsection (3) or in the month chosen by the pensioner in the request, whichever is later.",
+      "sha256": "edf63a32ccab8aa49db334899f08225391df0f0988c872d1a7e428c75d97574b"
+    },
+    {
+      "source_id": "laws-lois-xml:O-9:9.1(4)",
+      "language": "fr",
+      "text": "Prise d’effet de la reprise(4)Le service de la pension reprend à compter du dernier en date des mois suivants :a)le mois suivant la réception de la demande de reprise par le ministre;b)le mois indiqué dans la demande par le pensionné.",
+      "sha256": "30651df52770a162cb6d68f1ee9e2444f00d0aa16868ae1017fb4195f43868ee"
+    }
+  ],
+  "readings": {
+    "en": "A pension shall be reinstated and payment shall commence in the month following the month in which the Minister receives a request under subsection (3) or in the month chosen by the pensioner in the request, whichever is later. Formal term: requestReceived and commencement is monthAfterReceipt or chosenMonth and commencement >= monthAfterReceipt and commencement >= chosenMonth.",
+    "fr": "The French says 'Le service de la pension reprend à compter du dernier en date des mois suivants : a) le mois suivant la réception de la demande de reprise par le ministre; b) le mois indiqué dans la demande par le pensionné.'",
+    "joint": "Both versions fix the month of reinstatement as the later of two months. The reference says what that means, the month is one of the two and is before neither, and the proof shows this equals the maximum the generated rule takes. When the two months are the same, that month is the answer."
+  },
+  "assumptions": [
+    "Each finding is supplied as true or false for the person and the time in question. The proof does not test whether a finding is correct.",
+    "monthAfterReceipt is the month following the month in which the Minister receives the request, chosenMonth is the month the pensioner chose in the request and commencement is the month in which payment commences, all written YYYYMM. Such numbers are in calendar order. A value below 190001 for either of the first two means it was not supplied, and the rule then does not apply.",
+    "The month following receipt is supplied as its own number. It is not computed from a day of receipt."
+  ],
+  "unresolved": [
+    "A request in which the pensioner chooses no month. The chosen month is then not supplied and the evaluator returns false.",
+    "The evaluator checks a supplied month of commencement. It does not produce one.",
+    "Whether the request under subsection (3) was validly made, which is a separate rule."
+  ],
+  "authorities": []
+}
