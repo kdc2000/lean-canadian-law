@@ -1,12 +1,12 @@
 # Canada Workers Benefit semantic status
 
-Twenty-seven of 42 encoded records have a scoped proof. The latest five cover the post-death effects under subsection 122.7(12) and the definition of a return of income in subsection (1). Each proof declares its inputs and scope. The table describes the scope of each successful binding and the work left on the other records.
+Thirty-five of 42 encoded records have a scoped proof. The latest eight cover working income, adjusted net income, the subsection 122.7(1.1) option, provincial agreements under section 122.71, the two institution definitions, the qualifying student definition and the ineligible individual definition. Each proof declares its inputs and scope. The table describes the scope of each successful binding and the work left on the other records.
 
 ## Open interpretation questions
 
 Both language versions of subsection 122.7(3) permit the D(b) predicate to hold through an eligible dependant and D(c) to hold through a disability-eligible spouse. Lean proves the two literal predicates and the precise overlap. The choice of amount for that combination remains open.
 
-The ineligible-individual definition also needs bilingual adjudication on counting separate enrolment periods. The eligible-individual theorem takes a supplied ineligibility finding.
+The ineligible-individual definition also needs bilingual adjudication on counting separate enrolment periods. Lean proves the predicate under the English total-of-weeks reading and under the French single-period reading, and proves that the French reading never makes more people ineligible. The choice between the readings remains open. The eligible-individual theorem takes a supplied ineligibility finding.
 
 In the eligibility and benefit arithmetic batch, Astra 6.3 Light was requested for these difficult readings. The Codex account did not expose the model and the API credential had expired. The escalation returned no review.
 
@@ -14,21 +14,21 @@ In the eligibility and benefit arithmetic batch, Astra 6.3 Light was requested f
 
 | Rule | Scope or remaining work | Status |
 |---|---|---|
-| `CWB-D-ANI` | Needs executable income construction and cross-reference inputs. | Unverified |
+| `CWB-D-ANI` | The supplied income computation applied after removing the four listed kinds of inclusion and the three listed deductions. No linearity of income is assumed. | Verified at stated scope |
 | `CWB-D-COHAB` | Needs relationship and separation timing, with explicit spouse eligibility. | Unverified |
-| `CWB-D-DEI` | Needs executable institution and student definitions. | Unverified |
+| `CWB-D-DEI` | Adopts the subsection 118.6(1) meaning: designated exactly when some part of that definition describes the institution, on supplied findings. | Verified at stated scope |
 | `CWB-D-EDEP` | Needs executable child, parent and dependant definitions and claimant assignment. | Unverified |
 | `CWB-D-EIND` | Eligible individual predicate over supplied residency, ineligibility, year-end age, partner and parent findings. | Verified at stated scope |
 | `CWB-D-ESPOUSE` | Needs relationship and separation timing, with explicit spouse eligibility. | Unverified |
-| `CWB-D-IIND` | English explicitly totals enrolment weeks. French uses a period formulation. Adjudicate treatment of separated periods. | Open interpretation |
+| `CWB-D-IIND` | Ineligibility predicate over supplied findings and period lengths, proved for both the English total-of-weeks reading and the French single-period reading of paragraph (b). The choice between them is not made. | Verified at stated scope, interpretation open |
 | `CWB-D-ROI` | The return must be required or would be required if Part I tax were payable, and must fall outside all four listed excluded return categories. | Verified at stated scope |
-| `CWB-D-WI` | Needs executable income construction and cross-reference inputs. | Unverified |
+| `CWB-D-WI` | Total of supplied amounts over paragraphs (a) to (c), leaving out business income earned as a specified member of a partnership and all other kinds. | Verified at stated scope |
 | `CWB-D-COHAB-1226` | Needs relationship and separation timing, with explicit spouse eligibility. | Unverified |
-| `CWB-D-DEI-1186` | Needs executable institution and student definitions. | Unverified |
-| `CWB-D-QSTUD-1186` | Needs executable institution and student definitions. | Unverified |
+| `CWB-D-DEI-1186` | Which of subparagraphs (a)(i) and (a)(ii) and paragraphs (b) and (c) describe an institution, on supplied findings, with the three-week course minimum. | Verified at stated scope |
+| `CWB-D-QSTUD-1186` | Whether an individual is a qualifying student for a month and under which subparagraph of paragraph (a), with the conditions of paragraphs (b) to (d), on supplied findings. | Verified at stated scope |
 | `CWB-D-CHILD-252` | Needs executable child, parent and dependant definitions and claimant assignment. | Unverified |
 | `CWB-D-PARENT-252` | Needs executable child, parent and dependant definitions and claimant assignment. | Unverified |
-| `CWB-122.7-1.1` | Needs executable election and saving provisions. | Unverified |
+| `CWB-122.7-1.1` | One choice applies to working income and adjusted net income of the individual and of any eligible spouse. The totals under each way of reading the Act are supplied. | Verified at stated scope |
 | `CWB-122.7-1.2` | Needs executable election and saving provisions. | Unverified |
 | `CWB-122.7-1.3a` | Adjusted net income arithmetic once the claimant has been selected as the strictly lower earner. | Verified at stated scope |
 | `CWB-122.7-1.3b` | Adjusted net income arithmetic once the spouse has been selected as the lower earner or the working incomes tie. | Verified at stated scope |
@@ -47,7 +47,7 @@ In the eligibility and benefit arithmetic batch, Astra 6.3 Light was requested f
 | `CWB-122.7-12b` | For a death after June 30, the year-end age is the age the person would have attained if alive on December 31. | Verified at stated scope |
 | `CWB-122.7-12c` | For a death after June 30, the deceased is deemed to be the surviving person’s year-end cohabiting spouse or common-law partner if the relationship existed immediately before death and the survivor has no other such partner at year-end. | Verified at stated scope |
 | `CWB-122.7-12d` | For a death after June 30, attribute an actual return filed by the deceased’s legal representative to the deceased. | Verified at stated scope |
-| `CWB-122.71` | Needs an agreement input and replacement evaluator. Province-specific amounts depend on the agreement. | Unverified |
+| `CWB-122.71` | Supplied agreement amounts replace both statutory amounts for an eligible individual resident at year-end in a province with an agreement. The agreement amounts are supplied. | Verified at stated scope |
 | `CWB-122.72-1` | One sixth of the supplied total of the preceding-year base benefit and disability supplement. | Verified at stated scope |
 | `CWB-122.72-2` | The unconsolidated current payment must be strictly below $33 and the statutory reasonable-expectation finding for all later specified months must hold. | Verified at stated scope |
 | `CWB-122.72-3a` | When consolidation applies, the current specified month receives its original amount plus all later specified amounts. | Verified at stated scope |
@@ -92,3 +92,11 @@ GPT-6.2 Sol ran at medium reasoning. The cumulative session counters cover the p
 | New verified rules | Uncached input tokens | Cached input tokens | Output tokens | Estimated USD | USD per new verified rule |
 |---:|---:|---:|---:|---:|---:|
 | 5 | 11,891 | 5,207,610 | 7,616 | $0.6207 | **$0.1241** |
+
+### Income, student and agreement batch
+
+Fable 5.2 ran in a Claude Code cloud session. Token counts were not recorded for this batch, so no cost estimate is given.
+
+| New verified rules | Estimated USD |
+|---:|---:|
+| 8 | not measured |

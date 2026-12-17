@@ -1,0 +1,164 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.Bindings.AdjustedNetIncome.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)",
+    "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cwb-d-ani",
+  "declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+  "module": "CaLaw.Semantics.Bindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "6fababcd7e50a1e1280ddd6bdb5ce1493d07b8f41a128fcdbf13027b9f27c250",
+    "interpretation_sha256": "7ee9b603ad2ba0da43df983cd5a97ea1ed9a1bd2b2fe18b3cb00886f89b18efc",
+    "declaration_fingerprint": "5c9df48af164e3c0c712e3cc676a03e180c3e48f7994bf50db61bb55cc093594",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "42700fc56a27610acc063d0e678c5dc831cc18ba28759a94fca93bad4d9a8073"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "B",
+    "binding_id": "calaw-cwb-d-ani",
+    "declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+    "theorem": "CaLaw.Semantics.Bindings.AdjustedNetIncome.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "68c0249e2cca5ac3b4de36bb2f67387eaceb2c9c6369c884581b49baccff40ca",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)",
+    "reasons": [
+      "theorem CaLaw.Semantics.Bindings.AdjustedNetIncome.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input), (CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x)",
+      "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-ani",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "0c394b7fafaf70aa0799c3dcfee30b71d9eed9ab6d99812af1cf25397f151629"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "6cddbedf9a265d98588c0466e71fab317adb77730e365e346d1fbd3a3bfdf49f"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-ani-v1",
+    "reference_representation": "income(entries without the four listed inclusion kinds and the three listed deduction kinds)",
+    "variable_mapping": {
+      "the supplied computation of income from a list of entries": "x.income",
+      "the year's entries, each with its statutory kind": "x.entries"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.reference",
+      "preserves": [
+        "The supplied income computation is applied to exactly the entries that are neither a listed inclusion under paragraph (b) nor a listed deduction under paragraph (c)."
+      ],
+      "omits": [
+        "The computation of income under section 3 and the classification of each entry.",
+        "The subsection 122.7(1.1) option, the subsection 122.7(1.3) adjustment and the subsection 122.7(11) bankruptcy rule, each of which acts on the amount this definition produces."
+      ],
+      "restriction": "The income computation and the statutory kind of each entry are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.AdjustedNetIncome.correct"
+    },
+    "native_theorem": null,
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Adjusted net income as the supplied income computation applied after removing the four listed kinds of inclusion and the three listed deductions. The income computation and the classification of its entries are supplied."
+  },
+  "envelope_id": "949240d2f74d46c8ba37062cfd515d6a67b9b31da34fe31e1667458afefefd89"
+}

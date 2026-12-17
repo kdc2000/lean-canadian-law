@@ -51,6 +51,14 @@ REQUIRED = {
     "calaw-cwb-122.7-12c",
     "calaw-cwb-122.7-12d",
     "calaw-cwb-d-roi",
+    "calaw-cwb-d-wi",
+    "calaw-cwb-d-ani",
+    "calaw-cwb-122.7-1.1",
+    "calaw-cwb-122.71",
+    "calaw-cwb-d-dei-1186",
+    "calaw-cwb-d-dei",
+    "calaw-cwb-d-qstud-1186",
+    "calaw-cwb-d-iind",
 }
 
 

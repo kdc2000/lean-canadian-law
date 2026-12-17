@@ -498,4 +498,131 @@ theorem correct (x : Input) : evaluate x = reference x := CwbFilingAndDeath.retu
 
 end ReturnKind
 
+namespace WorkingIncome
+
+structure Input where
+  items : List CwbEarning
+
+def evaluate (x : Input) :=
+  cwbWorkingIncome x.items
+
+def reference (x : Input) :=
+  CwbIncome.workingIncomeReference x.items
+
+theorem correct (x : Input) : evaluate x = reference x := CwbIncome.workingIncome_eq x.items
+
+end WorkingIncome
+
+namespace AdjustedNetIncome
+
+structure Input where
+  income : List CwbIncomeEntry → Amount
+  entries : List CwbIncomeEntry
+
+def evaluate (x : Input) :=
+  cwbAdjustedNetIncome x.income x.entries
+
+def reference (x : Input) :=
+  CwbIncome.adjustedNetIncomeReference x.income x.entries
+
+theorem correct (x : Input) : evaluate x = reference x := CwbIncome.adjustedNetIncome_eq x.income x.entries
+
+end AdjustedNetIncome
+
+namespace OptionalAmounts
+
+structure Input where
+  elected : Bool
+  individual : CwbIncomeBases
+  spouse : Option CwbIncomeBases
+
+def evaluate (x : Input) :=
+  cwbOptionalAmounts x.elected x.individual x.spouse
+
+def reference (x : Input) :=
+  CwbIncome.optionalAmountsReference x.elected x.individual x.spouse
+
+theorem correct (x : Input) : evaluate x = reference x := CwbIncome.optionalAmounts_eq x.elected x.individual x.spouse
+
+end OptionalAmounts
+
+namespace ProvincialAgreement
+
+structure Input where
+  statutory : CwbDeemedAmounts
+  eligibleIndividual : Bool
+  provinceAtYearEnd : Option Nat
+  agreements : List CwbProvincialAgreement
+
+def evaluate (x : Input) :=
+  cwbAmountsUnderAgreements x.statutory x.eligibleIndividual x.provinceAtYearEnd x.agreements
+
+def reference (x : Input) :=
+  CwbIncome.agreementReference x.statutory x.eligibleIndividual x.provinceAtYearEnd x.agreements
+
+theorem correct (x : Input) : evaluate x = reference x := CwbIncome.agreement_eq x.statutory x.eligibleIndividual x.provinceAtYearEnd x.agreements
+
+end ProvincialAgreement
+
+namespace Institution1186
+
+structure Input where
+  facts : CwbInstitutionFindings
+
+def evaluate (x : Input) :=
+  designatedInstitutionParagraphs x.facts
+
+def reference (x : Input) :=
+  CwbStudents.institutionReference x.facts
+
+theorem correct (x : Input) : evaluate x = reference x := CwbStudents.institution_eq x.facts
+
+end Institution1186
+
+namespace DesignatedInstitution
+
+structure Input where
+  facts : CwbInstitutionFindings
+
+def evaluate (x : Input) :=
+  cwbDesignatedInstitution x.facts
+
+def reference (x : Input) :=
+  CwbStudents.designatedReference x.facts
+
+theorem correct (x : Input) : evaluate x = reference x := CwbStudents.cwbDesignated_eq x.facts
+
+end DesignatedInstitution
+
+namespace QualifyingStudent
+
+structure Input where
+  facts : CwbStudentFindings
+
+def evaluate (x : Input) :=
+  qualifyingStudentKind x.facts
+
+def reference (x : Input) :=
+  CwbStudents.studentReference x.facts
+
+theorem correct (x : Input) : evaluate x = reference x := CwbStudents.student_eq x.facts
+
+end QualifyingStudent
+
+namespace Ineligible
+
+structure Input where
+  reading : CwbEnrolmentReading
+  facts : CwbIneligibilityFindings
+
+def evaluate (x : Input) :=
+  cwbIneligibleIndividual x.reading x.facts
+
+def reference (x : Input) :=
+  CwbStudents.ineligibleReference x.reading x.facts
+
+theorem correct (x : Input) : evaluate x = reference x := CwbStudents.ineligible_eq x.reading x.facts
+
+end Ineligible
+
 end CaLaw.Semantics.Bindings

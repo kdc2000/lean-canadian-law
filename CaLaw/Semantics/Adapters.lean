@@ -4,6 +4,8 @@ import CaLaw.Semantics.Tax
 import CaLaw.Semantics.CwbAdvances
 import CaLaw.Semantics.CwbCoordination
 import CaLaw.Semantics.CwbFilingAndDeath
+import CaLaw.Semantics.CwbIncome
+import CaLaw.Semantics.CwbStudents
 import CaLaw.Semantics.Benefits
 import CaLaw.Semantics.Criminal
 import CaLaw.Semantics.PartiesDefences

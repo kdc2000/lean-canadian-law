@@ -1,0 +1,164 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.Bindings.OptionalAmounts.correct proves the declared expected statement in the consumer workspace; axioms [] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)",
+    "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cwb-122.7-1.1",
+  "declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+  "module": "CaLaw.Semantics.Bindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "9d5cfedfd11beaeb08a2967c9248c8a760a30ec4b20520a2590e0dfd0a878925",
+    "interpretation_sha256": "f4f3faa2ec043c9ef224b1152dbbdfb0eaebad01e568673fab3db21ed168d7b1",
+    "declaration_fingerprint": "5c9df48af164e3c0c712e3cc676a03e180c3e48f7994bf50db61bb55cc093594",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "872ecdc84618fce2f1e8ae5b32edea8f36e15bf64d3ef22b398175ca881c0920"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "B",
+    "binding_id": "calaw-cwb-122.7-1.1",
+    "declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+    "theorem": "CaLaw.Semantics.Bindings.OptionalAmounts.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)",
+    "axioms": [],
+    "proof_identity": "06479bc1183d79fc3072507419e810e7528f34dc33dea09db7657672c238f841",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)",
+    "reasons": [
+      "theorem CaLaw.Semantics.Bindings.OptionalAmounts.correct proves the declared expected statement in the consumer workspace; axioms [] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.OptionalAmounts.Input), (CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x)",
+      "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-122.7-1.1",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "63b05c4226ead7b23130700c4ef5d013d76f1dcb8b9cecb67ff7bbf09f7703ac"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "e7328c309e66ee6de7677a1bcb866ed0110327da3217ab8db45f9c3555b8c92c"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-122.7-1.1-v1",
+    "reference_representation": "if elected then every total without the exemptions, else every ordinary total",
+    "variable_mapping": {
+      "whether the individual makes the subsection (1.1) choice": "x.elected",
+      "the individual's totals under each way of reading the Act": "x.individual",
+      "the eligible spouse's totals under each way of reading the Act, if there is one": "x.spouse"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.reference",
+      "preserves": [
+        "All four totals follow the one choice. A result that mixes the two ways of reading the Act cannot arise."
+      ],
+      "omits": [
+        "Computing the totals under either way of reading the Act, including which amounts paragraph 81(1)(a) and subsection 81(4) exempt.",
+        "How and when the choice is made.",
+        "Whether the individual has an eligible spouse."
+      ],
+      "restriction": "The totals under each way of reading the Act and the choice are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.OptionalAmounts.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.OptionalAmounts.correct"
+    },
+    "native_theorem": null,
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Applies one choice under subsection (1.1) to all four totals. With the choice, working income and adjusted net income of the individual and of any eligible spouse are the supplied totals read without paragraph 81(1)(a) and subsection 81(4). Without it, all are the ordinary totals. The totals are supplied."
+  },
+  "envelope_id": "7190843a8dc69fc505913edaeb8e3bd6709fe9f52f2539a9ded75dd43a15d19b"
+}

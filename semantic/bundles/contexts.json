@@ -536,5 +536,119 @@
     },
     "evaluator": "CaLaw.Rules.OasPensionEligibilityAmount.partialMonthlyPension",
     "correspondence": "CaLaw.Semantics.partialMonthlyPension_eq_reference"
+  },
+  "calaw-cwb-d-wi": {
+    "bundle": "interp-cwb-d-wi-v1",
+    "sha256": "774a3748e336849d319bc9f2874c9976dcb84cd635ef71a76d2050153733b718",
+    "input_context": [
+      "Each supplied amount carries its statutory kind. Employment amounts are supplied as already computed without reference to section 8. Paragraph (b) amounts are supplied as included for a period in the year.",
+      "Amounts are exact numerator and denominator pairs. The total is an unreduced fraction and the two sides agree field by field."
+    ],
+    "original_domain": {
+      "items": "list of amounts, each with one of seven statutory kinds"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbWorkingIncome",
+    "correspondence": "CaLaw.Semantics.CwbIncome.workingIncome_eq"
+  },
+  "calaw-cwb-d-ani": {
+    "bundle": "interp-cwb-d-ani-v1",
+    "sha256": "3c15eaaa415f1dc3b406fa86d31a3ec84e54b22a5aca27c3e0cfb713a8d8b096",
+    "input_context": [
+      "The computation of income is supplied as a list of entries, each with its statutory kind, together with the function that turns a list of entries into income for the year.",
+      "No relation between income and its entries is assumed. Income need not fall by the amount of a removed inclusion."
+    ],
+    "original_domain": {
+      "income": "function from a list of entries to an amount",
+      "entries": "list of entries, each with one of nine statutory kinds"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbAdjustedNetIncome",
+    "correspondence": "CaLaw.Semantics.CwbIncome.adjustedNetIncome_eq"
+  },
+  "calaw-cwb-122.7-1.1": {
+    "bundle": "interp-cwb-122.7-1.1-v1",
+    "sha256": "51721ff037286a23df721c2fc67de30994c429048744e7ccf62caaf0674105bc",
+    "input_context": [
+      "Each person's working income and adjusted net income are supplied under both ways of reading the Act.",
+      "The choice is supplied as made or not made. The eligible spouse is supplied when there is one."
+    ],
+    "original_domain": {
+      "elected": "Boolean",
+      "individual": "two pairs of totals",
+      "spouse": "optional two pairs of totals"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbOptionalAmounts",
+    "correspondence": "CaLaw.Semantics.CwbIncome.optionalAmounts_eq"
+  },
+  "calaw-cwb-122.71": {
+    "bundle": "interp-cwb-122.71-v1",
+    "sha256": "aacd714672fbccc67052e105d6adcfb2f87ee0e07f76e11c99c0e66018bf9690",
+    "input_context": [
+      "The statutory amounts under subsections 122.7(2) and (3) are supplied.",
+      "Each agreement is supplied with its province and with the amounts it determines for this individual and year. Provinces carry supplied identifiers and include the territories. If two agreements are supplied for one province the first governs.",
+      "The eligible individual finding and the province of residence at year-end are supplied. No province means the individual was not resident in a province at year-end."
+    ],
+    "original_domain": {
+      "statutory": "pair of amounts",
+      "eligibleIndividual": "Boolean",
+      "provinceAtYearEnd": "optional province identifier",
+      "agreements": "list of province identifiers with replacement amounts"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbAmountsUnderAgreements",
+    "correspondence": "CaLaw.Semantics.CwbIncome.agreement_eq"
+  },
+  "calaw-cwb-d-dei-1186": {
+    "bundle": "interp-cwb-d-dei-1186-v1",
+    "sha256": "70953ed9fb3bca1aec4a2f2a9d7143919aeab28174d5ff4111e087cd1c609900",
+    "input_context": [
+      "The findings concern one educational institution and the individual referred to in the qualifying student definition.",
+      "The course length is supplied in whole consecutive weeks.",
+      "The designation, certification, university, degree, residence, commuting and post-secondary findings are supplied."
+    ],
+    "original_domain": {
+      "facts": "institution findings"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.designatedInstitutionParagraphs",
+    "correspondence": "CaLaw.Semantics.CwbStudents.institution_eq"
+  },
+  "calaw-cwb-d-dei": {
+    "bundle": "interp-cwb-d-dei-v1",
+    "sha256": "c61e3ee4c7f2c4b41ae8e19df4b4619ca8766d311ecfa7bee51895920b42218b",
+    "input_context": [
+      "The findings concern one educational institution and one individual, as in the subsection 118.6(1) definition."
+    ],
+    "original_domain": {
+      "facts": "institution findings"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbDesignatedInstitution",
+    "correspondence": "CaLaw.Semantics.CwbStudents.cwbDesignated_eq"
+  },
+  "calaw-cwb-d-qstud-1186": {
+    "bundle": "interp-cwb-d-qstud-1186-v1",
+    "sha256": "e96051514f720c129a846464cdb31783ea38544edf999eb6826110108952ee5c",
+    "input_context": [
+      "The findings concern one individual, one month and one institution.",
+      "Enrolment in a qualifying educational program as a full-time student, and enrolment in a specified educational program, are supplied findings. The hours are those the program provides that each student spend on courses in the month.",
+      "The age supplied is the age attained before the end of the year."
+    ],
+    "original_domain": {
+      "facts": "student findings, including the institution findings"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.qualifyingStudentKind",
+    "correspondence": "CaLaw.Semantics.CwbStudents.student_eq"
+  },
+  "calaw-cwb-d-iind": {
+    "bundle": "interp-cwb-d-iind-v1",
+    "sha256": "1162338a236e85e735ed1863be1030fd02fccc19198e8d82f1bbefba28119caf",
+    "input_context": [
+      "Period lengths are supplied in whole days within the taxation year, one entry for each separate period. A week is seven days, so more than 13 weeks is more than 91 days.",
+      "The paragraph 149(1)(a) or (b) finding and the eligible dependant finding are supplied.",
+      "The reading of paragraph (b) is supplied as an input."
+    ],
+    "original_domain": {
+      "reading": "total of weeks or single period",
+      "facts": "ineligibility findings"
+    },
+    "evaluator": "CaLaw.Rules.CanadaWorkersBenefit.cwbIneligibleIndividual",
+    "correspondence": "CaLaw.Semantics.CwbStudents.ineligible_eq"
   }
 }

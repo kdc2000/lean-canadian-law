@@ -2188,5 +2188,423 @@
     "route": "B",
     "dependencies": [],
     "expected_scope": "Section 3(3) arithmetic only: the partial monthly pension as n/40 of the supplied full monthly pension, for a supplied whole-year count of residence in Canada. Not eligibility under subsection 3(2), not the counting or rounding of residence, not the determination of the full pension and not subsection 7.1(3)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-wi",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.WorkingIncome.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "0c394b7fafaf70aa0799c3dcfee30b71d9eed9ab6d99812af1cf25397f151629"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "6cddbedf9a265d98588c0466e71fab317adb77730e365e346d1fbd3a3bfdf49f"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-wi-v1",
+    "reference_representation": "total(a) + total(b) + total(c) over the supplied amounts, by statutory kind",
+    "variable_mapping": {
+      "the year's supplied amounts, each with its statutory kind": "x.items"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.WorkingIncome.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.WorkingIncome.reference",
+      "preserves": [
+        "The exact total of the amounts named in paragraphs (a), (b) and (c) of the definition, as one numerator and denominator pair equal field by field to the evaluator's output."
+      ],
+      "omits": [
+        "Computing each amount of income from an office, employment or business, including the effect of reading the Act without section 8. A loss is not an amount of income and is not supplied.",
+        "Whether the individual is a specified member of a partnership within subsection 248(1).",
+        "The subsection 122.7(1.1) option, which changes the supplied amounts, and the subsection 122.7(11) bankruptcy rule, which adds the January 1 period's working income."
+      ],
+      "restriction": "Each amount is supplied with its statutory kind. Employment amounts are supplied as computed without reference to section 8.",
+      "binder": "x : CaLaw.Semantics.Bindings.WorkingIncome.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.WorkingIncome.evaluate x = CaLaw.Semantics.Bindings.WorkingIncome.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.WorkingIncome.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "The total of supplied amounts over the three paragraphs of the definition: employment income computed without section 8, the inclusions under paragraph 56(1)(n) or (o) or subparagraph 56(1)(r)(v), and business income earned otherwise than as a specified member of a partnership. Amounts of any other kind are left out. The amounts and their kinds are supplied."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-ani",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "0c394b7fafaf70aa0799c3dcfee30b71d9eed9ab6d99812af1cf25397f151629"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "6cddbedf9a265d98588c0466e71fab317adb77730e365e346d1fbd3a3bfdf49f"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-ani-v1",
+    "reference_representation": "income(entries without the four listed inclusion kinds and the three listed deduction kinds)",
+    "variable_mapping": {
+      "the supplied computation of income from a list of entries": "x.income",
+      "the year's entries, each with its statutory kind": "x.entries"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.AdjustedNetIncome.reference",
+      "preserves": [
+        "The supplied income computation is applied to exactly the entries that are neither a listed inclusion under paragraph (b) nor a listed deduction under paragraph (c)."
+      ],
+      "omits": [
+        "The computation of income under section 3 and the classification of each entry.",
+        "The subsection 122.7(1.1) option, the subsection 122.7(1.3) adjustment and the subsection 122.7(11) bankruptcy rule, each of which acts on the amount this definition produces."
+      ],
+      "restriction": "The income computation and the statutory kind of each entry are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.AdjustedNetIncome.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.AdjustedNetIncome.evaluate x = CaLaw.Semantics.Bindings.AdjustedNetIncome.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.AdjustedNetIncome.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Adjusted net income as the supplied income computation applied after removing the four listed kinds of inclusion and the three listed deductions. The income computation and the classification of its entries are supplied."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-122.7-1.1",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "63b05c4226ead7b23130700c4ef5d013d76f1dcb8b9cecb67ff7bbf09f7703ac"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1.1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "e7328c309e66ee6de7677a1bcb866ed0110327da3217ab8db45f9c3555b8c92c"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-122.7-1.1-v1",
+    "reference_representation": "if elected then every total without the exemptions, else every ordinary total",
+    "variable_mapping": {
+      "whether the individual makes the subsection (1.1) choice": "x.elected",
+      "the individual's totals under each way of reading the Act": "x.individual",
+      "the eligible spouse's totals under each way of reading the Act, if there is one": "x.spouse"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.OptionalAmounts.reference",
+      "preserves": [
+        "All four totals follow the one choice. A result that mixes the two ways of reading the Act cannot arise."
+      ],
+      "omits": [
+        "Computing the totals under either way of reading the Act, including which amounts paragraph 81(1)(a) and subsection 81(4) exempt.",
+        "How and when the choice is made.",
+        "Whether the individual has an eligible spouse."
+      ],
+      "restriction": "The totals under each way of reading the Act and the choice are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.OptionalAmounts.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.OptionalAmounts.evaluate x = CaLaw.Semantics.Bindings.OptionalAmounts.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.OptionalAmounts.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Applies one choice under subsection (1.1) to all four totals. With the choice, working income and adjusted net income of the individual and of any eligible spouse are the supplied totals read without paragraph 81(1)(a) and subsection 81(4). Without it, all are the ordinary totals. The totals are supplied."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-122.71",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.71",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "a4c9626e9a3729d2e5827cd6b6ed51d4925145217911eaf1af990d93a192d009"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.71",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "b0d6748bba4006f17e2b124766e1f0708f20706694abe6a096b228891a35da3b"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-122.71-v1",
+    "reference_representation": "the first supplied agreement for the year-end province replaces both amounts for an eligible individual, else the statutory amounts",
+    "variable_mapping": {
+      "the amounts determined under subsections 122.7(2) and (3)": "x.statutory",
+      "whether the individual is an eligible individual": "x.eligibleIndividual",
+      "province of residence at the end of the taxation year, if any": "x.provinceAtYearEnd",
+      "the agreements, each with its province and replacement amounts": "x.agreements"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.reference",
+      "preserves": [
+        "Both the subsection (2) amount and the subsection (3) amount are replaced together, and only for an eligible individual resident at year-end in a province with an agreement."
+      ],
+      "omits": [
+        "The content of any agreement and the computation of its amounts.",
+        "Whether an agreement is in force for the taxation year.",
+        "Residence at the end of the year, including deemed residence after death under subsection 122.7(12)."
+      ],
+      "restriction": "The statutory amounts, the eligibility and residence findings and each agreement's amounts are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.ProvincialAgreement.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Replaces the supplied subsection 122.7(2) and (3) amounts with the supplied agreement amounts when the individual is an eligible individual resident at year-end in a province that has an agreement, and leaves them unchanged otherwise. The power to make an agreement and the agreement's amounts are outside the proof."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-dei-1186",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.Institution1186.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "536cc1b5403bae99bcf930a36834c2e3907ed363479d39cd4b9adba6202eafdc"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "9d8c231dcfa7c6d20ce1c6d842cce46e932be4d37751d640087aa080227e49fd"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-dei-1186-v1",
+    "reference_representation": "four flags, one for each of subparagraphs (a)(i) and (a)(ii) and paragraphs (b) and (c), each a conjunction of the supplied findings",
+    "variable_mapping": {
+      "findings about the institution and the individual": "x.facts"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-students-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-students-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.Institution1186.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.Institution1186.reference",
+      "preserves": [
+        "Which of subparagraphs (a)(i) and (a)(ii) and paragraphs (b) and (c) describe the institution, including the three-week minimum taken from the rule record."
+      ],
+      "omits": [
+        "Whether a designation or certification exists.",
+        "Residence near the boundary and commuting. English says 'commuted' and French says 'fasse régulièrement la navette'. The finding is supplied on whichever standard applies.",
+        "English 'degree' and French 'diplôme' in paragraph (b). The finding is supplied."
+      ],
+      "restriction": "The findings about the institution and the individual are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.Institution1186.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.Institution1186.evaluate x = CaLaw.Semantics.Bindings.Institution1186.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.Institution1186.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "For supplied findings about one institution and one individual, determines which of subparagraphs (a)(i) and (a)(ii) and paragraphs (b) and (c) of the subsection 118.6(1) definition describe the institution, including the three-week course minimum in paragraph (b)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-dei",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.DesignatedInstitution.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "0c394b7fafaf70aa0799c3dcfee30b71d9eed9ab6d99812af1cf25397f151629"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "6cddbedf9a265d98588c0466e71fab317adb77730e365e346d1fbd3a3bfdf49f"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "536cc1b5403bae99bcf930a36834c2e3907ed363479d39cd4b9adba6202eafdc"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "9d8c231dcfa7c6d20ce1c6d842cce46e932be4d37751d640087aa080227e49fd"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-dei-v1",
+    "reference_representation": "described in subparagraph (a)(i) or (a)(ii) or paragraph (b) or (c) of the subsection 118.6(1) definition",
+    "variable_mapping": {
+      "findings about the institution and the individual": "x.facts"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-students-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-students-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.DesignatedInstitution.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.DesignatedInstitution.reference",
+      "preserves": [
+        "The subsection 122.7(1) term holds exactly when some part of the subsection 118.6(1) definition describes the institution."
+      ],
+      "omits": [
+        "The findings that the subsection 118.6(1) definition takes as supplied.",
+        "Subsection 118.6(1) defines the term by reference to the individual in the qualifying student definition. The same individual is assumed where the ineligible individual definition uses the term."
+      ],
+      "restriction": "The findings about the institution and the individual are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.DesignatedInstitution.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.DesignatedInstitution.evaluate x = CaLaw.Semantics.Bindings.DesignatedInstitution.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.DesignatedInstitution.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "The subsection 122.7(1) definition adopts the subsection 118.6(1) meaning. An institution is designated exactly when subparagraph (a)(i) or (a)(ii) or paragraph (b) or (c) of that definition describes it, on supplied findings."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-qstud-1186",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.QualifyingStudent.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "536cc1b5403bae99bcf930a36834c2e3907ed363479d39cd4b9adba6202eafdc"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:118.6(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "9d8c231dcfa7c6d20ce1c6d842cce46e932be4d37751d640087aa080227e49fd"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-qstud-1186-v1",
+    "reference_representation": "paragraphs (b), (c) and (d) hold, and the subparagraph of paragraph (a) that is met, if any",
+    "variable_mapping": {
+      "findings about the individual, the month and the institution": "x.facts"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-students-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-students-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.QualifyingStudent.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.QualifyingStudent.reference",
+      "preserves": [
+        "Whether the individual is a qualifying student for the month and which subparagraph of paragraph (a) is met, with the 12-hour and age-16 thresholds taken from the rule record."
+      ],
+      "omits": [
+        "Whether a program is a qualifying educational program or a specified educational program, and whether the individual is a full-time student.",
+        "Enrolment at more than one institution in the month.",
+        "The institution findings that the designated educational institution definition takes as supplied.",
+        "The Canada Workers Benefit provisions do not use this definition directly. The record exists because the designated educational institution definition refers to it."
+      ],
+      "restriction": "The findings about the individual, the month and the institution are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.QualifyingStudent.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.QualifyingStudent.evaluate x = CaLaw.Semantics.Bindings.QualifyingStudent.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.QualifyingStudent.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "For supplied findings about one individual, month and institution, determines whether the individual is a qualifying student and under which subparagraph of paragraph (a), applying the proof-on-request condition, the age 16 and occupational purpose condition and the post-secondary condition of paragraphs (b) to (d)."
+  },
+  {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-d-iind",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.Ineligible.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "0c394b7fafaf70aa0799c3dcfee30b71d9eed9ab6d99812af1cf25397f151629"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.7(1)",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "6cddbedf9a265d98588c0466e71fab317adb77730e365e346d1fbd3a3bfdf49f"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-d-iind-v1",
+    "reference_representation": "149(1)(a) or (b), or (no eligible dependant and enrolment over 13 weeks on the supplied reading), or some confinement period of at least 90 days",
+    "variable_mapping": {
+      "the reading of paragraph (b): total of weeks or one period": "x.reading",
+      "the supplied findings and period lengths in days": "x.facts"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-students-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-students-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.Ineligible.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.Ineligible.reference",
+      "preserves": [
+        "The three paragraphs of the definition and the eligible dependant exception, for either reading of paragraph (b), with the 13-week and 90-day thresholds taken from the rule record."
+      ],
+      "omits": [
+        "Which reading of paragraph (b) governs separate enrolment periods. One period over the threshold satisfies both readings, and the readings agree when there is only one period.",
+        "Whether weeks of enrolment are counted in days or in calendar weeks.",
+        "The findings on paragraph 149(1)(a) or (b), full-time enrolment, designated educational institution, eligible dependant and confinement in a prison or similar institution."
+      ],
+      "restriction": "The findings, the period lengths in days and the reading of paragraph (b) are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.Ineligible.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.Ineligible.evaluate x = CaLaw.Semantics.Bindings.Ineligible.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.Ineligible.correct"
+    },
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Ineligible individual predicate over supplied findings, for either recorded reading of paragraph (b): described in paragraph 149(1)(a) or (b), or enrolled beyond 13 weeks without an eligible dependant, or confined for one period of at least 90 days. English totals the enrolment periods and French requires one period. The choice between them is not made."
   }
 ]

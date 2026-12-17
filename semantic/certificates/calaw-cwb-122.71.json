@@ -1,0 +1,168 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.Bindings.ProvincialAgreement.correct proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)",
+    "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cwb-122.71",
+  "declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+  "module": "CaLaw.Semantics.Bindings",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "49715e491e06447e28d56709428b21627101f962367eb0a9223d5ccf1b00e243",
+    "interpretation_sha256": "f7d561be8082d0a7c9ae2ecd092c4d056b876a366fd2bdd6a0c3da3f883d3add",
+    "declaration_fingerprint": "5c9df48af164e3c0c712e3cc676a03e180c3e48f7994bf50db61bb55cc093594",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b5c8d6969ecba1db5e1a22715e1466058ebffda446c9b7d136119411d8800469"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "B",
+    "binding_id": "calaw-cwb-122.71",
+    "declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+    "theorem": "CaLaw.Semantics.Bindings.ProvincialAgreement.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "6086543bea6c9a4731c23dcf986f8cf9d385ed74a1217d90fc497fb4a271648b",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)",
+    "reasons": [
+      "theorem CaLaw.Semantics.Bindings.ProvincialAgreement.correct proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input), (CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x)",
+      "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cwb-122.71",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.Bindings",
+    "declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.71",
+        "revision": "855cdfc",
+        "language": "en",
+        "sha256": "a4c9626e9a3729d2e5827cd6b6ed51d4925145217911eaf1af990d93a192d009"
+      },
+      {
+        "source_id": "laws-lois-xml:I-3.3:122.71",
+        "revision": "855cdfc",
+        "language": "fr",
+        "sha256": "b0d6748bba4006f17e2b124766e1f0708f20706694abe6a096b228891a35da3b"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cwb-122.71-v1",
+    "reference_representation": "the first supplied agreement for the year-end province replaces both amounts for an eligible individual, else the statutory amounts",
+    "variable_mapping": {
+      "the amounts determined under subsections 122.7(2) and (3)": "x.statutory",
+      "whether the individual is an eligible individual": "x.eligibleIndividual",
+      "province of residence at the end of the taxation year, if any": "x.provinceAtYearEnd",
+      "the agreements, each with its province and replacement amounts": "x.agreements"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-cwb-income-adapter",
+    "adapter": {
+      "adapter_id": "calaw-cwb-income-adapter",
+      "target_declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate",
+      "encode_declaration": "CaLaw.Semantics.Bindings.ProvincialAgreement.reference",
+      "preserves": [
+        "Both the subsection (2) amount and the subsection (3) amount are replaced together, and only for an eligible individual resident at year-end in a province with an agreement."
+      ],
+      "omits": [
+        "The content of any agreement and the computation of its amounts.",
+        "Whether an agreement is in force for the taxation year.",
+        "Residence at the end of the year, including deemed residence after death under subsection 122.7(12)."
+      ],
+      "restriction": "The statutory amounts, the eligibility and residence findings and each agreement's amounts are supplied.",
+      "binder": "x : CaLaw.Semantics.Bindings.ProvincialAgreement.Input",
+      "preserved_proposition": "CaLaw.Semantics.Bindings.ProvincialAgreement.evaluate x = CaLaw.Semantics.Bindings.ProvincialAgreement.reference x",
+      "proof_theorem": "CaLaw.Semantics.Bindings.ProvincialAgreement.correct"
+    },
+    "native_theorem": null,
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Replaces the supplied subsection 122.7(2) and (3) amounts with the supplied agreement amounts when the individual is an eligible individual resident at year-end in a province that has an agreement, and leaves them unchanged otherwise. The power to make an agreement and the agreement's amounts are outside the proof."
+  },
+  "envelope_id": "cf5920c20c4998bbc97a9d0be7ad78331cd5c7ea20be2cc41493a6c293e97392"
+}

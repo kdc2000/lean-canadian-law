@@ -3,8 +3,8 @@
   "snapshot": "855cdfc65207a6906c414e09a77d7f93267c5356",
   "totals": {
     "encoded": 8774,
-    "verified": 41,
-    "bindings": 43
+    "verified": 49,
+    "bindings": 51
   },
   "instruments": {
     "acts_with_rules": 10,
@@ -43,7 +43,7 @@
     },
     "Income Tax Act (I-3.3)": {
       "encoded": 1966,
-      "verified": 27
+      "verified": 35
     },
     "Old Age Security Act (O-9)": {
       "encoded": 431,
@@ -863,7 +863,7 @@
       "act": "Income Tax Act (I-3.3)",
       "block": "ita-cwb",
       "encoded": 42,
-      "verified": 27
+      "verified": 35
     },
     {
       "act": "Income Tax Act (I-3.3)",
@@ -1494,6 +1494,111 @@
         "The subsection 7.1(3) greatest-of selection to which subsection 3(3) is subject, and the deferral increases under subsections 7.1(2) and 7.1(6).",
         "Determination of the full monthly pension for the month under section 7, including indexation and the subsection 7(5) age-75 increase.",
         "Rounding of the monthly amount to cents for payment. The proof keeps the exact fraction."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-wi",
+      "block": "ita-cwb",
+      "rule": "CWB-D-WI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "The total of supplied amounts over the three paragraphs of the definition: employment income computed without section 8, the inclusions under paragraph 56(1)(n) or (o) or subparagraph 56(1)(r)(v), and business income earned otherwise than as a specified member of a partnership. Amounts of any other kind are left out. The amounts and their kinds are supplied.",
+      "unresolved": [
+        "Computing each amount of income from an office, employment or business, including the effect of reading the Act without section 8. A loss is not an amount of income and is not supplied.",
+        "Whether the individual is a specified member of a partnership within subsection 248(1).",
+        "The subsection 122.7(1.1) option, which changes the supplied amounts, and the subsection 122.7(11) bankruptcy rule, which adds the January 1 period's working income."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-ani",
+      "block": "ita-cwb",
+      "rule": "CWB-D-ANI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Adjusted net income as the supplied income computation applied after removing the four listed kinds of inclusion and the three listed deductions. The income computation and the classification of its entries are supplied.",
+      "unresolved": [
+        "The computation of income under section 3 and the classification of each entry.",
+        "The subsection 122.7(1.1) option, the subsection 122.7(1.3) adjustment and the subsection 122.7(11) bankruptcy rule, each of which acts on the amount this definition produces."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-122.7-1.1",
+      "block": "ita-cwb",
+      "rule": "CWB-122.7-1.1",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Applies one choice under subsection (1.1) to all four totals. With the choice, working income and adjusted net income of the individual and of any eligible spouse are the supplied totals read without paragraph 81(1)(a) and subsection 81(4). Without it, all are the ordinary totals. The totals are supplied.",
+      "unresolved": [
+        "Computing the totals under either way of reading the Act, including which amounts paragraph 81(1)(a) and subsection 81(4) exempt.",
+        "How and when the choice is made.",
+        "Whether the individual has an eligible spouse."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-122.71",
+      "block": "ita-cwb",
+      "rule": "CWB-122.71",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "Replaces the supplied subsection 122.7(2) and (3) amounts with the supplied agreement amounts when the individual is an eligible individual resident at year-end in a province that has an agreement, and leaves them unchanged otherwise. The power to make an agreement and the agreement's amounts are outside the proof.",
+      "unresolved": [
+        "The content of any agreement and the computation of its amounts.",
+        "Whether an agreement is in force for the taxation year.",
+        "Residence at the end of the year, including deemed residence after death under subsection 122.7(12)."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-dei-1186",
+      "block": "ita-cwb",
+      "rule": "CWB-D-DEI-1186",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "For supplied findings about one institution and one individual, determines which of subparagraphs (a)(i) and (a)(ii) and paragraphs (b) and (c) of the subsection 118.6(1) definition describe the institution, including the three-week course minimum in paragraph (b).",
+      "unresolved": [
+        "Whether a designation or certification exists.",
+        "Residence near the boundary and commuting. English says 'commuted' and French says 'fasse régulièrement la navette'. The finding is supplied on whichever standard applies.",
+        "English 'degree' and French 'diplôme' in paragraph (b). The finding is supplied."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-dei",
+      "block": "ita-cwb",
+      "rule": "CWB-D-DEI",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "The subsection 122.7(1) definition adopts the subsection 118.6(1) meaning. An institution is designated exactly when subparagraph (a)(i) or (a)(ii) or paragraph (b) or (c) of that definition describes it, on supplied findings.",
+      "unresolved": [
+        "The findings that the subsection 118.6(1) definition takes as supplied.",
+        "Subsection 118.6(1) defines the term by reference to the individual in the qualifying student definition. The same individual is assumed where the ineligible individual definition uses the term."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-qstud-1186",
+      "block": "ita-cwb",
+      "rule": "CWB-D-QSTUD-1186",
+      "competing": [],
+      "verdict": "VERIFIED",
+      "scope": "For supplied findings about one individual, month and institution, determines whether the individual is a qualifying student and under which subparagraph of paragraph (a), applying the proof-on-request condition, the age 16 and occupational purpose condition and the post-secondary condition of paragraphs (b) to (d).",
+      "unresolved": [
+        "Whether a program is a qualifying educational program or a specified educational program, and whether the individual is a full-time student.",
+        "Enrolment at more than one institution in the month.",
+        "The institution findings that the designated educational institution definition takes as supplied.",
+        "The Canada Workers Benefit provisions do not use this definition directly. The record exists because the designated educational institution definition refers to it."
+      ]
+    },
+    {
+      "semantic_id": "calaw-cwb-d-iind",
+      "block": "ita-cwb",
+      "rule": "CWB-D-IIND",
+      "competing": [
+        "English paragraph (b) totals the weeks of enrolment in the year. French paragraph b) requires one period of more than thirteen weeks. The proof covers both readings and selects neither."
+      ],
+      "verdict": "VERIFIED",
+      "scope": "Ineligible individual predicate over supplied findings, for either recorded reading of paragraph (b): described in paragraph 149(1)(a) or (b), or enrolled beyond 13 weeks without an eligible dependant, or confined for one period of at least 90 days. English totals the enrolment periods and French requires one period. The choice between them is not made.",
+      "unresolved": [
+        "Which reading of paragraph (b) governs separate enrolment periods. One period over the threshold satisfies both readings, and the readings agree when there is only one period.",
+        "Whether weeks of enrolment are counted in days or in calendar weeks.",
+        "The findings on paragraph 149(1)(a) or (b), full-time enrolment, designated educational institution, eligible dependant and confinement in a prison or similar institution."
       ]
     }
   ]
