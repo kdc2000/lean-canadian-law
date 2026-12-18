@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-244.2-3-b-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcBhtCond",
+  "module": "CaLaw.Semantics.BodilyHarmThreatsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcBhtCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "350fc7c19ed4a14fb0d53a6fe500eaa95e8e823f53520a2cc14668a720c34823",
+    "interpretation_sha256": "adeb4b9103ce7ce33e064e3c9e66c998bd2f321817cdcfc88a919872982641aa",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "669ebb6d6f3aef3ed311ff6936e3469f0d403a688a2f4d95aed59e4bfa3ddf87"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-244.2-3-b-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcBhtCond",
+    "theorem": "CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "1a9e927a761cb9a6247e2f36ad4e2756b4c8718ec29deb7e597015d019d3abef",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcBhtCase), (CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x) ↔ (CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-244.2-3-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.BodilyHarmThreatsMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcBhtCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:244.2(3)",
+        "revision": "855cdfc",
+        "sha256": "c836e9cbff1c393e46523c280f5e262b1f2047f8cb0b9610c774df5787e8b694",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:244.2(3)",
+        "revision": "855cdfc",
+        "sha256": "fff822df505363ed950130cb318ea66ab46d7dee7d8f53b8305003076282d281",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-244.2-3-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcBhtCase",
+      "proposition": "CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.reference x",
+      "target": "CaLaw.Rules.evalRuleCcBhtCond CaLaw.Rules.BodilyHarmThreats.rule_CC_244_2_3_b x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "commitsOffenceUnderS244_2_1": "x.facts .commitsOffenceUnderS244_2_1 = true",
+      "restrictedOrProhibitedFirearmUsed": "x.facts .restrictedOrProhibitedFirearmUsed = true",
+      "committedForCriminalOrganization": "x.facts .committedForCriminalOrganization = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.BodilyHarmThreatsMeaning.CC_244_2_3_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 244.2(3)(b) (CC-244.2-3-b). Typed condition before overrides. Test: commitsOffenceUnderS244_2_1&!restrictedOrProhibitedFirearmUsed&!committedForCriminalOrganization."
+  },
+  "envelope_id": "626103e3f298ab66d3b4ef07764551ffaea21fcc873ed8f9798e323dce0d6232"
+}

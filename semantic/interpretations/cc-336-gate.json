@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-336-gate-v1",
+  "provision": "Criminal Code 336",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:336",
+      "language": "en",
+      "text": "Criminal breach of trust336Every one who, being a trustee of anything for the use or benefit, whether in whole or in part, of another person, or for a public or charitable purpose, converts, with intent to defraud and in contravention of his trust, that thing or any part of it to a use that is not authorized by the trust is guilty of an indictable offence and liable to imprisonment for a term not exceeding fourteen years.R.S., c. C-34, s. 296",
+      "sha256": "491a50c43180f79636f4837765b46b35f1d60999b331225dae24b62b729356dd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:336",
+      "language": "fr",
+      "text": "Abus de confiance criminel336Est coupable d’un acte criminel et passible d’un emprisonnement maximal de quatorze ans quiconque, étant fiduciaire d’une chose quelconque à l’usage ou pour le bénéfice, en totalité ou en partie, d’une autre personne, ou pour un objet public ou de charité, avec l’intention de frauder et en violation de sa fiducie, détourne cette chose, en totalité ou en partie, à un usage non autorisé par la fiducie.S.R., ch. C-34, art. 296",
+      "sha256": "dbe33de064530bbef77d8614068c1c0d8782d138f4829adc159f8c36113de460"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who, being a trustee of anything for the use or benefit, wholly or partly, of another person, or for a public or charitable purpose, converts that thing or any part of it, with intent to defraud and in contravention of the trust, to a use not authorized by the trust is guilty of an indictable offence and liable to imprisonment for a term not exceeding fourteen years.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 336 (CC-336). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person is a trustee of the thing for the use or benefit, in whole or in part, of another person, or for a public or charitable purpose",
+    "p2 = the person converts the thing or any part of it to a use that is not authorized by the trust",
+    "p3 = the person does so with intent to defraud and in contravention of the trust"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

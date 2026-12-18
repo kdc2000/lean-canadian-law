@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-714.2-1-gate-v1",
+  "provision": "Criminal Code 714.2(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:714.2(1)",
+      "language": "en",
+      "text": "(1)A court shall receive evidence given by a witness outside Canada by videoconference, unless one of the parties satisfies the court that the reception of such testimony would be contrary to the principles of fundamental justice.",
+      "sha256": "3211e2ac600db8055c293f371dd1bf7c969d5906168f7971d4c0fcd9771cd2d6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:714.2(1)",
+      "language": "fr",
+      "text": "(1)À moins qu’une partie n’établisse à la satisfaction du tribunal que ce serait contraire aux principes de justice fondamentale, le tribunal reçoit la déposition du témoin qui se trouve à l’étranger faite par vidéoconférence.",
+      "sha256": "2d0d7c6eea1bfbeafcd6f9edc92d9c110c80713eeffc5e7260d27ff47be41744"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court must receive evidence given by a witness outside Canada by videoconference unless a party satisfies the court that receiving that testimony would be contrary to the principles of fundamental justice.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 714.2(1) (CC-714.2-1). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The witness is physically outside Canada.",
+    "p2 = The witness gives evidence by videoconference.",
+    "p3 = No party satisfies the court that receiving the testimony would be contrary to the principles of fundamental justice."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

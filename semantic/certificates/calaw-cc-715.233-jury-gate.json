@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-715.233-jury-gate",
+  "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate",
+  "module": "CaLaw.Semantics.CcRemoteAttendanceAMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "30beca561889ac5449cc3e5f581586e6e5aa88d24e98dcfe2dc10c4d9bdf6edb",
+    "interpretation_sha256": "322b58ecde598a4f48d811626c6b31c2b199a5370d2113d98625ef5e1b8444ad",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "a3fb18fca98277b58600c9273fb9428d961464d9ea5fbb3ecb4afa362dfd2161"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-715.233-jury-gate",
+    "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate",
+    "theorem": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "09dbe4f6aaadf2669c8b62a4726afd1287a3a255db57081f79a62a30fc57aa22",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-715.233-jury-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcRemoteAttendanceAMeaning",
+    "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:715.233",
+        "revision": "855cdfc",
+        "sha256": "6824cad0803dbc2194d4d268e70cdfa76273aafd4c08034cc9ea5c650e9d118f",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:715.233",
+        "revision": "855cdfc",
+        "sha256": "07401ea549884212ecf4b6b64329819a08df90a28e155ddb190c560b0817faba",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-715.233-jury-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.Findings",
+      "proposition": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.reference x",
+      "target": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_233_JURY.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 715.233 (CC-715.233-JURY). Declared findings for prohibition before overrides. Test: p1."
+  },
+  "envelope_id": "6c749e8ac1ddadd9ae143d9f142b9cee53cd2146bd37cb4a24a2071420d30900"
+}

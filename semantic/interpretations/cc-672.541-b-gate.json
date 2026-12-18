@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.541-b-gate-v1",
+  "provision": "Criminal Code 672.541(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.541",
+      "language": "en",
+      "text": "Victim impact statement672.541If a verdict of not criminally responsible on account of mental disorder has been rendered in respect of an accused, the court or Review Board shall(a)at a hearing held under section 672.45, 672.47, 672.64, 672.81 or 672.82 or subsection 672.84(5), take into consideration any statement filed by a victim in accordance with subsection 672.5(14) in determining the appropriate disposition or conditions under section 672.54, to the extent that the statement is relevant to its consideration of the criteria set out in section 672.54;(b)at a hearing held under section 672.64 or subsection 672.84(3), take into consideration any statement filed by a victim in accordance with subsection 672.5(14), to the extent that the statement is relevant to its consideration of the criteria set out in subsection 672.64(1) or 672.84(3), as the case may be, in deciding whether to find that the accused is a high-risk accused, or to revoke such a finding; and(c)at a hearing held under section 672.81 or 672.82 in respect of a high-risk accused, take into consideration any statement filed by a victim in accordance with subsection 672.5(14) in determining whether to refer to the court for review the finding that the accused is a high-risk accused, to the extent that the statement is relevant to its consideration of the criteria set out in subsection 672.84(1).1999, c. 25, s. 12(Preamble); 2005, c. 22, s. 21; 2014, c. 6, s. 10",
+      "sha256": "61fe2696af7b6c65c916b229ff8a5ae9cf168727249997449b5518907294340b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.541",
+      "language": "fr",
+      "text": "Déclaration de la victime672.541En cas de verdict de non-responsabilité criminelle pour cause de troubles mentaux, le tribunal ou la commission d’examen prend en compte :a)à l’audience tenue conformément aux articles 672.45, 672.47, 672.64, 672.81 ou 672.82 ou au paragraphe 672.84(5) et dans le cadre des critères énoncés à l’article 672.54, toute déclaration de la victime déposée en conformité avec le paragraphe 672.5(14) en vue de rendre la décision ou de fixer les modalités indiquées au titre de l’article 672.54;b)à l’audience tenue conformément à l’article 672.64 ou au paragraphe 672.84(3) et dans le cadre des critères énoncés aux paragraphes 672.64(1) ou 672.84(3), selon le cas, toute déclaration de la victime déposée en conformité avec le paragraphe 672.5(14) en vue de décider si l’accusé doit être déclaré un accusé à haut risque ou si la déclaration doit être révoquée;c)à l’audience tenue conformément aux articles 672.81 ou 672.82 à l’égard d’un accusé à haut risque et dans le cadre des critères énoncés au paragraphe 672.84(1), toute déclaration de la victime déposée en conformité avec le paragraphe 672.5(14) en vue de décider si l’affaire doit être renvoyée à la cour pour révision de la déclaration portant que l’accusé est un accusé à haut risque.1999, ch. 25, art. 12(préambule); 2005, ch. 22, art. 21; 2014, ch. 6, art. 10",
+      "sha256": "8e4e0ffcd65497790260271c19e9e35d5170304c69746d4d0a91307b58ccfa6f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In deciding whether to find the accused high-risk or revoke that finding, take into consideration each victim statement filed under subsection 672.5(14) to the extent relevant to the corresponding criteria in subsection 672.64(1) or 672.84(3).",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 672.541(b) (CC-672.541-b). Declared findings for duty before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An NCR verdict has been rendered in respect of the accused.",
+    "p2 = A victim filed the statement in accordance with subsection 672.5(14).",
+    "p3 = The hearing is under section 672.64 for the designation or subsection 672.84(3) for revocation.",
+    "p4 = Consider the statement only to the extent relevant to the applicable designation or revocation criteria."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

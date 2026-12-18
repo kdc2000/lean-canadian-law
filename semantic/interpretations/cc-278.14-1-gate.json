@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.14-1-gate-v1",
+  "provision": "Criminal Code 278.14(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.14(1)",
+      "language": "en",
+      "text": "(1)The judge may order the person who has possession or control of the record or therapeutic record to produce it, or any part of it, to the court for review by the judge if, after the hearing referred to in section 278.13, the judge is satisfied that(a)the application was made in accordance with subsections 278.12(2) to (6);(b)in the case of a record, the accused has established that it is likely relevant to an issue at trial or to the competence of a witness to testify or, in case of a therapeutic record, the accused has established that it contains evidence that could raise a reasonable doubt as to the accused’s guilt; and(c)the production of all or any part of the record or therapeutic record is necessary in the interests of justice.",
+      "sha256": "a9dc0279af7ff12bb8dbeb98be7c204c132c7a29fa351da2814b0bb417866b8d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.14(1)",
+      "language": "fr",
+      "text": "(1)Le juge peut ordonner à la personne qui a le dossier ou le dossier thérapeutique en sa possession ou sous son contrôle de le communiquer, en tout ou en partie, au tribunal pour examen par lui-même si, après l’audience prévue à l’article 278.13, il est convaincu de ce qui suit :a)la demande répond aux exigences formulées aux paragraphes 278.12(2) à (6);b)dans le cas d’un dossier, que l’accusé a démontré qu’il est vraisemblablement pertinent quant à un point en litige ou à l’habileté d’un témoin à témoigner ou, dans le cas d’un dossier thérapeutique, que l’accusé a démontré qu’il contient des éléments de preuve qui pourraient susciter un doute raisonnable quant à sa culpabilité;c)la communication du dossier ou du dossier thérapeutique, en tout ou en partie, sert les intérêts de la justice.",
+      "sha256": "543395427b291c4e25d30f6ee129f91bba9389cabedddb8402755bd437c53b8d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "After the s. 278.13 hearing, the judge may order the holder to produce all or part of the record or therapeutic record to the court for review if satisfied that (a) the application complied with ss. 278.12(2) to (6), (b) likely relevance (for a record) or evidence that could raise a reasonable doubt (for a therapeutic record) is established, and (c) production is necessary in the interests of justice.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 278.14(1) (CC-278.14-1). Declared findings for power before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The hearing under section 278.13 has been held",
+    "p2 = The application was made in accordance with subsections 278.12(2) to (6)",
+    "p3 = The accused established likely relevance (for a record) or evidence that could raise a reasonable doubt as to guilt (for a therapeutic record)",
+    "p4 = Production of all or part of the record or therapeutic record is necessary in the interests of justice"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

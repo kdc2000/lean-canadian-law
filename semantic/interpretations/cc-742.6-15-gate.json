@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-15-gate-v1",
+  "provision": "Criminal Code 742.6(15)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(15)",
+      "language": "en",
+      "text": "Allegation dismissed or reasonable excuse(15)If the allegation is withdrawn or dismissed or the offender is found to have had a reasonable excuse for the breach, the sum of the following periods is deemed to be time served under the conditional sentence order:(a)any period for which the running of the conditional sentence order was suspended; and(b)if subsection (12) applies, a period equal to one half of the period that the conditional sentence order runs while the offender is detained under an order referred to in that subsection.",
+      "sha256": "c3e0b1f55ac996e666baf53d12434d288265a539d79b0653dfd9f71ac4ca348e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(15)",
+      "language": "fr",
+      "text": "Procédure abandonnée ou excuse raisonnable(15)Si la procédure sur le prétendu manquement est abandonnée ou rejetée ou si le tribunal conclut que le délinquant avait une excuse raisonnable pour enfreindre l’ordonnance de sursis, sont réputées valoir comme temps écoulé au titre de l’ordonnance :a)toute période de suspension de l’exécution de l’ordonnance en ce qui touche sa durée;b)une période équivalant à la moitié de la période pendant laquelle il a été détenu au titre de l’ordonnance visée au paragraphe (12) et il y avait exécution de l’ordonnance en ce qui touche sa durée.",
+      "sha256": "9f283c18927f403ebef8baae064c9f14a63ead5dee8e6a2e9c273acfe294252a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On withdrawal or dismissal of the allegation, or a finding of reasonable excuse, deem as time served the total of the suspended duration and, if subsection (12) applies, half of the period in which the conditional sentence order was actually running while the offender was detained under that subsection's order. The half is additional to the running period already served. The formula gives the additional deemed time in days using the established statutory periods. Use zero for the running-detention component when subsection (12) does not apply. It does not determine calendar boundaries or rounding.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 742.6(15) (CC-742.6-15). Declared findings for definition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The allegation was withdrawn or dismissed, or the offender was found to have had a reasonable excuse for the breach."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

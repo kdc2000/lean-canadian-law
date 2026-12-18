@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-748-4-gate-v1",
+  "provision": "Criminal Code 748(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:748(4)",
+      "language": "en",
+      "text": "Punishment for subsequent offence not affected(4)No free pardon or conditional pardon prevents or mitigates the punishment to which the person might otherwise be lawfully sentenced on a subsequent conviction for an offence other than that for which the pardon was granted.",
+      "sha256": "1d1896975871c057ffd83d218faa51f072cbd3cad0a8d20c0c283038fbc47811"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:748(4)",
+      "language": "fr",
+      "text": "Peine pour infraction subséquente(4)Aucun pardon absolu ou conditionnel n’empêche ni ne mitige la punition à laquelle la personne en cause pourrait autrement être légalement condamnée sur une déclaration de culpabilité subséquente pour une infraction autre que celle concernant laquelle le pardon a été accordé.",
+      "sha256": "27ebdc17a04bd6815fa6c58b339e708487ec76060f124928be7f6921acf84370"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A free or conditional pardon leaves intact otherwise lawful punishment on a later conviction for a different offence.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 748(4) (CC-748-4). Declared findings for saving before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person received a free or conditional pardon.",
+    "p2 = There is a later conviction for a different offence than the one covered by the pardon."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

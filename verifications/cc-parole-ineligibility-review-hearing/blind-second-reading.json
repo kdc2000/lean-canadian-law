@@ -1,0 +1,102 @@
+{
+  "block": "cc-parole-ineligibility-review-hearing",
+  "scope": "Criminal Code ss. 745.62-745.64, English and French",
+  "initial": {
+    "rules": 18,
+    "fields": 216,
+    "sustained": 5,
+    "notSustained": 1,
+    "correctionsApplied": 5,
+    "rulesRightOnEveryField": 0,
+    "rulesRightOnEveryFieldTotal": 18,
+    "verdictItems": [
+      {
+        "finding": "Flatten dotted section numbers in rule IDs",
+        "field": "id",
+        "sustained": true,
+        "applied": true,
+        "affectedRules": 18
+      },
+      {
+        "finding": "Classify s. 745.62(3) as applicationGate",
+        "field": "kind",
+        "sustained": true,
+        "applied": true,
+        "affectedRules": 1
+      },
+      {
+        "finding": "Record EN/FR difference in s. 745.63(1)(d)",
+        "field": "statement",
+        "sustained": true,
+        "applied": true,
+        "affectedRules": 1
+      },
+      {
+        "finding": "Include s. 745.64(2) designation prerequisite",
+        "field": "statement and conditions",
+        "sustained": true,
+        "applied": true,
+        "affectedRules": 1
+      },
+      {
+        "finding": "Normalize rule ID suffix casing",
+        "field": "id",
+        "sustained": true,
+        "applied": true,
+        "affectedRules": 2
+      },
+      {
+        "finding": "Rename source JSON key section to sectionLabel",
+        "field": "section",
+        "sustained": false,
+        "applied": false,
+        "affectedRules": 18,
+        "reason": "The generator maps the input data key section to the rendered Lean Rule field sectionLabel."
+      }
+    ],
+    "fieldCorrections": {
+      "id": 18,
+      "kind": 1,
+      "statement": 2,
+      "conditions": 1,
+      "actor": 0,
+      "overrides": 0,
+      "quote": 0,
+      "defLinks": 0,
+      "amounts": 0,
+      "formula": 0
+    }
+  },
+  "rejudgment": {
+    "rules": 18,
+    "fieldsPassed": 216,
+    "fieldsTotal": 216,
+    "newCorrections": 0
+  },
+  "reader": "independent blind second reader; OpenAI Codex (gpt-6-luna)",
+  "date": "2026-12-17",
+  "sourceVersion": "Justice Canada Criminal Code XML commit 855cdfc65207a6906c414e09a77d7f93267c5356; point-in-time 2026-07-18; bilingual EN/FR",
+  "notChecked": [
+    "Case-specific judicial application of the review criteria",
+    "Whether a particular victim or information satisfies statutory context",
+    "Court jurisdiction, local procedure and external rules under sections 673 to 696",
+    "Later consolidations"
+  ],
+  "targetedRejudgment": {
+    "scope": "New conditions for ss. 745.63(3), (4)(a)-(c), (6)(a)-(b), and (8)",
+    "changedFieldsPassed": 7,
+    "changedFieldsTotal": 7,
+    "newCorrections": 0,
+    "overallFieldCountRemains": "216/216 (previous full pass; targeted pass did not re-audit unrelated fields)",
+    "goldenCases": "not reviewed under blind-packet restriction; independently recorded and checked by drafter against source"
+  },
+  "targetedBilingualRejudgment": {
+    "scope": "Statement clarifications in ss. 745.62(2) and 745.63(1)(d)-(e)",
+    "changedFieldsPassed": 2,
+    "changedFieldsTotal": 2,
+    "quoteAnchorsPassed": 2,
+    "newCorrections": 0,
+    "overallFieldCountRemains": "216/216"
+  },
+  "requestedReaderModel": "gpt-6.2-sol (unavailable in this environment; available models were gpt-6-luna and gpt-5.6-luna)"
+}

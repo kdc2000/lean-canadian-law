@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-312-gate-v1",
+  "provision": "Criminal Code 312",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:312",
+      "language": "en",
+      "text": "Publication invited or necessary312No person shall be deemed to publish a defamatory libel by reason only that he publishes defamatory matter(a)on the invitation or challenge of the person in respect of whom it is published, or(b)that it is necessary to publish in order to refute defamatory matter published in respect of him by another person,if he believes that the defamatory matter is true and it is relevant to the invitation, challenge or necessary refutation, as the case may be, and does not in any respect exceed what is reasonably sufficient in the circumstances.R.S., c. C-34, s. 276",
+      "sha256": "5d0e317463542b9151524bdfcfa3ec0a62df2592c6e1ce017a2db529465d05cb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:312",
+      "language": "fr",
+      "text": "Publication sollicitée ou nécessaire312Nul n’est réputé publier un libelle diffamatoire du seul fait qu’il publie une matière diffamatoire :a)sur l’invitation ou le défi de la personne à l’égard de qui elle est publiée;b)dont la publication s’impose pour réfuter une matière diffamatoire publiée à son égard par une autre personne,s’il croit que la matière diffamatoire est vraie et qu’elle se rattache à l’invitation, au défi ou à la réfutation nécessaire, selon le cas, et ne dépasse sous aucun rapport ce qui est raisonnablement suffisant dans les circonstances.S.R., ch. C-34, art. 276",
+      "sha256": "bdf7478aa83b69fbb37e3bfdb576c9e301363b2dd0c2b2f98f644ad337498f01"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish defamatory matter (a) on the invitation or challenge of the person in respect of whom it is published, or (b) that it is necessary to publish in order to refute defamatory matter published in respect of them by another person, if they believe that the defamatory matter is true, it is relevant to the invitation, challenge or necessary refutation, and it does not in any respect exceed what is reasonably sufficient in the circumstances. Gap: reasonably sufficient in the circumstances (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(publishesOnInvitationOrChallengeOfSubject|publishesAsNecessaryToRefuteSubjectsDefamation)&believesMatterIsTrue&relevantToInvitationChallengeOrRefutation&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel",
+    "scope": "Criminal Code 312 (CC-312). Typed condition before overrides. Test: (publishesOnInvitationOrChallengeOfSubject|publishesAsNecessaryToRefuteSubjectsDefamation)&believesMatterIsTrue&relevantToInvitationChallengeOrRefutation&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,7 @@
+# Mechanical verification for #1520
+
+Base `2c14f867b9a423d3aa76a2ca5353c60661855db4` passed its main Lean build. The exact focused slice compiled using an isolated overlay containing the rebuilt current Summary Conviction Commencement provider and the byte-matched compiled `CaLaw.Rules` core from `law-attendance-evidence-a-review`. The standard Lean recursion setting allowed the golden proofs over the imported provider to elaborate. It changed the generator and Lean hashes and left the reviewed JSON byte-identical. Steward verified both mechanical hashes in the final receipt. [Base Lean](https://github.com/richardsondx/lean-canadian-law/actions/runs/50152863386)
+
+The generator verifies both Code XML files, the section and grouped repeal inventory, scoped source versions, the applicable annual Acts, exact English operative quotes, override words and two local definition IDs. Regeneration reproduced both outputs byte for byte. The scoped records are seven, with three descriptive exception edges, seven definition links, 13 prose conditions and four golden checks. There are no typed formulas or amounts. Accounting returned seven rules and zero unaccounted items.
+
+Focused Lean, Python compile, committed-file golden, counts, all 13 semantic unit tests, the design check (zero errors and 87 repository warnings) and the staged whitespace check passed. There is no `sorry` or `native_decide` in the generated slice. The full repository build and Semantica replay run in the PR workflow. Registry preparation changed only the exact child row.

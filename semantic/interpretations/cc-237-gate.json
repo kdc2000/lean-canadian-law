@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-237-gate-v1",
+  "provision": "Criminal Code 237",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:237",
+      "language": "en",
+      "text": "Punishment for infanticide237Every female person who commits infanticide is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than five years; or(b)an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 2372019, c. 25, s. 79",
+      "sha256": "dc3aaee2b49288a28f0e9d6dbfc6396c8e4059b58a35849869170cf273013084"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:237",
+      "language": "fr",
+      "text": "Punition de l’infanticide237Toute personne du sexe féminin qui commet un infanticide est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 2372019, ch. 25, art. 79",
+      "sha256": "5fbb543dabdc14f6a2414448d300632ae61b4f278f10d0adb77de51eb12ac7fd"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every female person who commits infanticide is (a) guilty of an indictable offence and liable to imprisonment for not more than five years, or (b) guilty of an offence punishable on summary conviction. External gap: the general summary conviction penalty (s. 787(1)).",
+    "formal_gate": "infanticide&(indictmentWithinFiveYears|summary)",
+    "scope": "Criminal Code 237 (CC-237). Declared findings for penalty before overrides. Test: infanticide&(indictmentWithinFiveYears|summary)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

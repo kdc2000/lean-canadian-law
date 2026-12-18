@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-746.1-3-gate-v1",
+  "provision": "Criminal Code 746.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:746.1(3)",
+      "language": "en",
+      "text": "Young offenders(3)In the case of any person convicted of first degree murder or second degree murder who was under the age of eighteen at the time of the commission of the offence and who is sentenced to imprisonment for life without eligibility for parole for a specified number of years pursuant to this Act, until the expiration of all but one fifth of the period of imprisonment the person is to serve without eligibility for parole,(a)no day parole may be granted under the Corrections and Conditional Release Act;(b)no absence without escort may be authorized under that Act or the Prisons and Reformatories Act; and(c)except with the approval of the Parole Board of Canada, no absence with escort otherwise than for medical reasons or in order to attend judicial proceedings or a coroner’s inquest may be authorized under either of those Acts.",
+      "sha256": "dbdc338a74be9f97fee9235066c30db1cd462cc4989d5ed7a5f463ae68fb6190"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:746.1(3)",
+      "language": "fr",
+      "text": "Sorties sans ou sous surveillance ou semi-liberté(3)La personne qui commet, avant l’âge de dix-huit ans, un meurtre au premier ou au deuxième degré et qui fait l’objet d’une condamnation d’emprisonnement à perpétuité assortie, conformément à la présente loi, d’un délai préalable à la libération conditionnelle ne peut, sauf au cours du dernier cinquième de ce délai, être admissible :a)à la semi-liberté prévue par la Loi sur le système correctionnel et la mise en liberté sous condition;b)à la permission de sortir sans escorte prévue par cette loi ou la Loi sur les prisons et les maisons de correction;c)à la permission de sortir avec escorte, prévue par l’une de ces lois, sauf pour des raisons médicales ou pour comparution dans le cadre de procédures judiciaires ou d’enquêtes du coroner, sans l’agrément de la Commission des libérations conditionnelles du Canada.",
+      "sha256": "8d881ee8e794422d0f88edda7269d5fdc5819ca0c02270437d06e71dafa64c44"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For a person convicted of first- or second-degree murder committed before age 18 and sentenced under the Criminal Code to life imprisonment with a specified ineligibility period, the (a) to (c) restrictions apply before the final fifth of that period instead of the general three-year window. French speaks of being eligible, while English describes grants or authorizations for the three branches. Reserve outcomes turning on a distinction between those stages.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 746.1(3) (CC-746.1-3). Declared findings for applicationGate before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person was sentenced under the Criminal Code to life imprisonment with a specified period of parole ineligibility.",
+    "p2 = The person was convicted of first-degree or second-degree murder and was under 18 when the offence was committed.",
+    "p3 = The person is still before the final one fifth of the specified period of parole ineligibility."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: For a person convicted of first- or second-degree murder committed before age 18 and sentenced under the Criminal Code to life imprisonment with a specified ineligibility period, the (a) to (c) restrictions apply before the final fifth of that period instead of the general three-year window. French speaks of being eligible, while English describes grants or authorizations for the three branches. Reserve outcomes turning on a distinction between those stages."
+  ],
+  "authorities": []
+}

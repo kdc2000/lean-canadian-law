@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-244.2-4-gate-v1",
+  "provision": "Criminal Code 244.2(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:244.2(4)",
+      "language": "en",
+      "text": "Subsequent offences(4)In determining, for the purpose of paragraph (3)(a), whether a convicted person has committed a second or subsequent offence, if the person was earlier convicted of any of the following offences, that offence is to be considered as an earlier offence:(a)an offence under this section;(b)an offence under subsection 85(1) or (2) or section 244; or(c)an offence under section 220, 236, 239, 272 or 273, subsection 279(1) or section 279.1, 344 or 346 if a firearm was used in the commission of the offence.However, an earlier offence shall not be taken into account if 10 years have elapsed between the day on which the person was convicted of the earlier offence and the day on which the person was convicted of the offence for which sentence is being imposed, not taking into account any time in custody.",
+      "sha256": "7ba6228f776cc2637667d79eaa66041fcc39c421b75902aa1645aaffbcaf48cb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:244.2(4)",
+      "language": "fr",
+      "text": "Récidive(4)Lorsqu’il s’agit de décider, pour l’application de l’alinéa (3)a), si la personne déclarée coupable se trouve en état de récidive, il est tenu compte de toute condamnation antérieure à l’égard :a)d’une infraction prévue au présent article;b)d’une infraction prévue aux paragraphes 85(1) ou (2) ou à l’article 244;c)d’une infraction prévue aux articles 220, 236, 239, 272 ou 273, au paragraphe 279(1) ou aux articles 279.1, 344 ou 346, s’il y a eu usage d’une arme à feu lors de la perpétration de l’infraction.Toutefois, il n’est pas tenu compte des condamnations précédant de plus de dix ans la condamnation à l’égard de laquelle la peine doit être déterminée, compte non tenu du temps passé sous garde.",
+      "sha256": "20231efe72767fbcb05a2ea554b750422664bbfd852c65a3bf432f726e745181"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For s. 244.2(3)(a), in deciding whether a convicted person has committed a second or subsequent offence, an earlier conviction for (a) an offence under s. 244.2, (b) an offence under s. 85(1) or (2) or s. 244, or (c) an offence under s. 220, 236, 239, 272 or 273, s. 279(1) or s. 279.1, 344 or 346 if a firearm was used in its commission, counts as an earlier offence; but an earlier offence is not taken into account if 10 years have elapsed between the day of that conviction and the day of the conviction for which sentence is being imposed, not counting time in custody. The listed offences are relied on by reference. The French (« de plus de dix ans ») excludes only convictions more than 10 years earlier; at exactly 10 years the versions diverge, and the condition follows the English. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(earlierConvictionS244|earlierConvictionS85_1Or2|earlierConvictionS244_2|earlierConvictionListedParaC&firearmUsedInEarlierParaCOffence)&yearsElapsedNonCustodyUnder_10",
+    "scope": "Criminal Code 244.2(4) (CC-244.2-4). Typed condition before overrides. Test: (earlierConvictionS244|earlierConvictionS85_1Or2|earlierConvictionS244_2|earlierConvictionListedParaC&firearmUsedInEarlierParaCOffence)&yearsElapsedNonCustodyUnder_10."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: For s. 244.2(3)(a), in deciding whether a convicted person has committed a second or subsequent offence, an earlier conviction for (a) an offence under s. 244.2, (b) an offence under s. 85(1) or (2) or s. 244, or (c) an offence under s. 220, 236, 239, 272 or 273, s. 279(1) or s. 279.1, 344 or 346 if a firearm was used in its commission, counts as an earlier offence; but an earlier offence is not taken into account if 10 years have elapsed between the day of that conviction and the day of the conviction for which sentence is being imposed, not counting time in custody. The listed offences are relied on by reference. The French (« de plus de dix ans ») excludes only convictions more than 10 years earlier; at exactly 10 years the versions diverge, and the condition follows the English. Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

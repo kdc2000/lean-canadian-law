@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-729-1-admit-gate-v1",
+  "provision": "Criminal Code 729(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:729(1)",
+      "language": "en",
+      "text": "(1)In(a)a prosecution for failure to comply with a condition in a probation order that the accused not have in possession or use drugs, or(b)a hearing to determine whether the offender breached a condition of a conditional sentence order that the offender not have in possession or use drugs,a certificate purporting to be signed by an analyst stating that the analyst has analyzed or examined a substance and stating the result of the analysis or examination is admissible in evidence and, in the absence of evidence to the contrary, is proof of the statements contained in the certificate without proof of the signature or official character of the person appearing to have signed the certificate.",
+      "sha256": "e4532e68cdf2ea9f2e1c0bc6700ab95bdec53eef702f589948968b761e901793"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:729(1)",
+      "language": "fr",
+      "text": "(1)Dans les poursuites pour manquement à une ordonnance de probation ou à l’audience tenue pour statuer sur le manquement à une ordonnance de sursis — ordonnances intimant au délinquant de ne pas consommer de drogues ou de ne pas en avoir en sa possession — , le certificat, censé signé par l’analyste, déclarant qu’il a analysé ou examiné telle substance et donnant ses résultats est admissible en preuve et, sauf preuve contraire, fait foi de son contenu sans qu’il soit nécessaire de prouver l’authenticité de la signature ou la qualité officielle du signataire.",
+      "sha256": "a54d27794d40ccb74d9545ba3155ea9f0161f4ddaad60e8b320e157b36215e94"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A certificate apparently signed by an analyst is admissible, subject to subsection (3), if it states that the signing analyst analyzed or examined a substance and states the result. The English probation limb refers to the accused and the conditional-sentence limb to the offender. The French text uses délinquant for the common condition.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 729(1) (CC-729-1-ADMIT). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Either: The proceeding is a prosecution for breach of a probation condition requiring the accused to refrain from possessing or using drugs. Or: The proceeding is a hearing into breach of a conditional sentence condition requiring the offender to refrain from possessing or using drugs.",
+    "p2 = The certificate apparently bears the analyst's signature and states that the signing analyst analyzed or examined a substance and states the result.",
+    "p3 = The notice and copy requirements in subsection (3) have been met."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: A certificate apparently signed by an analyst is admissible, subject to subsection (3), if it states that the signing analyst analyzed or examined a substance and states the result. The English probation limb refers to the accused and the conditional-sentence limb to the offender. The French text uses délinquant for the common condition."
+  ],
+  "authorities": []
+}

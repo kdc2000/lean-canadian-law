@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-311-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcDlCond",
+  "module": "CaLaw.Semantics.DefamatoryLibelMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcDlCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "52331b16a9121d39f1d5f956c63ddb797e1209a4909c9aa260d13ee671b24261",
+    "interpretation_sha256": "94a9dc34d84eabcf7e6222e60ecbe13c9c20dc97c07851c8d6aba41e0f591fb8",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "9badade6f6a163a30330acf0d81d4a87e38e666cb840d14e1030d3e2d22a1a05"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-311-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcDlCond",
+    "theorem": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "ec6cd9e7a95752b0bf8b6291ee473b34eb48dc5eec7b5ae9fde44dc1a034146c",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDlCase), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x) ↔ (CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-311-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.DefamatoryLibelMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcDlCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:311",
+        "revision": "855cdfc",
+        "sha256": "99a0912fc5225376d70f907523f539b9c5aba065640c66f793a3e63cd9810681",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:311",
+        "revision": "855cdfc",
+        "sha256": "6211e3483278c3dd43f947b064d48d0dfc8f9161c8c9cf64b60c20287880173f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-311-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcDlCase",
+      "proposition": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.reference x",
+      "target": "CaLaw.Rules.evalRuleCcDlCond CaLaw.Rules.DefamatoryLibel.rule_CC_311 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "provesPublicationMannerForPublicBenefitAtTime": "x.facts .provesPublicationMannerForPublicBenefitAtTime = true",
+      "provesMatterItselfWasTrue": "x.facts .provesMatterItselfWasTrue = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_311.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 311 (CC-311). Typed condition before overrides. Test: provesPublicationMannerForPublicBenefitAtTime&provesMatterItselfWasTrue."
+  },
+  "envelope_id": "56c29ef4e41358ebd8b1d8365a371d1b499a6b97c7c3729738e19272e391b1ed"
+}

@@ -157,6 +157,100 @@ def words(value):
     return " ".join(value.split())
 
 
+TYPED_CONDITIONS = {
+    "CC-715-1": "priorEvidence",
+    "CC-715-2": "originalChargeEvidence",
+    "CC-715-2.1": "permittedInquiryAbsence",
+    "CC-715-3": "abscondedPrior",
+    "CC-715-4": "evidenceReceivedUnder540",
+    "CC-715.01-1": "officerTranscript",
+    "CC-715.01-2": "officerNotice",
+    "CC-715.01-3": "officerAttendance",
+    "CC-715.01-4": "permittedOfficerAbsence",
+    "CC-715.01-5": "abscondedOfficer",
+    "CC-715.01-6": "officerEvidenceReceivedUnder540",
+    "CC-715.1-1": "youthRecording",
+    "CC-715.1-2": "youthRecordingOrder",
+    "CC-715.2-1": "disabilityRecording",
+    "CC-715.2-2": "disabilityRecordingOrder",
+}
+
+
+LIFT_CASES = """
+private def applies (r : Rule) (c : RecordedEvidenceCase) : Bool :=
+  (r.recordedEvidenceCond.map (RecordedEvidenceCond.eval c)).getD false
+
+private def prior : RecordedEvidenceCase :=
+  { atTrialOfAccused := true, evidenceFromPriorTrialInvestigationOrInquiryOfSameCharge := true
+    swornFactsSupportStatutoryUnavailability := true, presenceProved := true }
+
+example : applies rule_CC_715_1 prior = true := by decide
+example : applies rule_CC_715_1 { prior with atTrialOfAccused := false } = false := by decide
+example : applies rule_CC_715_1 { prior with accusedProvedLackOfFullCrossExamination := true } = false := by decide
+example : applies rule_CC_715_1
+    { prior with
+      swornFactsSupportStatutoryUnavailability := false
+      refusesOathOrTestimony := true } = true := by decide
+example : applies rule_CC_715_4 { prior with receivedUnder540Seven := true } = true := by decide
+
+private def originalCharge : RecordedEvidenceCase :=
+  { prosecutionForAnotherOffence := true
+    evidenceFromInquiryOrInvestigationAgainstSameAccused := true
+    proofAndAdmissionMatchOriginalCharge := true }
+
+example : applies rule_CC_715_2 originalCharge = true := by decide
+example : applies rule_CC_715_2 { originalCharge with prosecutionForAnotherOffence := false } = false := by decide
+
+private def permitted : RecordedEvidenceCase :=
+  { absencePermittedUnder537 := true, evidenceTakenAtThatInquiryDuringAbsence := true }
+
+example : applies rule_CC_715_2_dot_1 permitted = true := by decide
+example : applies rule_CC_715_2_dot_1 { permitted with absencePermittedUnder537 := false } = false := by decide
+example : applies rule_CC_715_3
+    { absentWhenEvidenceTakenBecauseAbsconded := true, atPriorTrialInquiryOrProceedingRespectingAccused := true } = true := by decide
+
+private def officer : RecordedEvidenceCase :=
+  { atTrialOfAccused := true, isSection183PoliceOfficer := true
+    givenInPresenceAtVoirDireOrInquiryForTrial := true, officerTranscriptAtIssueUnder715Point01 := true }
+
+example : applies rule_CC_715_dot_01_1 officer = true := by decide
+example : applies rule_CC_715_dot_01_1 { officer with atTrialOfAccused := false } = false := by decide
+example : applies rule_CC_715_dot_01_2 officer = false := by decide
+example : applies rule_CC_715_dot_01_2
+    { producingPartyGaveReasonableNoticeToOpposingParty := true, producingPartyGaveCopyToOpposingParty := true } = true := by decide
+example : applies rule_CC_715_dot_01_3 officer = true := by decide
+example : applies rule_CC_715_dot_01_3 { officer with officerTranscriptAtIssueUnder715Point01 := false } = false := by decide
+example : applies rule_CC_715_dot_01_4
+    { permitted with
+      isSection183PoliceOfficer := true
+      inquiryHeldInRelationToTrial := true } = true := by decide
+example : applies rule_CC_715_dot_01_4 { permitted with isSection183PoliceOfficer := true } = false := by decide
+example : applies rule_CC_715_dot_01_5
+    { absentWhenEvidenceTakenBecauseAbsconded := true, atVoirDireOrInquiry := true } = true := by decide
+example : applies rule_CC_715_dot_01_6 { officer with receivedUnder540Seven := true } = true := by decide
+
+private def recording : RecordedEvidenceCase :=
+  { proceedingAgainstAccused := true, witnessAgeAtAllegedOffence := some 17
+    videoMadeWithinReasonableTimeAfterAllegedOffence := true
+    videoDescribesActsComplainedOf := true, adoptsVideoWhileTestifying := true }
+
+example : applies rule_CC_715_dot_1_1 recording = true := by decide
+example : applies rule_CC_715_dot_1_1 { recording with witnessAgeAtAllegedOffence := some 18 } = false := by decide
+example : applies rule_CC_715_dot_1_1 { recording with witnessAgeAtAllegedOffence := none } = false := by decide
+example : applies rule_CC_715_dot_1_1 { recording with videoMadeWithinReasonableTimeAfterAllegedOffence := false } = false := by decide
+example : applies rule_CC_715_dot_1_1 { recording with adoptsVideoWhileTestifying := false } = false := by decide
+example : applies rule_CC_715_dot_1_1
+    { recording with presidingJudgeOrJusticeConsidersAdmissionWouldInterfere := true } = false := by decide
+example : applies rule_CC_715_dot_1_2 { recordingReferredToIn715OneOne := true } = true := by decide
+example : applies rule_CC_715_dot_2_1 { recording with canCommunicateEvidence := true } = false := by decide
+example : applies rule_CC_715_dot_2_1
+    { recording with
+      canCommunicateEvidence := true
+      communicationDifficultBecauseOfMentalOrPhysicalDisability := true } = true := by decide
+example : applies rule_CC_715_dot_2_2 { recordingReferredToIn715TwoOne := true } = true := by decide
+"""
+
+
 def render(rules, definitions):
     lines = [
         f"-- Generated by tools/rules_{BLOCK}.py. Do not edit by hand.",
@@ -181,6 +275,8 @@ def render(rules, definitions):
             lines.append(f"    {field} := {lean_str(item[field])},")
         conditions = ", ".join(map(lean_str, item["conditions"]))
         lines.append(f"    conditions := [{conditions}],")
+        predicate = item["recordedEvidenceCond"]
+        lines.append(f"    recordedEvidenceCond := some .{predicate},")
         edges = []
         for override in item["overrides"]:
             encoded = str(override["targetEncoded"]).lower()
@@ -213,7 +309,7 @@ def render(rules, definitions):
         )
     for label, rule_id, kind in GOLDEN_KINDS:
         lines.append(f"theorem golden_{label} : {lean_name(rule_id)}.kind = .{kind} := by decide")
-    lines.extend(["", f"end CaLaw.Rules.{MODULE}", ""])
+    lines.extend(["", LIFT_CASES.strip(), "", f"end CaLaw.Rules.{MODULE}", ""])
     LEAN.write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -265,6 +361,10 @@ def main():
     for name, rid, kind in GOLDEN_KINDS:
         if rules[rid]["kind"] != kind:
             raise ValueError(f"Wrong golden kind: {name}")
+    if set(TYPED_CONDITIONS) != {item["id"] for item in DATA}:
+        raise ValueError("Typed conditions must cover every rule")
+    for item in DATA:
+        item["recordedEvidenceCond"] = TYPED_CONDITIONS[item["id"]]
     render(DATA, definitions)
     RULE_JSON.write_text(json.dumps(DATA, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     edges = [o for item in DATA for o in item["overrides"]]

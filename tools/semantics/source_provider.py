@@ -11,6 +11,7 @@ the spans we take; the sha256 is over the normalised span text.
 """
 import hashlib, re, sys
 from pathlib import Path
+from functools import lru_cache
 from lxml import etree
 
 PINNED_REVISION = "855cdfc"
@@ -33,29 +34,45 @@ def check_revision(root: Path) -> str:
         raise SystemExit(f"snapshot revision {rev!r} != pinned {PINNED_REVISION!r}")
     return rev
 
-def section_text(root: Path, lang: str, act: str, label: str) -> str:
+@lru_cache(maxsize=8)
+def _sections(path: Path, modified_ns: int):
+    """Index each XML revision once per run, preserving the first label match."""
+    tree = etree.parse(str(path))
+    sections = {}
+    for sec in tree.iter("{*}Section"):
+        lab = sec.find("./{*}Label")
+        if lab is not None:
+            sections.setdefault(_text(lab), sec)
+    if path.name == "C-46.xml":
+        for schedule in tree.iter("{*}Schedule"):
+            ref = schedule.findtext("./{*}ScheduleFormHeading/{*}OriginatingRef")
+            if ref in {"(Section 762)", "(article 762)"}:
+                if "XXV" in sections:
+                    raise ValueError("ambiguous Part XXV schedule")
+                sections["XXV"] = schedule
+    return sections
+
+
+def _section(root: Path, lang: str, act: str, label: str):
     sub = "eng/acts" if lang == "en" else "fra/lois"
-    tree = etree.parse(str(root / sub / f"{act}.xml"))
-    for sec in tree.iter():
-        if sec.tag.endswith("Section"):
-            lab = sec.find(".//{*}Label")
-            if lab is not None and _text(lab) == label:
-                return _text(sec)
-    raise SystemExit(f"section {label} not found in {act} ({lang})")
+    path = root / sub / f"{act}.xml"
+    sec = _sections(path, path.stat().st_mtime_ns).get(label)
+    if sec is None:
+        raise SystemExit(f"section {label} not found in {act} ({lang})")
+    return sec
+
+
+def section_text(root: Path, lang: str, act: str, label: str) -> str:
+    return _text(_section(root, lang, act, label))
+
 
 def subsection_text(root: Path, lang: str, act: str, section: str, sub_label: str) -> str:
-    sub = "eng/acts" if lang == "en" else "fra/lois"
-    tree = etree.parse(str(root / sub / f"{act}.xml"))
-    for sec in tree.iter():
-        if sec.tag.endswith("Section"):
-            lab = sec.find(".//{*}Label")
-            if lab is not None and _text(lab) == section:
-                for s in sec.iter():
-                    if s.tag.endswith("Subsection"):
-                        l2 = s.find("./{*}Label")
-                        if l2 is not None and _text(l2) == sub_label:
-                            return _text(s)
+    for s in _section(root, lang, act, section).iter("{*}Subsection"):
+        label = s.find("./{*}Label")
+        if label is not None and _text(label) == sub_label:
+            return _text(s)
     raise SystemExit(f"subsection {section}{sub_label} not found in {act} ({lang})")
+
 
 def span(source_id: str, lang: str, text: str) -> dict:
     return {"source_id": source_id, "language": lang, "text": text,

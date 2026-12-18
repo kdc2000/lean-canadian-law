@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-308-gate-v1",
+  "provision": "Criminal Code 308",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:308",
+      "language": "en",
+      "text": "Fair report of public meeting308No person shall be deemed to publish a defamatory libel by reason only that he publishes in good faith, in a newspaper, a fair report of the proceedings of any public meeting if(a)the meeting is lawfully convened for a lawful purpose and is open to the public;(b)the report is fair and accurate;(c)the publication of the matter complained of is for the public benefit; and(d)he does not refuse to publish in a conspicuous place in the newspaper a reasonable explanation or contradiction by the person defamed in respect of the defamatory matter.R.S., c. C-34, s. 272",
+      "sha256": "4e5cfa4040e1489e2983f775ba4668b3f3d1753f54fad66d4160ff346ac77fd0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:308",
+      "language": "fr",
+      "text": "Comptes rendus loyaux des délibérations des assemblées publiques308Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il publie de bonne foi, dans un journal, un compte rendu loyal des délibérations d’une assemblée publique si, à la fois :a)l’assemblée est légalement convoquée pour un objet légitime et est ouverte au public;b)le compte rendu est loyal et exact;c)la publication de la chose faisant l’objet de la plainte est effectuée pour le bien public;d)il ne refuse pas de publier, dans un endroit bien en vue du journal, une explication ou contradiction raisonnable, par la personne diffamée, au sujet de la matière diffamatoire.S.R., ch. C-34, art. 272",
+      "sha256": "48ebff7cc89023ae81a081d50841bd48b3ddc2773ae6260503bfdc49d89b8a2c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish in good faith, in a newspaper, a fair report of the proceedings of any public meeting, if (a) the meeting is lawfully convened for a lawful purpose and is open to the public, (b) the report is fair and accurate, (c) the publication of the matter complained of is for the public benefit, and (d) they do not refuse to publish in a conspicuous place in the newspaper a reasonable explanation or contradiction by the person defamed. Gaps: public meeting, good faith and public benefit (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesInGoodFaith&publishedInNewspaper&fairAndAccurateReportOfPublicMeeting&meetingLawfullyConvenedForLawfulPurpose&meetingOpenToPublic&publicationForPublicBenefit&!refusedConspicuousReasonableExplanationOrContradiction&noOtherGroundForLibel",
+    "scope": "Criminal Code 308 (CC-308). Typed condition before overrides. Test: publishesInGoodFaith&publishedInNewspaper&fairAndAccurateReportOfPublicMeeting&meetingLawfullyConvenedForLawfulPurpose&meetingOpenToPublic&publicationForPublicBenefit&!refusedConspicuousReasonableExplanationOrContradiction&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

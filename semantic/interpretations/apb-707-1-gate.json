@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-apb-707-1-gate-v1",
+  "provision": "Criminal Code 707(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:707(1)",
+      "language": "en",
+      "text": "(1)No person shall be detained in custody under the authority of any provision of this Act, for the purpose only of appearing and giving evidence when required as a witness, for any period exceeding thirty days unless prior to the expiration of those thirty days he has been brought before a judge of a superior court of criminal jurisdiction in the province in which he is being detained.",
+      "sha256": "36a97cf9525d6fd6f557a80096c1400f9346ea5bdad01d6e32c948c022615db1"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:707(1)",
+      "language": "fr",
+      "text": "(1)Nul ne peut être détenu sous garde sous l’autorité de l’une des dispositions de la présente loi, aux seules fins de comparaître et de déposer comme témoin selon les exigences, pour une période de plus de trente jours, à moins que, avant l’expiration de ces trente jours, il n’ait été conduit devant un juge d’une cour supérieure de juridiction criminelle dans la province où il est détenu.",
+      "sha256": "ec2d18b986de9b10480ae8a3e8b04e1ed910230812a2324d3e3d2cc0c71f3d73"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person shall be detained in custody under the authority of any provision of the Criminal Code, for the purpose only of appearing and giving evidence when required as a witness, for any period exceeding 30 days unless prior to the expiration of those 30 days they have been brought before a judge of a superior court of criminal jurisdiction in the province in which they are being detained.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 707(1) (APB-707-1). Declared findings for prohibition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Detention is under the Criminal Code for the purpose only of appearing and giving evidence as a witness"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

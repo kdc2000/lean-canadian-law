@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-236-2-gate-v1",
+  "provision": "Criminal Code 236(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:236(2)",
+      "language": "en",
+      "text": "Femicide, including of intimate partner, and other aggravated circumstances(2)The court that imposes a sentence for manslaughter shall consider imposing a sentence of imprisonment for life if the person committed the manslaughter(a)while engaging in, or after having engaged in, a pattern of coercive or controlling conduct with intent to cause the victim to believe that the victim’s physical or psychological safety is threatened, in the case where the victim is that person’s intimate partner;(b)while exercising control, direction or influence over the movements of the victim with intent to exploit the victim, within the meaning of section 279.04;(c)while committing or attempting to commit an offence of a sexual nature or an offence for a sexual purpose; or(d)while motivated by hate based on colour, race, religion, national or ethnic origin, age, sex, sexual orientation, gender identity or expression, or mental or physical disability.",
+      "sha256": "e956ae1593b340af666292fd3de71a590901b75df4ebad6ee45177baeb6d34eb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:236(2)",
+      "language": "fr",
+      "text": "Féminicide, notamment d’une partenaire intime, et autres circonstances graves(2)Le tribunal qui détermine la peine à infliger à l’égard d’une infraction d’homicide involontaire coupable est tenu d’envisager d’infliger l’emprisonnement à perpétuité si la personne a commis l’infraction, selon le cas :a)si la victime est son partenaire intime, en adoptant ou après avoir adopté un schéma de comportement contrôlant ou coercitif avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique est en danger;b)en exerçant un contrôle, une direction ou une influence sur les mouvements de la victime avec l’intention de l’exploiter au sens de l’article 279.04;c)en commettant ou en tentant de commettre une infraction de nature sexuelle ou dans un but sexuel;d)en étant motivée par de la haine fondée sur la couleur, la race, la religion, l’origine nationale ou ethnique, l’âge, le sexe, l’orientation sexuelle, l’identité ou l’expression de genre ou la déficience mentale ou physique.",
+      "sha256": "afa5acf99292b614f5cae2c434dd427d2ce34d7f71e39cdadd674d58113bd588"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court sentencing for manslaughter must consider imposing imprisonment for life if the person committed the manslaughter (a) while engaging in, or after having engaged in, a pattern of coercive or controlling conduct toward an intimate partner victim with intent to cause the victim to believe their safety is threatened; (b) while exercising control over the victim's movements with intent to exploit the victim within the meaning of s. 279.04; (c) while committing or attempting an offence of a sexual nature or for a sexual purpose; or (d) while motivated by hate on a listed ground. The duty is to consider, not to impose. External gaps: intimate partner (s. 2), exploitation (s. 279.04). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "committedManslaughter&(victimIsIntimatePartner&coerciveOrControllingConductPatternWithSafetyThreatIntent|controlsDirectsOrInfluencesMovementsWithIntentToExploitS279_04|whileCommittingOrAttemptingSexualOffenceOrForSexualPurpose|motivatedByHateOnListedGround)",
+    "scope": "Criminal Code 236(2) (CC-236-2). Typed condition before overrides. Test: committedManslaughter&(victimIsIntimatePartner&coerciveOrControllingConductPatternWithSafetyThreatIntent|controlsDirectsOrInfluencesMovementsWithIntentToExploitS279_04|whileCommittingOrAttemptingSexualOffenceOrForSexualPurpose|motivatedByHateOnListedGround)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

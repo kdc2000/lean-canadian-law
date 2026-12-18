@@ -1,0 +1,158 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-785-prosecutor-gate",
+  "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate",
+  "module": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "76cbc2d56eb1ecbd790f14745a75425a4ac2648359cba9ec358484b98f6be823",
+    "interpretation_sha256": "78ae0d20bc842745828b7fc2bd51b93a4067f35e7c17330434030f27d4036310",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "8fa211074d7b5b818e88dfca1410f20e7e0123bc0fd3744245079f766a9cc134"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-785-prosecutor-gate",
+    "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate",
+    "theorem": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "c35795e48138b0774b5b0ec360ad5be94f087e24276cd232759a5d2059e20b86",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-785-prosecutor-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning",
+    "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:785",
+        "revision": "855cdfc",
+        "sha256": "0558f5785f6c1328fdc9b3fe44d0fcbe6a7a9822a5eb500de15e6971f1234fc0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:785",
+        "revision": "855cdfc",
+        "sha256": "5058a6a27ddc6de3e470f7048a3178ec2f855d5feb008f17cb94a1acaed73b22",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-785-prosecutor-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.Findings",
+      "proposition": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.reference x",
+      "target": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "partXXVII": "x.hasPartXXVII = true",
+      "attorneyGeneral": "x.hasAttorneyGeneral = true",
+      "representativeOfAttorneyGeneral": "x.hasRepresentativeOfAttorneyGeneral = true",
+      "attorneyGeneralIntervenes": "x.hasAttorneyGeneralIntervenes = true",
+      "informant": "x.hasInformant = true",
+      "representativeOfInformant": "x.hasRepresentativeOfInformant = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_785_PROSECUTOR.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 785 (CC-785-PROSECUTOR). Declared findings for definition before overrides. Test: partXXVII&(attorneyGeneral|representativeOfAttorneyGeneral|(!attorneyGeneralIntervenes&(informant|representativeOfInformant)))."
+  },
+  "envelope_id": "a1d88516a69f5a35f6a8970102c3226966dd42a3b23ab823e0367cb035984e9d"
+}

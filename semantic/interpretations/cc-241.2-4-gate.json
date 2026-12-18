@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.2-4-gate-v1",
+  "provision": "Criminal Code 241.2(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(4)",
+      "language": "en",
+      "text": "Unable to sign(4)If the person requesting medical assistance in dying is unable to sign and date the request, another person — who is at least 18 years of age, who understands the nature of the request for medical assistance in dying and who does not know or believe that they are a beneficiary under the will of the person making the request, or a recipient, in any other way, of a financial or other material benefit resulting from that person’s death — may do so in the person’s presence, on the person’s behalf and under the person’s express direction.",
+      "sha256": "e10bc6a27a2383ef23bc5e84db5a28ee1e39f779133756bbf616f1a334f87237"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(4)",
+      "language": "fr",
+      "text": "Incapacité de signer(4)Lorsque la personne qui demande l’aide médicale à mourir est incapable de dater et de signer la demande, un tiers qui est âgé d’au moins dix-huit ans, qui comprend la nature de la demande d’aide médicale à mourir et qui ne sait pas ou ne croit pas qu’il est bénéficiaire de la succession testamentaire de la personne qui fait la demande ou qu’il recevra autrement un avantage matériel, notamment pécuniaire, de la mort de celle-ci peut le faire expressément à sa place, en sa présence et selon ses directives.",
+      "sha256": "9a42ba22d1a23d2438d84030946391a0e7419a43a2d364a0cde28cdec4d9e1c5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the person requesting medical assistance in dying is unable to sign and date the request, another person may do so in the person's presence, on their behalf and under their express direction, if that other person is at least 18, understands the nature of the request, and does not know or believe that they are a beneficiary under the requester's will or a recipient in any other way of a financial or other material benefit resulting from the requester's death. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "requesterUnableToSignAndDateRequest&ageYearsAtLeast_18&understandsNatureOfMaidRequest&!knowsOrBelievesBeneficiaryOrMaterialBenefitFromDeath&signsAndDatesInPresenceOnBehalfAndExpressDirection",
+    "scope": "Criminal Code 241.2(4) (CC-241.2-4). Typed condition before overrides. Test: requesterUnableToSignAndDateRequest&ageYearsAtLeast_18&understandsNatureOfMaidRequest&!knowsOrBelievesBeneficiaryOrMaterialBenefitFromDeath&signsAndDatesInPresenceOnBehalfAndExpressDirection."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

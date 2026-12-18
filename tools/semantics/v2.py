@@ -1,5 +1,6 @@
 """Prepare a closed Lake workspace and replay the complete Semantica v2 inventory."""
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 import hashlib
 from importlib.resources import files
 import json
@@ -18,7 +19,92 @@ PROJECT = ROOT / ".lake/semantic-v2"
 RULES = ("CanadaWorkersBenefit", "CanadaWorkersBenefitAdvances",
          "CanadaWorkersBenefitCoordination", "CanadaWorkersBenefitFilingAndDeath",
          "Labour", "HomicideCausation", "OasPensionEligibilityAmount", "OasPensionPayment",
-         "PartiesDefences", "FoundationsGeneral", "ExtraterritorialJurisdiction")
+         "PartiesDefences", "FoundationsGeneral", "ExtraterritorialJurisdiction",
+         "CcAppealsCommissionOperations",
+         "CcArsonFalseAlarms",
+         "CcAttendanceEvidenceA",
+         "CcParoleIneligibilityReviewApplication",
+         "CcConditionalSentenceConditions",
+         "CustodySentenceCalculation",
+         "CcJuryIndictmentPreferral",
+         "ParoleIneligibilityReviewHearing",
+         "CcSummaryConvictionCommencement",
+         "ExtraordinaryRemediesEntry",
+         "AlternativeMeasuresA",
+         "AlternativeMeasuresB",
+         "CcAnimalOffencesOrders",
+         "CcAppealsCommissionEstablishment",
+         "CcAppealsIndictablePowers",
+         "CcAppealsIndictableProcedure",
+         "CcAppealsIndictableRights",
+         "MiscarriagesOfJustice",
+         "CcAppealsSupremeCourt",
+         "CcAssaults",
+         "AttendanceEvidenceB",
+         "AttendanceEvidence",
+         "AttendanceProcessA",
+         "CcAttendanceProcessB",
+         "AuthorityPeaceOfficers",
+         "BodilyHarmThreats",
+         "CcConditionalSentenceEligibility",
+         "CcConditionalSentenceModificationTransfer",
+         "CcConditionalSentenceSupervisionBreach",
+         "ConjugalMarriage",
+         "CcCustodyAdministration",
+         "DefamatoryLibel",
+         "DutiesNegligence",
+         "ExtraordinaryRemediesReview",
+         "FalsePretences",
+         "ForgeryDocuments",
+         "HateConversionTherapy",
+         "KidnappingTraffickingAbduction",
+         "MaidSuicideOrgans",
+         "CcMaritimePropertyBoundaries",
+         "CcMentalDisorderAppeals",
+         "CcMentalDisorderAssessmentOrders",
+         "CcMentalDisorderDefinitions",
+         "CcMentalDisorderDispositionReviews",
+         "CcMentalDisorderDispositionTerms",
+         "CcMentalDisorderEnforcement",
+         "CcMentalDisorderFitness",
+         "CcMentalDisorderHearingRecords",
+         "CcMentalDisorderHighRiskDualStatus",
+         "CcMentalDisorderInitialHearings",
+         "CcMentalDisorderInterprovincialTransfers",
+         "CcMentalDisorderPublicationOrders",
+         "CcMentalDisorderReportPrivilege",
+         "CcMentalDisorderStays",
+         "CcMentalDisorderTreatmentOrders",
+         "CcMentalDisorderVerdictsBoards",
+         "CcMischiefGeneral",
+         "MurderManslaughter",
+         "CcPartXiProtectedPremisesRecording",
+         "RecognizancesDefaultEnforcement",
+         "RecordsAdmissibility",
+         "RecordsProduction",
+         "CcRemediationAgreementsApproval",
+         "CcRemediationAgreementsB",
+         "CcRemoteAttendanceA",
+         "SentencingDischarge",
+         "SentencingFines",
+         "ProbationAdministration",
+         "ProbationConditions",
+         "Restitution",
+         "SentencingSurcharges",
+         "SentencingPrinciples",
+         "SentencingProcedureCommencement",
+         "SentencingHearings",
+         "SentencingImpactStatements",
+         "SentencingProofOrders",
+         "SexualActivityEvidence",
+         "SexualCommodification",
+         "CcSexualOffences",
+         "CcSpecialTheftRules",
+         "TheftDevicesMisappropriation",
+         "TheftRobbery",
+         "UndertakingsContinuity",
+         "EiBenefitRepayment",
+         )
 
 
 def read(path):
@@ -55,7 +141,7 @@ def resolve(semantic, revision):
         for span in bundle["spans"]:
             source, lang = span["source_id"], span["language"]
             raw = span["text"].encode("utf-8")
-            if (not re.fullmatch(r"laws-lois-xml:[A-Z]-[0-9.]+:[0-9.()]+", source)
+            if (not re.fullmatch(r"laws-lois-xml:(?:[A-Z]-[0-9.]+:[0-9.()]+|C-46:XXV)", source)
                     or lang not in {"en", "fr"} or not re.fullmatch("[0-9a-f]{7}", revision)
                     or hashlib.sha256(raw).hexdigest() != span["sha256"]):
                 raise ValueError(f"{sid}: invalid source span")
@@ -119,7 +205,7 @@ def check_schema(package):
         raise ValueError("missing Semantica binding schema, install the complete pinned package")
 
 
-def replay(project, regenerate):
+def replay(project, regenerate, jobs=1):
     from semantica.api import SemanticProject
 
     check_schema(files("semantica"))
@@ -131,6 +217,7 @@ def replay(project, regenerate):
         if {p.name for p in directory.glob("*.json")} != expected:
             raise ValueError(f"{directory}: incomplete or unexpected certificate set")
     workspace = SemanticProject.open(project)
+    envelopes = []
     for name in sorted(expected):
         envelope = read(issued / name)
         if not regenerate:
@@ -144,10 +231,16 @@ def replay(project, regenerate):
                 or envelope["proof"]["protocol"] != "semantica-leanproof/2"
                 or not envelope["proof"]["proof_identity"]):
             raise ValueError(f"{name}: missing positive v2 proof")
-        ok, problems = workspace.replay_binding(envelope)
-        if not ok:
-            raise ValueError(f"{name}: {problems}")
-        print(f"Replayed {name}", flush=True)
+        envelopes.append(envelope)
+    # Every worker calls the same pinned SDK on a separate temporary Lean checker.
+    # No certificate is published until every independent replay has succeeded.
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        results = pool.map(workspace.replay_binding, envelopes)
+        for envelope, (ok, problems) in zip(envelopes, results, strict=True):
+            name = envelope["binding_id"]
+            if not ok:
+                raise ValueError(f"{name}: {problems}")
+            print(f"Replayed {name}", flush=True)
     if regenerate:
         committed.mkdir(exist_ok=True)
         for name in expected:
@@ -158,8 +251,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["prepare", "replay", "regenerate"])
     parser.add_argument("--project", type=Path, default=PROJECT)
+    parser.add_argument("--jobs", type=int, default=1, help="parallel replay workers")
     args = parser.parse_args()
     if args.action == "prepare":
         prepare(args.project)
     else:
-        replay(args.project, args.action == "regenerate")
+        replay(args.project, args.action == "regenerate", args.jobs)

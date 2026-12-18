@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-745-63-4-c-gate-v1",
+  "provision": "Criminal Code 745.63(4)(c)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(4)",
+      "language": "en",
+      "text": "No reduction(4)The applicant’s number of years of imprisonment without eligibility for parole is not reduced if(a)the jury hearing an application under subsection (1) determines that the number of years ought not to be reduced;(b)the jury hearing an application under subsection (1) concludes that it cannot unanimously determine that the number of years ought to be reduced; or(c)the presiding judge, after the jury has deliberated for a reasonable period, concludes that the jury is unable to unanimously determine that the number of years ought to be reduced.",
+      "sha256": "fad0d5802c523509679c116e63840975e3dfbb7367e1f382026e1fed1d2605c3"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(4)",
+      "language": "fr",
+      "text": "Aucune réduction(4)Le délai préalable à la libération conditionnelle du requérant n’est pas réduit si, selon le cas :a)le jury décide qu’il n’y a pas lieu de le réduire;b)il conclut qu’il n’est pas en mesure de décider à l’unanimité qu’il y a lieu de le réduire;c)le juge qui préside conclut que le jury, après une période suffisante de délibérations, n’est pas en mesure de décider à l’unanimité qu’il y a lieu de le réduire.",
+      "sha256": "18cd2315a179a8ad610990fc1695299e0e706e96c5884e112304daebd1680ca3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The applicant's parole-ineligibility period is not reduced when, after a reasonable period of jury deliberation, the presiding judge concludes that the jury cannot unanimously determine it ought to be reduced.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 745.63(4)(c) (CC-745-63-4-c). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The jury has deliberated for a reasonable period.",
+    "p2 = The presiding judge concludes that the jury is unable to unanimously determine that the period ought to be reduced."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

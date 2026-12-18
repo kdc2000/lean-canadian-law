@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-697-gate-v1",
+  "provision": "Criminal Code 697",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:697",
+      "language": "en",
+      "text": "Application697Except where section 527 applies, this Part applies where a person is required to attend to give evidence in a proceeding to which this Act applies.R.S., c. C-34, s. 625",
+      "sha256": "5faf7f9d72cfb595a82a548eb8314ef501f94ef83f571a43b2914cb2d4b1e3ec"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:697",
+      "language": "fr",
+      "text": "Application697Sauf dans les cas où l’article 527 s’applique, la présente partie s’applique lorsqu’une personne est tenue d’être présente afin de témoigner dans une procédure visée par la présente loi.S.R., ch. C-34, art. 625",
+      "sha256": "13139fe8a4aadb47b0b6eeba1d40f6b4a00678ad89bfc2e7ab844ec6198a092c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "This Part applies when a person is required to attend to give evidence in a proceeding to which the Act applies, except where section 527 applies.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 697 (CC-697). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A person is required to attend to give evidence in a proceeding to which this Act applies",
+    "p2 = Section 527 does not apply"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

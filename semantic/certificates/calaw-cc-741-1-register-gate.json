@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-741-1-register-gate",
+  "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate",
+  "module": "CaLaw.Semantics.RestitutionMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "08ded96833b0f2eab28e6af4d210bf6e4ee1626e49f4863400a9700f0b588d56",
+    "interpretation_sha256": "d17ba2a8b0321145c8556f022a3d6d441349ba5f6317b5898378d811f0d7b60e",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "6266574e6a32aac3304db052c5b4dff56661dc202d44dd70ada16d09deb12d0a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-741-1-register-gate",
+    "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate",
+    "theorem": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "bc607cd77e98074c6ab53324ede61e2992429a8051ac944add963f11450cc953",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-741-1-register-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.RestitutionMeaning",
+    "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:741(1)",
+        "revision": "855cdfc",
+        "sha256": "aaf627602360545b6fb14af8bb2beeb71b1accbea9b563aab29aef8af8d102f8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:741(1)",
+        "revision": "855cdfc",
+        "sha256": "afd0be1c97a70316d0946bd26c95a0c11d62016f5ff58c865c48d873a06558ac",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-741-1-register-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.Findings",
+      "proposition": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.reference x",
+      "target": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.RestitutionMeaning.CC_741_1_REGISTER.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 741(1) (CC-741-1-REGISTER). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "envelope_id": "b3fa5e5057aeea348c58947e12802a104f06d7937bda4fda467e2d4be19b8fff"
+}

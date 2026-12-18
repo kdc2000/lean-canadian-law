@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-699-4-gate-v1",
+  "provision": "Criminal Code 699(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:699(4)",
+      "language": "en",
+      "text": "Seal(4)A subpoena or warrant that is issued by a court under this Part shall be under the seal of the court and shall be signed by a judge of the court or by the clerk of the court.",
+      "sha256": "6b068279d6894160c1de5cdfea476a52abb6e07a4006f9c5e98f05c8926c299c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:699(4)",
+      "language": "fr",
+      "text": "Sceau(4)Une assignation ou un mandat décerné par un tribunal aux termes de la présente partie porte le sceau du tribunal et la signature d’un juge du tribunal ou du greffier du tribunal.",
+      "sha256": "5589fc4d0b3cb183a83607f3a42ab630d81d6b3456d634b0c7f1a90a1ed73422"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A subpoena or warrant issued by a court under this Part must bear the court's seal and be signed by a judge or court clerk.",
+    "formal_gate": "courtIssued&(subpoena|warrant)",
+    "scope": "Criminal Code 699(4) (CC-699-4). Declared findings for duty before overrides. Test: courtIssued&(subpoena|warrant)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

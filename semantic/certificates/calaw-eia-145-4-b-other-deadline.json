@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-145-4-b-other-deadline",
+  "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleEiBrCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "6d36e226ee05afc74e40682520fe6c61b4a955037f42757878a998c2f0eb296a",
+    "interpretation_sha256": "dd26162c805decc4721beab27f4209c29a9abfc58f24d28a9fd3f81b77278f77",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "712bdaab0923181e97cd64f9383dcbcc9e7799aa0bf4efc15ab1834fb1068ba2"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-eia-145-4-b-other-deadline",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.correct",
+    "expected_statement": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "c707a0b4d596207b26e780502d369e6195efef7dff086d25e19833ea52db11e0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-145-4-b-other-deadline",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:145(4)",
+        "revision": "855cdfc",
+        "sha256": "087ce11302394407b5b0d0665c622289185f1810a980b1d02eae103bd62869ec",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:145(4)",
+        "revision": "855cdfc",
+        "sha256": "dbf3de5316832432220ffa4878927207729203ac15dea17aa3dabf1f559b708d",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-145-4-repayment-time-v1",
+    "reference_representation": {
+      "binder": "caseFacts : CaLaw.Rules.EiBrCase",
+      "proposition": "CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.reference caseFacts",
+      "target": "CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_145_4_B caseFacts = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "claimant died after October in the year and before May in the next year": "caseFacts.facts.contains .diedAfterOctBeforeMayNextYear"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.EiBenefitRepayment.RepaymentOtherCase.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 145(4)(b) applies exactly when paragraph (a) does not. The April 30 date itself is not computed."
+  },
+  "envelope_id": "c0803b3cc484faa554f66a2291e9a68f7340ffd8e85027a6a35592ce568cb11d"
+}

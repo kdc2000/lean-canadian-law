@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-718.4-1-gate-v1",
+  "provision": "Criminal Code 718.4(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:718.4(1)",
+      "language": "en",
+      "text": "(1)When imposing a sentence for an offence that has a minimum punishment of a specified term of imprisonment, a court shall impose a shorter term of imprisonment than the specified term if, in the circumstances, the minimum punishment would amount to cruel and unusual punishment for that offender.",
+      "sha256": "327f230743c80b09a0a35cf9627c34c64b5666f7b646da391b8d1f430d7617cf"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:718.4(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal qui détermine la peine à infliger à l’égard d’une infraction assortie d’une peine minimale d’emprisonnement inflige une peine d’emprisonnement inférieure à celle-ci si, dans les circonstances, elle constituerait une peine cruelle et inusitée pour le contrevenant.",
+      "sha256": "29d35375638cae54aedadbff88da7cbd774f5304310744077a71b5469c178f1e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A sentencing court must impose a term shorter than the specified statutory minimum when the minimum would constitute cruel and unusual punishment for that offender in the circumstances. The assessment depends on case law outside this slice. The English text expressly says a specified term; the French text refers to minimum imprisonment and both exclude life under subsection (2). The s. 2 offender definition is outside this slice.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 718.4(1) (CC-718.4-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is imposing sentence for an offence with a specified minimum term of imprisonment.",
+    "p2 = The specified minimum would amount to cruel and unusual punishment for the offender in the circumstances."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: A sentencing court must impose a term shorter than the specified statutory minimum when the minimum would constitute cruel and unusual punishment for that offender in the circumstances. The assessment depends on case law outside this slice. The English text expressly says a specified term; the French text refers to minimum imprisonment and both exclude life under subsection (2). The s. 2 offender definition is outside this slice."
+  ],
+  "authorities": []
+}

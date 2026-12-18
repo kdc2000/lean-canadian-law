@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-688-2-c-gate-v1",
+  "provision": "Criminal Code 688(2)(c)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:688(2)",
+      "language": "en",
+      "text": "Appellant represented by counsel(2)An appellant who is in custody and who is represented by counsel is not entitled to be present(a)at the hearing of the appeal, where the appeal is on a ground involving a question of law alone,(b)on an application for leave to appeal, or(c)on any proceedings that are preliminary or incidental to an appeal,unless rules of court provide that he is entitled to be present or the court of appeal or a judge thereof gives him leave to be present.",
+      "sha256": "a3a90ae7a3f9d3120cc66509ec0ce39d972a22d5ead5997b6dbfd50a07fa7fee"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:688(2)",
+      "language": "fr",
+      "text": "Appelant représenté par avocat(2)Un appelant qui est sous garde et qui est représenté par un avocat n’a pas le droit d’être présent :a)à l’audition de l’appel, lorsque l’appel porte sur un motif comportant une question de droit seulement;b)lors d’une demande d’autorisation d’appel;c)à l’occasion de procédures préliminaires ou accessoires à un appel,à moins que les règles de cour ne déclarent qu’il a droit d’être présent ou que la cour d’appel ou un de ses juges ne l’autorise à être présent.",
+      "sha256": "400136374d6b4b776f7b46d057d93b94f3a2c8b5c12f1ff1ac8d41baee1e95cc"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An appellant who is in custody and is represented by counsel is not entitled to be present on any proceedings that are preliminary or incidental to an appeal, unless rules of court provide that the appellant is entitled to be present or the court of appeal or a judge of that court gives the appellant leave to be present.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 688(2)(c) (CC-688-2-c). Declared findings for exemption before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the appellant is in custody and is represented by counsel",
+    "p2 = the proceedings are preliminary or incidental to an appeal",
+    "p3 = rules of court do not provide that the appellant is entitled to be present",
+    "p4 = the court of appeal or a judge of that court has not given the appellant leave to be present"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

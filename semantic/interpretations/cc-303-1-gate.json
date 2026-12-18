@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-303-1-gate-v1",
+  "provision": "Criminal Code 303(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:303(1)",
+      "language": "en",
+      "text": "(1)The proprietor of a newspaper shall be deemed to publish defamatory matter that is inserted and published therein, unless he proves that the defamatory matter was inserted in the newspaper without his knowledge and without negligence on his part.",
+      "sha256": "7f000e06264243c1e81aa0d4a4e44ab0699bc458d1d463218bf8a64898e5f883"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:303(1)",
+      "language": "fr",
+      "text": "(1)Le propriétaire d’un journal est réputé publier une matière diffamatoire qui est insérée et publiée dans ce journal, à moins qu’il ne prouve que la matière diffamatoire a été insérée dans le journal à son insu et sans négligence de sa part.",
+      "sha256": "8a679b5e3995bbd7f603d46aa08f194b0c781570cf9d1dc9c4b205a6c7c4b33b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The proprietor of a newspaper is deemed to publish defamatory matter that is inserted and published in it, unless the proprietor proves that the defamatory matter was inserted without their knowledge and without negligence on their part. Gaps: proprietor, negligence, and defamatory matter (no statutory definition; close to, but not the same as, defamatory libel in s. 298(1)). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isNewspaperProprietor&defamatoryMatterInsertedAndPublishedInNewspaper&!(proprietorProvesInsertedWithoutKnowledge&proprietorProvesInsertedWithoutNegligence)",
+    "scope": "Criminal Code 303(1) (CC-303-1). Typed condition before overrides. Test: isNewspaperProprietor&defamatoryMatterInsertedAndPublishedInNewspaper&!(proprietorProvesInsertedWithoutKnowledge&proprietorProvesInsertedWithoutNegligence)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

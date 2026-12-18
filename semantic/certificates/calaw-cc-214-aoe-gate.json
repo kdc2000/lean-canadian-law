@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-214-aoe-gate",
+  "declaration": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate",
+  "module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "7e7f261d0ed980db26df7226703d425e5088a6edb1f3dfe29cf77e6101356a28",
+    "interpretation_sha256": "f14c11a1c07dc0d85f685432b4bbffeaf87122279e239dcc6b9f9523d2c73e1c",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "68345e98095bf9ae493180be6508b996a33a8a38c49095218c1f31a0395cf008"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-214-aoe-gate",
+    "declaration": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate",
+    "theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "bbf3f9c281854bcf44140ecd9552f980e604826635b0e7e8d72d45ca3916b949",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x) ↔ (CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-214-aoe-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+    "declaration": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:214",
+        "revision": "855cdfc",
+        "sha256": "284203bf03f74b92d96257ef4fe37a46eb4473e5457dc1b6f11292715e696585",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:214",
+        "revision": "855cdfc",
+        "sha256": "b13fc801a7ebca92cc042aa24e4d52fc9a4d0c78524cc1f772196f71a749e2c5",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-214-aoe-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.Findings",
+      "proposition": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.reference x",
+      "target": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "legalDuty": "x.hasLegalDuty = true",
+      "wilfulOmission": "x.hasWilfulOmission = true",
+      "likelyUnprotectedExposure": "x.hasLikelyUnprotectedExposure = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_214_AOE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 214 (CC-214-AOE). Declared findings for definition before overrides. Test: ((legalDuty&wilfulOmission)|likelyUnprotectedExposure)."
+  },
+  "envelope_id": "4946849085a06e520af11f74c083f0348d683b57917f502f86b8e902050d5467"
+}

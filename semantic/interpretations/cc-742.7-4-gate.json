@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.7-4-gate-v1",
+  "provision": "Criminal Code 742.7(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.7(4)",
+      "language": "en",
+      "text": "Conditional sentence order resumes(4)The running of any period of the conditional sentence order that is to be served in the community resumes upon the release of the offender from prison on parole, on statutory release, on earned remission, or at the expiration of the sentence.",
+      "sha256": "929702d1d388e708775fae8e794a2a59ddfe9d87a825a7ab8b1d717c2ae6fcb7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.7(4)",
+      "language": "fr",
+      "text": "Fin de la suspension(4)La suspension de l’exécution de l’ordonnance de sursis en ce qui touche sa durée cesse dès que le délinquant soumis à une surveillance au sein de la collectivité est libéré de prison au titre d’une libération conditionnelle ou d’office ou d’une réduction de peine méritée, ou à l’expiration de sa peine d’emprisonnement.",
+      "sha256": "e8c8c87f4e6e17d860b63b9d2abfce260c9a3e2f9afba213a17208220d1da02a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Any portion of the conditional sentence order to be served in the community starts running again upon release from prison on parole, statutory release, earned remission or sentence expiry. The subsection does not supply the permission for those release routes.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 742.7(4) (CC-742.7-4). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A period of the conditional sentence order is to be served in the community.",
+    "p2 = The offender is released from prison on parole, statutory release, earned remission or sentence expiry."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

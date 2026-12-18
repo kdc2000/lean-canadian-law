@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-778-gate-v1",
+  "provision": "Criminal Code 778",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:778",
+      "language": "en",
+      "text": "Irregularities within section 777778Without restricting the generality of section 777, that section shall be deemed to apply where(a)the statement of the adjudication or of any other matter or thing is in the past tense instead of in the present tense;(b)the punishment imposed is less than the punishment that might by law have been imposed for the offence that appears by the evidence to have been committed; or(c)there has been an omission to negative circumstances, the existence of which would make the act complained of lawful, whether those circumstances are stated by way of exception or otherwise in the provision under which the offence is charged or are stated in another provision.R.S., c. C-34, s. 712",
+      "sha256": "c6e755d65242895ae14fef9e144668911376c9e104d3032edc661d55cd4e83a5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:778",
+      "language": "fr",
+      "text": "Irrégularités dans les limites de l’art. 777778Sans que soit limitée la portée générale de l’article 777, cet article est réputé s’appliquer dans les cas suivants :a)l’énonciation de la décision ou de toute autre matière ou chose est faite au temps passé plutôt qu’au temps présent;b)la peine imposée est moindre que celle qui aurait pu être imposée, en vertu de la loi, pour l’infraction paraissant avoir été commise, d’après les témoignages;c)il y a eu omission de nier des circonstances dont l’existence aurait rendu légal l’acte dont il est porté plainte, que ces circonstances soient énoncées par voie d’exception ou autrement dans la disposition aux termes de laquelle l’infraction est imputée, ou soient énoncées dans une autre disposition.S.R., ch. C-34, art. 712",
+      "sha256": "c64e43e23151714a47faf6e6e5f31956970d64e319b0876407e970afd00e08d0"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Without restricting the generality of section 777, deem that section to apply to a past-tense statement in place of present tense, a punishment less than that lawfully available for the offence disclosed by the evidence, or an omission to negative circumstances that would make the complained-of act lawful.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 778 (CC-778). Declared findings for definition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = At least one branch applies: the statement of the adjudication or another matter or thing is in past tense instead of present tense; the punishment is strictly less than what could lawfully have been imposed for the offence appearing from the evidence; or circumstances that would make the act complained of lawful were not negatived, whether written as an exception or otherwise in the charging provision or stated in another provision."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

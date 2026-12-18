@@ -1,0 +1,390 @@
+[
+  {
+    "id": "CC-660",
+    "provision": "660",
+    "section": "660",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted of the attempt.",
+    "conditions": [
+      "The evidence does not prove complete commission of the charged offence.",
+      "The evidence establishes an attempt to commit that offence."
+    ],
+    "overrides": [],
+    "quote": "the accused may be convicted of the attempt",
+    "defLinks": [
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-661-1-ACQUIT",
+    "provision": "661(1)",
+    "section": "661",
+    "kind": "prohibition",
+    "actor": "the accused",
+    "statement": "Proof of the complete offence on an attempt charge does not entitle the accused to acquittal.",
+    "conditions": [
+      "The charge is an attempt to commit an offence.",
+      "The evidence establishes commission of the complete offence."
+    ],
+    "overrides": [],
+    "quote": "the accused is not entitled to be acquitted",
+    "defLinks": [
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-661-1-VERDICT",
+    "provision": "661(1)",
+    "section": "661",
+    "kind": "permission",
+    "actor": "the jury",
+    "statement": "The jury may convict of the attempt unless the presiding judge discharges it from giving a verdict and directs a fresh indictment for the complete offence.",
+    "conditions": [
+      "The charge is an attempt to commit an offence.",
+      "The evidence establishes commission of the complete offence.",
+      "The presiding judge has not both discharged the jury from giving a verdict and directed that the accused be indicted for the complete offence."
+    ],
+    "overrides": [],
+    "quote": "the jury may convict him of the attempt",
+    "defLinks": [
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-661-1-DIRECT",
+    "provision": "661(1)",
+    "section": "661",
+    "kind": "power",
+    "actor": "the judge presiding at the trial",
+    "statement": "The presiding judge may in their discretion discharge the jury from giving a verdict and direct that the accused be indicted for the complete offence.",
+    "conditions": [
+      "The charge is an attempt to commit an offence.",
+      "The evidence establishes commission of the complete offence."
+    ],
+    "overrides": [],
+    "quote": "in his discretion, discharges the jury from giving a verdict and directs that the accused be indicted for the complete offence",
+    "defLinks": [
+      "CC-24-1",
+      "CC-2-IND"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-661-2",
+    "provision": "661(2)",
+    "section": "661",
+    "kind": "prohibition",
+    "actor": "the prosecution",
+    "statement": "A conviction under section 661 bars a second trial for the offence the accused was charged with attempting.",
+    "conditions": [
+      "The accused has been convicted under this section."
+    ],
+    "overrides": [],
+    "quote": "is not liable to be tried again for the offence that he was charged with attempting to commit",
+    "defLinks": [
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-1",
+    "provision": "662(1)",
+    "section": "662",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "A count in an indictment is divisible.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "A count in an indictment is divisible",
+    "defLinks": [
+      "CC-2-IND"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-1-a",
+    "provision": "662(1)(a)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted of the proved included offence, whether punishable by indictment or on summary conviction, despite failure to prove the whole charged offence.",
+    "conditions": [
+      "The count charges an offence that includes another offence by the creating enactment or as charged in the count.",
+      "The included offence is proved."
+    ],
+    "overrides": [
+      {
+        "kind": "notwithstanding",
+        "target": "proof of the whole offence that is charged",
+        "words": "notwithstanding that the whole offence that is charged is not proved",
+        "note": "The included-offence verdict does not depend on proof of the full charge.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "of an offence so included that is proved, notwithstanding that the whole offence that is charged is not proved",
+    "defLinks": [
+      "CC-2-IND"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-1-b",
+    "provision": "662(1)(b)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted of an attempt to commit the included offence, whether punishable by indictment or on summary conviction.",
+    "conditions": [
+      "The count charges an offence that includes another offence by the creating enactment or as charged in the count.",
+      "An attempt to commit the included offence is proved."
+    ],
+    "overrides": [],
+    "quote": "of an attempt to commit an offence so included",
+    "defLinks": [
+      "CC-2-IND",
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-2",
+    "provision": "662(2)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the jury",
+    "statement": "The jury may acquit of first degree murder and find guilt of second degree murder or attempted second degree murder, according to the evidence.",
+    "conditions": [
+      "The count charges first degree murder.",
+      "The evidence does not prove first degree murder.",
+      "The evidence proves second degree murder or an attempt to commit it."
+    ],
+    "overrides": [
+      {
+        "kind": "forGreaterCertainty",
+        "target": "662(1)",
+        "words": "For greater certainty and without limiting the generality of subsection (1)",
+        "note": "",
+        "targetEncoded": true
+      }
+    ],
+    "quote": "the jury may find the accused not guilty of first degree murder but guilty of second degree murder or an attempt to commit second degree murder, as the case may be",
+    "defLinks": [
+      "CC-229-a-i",
+      "CC-229-a-ii",
+      "CC-229-b",
+      "CC-229-c",
+      "CC-231-1",
+      "CC-231-7",
+      "CC-24-1"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-3-VERDICT",
+    "provision": "662(3)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the jury",
+    "statement": "Subject to subsection (4), the jury may acquit of murder and find guilt of manslaughter or infanticide.",
+    "conditions": [
+      "The count charges murder.",
+      "The evidence does not prove murder.",
+      "The evidence proves manslaughter or infanticide."
+    ],
+    "overrides": [
+      {
+        "kind": "subjectTo",
+        "target": "662(4)",
+        "words": "Subject to subsection (4)",
+        "note": "",
+        "targetEncoded": true
+      }
+    ],
+    "quote": "the jury may find the accused not guilty of murder but guilty of manslaughter or infanticide",
+    "defLinks": [
+      "CC-229-a-i",
+      "CC-229-a-ii",
+      "CC-229-b",
+      "CC-229-c",
+      "CC-233",
+      "CC-234"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-3-BAR",
+    "provision": "662(3)",
+    "section": "662",
+    "kind": "prohibition",
+    "actor": "the jury",
+    "statement": "Subject to subsection (4), the jury cannot find guilt of another offence on that count.",
+    "conditions": [
+      "The count charges murder.",
+      "The evidence does not prove murder.",
+      "The evidence proves manslaughter or infanticide."
+    ],
+    "overrides": [
+      {
+        "kind": "subjectTo",
+        "target": "662(4)",
+        "words": "Subject to subsection (4)",
+        "note": "",
+        "targetEncoded": true
+      }
+    ],
+    "quote": "shall not on that count find the accused guilty of any other offence",
+    "defLinks": [
+      "CC-229-a-i",
+      "CC-229-a-ii",
+      "CC-229-b",
+      "CC-229-c",
+      "CC-233",
+      "CC-234"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-4",
+    "provision": "662(4)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the jury",
+    "statement": "The jury may acquit of murder or infanticide as charged and find guilt of an offence under section 243.",
+    "conditions": [
+      "The count charges murder of a child or infanticide.",
+      "The evidence proves an offence under section 243.",
+      "The evidence proves neither murder nor infanticide."
+    ],
+    "overrides": [],
+    "quote": "the jury may find the accused not guilty of murder or infanticide, as the case may be, but guilty of an offence under section 243",
+    "defLinks": [
+      "CC-229-a-i",
+      "CC-229-a-ii",
+      "CC-229-b",
+      "CC-229-c",
+      "CC-233"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-5",
+    "provision": "662(5)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted of the proved offence under section 320.13.",
+    "conditions": [
+      "The count charges an offence under section 220, 221 or 236 arising out of operating a conveyance.",
+      "The evidence does not prove that charged offence and proves an offence under section 320.13."
+    ],
+    "overrides": [],
+    "quote": "the accused may be convicted of an offence under that section",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-5.1",
+    "provision": "662(5.1)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be found guilty of the proved included offence.",
+    "conditions": [
+      "The count charges an offence under subsection 263.1(1).",
+      "The evidence does not prove the charged offence but proves an included offence."
+    ],
+    "overrides": [],
+    "quote": "the accused may be found guilty of the offence that is proved",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-6-98",
+    "provision": "662(6)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted under paragraph 98(1)(a) on an unproved charge under paragraph 98(1)(b).",
+    "conditions": [
+      "The count charges an offence under paragraph 98(1)(b).",
+      "The evidence does not prove that offence but proves an offence under paragraph 98(1)(a)."
+    ],
+    "overrides": [],
+    "quote": "the accused may be convicted of an offence under that latter paragraph",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-6-348",
+    "provision": "662(6)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be convicted under paragraph 348(1)(a) on an unproved charge under paragraph 348(1)(b).",
+    "conditions": [
+      "The count charges an offence under paragraph 348(1)(b).",
+      "The evidence does not prove that offence but proves an offence under paragraph 348(1)(a)."
+    ],
+    "overrides": [],
+    "quote": "the accused may be convicted of an offence under that latter paragraph",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-662-7",
+    "provision": "662(7)",
+    "section": "662",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "The accused may be found guilty of the proved included offence.",
+    "conditions": [
+      "The count charges an offence under subsection 320.1001(1).",
+      "The evidence does not prove the charged offence but proves an included offence."
+    ],
+    "overrides": [],
+    "quote": "the accused may be found guilty of the offence that is proved",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-663",
+    "provision": "663",
+    "section": "663",
+    "kind": "permission",
+    "actor": "a female person accused of infanticide",
+    "statement": "Conviction of infanticide remains available unless the evidence establishes that the act or omission was not wilful.",
+    "conditions": [
+      "The evidence establishes that the accused caused the death of her child.",
+      "The evidence does not establish the conjunction of incomplete recovery from childbirth or consequent lactation and disturbance of the balance of her mind for either reason, both at the time of the causative act or omission.",
+      "The evidence does not establish that the act or omission was not wilful."
+    ],
+    "overrides": [],
+    "quote": "she may be convicted unless the evidence establishes that the act or omission was not wilful",
+    "defLinks": [
+      "CC-233"
+    ],
+    "amounts": [],
+    "formula": null
+  }
+]

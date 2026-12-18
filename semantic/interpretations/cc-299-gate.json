@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-299-gate-v1",
+  "provision": "Criminal Code 299",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:299",
+      "language": "en",
+      "text": "Publishing299A person publishes a libel when he(a)exhibits it in public;(b)causes it to be read or seen; or(c)shows or delivers it, or causes it to be shown or delivered, with intent that it should be read or seen by any person other than the person whom it defames.R.S., 1985, c. C-46, s. 299; 2018, c. 29, s. 31",
+      "sha256": "7e95a179a3fb74d058640107f8d5eb21c800752d04e8599d3f3beef5c6e75a77"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:299",
+      "language": "fr",
+      "text": "Publication299Une personne publie un libelle lorsque, selon le cas :a)elle l’exhibe en public;b)elle le fait lire ou voir;c)elle le montre ou le délivre, ou le fait montrer ou délivrer, dans l’intention qu’il soit lu ou vu par toute autre personne que celle qu’il diffame.L.R. (1985), ch. C-46, art. 299; 2018, ch. 29, art. 31",
+      "sha256": "7d4473ad963bdb58156e97072ab066f3aa0a563883595a5bab2ac03c580ff35d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person publishes a libel when they (a) exhibit it in public, (b) cause it to be read or seen, or (c) show or deliver it, or cause it to be shown or delivered, with intent that it should be read or seen by any person other than the person whom it defames. The defences in ss. 303(3), 304(1) and 305 to 315 carve exceptions out of this meaning. Gap: the intent in paragraph (c) lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "exhibitsLibelInPublic|causesLibelToBeReadOrSeen|showsOrDeliversOrCausesShownOrDelivered&intendsReadOrSeenByOtherThanDefamed",
+    "scope": "Criminal Code 299 (CC-299). Typed condition before overrides. Test: exhibitsLibelInPublic|causesLibelToBeReadOrSeen|showsOrDeliversOrCausesShownOrDelivered&intendsReadOrSeenByOtherThanDefamed."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

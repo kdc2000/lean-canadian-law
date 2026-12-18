@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-729-6-gate-v1",
+  "provision": "Criminal Code 729(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:729(6)",
+      "language": "en",
+      "text": "Requiring attendance of analyst(6)The party against whom a certificate of an analyst is produced may, with leave of the court, require the attendance of the analyst for cross-examination.",
+      "sha256": "2cb5ea8845102c0e08edb8493c608d16acda8f68f6f1a6fa59f5c14e0ef15ba9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:729(6)",
+      "language": "fr",
+      "text": "Présence de l’analyste(6)La partie contre laquelle est produit le certificat peut, avec l’autorisation du tribunal, exiger la comparution de l’analyste pour le contre-interroger.",
+      "sha256": "20753c64352268f3eed8e5c10cf714cc9aa3fa57783982d27912cecee9ceaf50"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "With leave of the court, require the analyst's attendance for cross-examination.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 729(6) (CC-729-6). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A certificate of the analyst is produced against the party.",
+    "p2 = The court grants leave."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

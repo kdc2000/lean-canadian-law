@@ -685,7 +685,7 @@ Full lists, all generated, none hand-written:
 ## Roadmap
 
 <!-- blocks-status:start -->
-Rules blocks: 36 of 53 done, 0 claimed, 17 unclaimed. Block by block: [ROADMAP.md](ROADMAP.md). The upgrade stages: [docs/design-plan.md](docs/design-plan.md). The dated record: [CHANGELOG.md](CHANGELOG.md).
+Rules blocks: 183 of 202 done, 0 claimed, 19 unclaimed. Block by block: [ROADMAP.md](ROADMAP.md). The upgrade stages: [docs/design-plan.md](docs/design-plan.md). The dated record: [CHANGELOG.md](CHANGELOG.md).
 <!-- blocks-status:end -->
 
 The block plan in ROADMAP.md is the working list. The Design Plan in docs/design-plan.md sets the rules for the upgrade stages, and CHANGELOG.md is the dated record of what landed and when.
@@ -704,8 +704,8 @@ permission before a repo can be published.
 | Alberta | [lean-alberta-law](https://github.com/richardsondx/lean-alberta-law) | Done |
 | British Columbia | [lean-british-columbia-law](https://github.com/richardsondx/lean-british-columbia-law) | Done |
 | Quebec | lean-quebec-law | Permission required |
-| Manitoba | [lean-manitoba-law](https://github.com/richardsondx/lean-manitoba-law) | Done (with notes) |
-| Saskatchewan | [lean-saskatchewan-law](https://github.com/richardsondx/lean-saskatchewan-law) | Done (with notes) |
+| Manitoba | [lean-manitoba-law](https://github.com/richardsondx/lean-manitoba-law) | Done |
+| Saskatchewan | [lean-saskatchewan-law](https://github.com/richardsondx/lean-saskatchewan-law) | Done |
 | Nova Scotia | [lean-nova-scotia-law](https://github.com/gmann14/lean-nova-scotia-law) | Pilot (statutes only) |
 | New Brunswick | [lean-new-brunswick-law](https://github.com/richardsondx/lean-new-brunswick-law) | Not started |
 | Newfoundland and Labrador | lean-newfoundland-law | Not started |

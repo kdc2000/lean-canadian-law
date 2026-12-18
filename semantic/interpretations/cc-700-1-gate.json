@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-700-1-gate-v1",
+  "provision": "Criminal Code 700(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:700(1)",
+      "language": "en",
+      "text": "(1)A subpoena shall require the person to whom it is directed to attend, at a time and place to be stated in the subpoena, to give evidence and, if required, to bring with him anything that he has in his possession or under his control relating to the subject-matter of the proceedings.",
+      "sha256": "1158140ea85cd9fe0d8ec527aa663ad390e68dd65ace3b56e168705c4a8c8051"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:700(1)",
+      "language": "fr",
+      "text": "(1)Une assignation requiert la personne à qui elle est adressée d’être présente aux date, heure et lieu indiqués dans l’assignation, de témoigner et, si la chose est nécessaire, d’apporter avec elle toute chose qu’elle a en sa possession ou sous son contrôle, quant à l’objet des procédures.",
+      "sha256": "b28f994b3ad22850205858001209d77942a1fc86ab558e38f69d6c1bb7adbbcb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A subpoena must state the time and place for attendance to give evidence and, if required, to bring things in the person's possession or control relating to the proceeding's subject matter.",
+    "formal_gate": "subpoena&attendanceForEvidence",
+    "scope": "Criminal Code 700(1) (CC-700-1). Declared findings for duty before overrides. Test: subpoena&attendanceForEvidence."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

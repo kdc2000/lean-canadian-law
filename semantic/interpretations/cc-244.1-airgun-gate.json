@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-244.1-airgun-gate-v1",
+  "provision": "Criminal Code 244.1",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:244.1",
+      "language": "en",
+      "text": "Causing bodily harm with intent — air gun or pistol244.1Every person who, with intent(a)to wound, maim or disfigure any person,(b)to endanger the life of any person, or(c)to prevent the arrest or detention of any person,discharges an air or compressed gas gun or pistol at any person, whether or not that person is the person mentioned in paragraph (a), (b) or (c), is guilty of an indictable offence and liable to imprisonment for a term not exceeding fourteen years.1995, c. 39, s. 144",
+      "sha256": "3a48650b60fd6d96796db546de804dfb7ab8b36a5a3e9ad7f4a42c910228f985"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:244.1",
+      "language": "fr",
+      "text": "Fait de causer intentionnellement des lésions corporelles — fusil ou pistolet à vent244.1Est coupable d’un acte criminel passible d’un emprisonnement maximal de quatorze ans quiconque, dans l’intention :a)soit de blesser, mutiler ou défigurer une personne,b)soit de mettre en danger la vie d’une personne,c)soit d’empêcher l’arrestation ou la détention d’une personne,décharge soit un pistolet à vent ou à gaz comprimé soit un fusil à vent ou à gaz comprimé contre quelqu’un, que cette personne soit ou non celle qui est mentionnée aux alinéas a), b) ou c).1995, ch. 39, art. 144",
+      "sha256": "0f7d2c446bc75f5409d4a1bb38745ed9804a6cec1728ac3c7b717bbd7ab35a65"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who, with intent to wound, maim or disfigure any person, to endanger the life of any person, or to prevent the arrest or detention of any person, discharges an air or compressed gas gun or pistol at any person, whether or not that person is the person mentioned in the intent, is guilty of an indictable offence and liable to imprisonment for not more than fourteen years. Gaps: air or compressed gas gun or pistol (no statutory definition) and the intent element (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "dischargesAirOrCompressedGasGunAtPerson&(intendsToWoundMaimOrDisfigure|intendsToEndangerLife|intendsToPreventArrestOrDetention)",
+    "scope": "Criminal Code 244.1 (CC-244.1-AIRGUN). Typed condition before overrides. Test: dischargesAirOrCompressedGasGunAtPerson&(intendsToWoundMaimOrDisfigure|intendsToEndangerLife|intendsToPreventArrestOrDetention)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

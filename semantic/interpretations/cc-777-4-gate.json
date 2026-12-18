@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-777-4-gate-v1",
+  "provision": "Criminal Code 777(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:777(4)",
+      "language": "en",
+      "text": "Sufficiency of statement(4)Any statement that appears in a conviction and is sufficient for the purpose of the conviction is sufficient for the purposes of an information, summons, order or warrant in which it appears in the proceedings.",
+      "sha256": "1d0d43a3c4ed3bf509343fa8e5a770b8bce96972302ff251d4e3125930f18fb6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:777(4)",
+      "language": "fr",
+      "text": "Suffisance des énonciations(4)Toute énonciation qui apparaît dans une condamnation et qui est suffisante pour les objets de la condamnation l’est aux fins d’une dénonciation, sommation, ordonnance ou d’un mandat où elle se rencontre aux procédures.",
+      "sha256": "5a4796a53a38e1ce61901a9738c52140cb3c29bd4848b219a97cca638db68501"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A statement sufficient for the conviction is sufficient for the purposes of an information, summons, order or warrant in which it also appears in the proceedings.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 777(4) (CC-777-4). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The statement appears in the conviction and is sufficient for its purposes.",
+    "p2 = The same statement appears in the information, summons, order or warrant in the proceedings."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

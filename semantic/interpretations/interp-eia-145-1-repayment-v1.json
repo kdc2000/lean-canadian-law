@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-eia-145-1-repayment-v1",
+  "provision": "Employment Insurance Act s. 145(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:E-5.6:145(1)",
+      "language": "en",
+      "text": "(1)If a claimant’s income for a taxation year exceeds 1.25 times the maximum yearly insurable earnings, the claimant shall repay to the Receiver General 30% of the lesser of(a)the total benefits, other than special benefits and benefits under Part VII.1, paid to the claimant in the taxation year, and(b)the amount by which the claimant’s income for the taxation year exceeds 1.25 times the maximum yearly insurable earnings.",
+      "sha256": "5ffcf11d62f59e1343bf92a293395a83e24592f01a60f472a34e668bc93446a4"
+    },
+    {
+      "source_id": "laws-lois-xml:E-5.6:145(1)",
+      "language": "fr",
+      "text": "(1)Lorsque son revenu pour une année d’imposition dépasse un montant correspondant à 1,25 fois le maximum de la rémunération annuelle assurable, le prestataire paie au receveur général un montant égal à trente pour cent du moins élevé des montants suivants :a)le montant total des prestations, autres que des prestations spéciales et des prestations prévues par la partie VII.1, qui lui ont été payées pendant l’année d’imposition;b)le montant duquel le revenu du prestataire pour l’année d’imposition dépasse un montant correspondant à 1,25 fois le maximum de la rémunération annuelle assurable.",
+      "sha256": "a12404b3ee68eaca38b20a2145bc3d093f018737decada41604b9aaa56f6fa06"
+    }
+  ],
+  "readings": {
+    "en": "A claimant whose income for a taxation year exceeds 1.25 times the maximum yearly insurable earnings repays 30% of the lesser of (a) the total benefits paid in the year, other than special benefits and Part VII.1 benefits, and (b) the amount by which that income exceeds 1.25 times the maximum yearly insurable earnings.",
+    "fr": "The French gives the same rule: trente pour cent du moins élevé des montants suivants, the benefits paid in the year and le montant duquel le revenu dépasse 1,25 fois le maximum de la rémunération annuelle assurable."
+  },
+  "assumptions": [
+    "benefits is supplied as the total in paragraph (a), already leaving out special benefits and Part VII.1 benefits, as an exact amount with a positive denominator.",
+    "income and the maximum yearly insurable earnings are supplied in whole dollars, as the generated case records them."
+  ],
+  "unresolved": [
+    "Which benefits count under paragraph (a), and income under section 144.",
+    "The maximum yearly insurable earnings under section 4.",
+    "The subsection 145(2) exception, checked separately.",
+    "Rounding of the repayment to cents."
+  ],
+  "authorities": []
+}

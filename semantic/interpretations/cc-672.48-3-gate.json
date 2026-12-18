@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.48-3-gate-v1",
+  "provision": "Criminal Code 672.48(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.48(3)",
+      "language": "en",
+      "text": "Chairperson may send accused to court(3)The chairperson of a Review Board may, with the consent of the accused and the person in charge of the hospital where an accused is being detained, order that the accused be sent back to court for trial of the issue of whether the accused is unfit to stand trial, where the chairperson is of the opinion that(a)the accused is fit to stand trial; and(b)the Review Board will not hold a hearing to make or review a disposition in respect of the accused within a reasonable period.",
+      "sha256": "5ddae664af06e9e49f0a1f6286de61ef42e69ec2dcd8144f4efc3ed0a85d230f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.48(3)",
+      "language": "fr",
+      "text": "Pouvoirs du président(3)Le président de la commission d’examen peut, si l’accusé et le responsable de l’hôpital où il est détenu y consentent, ordonner le renvoi de l’accusé devant le tribunal afin que celui-ci décide de son aptitude à subir son procès s’il est d’avis que les conditions suivantes sont réunies :a)l’accusé est apte à le subir;b)la commission d’examen ne tiendra pas d’audience dans un délai raisonnable.",
+      "sha256": "f27cfd378c8854458f5488251859f6f01f04505da7482587d31e14bb1b50c093"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The chairperson may order the accused returned to court to determine fitness if the accused and the person in charge of the hospital in which the accused is detained both consent, the chairperson considers the accused fit, and the chairperson considers that the Board will not hold a make-or-review disposition hearing for the accused within a reasonable period.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 672.48(3) (CC-672.48-3). Declared findings for power before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is detained in a hospital.",
+    "p2 = The accused and the person in charge of that hospital consent.",
+    "p3 = The chairperson is of the opinion that the accused is fit.",
+    "p4 = The chairperson is of the opinion that the Board will not hold a hearing to make or review a disposition for the accused within a reasonable period."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

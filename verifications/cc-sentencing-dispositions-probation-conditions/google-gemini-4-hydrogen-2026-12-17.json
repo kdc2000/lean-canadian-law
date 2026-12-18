@@ -1,0 +1,3785 @@
+{
+  "block": "cc-sentencing-dispositions-probation-conditions",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-96d45491",
+  "claimIssue": 1292,
+  "layer": "cross-family-judge",
+  "layerNote": "Independent cross-family blind bilingual verification: docs/rules-blocks.json on main records the drafter and second-reader as OpenAI Codex GPT-6 family ('Independent bilingual OpenAI Codex GPT-6 family reader, same family as drafter'); this run uses Google Gemini (Gemini 4 Hydrogen, High runner with Gemini Pro isolated advisor on hard/borderline calls), blind to prior verification files, against official EN and FR C-46.xml and SOR/2014-304.",
+  "who": "independent cross-family blind bilingual judge (3 bounded batches of 20 rules, EN and FR; Gemini 4 Hydrogen, High + Gemini Pro isolated advisor): Google Gemini",
+  "model": "Google Gemini (Gemini 4 Hydrogen, High)",
+  "date": "2026-12-17",
+  "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356. Criminal Code (C-46) EN (SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and FR (SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679) pit-date 2026-07-18, current-to 2026-07-21 (s. 732.1 inforce-start-date 2018-12-18, lastAmendedDate 2019-12-18; 2019, c. 25, s. 297 repeals of (2)(a.1), (2.1), (2.2) excluded). SOR/2014-304 EN (SHA-256 dee05360f4d9ec62b7f6a3743508a61f2572b64110057df6926f9e371e5377ba) and DORS/2014-304 FR (SHA-256 f628473b7c263748321e305dad3510a2a38db8573905dce96242de1e18e48b76) pit-date 2018-11-23, current-to 2025-07-24.",
+  "packetPath": "scratch/packets.json (session-local assembled EN/FR XML packets, definitions closure, override neighbourhood, goldens, SOR/2014-304, Forms 46 and 51)",
+  "applicabilityPreflight": {
+    "targetPeriod": "[2019-12-18, open) for current consolidated Criminal Code s. 732.1 (with s. 732.1(3)(a.1) and repeals of (2)(a.1), (2.1), (2.2) effective 2019-12-18 via 2019, c. 25, s. 297; remaining subsections effective 2018-12-18)",
+    "repealedPlaceholdersExcluded": [
+      "732.1(2)(a.1)",
+      "732.1(2.1)",
+      "732.1(2.2)"
+    ],
+    "externalDependencies": [
+      "Criminal Code ss. 2, 716, 731.1, 732.11, 732.2, 733.1, 738(2), Forms 46 and 51",
+      "SOR/2014-304 / DORS/2014-304 ss. 1-8",
+      "Interpretation Act ss. 35, 43",
+      "Youth Criminal Justice Act (Y-1.5) ss. 50, 74"
+    ]
+  },
+  "scope": "60 of 60 rules, 480 of 480 fields (kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French, with verbatim XML anchor verification (0 anchor failures)",
+  "mechanicalLayers": {
+    "checkGolden": "GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class)",
+    "checkCounts": "COUNTS CHECK PASSED: counts.json agrees with every recountable CSV",
+    "blockChecker": "C-46 cc-sentencing-dispositions-probation-conditions: 60 rules (2 definitions; kinds: {'definition': 2, 'duty': 23, 'permission': 1, 'power': 30, 'prohibition': 3, 'saving': 1}), 20 override edges (2 resolved inside the block, 18 marked unencoded), 65 defLinks, 92 prose conditions, 3 combination theorems, 7 golden theorems; all quote, override-words and section checks pass",
+    "leanSlice": "lake env lean CaLaw/Rules/ProbationConditions.lean exited 0 (clean); 0 sorry and 0 native_decide in CaLaw/ and Rules/",
+    "accounting": "python3 tools/accounting.py --rules results/cc-sentencing-dispositions-probation-conditions-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml -> 60 rules, 8 unaccounted items (all 8 are false positives: CC-732.1-2 and CC-732.1-2-C ordinary-sense 'change of name or address'/'employment or occupation'; CC-732.1-3 and CC-732.1-3.1 non-enacted marginal notes 'Optional conditions' and whole-subsection 'subject to' bleed from 3-G/3-H; CC-732.1-5 whole-subsection bleed from 5-C)",
+    "comparators": "python3 tools/comparators.py (EN and FR) -> 0 formula rules, 0 unaccounted items (not-applicable)",
+    "boundary": "not-applicable (no typed formulas)",
+    "properties": "not-applicable (no typed formulas)"
+  },
+  "summary": {
+    "rulesTotal": 60,
+    "rulesAllOk": 50,
+    "fieldsTotal": 480,
+    "countsByVerdict": {
+      "ok": 464,
+      "wrong": 2,
+      "missing": 1,
+      "contestable": 13
+    },
+    "countsByField": {
+      "kind": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 52,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 8
+      },
+      "conditions": {
+        "ok": 52,
+        "wrong": 2,
+        "missing": 1,
+        "contestable": 5
+      },
+      "amounts": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "defLinks": {
+        "ok": 60,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      }
+    },
+    "bilingualSummary": {
+      "agree": 51,
+      "diverge-shared-meaning": 2,
+      "diverge-escalate": 7
+    },
+    "gapCallsCount": 27,
+    "escalationsCount": 8,
+    "anchorFailures": 0
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "defects": [
+    {
+      "rule": "CC-732.1-2-C",
+      "provision": "732.1(2)(c)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Accurately captures both notice limbs and notes the EN 'in advance' vs FR 'prévenir' difference, but explicitly declares cases turning on that timing difference 'unsettled here' without Layer 6 shared-meaning adjudication.",
+      "anchor": "notify the court or the probation officer in advance of any change of name or address"
+    },
+    {
+      "rule": "CC-732.1-2-C",
+      "provision": "732.1(2)(c)",
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Records the EN 'advance notice' reading alongside 'both texts call for prompt notice of employment or occupation changes' without Layer 6 resolution of whether FR 'prévenir' requires prior notice or only notice.",
+      "anchor": "de prévenir le tribunal ou l'agent de probation de ses changements d'adresse ou de nom"
+    },
+    {
+      "rule": "CC-732.1-3-C1",
+      "provision": "732.1(3)(c.1)",
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Refers only to 'The demander' without stating in conditions that the demander must be 'a peace officer, a probation officer or someone designated under subsection (9) to make a demand', and omits the statutory purpose limit 'for the purpose of analysis' ('à des fins d'analyse') and 'sample of' in conditions[3].",
+      "anchor": "provide, for the purpose of analysis, a sample of a bodily substance prescribed by regulation on the demand of a peace officer, a probation officer or someone designated under subsection (9) to make a demand"
+    },
+    {
+      "rule": "CC-732.1-3-E",
+      "provision": "732.1(3)(e)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Accurately identifies the EN 'or' vs FR 'et' divergence, but explicitly leaves 'cases turning on a single aspect ... open' without Layer 6 shared-meaning adjudication (e.g. whether R. v. Daoust adopts the narrower conjunctive FR reading or purposive EN disjunction).",
+      "anchor": "provide for the support or care of dependants"
+    },
+    {
+      "rule": "CC-732.1-3-E",
+      "provision": "732.1(3)(e)",
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Restricts the modeled condition to conjunctive 'both support and care' while marking 'Single-aspect conditions remain open' without Layer 6 adjudication.",
+      "anchor": "de prendre soin des personnes à sa charge et de subvenir à leurs besoins"
+    },
+    {
+      "rule": "CC-732.1-3-G1",
+      "provision": "732.1(3)(g.1)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Encodes EN 'consumption' alongside FR plural 'recommended' while leaving 'Cases turning on the wording or on an assessment without a recommendation ... open' without Layer 6 adjudication of the EN 'consumption'/singular vs FR 'abus'/plural divergence.",
+      "anchor": "for assessment and curative treatment in relation to the consumption by the offender of alcohol or drugs that is recommended pursuant to the program"
+    },
+    {
+      "rule": "CC-732.1-3-G1",
+      "provision": "732.1(3)(g.1)",
+      "field": "conditions",
+      "verdict": "missing",
+      "reason": "Omits both the statutory facility-designation prerequisite ('designated by the lieutenant governor in council of the province' / 'à l'établissement de traitement désigné par celui-ci') and the alcohol-or-drugs subject matter and EN 'consumption' vs FR 'abus' threshold ('conditions[1]' says only 'relevant curative-treatment program').",
+      "anchor": "attend at a treatment facility, designated by the lieutenant governor in council of the province, for assessment and curative treatment in relation to the consumption by the offender of alcohol or drugs that is recommended pursuant to the program"
+    },
+    {
+      "rule": "CC-732.1-3.1-B",
+      "provision": "732.1(3.1)(b)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Encodes EN conjunctive 'policies, standards and procedures' and accurately notes FR disjunctive 'normes, règles ou lignes directrices', but explicitly leaves the difference 'for shared-meaning review' and 'open' without Layer 6 adjudication.",
+      "anchor": "establish policies, standards and procedures to reduce the likelihood of the organization committing a subsequent offence"
+    },
+    {
+      "rule": "CC-732.1-3.1-B",
+      "provision": "732.1(3.1)(b)",
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "Correctly notes the organization order and reduction-aim condition, but conditions[2] ('The prior supervisory assessment in subsection (3.2) applies.') imports a duty enacted in neighbouring s. 732.1(3.2) rather than inside s. 732.1(3.1)(b) itself (Pattern 66).",
+      "anchor": "establish policies, standards and procedures to reduce the likelihood of the organization committing a subsequent offence"
+    },
+    {
+      "rule": "CC-732.1-3.1-E",
+      "provision": "732.1(3.1)(e)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Records the EN 'identify ... who is responsible' vs FR 'désigner ... qui veillera' divergence and leaves 'Any separate prospective designation duty ... unresolved' without Layer 6 adjudication (and omits FR 'normes, règles et lignes directrices').",
+      "anchor": "identify the senior officer who is responsible for compliance with those policies, standards and procedures"
+    },
+    {
+      "rule": "CC-732.1-3.1-F",
+      "provision": "732.1(3.1)(f)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Silently follows EN ('the offence of conviction ... including any paragraph (b) policies, standards and procedures') without noting FR 'de la nature de l'infraction' in (i) or FR 'l'élaboration des normes, règles ou lignes directrices' (disjunctive 'ou' and omitting 'paragraph (b)') in (iii) (Pattern 24).",
+      "anchor": "l'élaboration des normes, règles ou lignes directrices"
+    },
+    {
+      "rule": "CC-732.1-3.2",
+      "provision": "732.1(3.2)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "Narrows 'policies, standards and procedures referred to in that paragraph' to 'organizational policies' (Pattern 23/38), leaves single-stage EN 'or' vs FR 'et' cases 'open' without Layer 6 adjudication, and omits FR's 'un organisme administratif' divergence from EN 'another regulatory body'.",
+      "anchor": "whether it would be more appropriate for another regulatory body to supervise the development or implementation of the policies, standards and procedures referred to in that paragraph"
+    },
+    {
+      "rule": "CC-732.1-3.2",
+      "provision": "732.1(3.2)",
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "conditions[1] ('Before imposing the condition, the court considers whether another body would more appropriately supervise development and implementation in the modeled shared case. Single-stage cases remain open.') encodes performance of the mandatory consideration duty itself as a condition of the duty, whereas only proposing to make an order under paragraph (3.1)(b) is a statutory condition.",
+      "anchor": "Before making an order under paragraph (3.1)(b), a court shall consider whether it would be more appropriate for another regulatory body to supervise the development or implementation"
+    },
+    {
+      "rule": "CC-732.1-7-B",
+      "provision": "732.1(7)",
+      "field": "statement",
+      "verdict": "contestable",
+      "reason": "States 'only when at least 24 hours have elapsed since service' without noting the Form 51 Item 1 boundary difference ('a day not earlier than 24 hours after the day on which the notice is served' / 'une date qui suit d'au moins vingt-quatre heures celle de la signification de cet avis').",
+      "anchor": "The first sample may not be taken earlier than 24 hours after the offender is served with the notice"
+    },
+    {
+      "rule": "CC-732.1-7-B",
+      "provision": "732.1(7)",
+      "field": "conditions",
+      "verdict": "contestable",
+      "reason": "conditions[1] ('The prohibited collection is before 24 hours have elapsed following service of the notice on the offender.') places the prohibited time window inside conditions while statement is phrased as an 'only when' permission, and omits the Form 51 day-anchored boundary nuance.",
+      "anchor": "The first sample may not be taken earlier than 24 hours after the offender is served with the notice"
+    },
+    {
+      "rule": "CC-732.1-7-C",
+      "provision": "732.1(7)",
+      "field": "conditions",
+      "verdict": "wrong",
+      "reason": "conditions[1] ('The schedule uses regular intervals of at least seven days between samples.') places the mandatory duty itself inside conditions, turning compliance with the 7-day regular-interval obligation into a precondition for the obligation.",
+      "anchor": "subsequent samples must be taken at regular intervals of at least seven days"
+    }
+  ],
+  "escalations": [
+    {
+      "rule": "CC-732.1-2-C",
+      "provision": "732.1(2)(c)",
+      "question": "Under R. v. Daoust, does s. 732.1(2)(c) require advance notice of a name or address change (EN 'in advance', FR 'prévenir') or is post-change notification within FR 'prévenir' possible?",
+      "readingA": "EN 'notify ... in advance of any change of name or address' unambiguously requires prior notice, and FR 'prévenir' commonly means to forewarn (contrasted with 'aviser rapidement' in the same paragraph).",
+      "readingB": "FR 'prévenir' can also mean merely 'inform' without an express 'à l'avance' temporal marker, creating ambiguity for breach prosecutions under s. 733.1.",
+      "turnsOn": "Whether failing to give prior (as opposed to prompt) notice of a name or address change breaches the compulsory condition."
+    },
+    {
+      "rule": "CC-732.1-3-E",
+      "provision": "732.1(3)(e)",
+      "question": "In s. 732.1(3)(e), may a court prescribe support alone or care alone (EN 'support or care'), or does shared meaning under R. v. Daoust limit the power or require both (FR 'prendre soin ... et de subvenir à leurs besoins')?",
+      "readingA": "EN 'support or care' permits a condition directed to financial support alone or physical/personal care alone.",
+      "readingB": "FR 'de prendre soin ... et de subvenir à leurs besoins' connects both elements conjunctively, making the shared narrower condition encompass both support and care.",
+      "turnsOn": "Validity of a probation condition ordering financial support without care (or care without financial support)."
+    },
+    {
+      "rule": "CC-732.1-3-G1",
+      "provision": "732.1(3)(g.1)",
+      "question": "Under R. v. Daoust, does s. 732.1(3)(g.1) apply to any 'consumption' (EN) or only 'abus' (FR), and must 'assessment' itself be recommended pursuant to the program (FR plural 'qui sont recommandées') or only curative treatment (EN singular 'is recommended')?",
+      "readingA": "EN allows assessment and program-recommended curative treatment in relation to 'consumption' of alcohol or drugs, where 'that is recommended' grammatically modifies 'curative treatment'.",
+      "readingB": "FR narrows the scope to 'abus d'alcool ou de drogue' ('abuse') and 'cure de désintoxication', and 'qui sont recommandées' modifies both 'l'évaluation et la cure de désintoxication'.",
+      "turnsOn": "Whether an assessment can be ordered for non-abusive consumption or without a prior program recommendation for the assessment itself."
+    },
+    {
+      "rule": "CC-732.1-3.1-B",
+      "provision": "732.1(3.1)(b)",
+      "question": "Under R. v. Daoust, does s. 732.1(3.1)(b) require establishing all three instruments conjunctively (EN 'policies, standards and procedures') or permit ordering one or more alternatives (FR 'normes, règles ou lignes directrices')?",
+      "readingA": "EN 'policies, standards and procedures' joins the three compliance instrument categories with 'and'.",
+      "readingB": "FR 'normes, règles ou lignes directrices' connects them with 'ou' ('or'), while subsequent paragraphs (c)–(e) switch to 'et'.",
+      "turnsOn": "Whether an order requiring only a policy/standard or only a guideline satisfies s. 732.1(3.1)(b)."
+    },
+    {
+      "rule": "CC-732.1-3.1-E",
+      "provision": "732.1(3.1)(e)",
+      "question": "Does s. 732.1(3.1)(e) require only identifying an already-responsible senior officer (EN) or empowering/requiring prospective designation of a senior officer to oversee compliance (FR 'désigner ... qui veillera')?",
+      "readingA": "EN 'identify the senior officer who is responsible for compliance' points to identifying an existing responsible senior officer.",
+      "readingB": "FR 'de désigner celui de ses cadres supérieurs qui veillera à l'observation' ('designate ... who will see to compliance') uses prospective appointment/assignment language.",
+      "turnsOn": "Whether an organization without a pre-existing compliance officer can be ordered to appoint/assign one under paragraph (e)."
+    },
+    {
+      "rule": "CC-732.1-3.1-F",
+      "provision": "732.1(3.1)(f)",
+      "question": "In s. 732.1(3.1)(f), does the public-disclosure parenthetical cover only paragraph (b) instruments (EN) or 'l'élaboration des normes, règles ou lignes directrices' generally (FR), and must disclosure state 'the offence' (EN) or 'la nature de l'infraction' (FR)?",
+      "readingA": "EN specifies 'the offence of which the organization was convicted' and 'policies, standards and procedures established under paragraph (b)'.",
+      "readingB": "FR specifies 'de la nature de l'infraction' and 'notamment l'élaboration des normes, règles ou lignes directrices' without restricting to paragraph (b) and using disjunctive 'ou'.",
+      "turnsOn": "Scope of mandatory public notice content for organizational probation orders."
+    },
+    {
+      "rule": "CC-732.1-3.2",
+      "provision": "732.1(3.2)",
+      "question": "Under R. v. Daoust, must the court consider supervisory appropriateness for both development and implementation (FR 'l'élaboration et l'application') or either stage (EN 'development or implementation'), and is the alternative supervisor 'another regulatory body' (EN) or any 'organisme administratif' (FR)?",
+      "readingA": "EN allows considering supervision of 'development or implementation' and specifies 'another regulatory body'.",
+      "readingB": "FR requires considering supervision of 'l'élaboration et l'application' jointly and refers more broadly to 'un organisme administratif'.",
+      "turnsOn": "Scope of the pre-order judicial consideration duty before imposing s. 732.1(3.1)(b) conditions."
+    },
+    {
+      "rule": "CC-732.1-7-B",
+      "provision": "732.1(7)",
+      "question": "Does the 24-hour waiting period under s. 732.1(7) run strictly from the hour of service (s. 732.1(7)) or from the day of service (Form 51 Item 1)?",
+      "readingA": "Section 732.1(7) requires at least 24 hours after the offender is served with the notice.",
+      "readingB": "Form 51 Item 1 directs specifying 'a day not earlier than 24 hours after the day on which the notice is served' ('une date qui suit d'au moins vingt-quatre heures celle de la signification').",
+      "turnsOn": "Validity of taking a first sample on the calendar day after service when less than 24 clock hours have elapsed."
+    }
+  ],
+  "verdicts": [
+    {
+      "rule": "CC-732.1-1-CHANGE",
+      "provision": "732.1(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'change, in relation to optional conditions, includes deletions and additions' and FR 'modification Comprend, en ce qui concerne les conditions facultatives, les suppressions et les adjonctions' match in inclusive scope and relation."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory definition rule fixing the inclusive meaning of 'change' in s. 732.1(1).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Definition rules take 'the Act' as actor per docs/rule-shape.md.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures the ss. 732.1 and 732.2 scope ('In this section and section 732.2') and inclusive meaning (deletions and additions) in relation to optional conditions.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional definition; statutory section scope is stated in statement.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the definition of 'change'.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override, deeming, or saving trigger words appear in this definition.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-732.1-1-OPTIONAL for the nested defined term 'optional conditions'.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-1-OPTIONAL",
+      "provision": "732.1(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'referred to in subsection (3) or (3.1)' and FR 'prévues aux paragraphes (3) et (3.1)' both identify the conditions set out across subsections (3) and (3.1)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory definition rule defining 'optional conditions' in s. 732.1(1).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Definition rules take 'the Act' as actor per docs/rule-shape.md.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states ss. 732.1 and 732.2 scope and cross-references subsections (3) and (3.1).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional definition; section scope is recorded in statement.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the definition of 'optional conditions'.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming words appear; cross-reference belongs in statement per docs/rule-shape.md.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Uses no other encoded definitions.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-2",
+      "provision": "732.1(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The court shall prescribe, as conditions of a probation order, that the offender do all of the following' and FR 'Le tribunal assortit l'ordonnance de probation des conditions suivantes, intimant au délinquant' align (with FR 'délinquant' vs s. 2 'offender'/'contrevenant' lexical note)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall prescribe' / 'assortit') imposing compulsory conditions on the court.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches grammatical subject 'The court' / 'Le tribunal' making the probation order.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the compulsory obligation across live paragraphs of subsection (2), reflecting the 2019 repeal of paragraph (2)(a.1).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(2) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(2).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or saving trigger words in s. 732.1(2).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT. Layer 1 accounting flag for CC-732.1-1-CHANGE is a false positive caused by whole-subsection scanning of ordinary-sense 'change of name or address' in (2)(c). 'offender' (s. 2) is an unencoded closure gap.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' ('contrevenant' in s. 2 vs 'délinquant' in s. 732.1 FR)",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-2-A",
+      "provision": "732.1(2)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'keep the peace and be of good behaviour' and FR 'de ne pas troubler l'ordre public et d'avoir une bonne conduite' are standard equivalent criminal-law terms."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory 'shall prescribe' duty from the s. 732.1(2) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(2).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Faithfully states the compulsory peace-and-good-behaviour condition.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Requires that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(2)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(2)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(2)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT; 'offender' (s. 2) is an unencoded closure gap.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' (s. 2)",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-2-B",
+      "provision": "732.1(2)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'appear before the court when required to do so by the court' and FR 'de répondre aux convocations du tribunal' align in legal effect."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory 'shall prescribe' duty from the s. 732.1(2) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(2).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the compulsory court-appearance condition when required by the court.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Requires that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(2)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(2)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(2)(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT; 'offender' (s. 2) is an unencoded closure gap.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' (s. 2)",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-2-C",
+      "provision": "732.1(2)(c)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN requires notification 'in advance' of any change of name or address; FR uses 'prévenir ... de ses changements d'adresse ou de nom' without an explicit 'à l'avance' (contrasted in both texts with 'promptly' / 'aviser rapidement' for employment or occupation)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory 'shall prescribe' duty from the s. 732.1(2) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(2).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Accurately captures both notice limbs and notes the EN 'in advance' vs FR 'prévenir' difference, but explicitly declares cases turning on that timing difference 'unsettled here' without Layer 6 shared-meaning adjudication.",
+          "anchor": "notify the court or the probation officer in advance of any change of name or address"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Records the EN 'advance notice' reading alongside 'both texts call for prompt notice of employment or occupation changes' without Layer 6 resolution of whether FR 'prévenir' requires prior notice or only notice.",
+          "anchor": "de prévenir le tribunal ou l'agent de probation de ses changements d'adresse ou de nom"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(2)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(2)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(2)(c).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT. Layer 1 accounting flag for CC-732.1-1-CHANGE is a false positive: 'change of name or address' and 'change of employment or occupation' are ordinary-sense uses, not 'change, in relation to optional conditions' under s. 732.1(1).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' (s. 2) and statutory/provincial appointment basis for 'probation officer'",
+          "where": "Criminal Code s. 2 and provincial corrections statutes",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 732.1(2)(c) require advance notice of a name or address change (EN 'in advance', FR 'prévenir') or is post-change notification within FR 'prévenir' possible?",
+          "readingA": "EN 'notify ... in advance of any change of name or address' unambiguously requires prior notice, and FR 'prévenir' commonly means to forewarn (contrasted with 'aviser rapidement' in the same paragraph).",
+          "readingB": "FR 'prévenir' can also mean merely 'inform' without an express 'à l'avance' temporal marker, creating ambiguity for breach prosecutions under s. 733.1.",
+          "turnsOn": "Whether failing to give prior (as opposed to prompt) notice of a name or address change breaches the compulsory condition."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3",
+      "provision": "732.1(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The court may prescribe, as additional conditions of a probation order, that the offender do one or more of the following' aligns with FR 'Le tribunal peut assortir l'ordonnance de probation de l'une ou de plusieurs des conditions suivantes, intimant au délinquant'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary judicial power ('may prescribe' / 'peut assortir') to impose optional conditions.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The court' / 'Le tribunal' making the probation order.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures the discretionary power to prescribe one or more conditions in subsection (3).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Chapeau text contains no override triggers; Layer 1 accounting T1 flags for 'subject to' come from paragraphs (3)(g) and (3)(h), which already carry those edges on CC-732.1-3-G and CC-732.1-3-H.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT. Layer 1 accounting D1 flag for CC-732.1-1-OPTIONAL is a false positive from the non-enacted marginal note ('Optional conditions of probation order'); enacted text uses 'additional conditions'.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' (s. 2)",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-A",
+      "provision": "732.1(3)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'report to a probation officer (i) ... and (ii) ...' and FR 'de se présenter à l'agent de probation : (i) ... (ii) ...' both require initial and subsequent reporting under paragraph (a)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the reporting-to-probation-officer power incorporating cumulative subparagraphs (i) and (ii).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the chapeau context that the court is prescribing additional conditions.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Numeric 2-day period lives in subparagraph (i) (CC-732.1-3-A-I).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override words in paragraph (a) chapeau.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT; 'offender' (s. 2) and 'probation officer' are external gaps.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'probation officer' and 'offender' (s. 2)",
+          "where": "Criminal Code s. 2 and provincial law",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-A-I",
+      "provision": "732.1(3)(a)(i)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'within two working days, or such longer period as the court directs, after the making of the probation order' and FR 'dans les deux jours ouvrables suivant l'ordonnance, ou dans le délai plus long fixé par le tribunal' match."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the two-working-day initial reporting window and judicial discretion to direct a longer period.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records both the s. 732.1(3) chapeau and the start event ('when the order is made') plus the longer-period exception.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Records ['ordinary initial reporting period (working days)', 2, 1] matching 'two working days'.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation formula needed for a 2-working-day deadline.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge quotes 'or such longer period as the court directs' targeting judicial extension of the 2-day default.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-A-II",
+      "provision": "732.1(3)(a)(ii)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'thereafter, when required by the probation officer and in the manner directed by the probation officer' aligns with FR 'par la suite, selon les modalités de temps et de forme fixées par l'agent de probation'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states subsequent reporting when required and in the manner directed by the probation officer.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the additional-conditions chapeau and the probation officer's timing and manner directions.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(a)(ii).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(a)(ii).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(a)(ii).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-A1",
+      "provision": "732.1(3)(a.1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'abstain from communicating, directly or indirectly, with any victim, witness or other person identified in the order or from going to any place or geographic area specified in the order, except in accordance with any specified conditions that the court considers necessary' aligns with FR (which specifies 'qui y sont prévues', i.e. in the order)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from s. 732.1(3) chapeau (in force 2019-12-18 via 2019, c. 25, s. 297).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures direct/indirect no-contact (victim, witness, other person identified in the order), area/place exclusion, and the court-considered-necessary exception.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the chapeau, the identification/specification requirement in the order, and the exception conditions.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(a.1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(a.1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge verbatim-quotes 'except in accordance with any specified conditions that the court considers necessary'.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links both CC-716-COURT and CC-2-VICTIM.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-B",
+      "provision": "732.1(3)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'remain within the jurisdiction of the court unless written permission to go outside that jurisdiction is obtained from the court or the probation officer' matches FR 'de rester dans le ressort du tribunal, sauf permission écrite d'en sortir donnée par le tribunal ou par l'agent de probation'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the territorial restriction and the written-permission exception from court or probation officer.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the chapeau, jurisdictional scope, and written-permission carve-out.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge quotes 'unless written permission to go outside that jurisdiction is obtained from the court or the probation officer'.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-C",
+      "provision": "732.1(3)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'abstain from the consumption of drugs except in accordance with a medical prescription, of alcohol or of any other intoxicating substance' and FR 'de s'abstenir de consommer des drogues — sauf sur ordonnance médicale —, de l'alcool ou d'autres substances intoxicantes' both attach the medical-prescription exception solely to drugs."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states abstention from drugs, alcohol, or other intoxicating substances, and confines the medical-prescription exception to drugs.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the chapeau and clarifies that the medical-prescription carve-out applies only to drugs.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge quotes 'except in accordance with a medical prescription'.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-C1",
+      "provision": "732.1(3)(c.1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR both require a prescribed bodily substance sample for analysis on demand by a peace officer, probation officer, or s. 732.1(9) designate at specified place/time/day, triggered by reasonable grounds to believe an abstention condition was breached."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "States the operative demand-sampling power and cross-references s. 732.1(9); attached triggers live in conditions (minor wording note: drops 'a sample of' before 'a prescribed bodily substance').",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Refers only to 'The demander' without stating in conditions that the demander must be 'a peace officer, a probation officer or someone designated under subsection (9) to make a demand', and omits the statutory purpose limit 'for the purpose of analysis' ('à des fins d'analyse') and 'sample of' in conditions[3].",
+          "anchor": "provide, for the purpose of analysis, a sample of a bodily substance prescribed by regulation on the demand of a peace officer, a probation officer or someone designated under subsection (9) to make a demand"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(c.1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(c.1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override words; conditional 'if' trigger and cross-reference to s. 732.1(9) are not overrides.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-PO; prescribed bodily substances live externally in SOR/2014-304 s. 4.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Prescribed bodily substances list (breath, urine, blood, hair, saliva)",
+          "where": "Samples of Bodily Substances Regulations, SOR/2014-304, s. 4",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-C2",
+      "provision": "732.1(3)(c.2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR align: regular-interval prescribed bodily substance sample specified by a probation officer in a Form 51 notice served on the offender, if the order has an abstention condition."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the regular-interval sampling condition and summarizes Form 51 details and the s. 732.1(7) timing limits.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the chapeau, abstention-condition prerequisite, Form 51 service by a probation officer, and regulatory prescription of the bodily substance (note: purpose 'for analysis' sits in statement).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(c.2) (Form 51 is a form identifier; timing bounds are in s. 732.1(7)).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(c.2).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(c.2).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT; prescribed bodily substances live in SOR/2014-304 s. 4.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Prescribed bodily substances list (breath, urine, blood, hair, saliva) and Form 51 content",
+          "where": "SOR/2014-304 s. 4 and Criminal Code Form 51",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-D",
+      "provision": "732.1(3)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'abstain from owning, possessing or carrying a weapon' matches FR 'de s'abstenir d'être propriétaire, possesseur ou porteur d'une arme'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the weapons abstention condition.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the additional-conditions chapeau.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(d).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(d).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-WPN ('weapon' in s. 2; 'firearm' is already noted as an external gap in CC-2-WPN).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'firearm' nested in s. 2 'weapon'",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-E",
+      "provision": "732.1(3)(e)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN uses disjunctive 'support or care of dependants', whereas FR uses conjunctive 'prendre soin des personnes à sa charge et de subvenir à leurs besoins'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Accurately identifies the EN 'or' vs FR 'et' divergence, but explicitly leaves 'cases turning on a single aspect ... open' without Layer 6 shared-meaning adjudication (e.g. whether R. v. Daoust adopts the narrower conjunctive FR reading or purposive EN disjunction).",
+          "anchor": "provide for the support or care of dependants"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Restricts the modeled condition to conjunctive 'both support and care' while marking 'Single-aspect conditions remain open' without Layer 6 adjudication.",
+          "anchor": "de prendre soin des personnes à sa charge et de subvenir à leurs besoins"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(e).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(e).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(e).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "In s. 732.1(3)(e), may a court prescribe support alone or care alone (EN 'support or care'), or does shared meaning under R. v. Daoust limit the power or require both (FR 'prendre soin ... et de subvenir à leurs besoins')?",
+          "readingA": "EN 'support or care' permits a condition directed to financial support alone or physical/personal care alone.",
+          "readingB": "FR 'de prendre soin ... et de subvenir à leurs besoins' connects both elements conjunctively, making the shared narrower condition encompass both support and care.",
+          "turnsOn": "Validity of a probation condition ordering financial support without care (or care without financial support)."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-F",
+      "provision": "732.1(3)(f)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'perform up to 240 hours of community service over a period not exceeding eighteen months' and FR 'd'accomplir au plus deux cent quarante heures de service communautaire au cours d'une période maximale de dix-huit mois' agree on both ceilings."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states both ceilings ('at most 240 hours' and 'no longer than eighteen months').",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the chapeau and both inclusive upper bounds (<= 240 hours, <= 18 months).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Records both statutory ceilings: 240 hours and 18 months.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Caps only, no algebraic formula in s. 732.1(3)(f).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(f).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-G",
+      "provision": "732.1(3)(g)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'if the offender agrees, and subject to the program director's acceptance of the offender, participate actively in a treatment program approved by the province' aligns with FR 'si le délinquant y consent et le directeur du programme l'accepte, de participer activement à un programme de traitement approuvé par la province'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the power to require active participation in a provincially approved treatment program.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the chapeau, offender agreement, and program director acceptance.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(g).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(g).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "SubjectTo edge verbatim-quotes 'subject to the program director’s acceptance of the offender' (FR uses 'et le directeur du programme l'accepte' without 'sous réserve').",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-G1",
+      "provision": "732.1(3)(g.1)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN refers to 'consumption of alcohol or drugs' and singular 'is recommended', whereas FR uses 'abus d'alcool ou de drogue' ('abuse'), 'cure de désintoxication', and plural 'qui sont recommandées' attaching recommendation to both assessment and treatment."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Encodes EN 'consumption' alongside FR plural 'recommended' while leaving 'Cases turning on the wording or on an assessment without a recommendation ... open' without Layer 6 adjudication of the EN 'consumption'/singular vs FR 'abus'/plural divergence.",
+          "anchor": "for assessment and curative treatment in relation to the consumption by the offender of alcohol or drugs that is recommended pursuant to the program"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Omits both the statutory facility-designation prerequisite ('designated by the lieutenant governor in council of the province' / 'à l'établissement de traitement désigné par celui-ci') and the alcohol-or-drugs subject matter and EN 'consumption' vs FR 'abus' threshold ('conditions[1]' says only 'relevant curative-treatment program').",
+          "anchor": "attend at a treatment facility, designated by the lieutenant governor in council of the province, for assessment and curative treatment in relation to the consumption by the offender of alcohol or drugs that is recommended pursuant to the program"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(g.1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(g.1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(g.1).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Provincial lieutenant governor in council curative-treatment programs and designated facilities",
+          "where": "Provincial/territorial orders in council",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 732.1(3)(g.1) apply to any 'consumption' (EN) or only 'abus' (FR), and must 'assessment' itself be recommended pursuant to the program (FR plural 'qui sont recommandées') or only curative treatment (EN singular 'is recommended')?",
+          "readingA": "EN allows assessment and program-recommended curative treatment in relation to 'consumption' of alcohol or drugs, where 'that is recommended' grammatically modifies 'curative treatment'.",
+          "readingB": "FR narrows the scope to 'abus d'alcool ou de drogue' ('abuse') and 'cure de désintoxication', and 'qui sont recommandées' modifies both 'l'évaluation et la cure de désintoxication'.",
+          "turnsOn": "Whether an assessment can be ordered for non-abusive consumption or without a prior program recommendation for the assessment itself."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-G2",
+      "provision": "732.1(3)(g.2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'where the lieutenant governor in council of the province in which the probation order is made has established a program governing the use of an alcohol ignition interlock device by an offender and if the offender agrees to participate in the program, comply with the program' aligns with FR 'si le lieutenant-gouverneur en conseil de la province où est rendue l'ordonnance de probation a institué un programme visant l'utilisation par le délinquant d'un antidémarreur éthylométrique et s'il accepte de participer au programme, de se conformer aux modalités de celui-ci'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the power to require compliance with the provincial alcohol ignition-interlock program.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the chapeau, provincial LGIC program establishment, and offender agreement (minor phrasing note: 'province making the order' means the province in which the order is made).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(g.2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(g.2).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3)(g.2).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Provincial lieutenant governor in council ignition-interlock program rules",
+          "where": "Provincial/territorial regulations or orders in council",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3-H",
+      "provision": "732.1(3)(h)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'comply with such other reasonable conditions as the court considers desirable, subject to any regulations made under subsection 738(2), for protecting society and for facilitating the offender's successful reintegration into the community' matches FR 'd'observer telles autres conditions raisonnables que le tribunal considère souhaitables, sous réserve des règlements d'application du paragraphe 738(2), pour assurer la protection de la société et faciliter la réinsertion sociale du délinquant'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the residual reasonable-conditions power for protecting society and facilitating reintegration, subject to s. 738(2) regulations (minor wording note: omits 'into the community').",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the chapeau, both statutory purpose standards (protecting society and facilitating successful reintegration), reasonableness, and s. 738(2) regulatory constraint.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3)(h).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3)(h).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "SubjectTo edge verbatim-quotes 'subject to any regulations made under subsection 738(2)' targeting external s. 738(2) regulations.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Provincial LGIC regulations under s. 738(2) precluding restitution-enforcement optional conditions",
+          "where": "Criminal Code s. 738(2) and provincial regulations",
+          "limitsFields": [
+            "conditions",
+            "overrides"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1",
+      "provision": "732.1(3.1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The court may prescribe, as additional conditions of a probation order made in respect of an organization, that the offender do one or more of the following' and FR 'Le tribunal peut assortir l'ordonnance de probation visant une organisation de l'une ou de plusieurs des conditions ci-après, intimant à celle-ci' align in scope and discretionary power."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary power ('may prescribe' / 'peut assortir') for organizational probation orders.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures the power to prescribe one or more subsection (3.1) conditions for an organization.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the prerequisite that the probation order is made in respect of an organization.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG. Layer 1 accounting D1 flag for CC-732.1-1-OPTIONAL is a false positive from the non-enacted marginal note ('Optional conditions — organization').",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-A",
+      "provision": "732.1(3.1)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'make restitution to a person for any loss or damage that they suffered as a result of the offence' matches FR 'de dédommager toute personne de la perte ou des dommages qu'elle a subis du fait de la perpétration de l'infraction'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the restitution condition for an organization.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the organizational probation order context and the causal loss-or-damage condition.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-B",
+      "provision": "732.1(3.1)(b)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN uses conjunctive 'policies, standards and procedures', whereas FR uses disjunctive 'normes, règles ou lignes directrices' ('standards, rules or guidelines')."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Encodes EN conjunctive 'policies, standards and procedures' and accurately notes FR disjunctive 'normes, règles ou lignes directrices', but explicitly leaves the difference 'for shared-meaning review' and 'open' without Layer 6 adjudication.",
+          "anchor": "establish policies, standards and procedures to reduce the likelihood of the organization committing a subsequent offence"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Correctly notes the organization order and reduction-aim condition, but conditions[2] ('The prior supervisory assessment in subsection (3.2) applies.') imports a duty enacted in neighbouring s. 732.1(3.2) rather than inside s. 732.1(3.1)(b) itself (Pattern 66).",
+          "anchor": "establish policies, standards and procedures to reduce the likelihood of the organization committing a subsequent offence"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words appear in s. 732.1(3.1)(b) itself.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 732.1(3.1)(b) require establishing all three instruments conjunctively (EN 'policies, standards and procedures') or permit ordering one or more alternatives (FR 'normes, règles ou lignes directrices')?",
+          "readingA": "EN 'policies, standards and procedures' joins the three compliance instrument categories with 'and'.",
+          "readingB": "FR 'normes, règles ou lignes directrices' connects them with 'ou' ('or'), while subsequent paragraphs (c)–(e) switch to 'et'.",
+          "turnsOn": "Whether an order requiring only a policy/standard or only a guideline satisfies s. 732.1(3.1)(b)."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-C",
+      "provision": "732.1(3.1)(c)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN refers to 'policies, standards and procedures' and 'representatives'; FR refers to 'normes, règles et lignes directrices' (conjunctive here) and 'agents' (matching s. 2 'representative' / 'agent' pair)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states communication of paragraph (b) policies, standards and procedures to representatives and explicitly records the FR 'agents' and 'normes, règles et lignes directrices' wording.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the organizational probation order and the paragraph (b) antecedent.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(c).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT, CC-2-ORG, and CC-2-REP.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-D",
+      "provision": "732.1(3.1)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'report to the court on the implementation of those policies, standards and procedures' aligns with FR 'de lui rendre compte de l'application de ces normes, règles et lignes directrices'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the court-reporting condition on implementation of paragraph (b) instruments.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the organizational probation order and paragraph (b) antecedent.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(d).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(d).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-E",
+      "provision": "732.1(3.1)(e)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN says 'identify the senior officer who is responsible for compliance', whereas FR says 'désigner celui de ses cadres supérieurs qui veillera à l'observation' (prospective designation) and uses 'normes, règles et lignes directrices'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Records the EN 'identify ... who is responsible' vs FR 'désigner ... qui veillera' divergence and leaves 'Any separate prospective designation duty ... unresolved' without Layer 6 adjudication (and omits FR 'normes, règles et lignes directrices').",
+          "anchor": "identify the senior officer who is responsible for compliance with those policies, standards and procedures"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the organizational probation order and compliance linkage to paragraph (b) instruments.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(e).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(e).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(e).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT, CC-2-ORG, and CC-2-SO ('senior officer').",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "Does s. 732.1(3.1)(e) require only identifying an already-responsible senior officer (EN) or empowering/requiring prospective designation of a senior officer to oversee compliance (FR 'désigner ... qui veillera')?",
+          "readingA": "EN 'identify the senior officer who is responsible for compliance' points to identifying an existing responsible senior officer.",
+          "readingB": "FR 'de désigner celui de ses cadres supérieurs qui veillera à l'observation' ('designate ... who will see to compliance') uses prospective appointment/assignment language.",
+          "turnsOn": "Whether an organization without a pre-existing compliance officer can be ordered to appoint/assign one under paragraph (e)."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-F",
+      "provision": "732.1(3.1)(f)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN (i) says 'the offence of which the organization was convicted' vs FR 'de la nature de l'infraction dont elle a été déclarée coupable'; EN (iii) says 'including any policies, standards and procedures established under paragraph (b)' vs FR 'notamment l'élaboration des normes, règles ou lignes directrices' (disjunctive 'ou', no 'paragraph (b)' cross-reference)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Silently follows EN ('the offence of conviction ... including any paragraph (b) policies, standards and procedures') without noting FR 'de la nature de l'infraction' in (i) or FR 'l'élaboration des normes, règles ou lignes directrices' (disjunctive 'ou' and omitting 'paragraph (b)') in (iii) (Pattern 24).",
+          "anchor": "l'élaboration des normes, règles ou lignes directrices"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records organizational probation order, manner specified by court, and reduction-likelihood measures under (iii).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(f).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(f).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(f).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "In s. 732.1(3.1)(f), does the public-disclosure parenthetical cover only paragraph (b) instruments (EN) or 'l'élaboration des normes, règles ou lignes directrices' generally (FR), and must disclosure state 'the offence' (EN) or 'la nature de l'infraction' (FR)?",
+          "readingA": "EN specifies 'the offence of which the organization was convicted' and 'policies, standards and procedures established under paragraph (b)'.",
+          "readingB": "FR specifies 'de la nature de l'infraction' and 'notamment l'élaboration des normes, règles ou lignes directrices' without restricting to paragraph (b) and using disjunctive 'ou'.",
+          "turnsOn": "Scope of mandatory public notice content for organizational probation orders."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.1-G",
+      "provision": "732.1(3.1)(g)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'comply with any other reasonable conditions that the court considers desirable to prevent the organization from committing subsequent offences or to remedy the harm caused by the offence' matches FR 'd'observer telles autres conditions raisonnables qu'il estime indiquées pour empêcher l'organisation de commettre d'autres infractions ou réparer le dommage causé par l'infraction'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary power from the s. 732.1(3.1) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(3.1).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the residual reasonable-conditions power for organizations and both disjunctive statutory purposes.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the organizational order, reasonableness, and at least one of the two prevention/remediation purposes.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.1)(g).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.1)(g).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(3.1)(g).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-3.2",
+      "provision": "732.1(3.2)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN 'development or implementation' vs FR 'l'élaboration et l'application' ('or' vs 'et'); EN 'another regulatory body' vs FR 'un organisme administratif' ('administrative body' without 'another' or 'regulatory'); EN 'policies, standards and procedures' vs FR 'normes, règles et lignes directrices'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall consider' / 'doit prendre en considération') before making a (3.1)(b) order.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Narrows 'policies, standards and procedures referred to in that paragraph' to 'organizational policies' (Pattern 23/38), leaves single-stage EN 'or' vs FR 'et' cases 'open' without Layer 6 adjudication, and omits FR's 'un organisme administratif' divergence from EN 'another regulatory body'.",
+          "anchor": "whether it would be more appropriate for another regulatory body to supervise the development or implementation of the policies, standards and procedures referred to in that paragraph"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[1] ('Before imposing the condition, the court considers whether another body would more appropriately supervise development and implementation in the modeled shared case. Single-stage cases remain open.') encodes performance of the mandatory consideration duty itself as a condition of the duty, whereas only proposing to make an order under paragraph (3.1)(b) is a statutory condition.",
+          "anchor": "Before making an order under paragraph (3.1)(b), a court shall consider whether it would be more appropriate for another regulatory body to supervise the development or implementation"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(3.2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(3.2).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words appear in s. 732.1(3.2).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-ORG (relevant via cross-reference to paragraph (3.1)(b) organizational orders).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, must the court consider supervisory appropriateness for both development and implementation (FR 'l'élaboration et l'application') or either stage (EN 'development or implementation'), and is the alternative supervisor 'another regulatory body' (EN) or any 'organisme administratif' (FR)?",
+          "readingA": "EN allows considering supervision of 'development or implementation' and specifies 'another regulatory body'.",
+          "readingB": "FR requires considering supervision of 'l'élaboration et l'application' jointly and refers more broadly to 'un organisme administratif'.",
+          "turnsOn": "Scope of the pre-order judicial consideration duty before imposing s. 732.1(3.1)(b) conditions."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-4-A",
+      "provision": "732.1(4)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'A probation order may be in Form 46' matches FR 'L'ordonnance de probation peut être rédigée selon la formule 46'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Permissive norm ('may be in Form 46' / 'peut être rédigée selon la formule 46'), properly split from the mandatory duty in 4-B (Pattern 93).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order (note Form 46 signature line also lists Clerk of the Court, Justice, or Provincial Court Judge).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that the probation order may use Form 46.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "No statutory conditional clause ('if'/'where'/'unless') attaches to Form 46 permission (minor asymmetry note vs sibling 4-B which includes 'The court makes a probation order.').",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts (Form 46 is a statutory form identifier).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(4).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(4).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Statutory content and recitals of Form 46",
+          "where": "Criminal Code Part XXVIII, Form 46",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-4-B",
+      "provision": "732.1(4)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'and the court that makes the probation order shall specify therein the period for which it is to remain in force' matches FR 'et le tribunal qui rend l'ordonnance y précise la durée de son application'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall specify' / 'précise') properly split from permission 4-A.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'the court that makes the probation order' / 'le tribunal qui rend l'ordonnance'.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to specify in the order the period it remains in force.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric duration in s. 732.1(4) (the 3-year ceiling lives externally in s. 732.2(2)(b)).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(4).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(4).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Three-year maximum duration and coming-into-force rules for probation orders",
+          "where": "Criminal Code s. 732.2(1)-(2)",
+          "limitsFields": [
+            "statement",
+            "amounts"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-5",
+      "provision": "732.1(5)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The court that makes a probation order shall' and FR 'Le tribunal qui rend l'ordonnance de probation :' align in mandatory chapeau structure."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall' / present-indicative statutory command) on the sentencing court.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The court that makes a probation order'.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately summarizes the mandatory delivery, explanation, and comprehension duties across paragraphs (a) to (d).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(5) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(5).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override words in s. 732.1(5); the validity-saving rule sits on s. 732.1(6) (CC-732.1-6).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT. Layer 1 accounting D1 flags for CHANGE and OPTIONAL are false positives from scanning child paragraph (5)(c), which properly links both.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-5-A",
+      "provision": "732.1(5)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'cause a copy of the order to be given to the offender and, on request, to the victim' matches FR 'en fait remettre une copie au délinquant et, sur demande, à la victime'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(5) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(5).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states mandatory copy delivery to the offender and on-request delivery to the victim, scoping 'on request' to the victim.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records that the court makes a probation order and that a request triggers only the victim copy.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(5)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(5)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(5)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT and CC-2-VICTIM; 'offender' (s. 2) is an unencoded closure gap.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'offender' (s. 2)",
+          "where": "Criminal Code s. 2",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-5-B",
+      "provision": "732.1(5)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'explain the conditions of the order set under subsections (2) to (3.1) and the substance of section 733.1 to the offender' matches FR 'lui explique les conditions imposées au titre des paragraphes (2) à (3.1) et le contenu de l'article 733.1'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(5) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(5).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to explain conditions under subsections (2)–(3.1) and the substance of s. 733.1.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(5)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(5)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(5)(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT; s. 733.1 is an external cross-referenced section.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Offence and penalties for breach of probation order under s. 733.1",
+          "where": "Criminal Code s. 733.1",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-5-C",
+      "provision": "732.1(5)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'cause an explanation to be given to the offender of the procedure for applying under subsection 732.2(3) for a change to the optional conditions and of the substance of subsections 732.2(3) and (5)' aligns with FR 'veille à ce que les modalités de présentation de la demande de modification des conditions facultatives prévue au paragraphe 732.2(3) et le contenu des paragraphes 732.2(3) et (5) lui soient expliqués'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(5) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(5).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to cause explanation of the s. 732.2(3) change-application procedure and the substance of ss. 732.2(3) and (5).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(5)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(5)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(5)(c).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT, CC-732.1-1-CHANGE, and CC-732.1-1-OPTIONAL.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Substantive variation and revocation rules under s. 732.2(3) and (5)",
+          "where": "Criminal Code s. 732.2(3), (5)",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-5-D",
+      "provision": "732.1(5)(d)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'take reasonable measures' vs FR 'prend les mesures voulues' ('appropriate/required measures'); statement explicitly records the FR phrasing and both versions align substantively."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(5) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court making the probation order under s. 732.1(5).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the comprehension duty and notes the FR 'mesures voulues' ('appropriate measures') wording.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the precondition that the court makes a probation order.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(5)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(5)(d).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(5)(d).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-716-COURT.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-6",
+      "provision": "732.1(6)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'For greater certainty, a failure to comply with subsection (5) does not affect the validity of the probation order' matches FR 'Il est entendu que la non-observation du paragraphe (5) ne porte pas atteinte à la validité de l'ordonnance'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Saving provision preserving probation order validity despite s. 732.1(5) noncompliance, matching docs/rule-shape.md saving convention.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' fits a statutory saving of legal validity.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that noncompliance with subsection (5) does not affect validity while preserving subsection (5) obligations.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the trigger that a duty under subsection (5) was not performed.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(6).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(6).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries an exception edge targeting 'validity of the probation order' with a saving note per docs/rule-shape.md lines 110–113 (optional forGreaterCertainty edge is unnecessary given the saving convention).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly in s. 732.1(6).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-7-A",
+      "provision": "732.1(7)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The notice referred to in paragraph (3)(c.2) must specify the places and times at which and the days on which the offender must provide samples of a bodily substance under a condition described in that paragraph' matches FR 'L'avis visé à l'alinéa (3)c.2) précise les dates, heures et lieux où le délinquant doit fournir les échantillons de substances corporelles au titre de la condition prévue à cet alinéa'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('must specify' / 'précise') governing Form 51 notice contents.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Probation officer preparing the Form 51 notice under s. 732.1(3)(c.2).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the places, times, and days specification requirement for paragraph (3)(c.2) bodily samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Scopes the duty to the Form 51 notice under paragraph (3)(c.2).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Numeric limits (24 hours, 7 days) sit in sibling rules CC-732.1-7-B and CC-732.1-7-C.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(7) first sentence.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(7) first sentence.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly; 'offender' (s. 2) and 'probation officer' are external gaps.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Form 51 content and definition of 'offender' (s. 2)",
+          "where": "Criminal Code s. 2 and Form 51",
+          "limitsFields": [
+            "statement",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-7-B",
+      "provision": "732.1(7)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The first sample may not be taken earlier than 24 hours after the offender is served with the notice' aligns with FR 'Le premier échantillon ne peut être prélevé moins de vingt-quatre heures après la signification de l'avis' (though Form 51 Item 1 measures 24 hours from 'the day' of service)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory prohibition ('may not be taken' / 'ne peut être prélevé') barring early collection of the first sample.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Identifies the person taking the initial sample under (3)(c.2) (note passive prohibition also constrains the probation officer setting the Form 51 date/time).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "States 'only when at least 24 hours have elapsed since service' without noting the Form 51 Item 1 boundary difference ('a day not earlier than 24 hours after the day on which the notice is served' / 'une date qui suit d'au moins vingt-quatre heures celle de la signification de cet avis').",
+          "anchor": "The first sample may not be taken earlier than 24 hours after the offender is served with the notice"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] ('The prohibited collection is before 24 hours have elapsed following service of the notice on the offender.') places the prohibited time window inside conditions while statement is phrased as an 'only when' permission, and omits the Form 51 day-anchored boundary nuance.",
+          "anchor": "The first sample may not be taken earlier than 24 hours after the offender is served with the notice"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Records ['minimum time since service (hours)', 24, 1] matching '24 hours'.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Single 24-hour boundary test, no arithmetic formula needed.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in this sentence of s. 732.1(7).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly; 'offender' (s. 2) is an external gap.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Form 51 Item 1 day-based vs service-time 24-hour boundary interaction",
+          "where": "Criminal Code Form 51 Item 1",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does the 24-hour waiting period under s. 732.1(7) run strictly from the hour of service (s. 732.1(7)) or from the day of service (Form 51 Item 1)?",
+          "readingA": "Section 732.1(7) requires at least 24 hours after the offender is served with the notice.",
+          "readingB": "Form 51 Item 1 directs specifying 'a day not earlier than 24 hours after the day on which the notice is served' ('une date qui suit d'au moins vingt-quatre heures celle de la signification').",
+          "turnsOn": "Validity of taking a first sample on the calendar day after service when less than 24 clock hours have elapsed."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-7-C",
+      "provision": "732.1(7)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'and subsequent samples must be taken at regular intervals of at least seven days' matches FR 'et les échantillons subséquents sont prélevés à intervalles réguliers d'au moins sept jours'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('must be taken' / 'sont prélevés') governing subsequent sample intervals.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Identifies the person taking subsequent samples (note Form 51 Item 2 also binds the scheduling probation officer).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the regular-intervals duty (>= 7 days) and notes Form 51's anchor to the first reporting event.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[1] ('The schedule uses regular intervals of at least seven days between samples.') places the mandatory duty itself inside conditions, turning compliance with the 7-day regular-interval obligation into a precondition for the obligation.",
+          "anchor": "subsequent samples must be taken at regular intervals of at least seven days"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Records ['minimum subsequent interval (days)', 7, 1] matching 'at least seven days'.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Single 7-day interval floor, no arithmetic formula needed.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in this clause of s. 732.1(7).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8",
+      "provision": "732.1(8)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'For the purposes of paragraphs (3)(c.1) and (c.2) and subject to the regulations, the Attorney General of a province or the minister of justice of a territory shall, with respect to the province or territory' aligns with FR 'Pour l'application des alinéas (3)c.1) et c.2) et sous réserve des règlements, à l'égard d'une province ou d'un territoire donné, le procureur général de la province ou le ministre de la justice du territoire'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall' / indicative command) on the provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'the Attorney General of a province or the minister of justice of a territory'.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the chapeau duty across paragraphs (a) to (h) and records the SOR/2014-304 s. 3 written capability notice prerequisite (note SOR/2014-304 ss. 5–7 also impose blood/breath constraints recorded as gaps).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) provincial/territorial scope and the SOR/2014-304 s. 3 written capability notice condition.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "SubjectTo edge verbatim-quotes 'subject to the regulations' targeting external SOR/2014-304.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG (Step 6 note: s. 732.1(8) expressly names the territorial minister of justice alongside the provincial Attorney General, whereas s. 2 CC-2-AG defines 'Attorney General' for territories as the Attorney General of Canada).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Substantive regulatory constraints on designations/specifications (qualified medical practitioner/technician for blood under ss. 1 & 5, approved breath devices under s. 6, blood containers under s. 7) and provincial/territorial designation instruments",
+          "where": "SOR/2014-304 ss. 1, 5–7 and provincial/territorial designations",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-A",
+      "provision": "732.1(8)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'designate the persons or classes of persons that may take samples of bodily substances' matches FR 'désigne les personnes ou les catégories de personnes qui peuvent prélever des échantillons de substances corporelles'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to designate persons or classes of persons authorized to take bodily samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG (subject to territorial minister-of-justice specificity note).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Blood-sampling restriction to qualified medical practitioners and qualified technicians",
+          "where": "SOR/2014-304 ss. 1, 5(1)",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-B",
+      "provision": "732.1(8)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'designate the places or classes of places at which the samples are to be taken' matches FR 'désigne les lieux ou les catégories de lieux de prélèvement des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to designate places or classes of places for sample collection.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-C",
+      "provision": "732.1(8)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'specify the manner in which the samples are to be taken' matches FR 'précise les modalités de prélèvement des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to specify how samples are to be taken.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Medical safety condition for blood sampling (no danger to life or health)",
+          "where": "SOR/2014-304 s. 5(2)",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-D",
+      "provision": "732.1(8)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'specify the manner in which the samples are to be analyzed' matches FR 'précise les modalités d'analyse des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to specify how samples are to be analyzed.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(d).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Approved breath analysis instruments and screening devices requirement",
+          "where": "SOR/2014-304 s. 6",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-E",
+      "provision": "732.1(8)(e)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'specify the manner in which the samples are to be stored, handled and destroyed' matches FR 'précise les modalités d'entreposage, de manipulation et de destruction des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to specify storage, handling, and destruction manner for samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(e).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(e).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Approved blood-sample storage container requirement",
+          "where": "SOR/2014-304 s. 7",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-F",
+      "provision": "732.1(8)(f)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'specify the manner in which the records of the results of the analysis of the samples are to be protected and destroyed' matches FR 'précise les modalités de protection et de destruction de tout document faisant état des résultats de l'analyse des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to specify protection and destruction manner for analysis-result records.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(f).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(f).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-G",
+      "provision": "732.1(8)(g)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'designate the persons or classes of persons that may destroy the samples' matches FR 'désigne les personnes ou les catégories de personnes qui peuvent détruire des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to designate persons or classes of persons authorized to destroy samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(g).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(g).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-8-H",
+      "provision": "732.1(8)(h)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'designate the persons or classes of persons that may destroy the records of the results of the analysis of the samples' matches FR 'désigne les personnes ou les catégories de personnes qui peuvent détruire des documents faisant état des résultats de l'analyse des échantillons'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits mandatory duty from the s. 732.1(8) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the duty to designate persons or classes of persons authorized to destroy analysis-result records.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the (3)(c.1)/(c.2) jurisdictional scope and 'subject to the regulations' qualifier.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(8)(h).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(8)(h).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries inherited chapeau subjectTo edge to SOR/2014-304 per Pattern 48.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-9",
+      "provision": "732.1(9)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'For the purpose of paragraph (3)(c.1) and subject to the regulations, the Attorney General of a province or the minister of justice of a territory may, with respect to the province or territory, designate persons or classes of persons to make a demand for a sample of a bodily substance' aligns with FR 'Pour l'application de l'alinéa (3)c.1) et sous réserve des règlements, à l'égard d'une province ou d'un territoire donné, le procureur général de la province ou le ministre de la justice du territoire peut désigner les personnes ou les catégories de personnes qui peuvent faire la demande d'échantillons de substances corporelles'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary power ('may ... designate' / 'peut désigner'), properly distinguished from the mandatory designations in subsection (8).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Provincial Attorney General or territorial minister of justice.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the discretionary power to designate sample-demand persons for paragraph (3)(c.1) within the jurisdiction, subject to regulations (minor wording note: omits 'of a bodily substance' after 'sample').",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures paragraph (3)(c.1) scope, territorial jurisdiction, and 'subject to the regulations'.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(9).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(9).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "SubjectTo edge verbatim-quotes 'subject to the regulations' targeting external SOR/2014-304.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG (subject to territorial minister-of-justice specificity note).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Provincial/territorial designation instruments under s. 732.1(9)",
+          "where": "Provincial/territorial AG or Justice Minister designations",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-10-A",
+      "provision": "732.1(10)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'Samples of bodily substances referred to in paragraphs (3)(c.1) and (c.2) may not be taken, analyzed, stored, handled or destroyed ... except in accordance with the designations and specifications made under subsection (8)' matches FR 'Les échantillons de substances corporelles visés aux alinéas (3)c.1) et c.2) ne peuvent être prélevés, analysés, entreposés, manipulés ou détruits qu'en conformité avec les désignations et les précisions faites au titre du paragraphe (8)'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition ('may not be ... except' / 'ne peuvent être ... qu'en conformité') barring non-compliant sample handling.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Covers anyone taking, analyzing, storing, handling or destroying a sample covered by paragraph (3)(c.1) or (c.2) (precision note: 'under paragraph (3)(c.1) or (c.2)' qualifies the sample, not lawful authority of an unauthorized handler).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the five prohibited activities absent compliance with subsection (8) designations and specifications.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records both the (3)(c.1)/(c.2) sample scope and non-accordance with subsection (8).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(10).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(10).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge quotes 'except in accordance with the designations and specifications made under subsection (8)' and resolves in-slice to 732.1(8) (note: 732.1(8) supplies the compliance exception to 732.1(10)'s prohibition rather than being overridden by (10)).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly in this limb of s. 732.1(10).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-10-B",
+      "provision": "732.1(10)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'and the records of the results of the analysis of the samples may not be protected or destroyed, except in accordance with the designations and specifications made under subsection (8)' aligns with FR 'De même, les documents faisant état des résultats de l'analyse des échantillons ne peuvent être protégés ou détruits qu'en conformité avec les désignations et les précisions faites au titre de ce paragraphe'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition ('may not be protected or destroyed, except' / 'ne peuvent être protégés ou détruits qu'en conformité').",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Covers anyone protecting or destroying records of analysis results (sample scope under (3)(c.1)/(c.2) is stated in statement and conditions).",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the restriction on protecting or destroying analysis-result records except in accordance with subsection (8).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records both the (3)(c.1)/(c.2) sample nexus and non-accordance with subsection (8).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(10).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(10).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge quotes 'except in accordance with the designations and specifications made under subsection (8)' and resolves in-slice to 732.1(8) (compliance exception to (10)'s prohibition).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used directly in this limb of s. 732.1(10).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-11",
+      "provision": "732.1(11)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The Attorney General of a province or the minister of justice of a territory, or a person authorized by the Attorney General or minister, shall cause all samples of bodily substances provided under a probation order to be destroyed within the periods prescribed by regulation unless the samples are reasonably expected to be used as evidence in a proceeding for an offence under section 733.1' matches FR."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty ('shall cause ... to be destroyed' / 'fait détruire') subject to an evidence-use exception.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The Attorney General of a province or the minister of justice of a territory, or a person authorized by the Attorney General or minister'.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the sample-destruction duty, the s. 733.1 evidence exception, and the external SOR/2014-304 ss. 2 and 8 one-year deadline for (3)(c.1)/(c.2) samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the probation-order sample scope, absence of reasonable expectation of s. 733.1 evidentiary use, and the SOR/2014-304 one-year deadline.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Section 732.1(11) itself states no numeric amount; the 1-year deadline lives in external SOR/2014-304 s. 8 and is carried in statement and conditions.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(11).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge verbatim-quotes 'unless the samples are reasonably expected to be used as evidence in a proceeding for an offence under section 733.1'.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-AG (subject to territorial minister-of-justice specificity note).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Offence under s. 733.1 and potential non-(c.1)/(c.2) probation sample destruction periods",
+          "where": "Criminal Code s. 733.1 and SOR/2014-304 ss. 2, 8",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-12",
+      "provision": "732.1(12)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The Governor in Council may make regulations' matches FR 'Le gouverneur en conseil peut, par règlement :'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary regulation-making power ('may make regulations' / 'peut, par règlement').",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The Governor in Council' / 'Le gouverneur en conseil'.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the Governor in Council's regulation-making authority over paragraphs (a) to (d).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional statutory regulation-making grant.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(12) chapeau.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(12).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(12).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used in s. 732.1(12); 'Governor in Council' is an external Interpretation Act s. 35(1) definition.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Definition of 'Governor in Council'",
+          "where": "Interpretation Act, R.S.C., 1985, c. I-21, s. 35(1)",
+          "limitsFields": [
+            "actor",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-12-A",
+      "provision": "732.1(12)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'prescribing bodily substances for the purposes of paragraphs (3)(c.1) and (c.2)' matches FR 'désigner des substances corporelles pour l'application des alinéas (3)c.1) et c.2)'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary regulation-making power from the s. 732.1(12) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Governor in Council.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the authority to prescribe bodily substances for paragraphs (3)(c.1) and (c.2) (minor chapeau note: 'by regulation' is carried in CC-732.1-12).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional regulation-making head.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(12)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(12)(a).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(12)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-12-B",
+      "provision": "732.1(12)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'respecting the designations and specifications referred to in subsections (8) and (9)' and FR 'régir les désignations et les précisions visées aux paragraphes (8) ou (9)' both cover regulations governing (8) and (9)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary regulation-making power from the s. 732.1(12) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Governor in Council.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the authority to regulate designations and specifications under subsections (8) and (9).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional regulation-making head.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(12)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(12)(b).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(12)(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-12-C",
+      "provision": "732.1(12)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'prescribing the periods within which samples of bodily substances are to be destroyed under subsection (11)' matches FR 'prévoir les délais de destruction des échantillons de substances corporelles pour l'application du paragraphe (11)'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary regulation-making power from the s. 732.1(12) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Governor in Council.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the authority to prescribe sample-destruction periods under subsection (11) (minor chapeau note: 'by regulation' is carried in CC-732.1-12).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional regulation-making head.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(12)(c).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(12)(c).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(12)(c).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-732.1-12-D",
+      "provision": "732.1(12)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'respecting any other matters relating to the samples of bodily substances' aligns with FR 'régir toute question relative aux échantillons de substances corporelles'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Inherits discretionary regulation-making power from the s. 732.1(12) chapeau.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Governor in Council.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the residual regulation-making power respecting matters relating to bodily substance samples.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unconditional regulation-making head.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts in s. 732.1(12)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula in s. 732.1(12)(d).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or exception words in s. 732.1(12)(d).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition terms used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    }
+  ]
+}

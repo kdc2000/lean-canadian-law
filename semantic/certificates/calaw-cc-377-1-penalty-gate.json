@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-377-1-penalty-gate",
+  "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate",
+  "module": "CaLaw.Semantics.ForgeryDocumentsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "bca069e8f7bb8e66b7e24135a432a5c444a5ba219ce3c93221f85f0d2972ed86",
+    "interpretation_sha256": "4dc31311a801880e9cb636714e8637e5928ba13892f1afedb5e36aff76834512",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "66524d9b7067eae1dde172eca84a0ba9d467154657068e104f85ff835234ea9f"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-377-1-penalty-gate",
+    "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate",
+    "theorem": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "59a40a8f4c2a3c56443422a476a91de5571f0adc1a3769db87ff23ec733bab31",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-377-1-penalty-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ForgeryDocumentsMeaning",
+    "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:377(1)",
+        "revision": "855cdfc",
+        "sha256": "0bec3a6c423f974e6f07e22d018f9391cc10d2f5bde92d0639fa48458fa1cffe",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:377(1)",
+        "revision": "855cdfc",
+        "sha256": "6a9fa460c8cd5c836a2d41b853c7de17802503096b653586b61ddb8df3964730",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-377-1-penalty-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.Findings",
+      "proposition": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.reference x",
+      "target": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_377_1_PENALTY.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 377(1) (CC-377-1-PENALTY). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "f5aacc51c74907d61329979c2d126a0efd59521149b648825828f62dfd24fcb9"
+}

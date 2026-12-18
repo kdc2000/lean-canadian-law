@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-719-2-gate-v1",
+  "provision": "Criminal Code 719(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:719(2)",
+      "language": "en",
+      "text": "Time at large excluded from term of imprisonment(2)Any time during which a convicted person is unlawfully at large or is lawfully at large on interim release granted pursuant to any provision of this Act does not count as part of any term of imprisonment imposed on the person.",
+      "sha256": "7de3ff6427e91a23dbb243bc4334d861e41af3a26d6612abedb6229032c7a494"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:719(2)",
+      "language": "fr",
+      "text": "Exclusion de certaines périodes(2)Les périodes durant lesquelles une personne déclarée coupable est illégalement en liberté ou est légalement en liberté à la suite d’une mise en liberté provisoire accordée en vertu de la présente loi ne sont pas prises en compte dans le calcul de la période d’emprisonnement infligée à cette personne.",
+      "sha256": "17059c8f326849953add6d3659d83397cd159f5110278c05cc0433602105b6e8"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Time unlawfully at large or lawfully at large on interim release granted under the Criminal Code does not count toward the convicted person's term of imprisonment.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 719(2) (CC-719-2). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person has been convicted and a term of imprisonment was imposed.",
+    "p2 = During the period the person was unlawfully at large or lawfully at large on interim release granted under the Criminal Code."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

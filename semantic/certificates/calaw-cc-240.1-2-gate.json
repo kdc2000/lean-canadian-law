@@ -1,0 +1,154 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-240.1-2-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcMaidCond",
+  "module": "CaLaw.Semantics.MaidSuicideOrgansMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcMaidCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e807018d9c42729d48d40e905d2fa4f44efae371c0435b4309bb52aeb8a72f1b",
+    "interpretation_sha256": "6808c1e4312a7a2f78dbcc58929b2a12d0f045b4c48d3f7a2236d3fda22055fb",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d6c1d2a8fe83db78f569c9e3b45f793b84f7b440ef632e6d996f34667984e302"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-240.1-2-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcMaidCond",
+    "theorem": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "3a7233347ee885ad4e58f4e38af9ef59058d390fac54b6f9fc753f27dbaedd40",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcMaidCase), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x) ↔ (CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-240.1-2-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.MaidSuicideOrgansMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcMaidCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:240.1(2)",
+        "revision": "855cdfc",
+        "sha256": "1bace719b05a54e380ef6d7a9f98ab5f768bf5bdd101403450d40058d1016297",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:240.1(2)",
+        "revision": "855cdfc",
+        "sha256": "b43c2de866914b393d1d5da5c7d67f2e7c169d548f0c9174aa2c43e7d09b3505",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-240.1-2-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcMaidCase",
+      "proposition": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.reference x",
+      "target": "CaLaw.Rules.evalRuleCcMaidCond CaLaw.Rules.MaidSuicideOrgans.rule_CC_240_1_2 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "obtainsParticipatesOrFacilitatesObtainingOrganFromOther": "x.facts.contains .obtainsParticipatesOrFacilitatesObtainingOrganFromOther = true",
+      "purposeIsTransplantIntoSelfOrOther": "x.facts.contains .purposeIsTransplantIntoSelfOrOther = true",
+      "knowsOrganObtainedForConsideration": "x.facts.contains .knowsOrganObtainedForConsideration = true",
+      "recklessAsToConsideration": "x.facts.contains .recklessAsToConsideration = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_240_1_2.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 240.1(2) (CC-240.1-2). Typed condition before overrides. Test: obtainsParticipatesOrFacilitatesObtainingOrganFromOther&purposeIsTransplantIntoSelfOrOther&(knowsOrganObtainedForConsideration|recklessAsToConsideration)."
+  },
+  "envelope_id": "74d6a4c8ca3311b3208fb67ecd2c87560ab480e1c8f769631d5325d875d25a71"
+}

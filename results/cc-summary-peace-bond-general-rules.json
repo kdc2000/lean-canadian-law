@@ -1,0 +1,806 @@
+[
+  {
+    "id": "CC-810-1",
+    "provision": "810(1)",
+    "section": "810",
+    "kind": "permission",
+    "actor": "the person who fears harm or their representative",
+    "statement": "A person with reasonable grounds for a fear specified in paragraph (a) or (b) may lay an information before a justice, personally or through another person. The external definition in Code section 2 applies, including a justice of the peace, a provincial court judge or multiple justices where authorized by law.",
+    "conditions": [
+      "There are reasonable grounds for at least one fear specified in paragraph (a) or (b)."
+    ],
+    "overrides": [],
+    "quote": "An information may be laid before a justice by or on behalf of any person",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-2-PERSON"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-1-a",
+    "provision": "810(1)(a)",
+    "section": "810",
+    "kind": "applicationGate",
+    "actor": "the person who fears harm",
+    "statement": "The harm branch concerns fear that another person will cause personal injury to the person who fears the harm, that person's intimate partner or child, or damage that person's property. The intimate-partner definition is external under section 2.",
+    "conditions": [
+      "The person has reasonable grounds for the fear of at least one of those outcomes."
+    ],
+    "overrides": [],
+    "quote": "will cause personal injury to them or to their intimate partner or child or will damage their property",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-2-PERSON"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-1-b",
+    "provision": "810(1)(b)",
+    "section": "810",
+    "kind": "applicationGate",
+    "actor": "the person who fears the offence",
+    "statement": "The offence branch concerns fear that another person will commit an offence under section 162.1. Section 162.1 supplies the offence elements. The French operative wording was replaced on July 18, 2026, with the reference to the same section.",
+    "conditions": [
+      "The person has reasonable grounds for the fear of that offence."
+    ],
+    "overrides": [],
+    "quote": "will commit an offence under section 162.1",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-2-PERSON"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-2",
+    "provision": "810(2)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice receiving the information",
+    "statement": "The justice must cause the parties to appear before that justice or before a summary conviction court with jurisdiction in the same territorial division. Section 2 defines territorial division; the applicable division depends on the context.",
+    "conditions": [
+      "The justice receives an information laid under subsection 810(1)."
+    ],
+    "overrides": [],
+    "quote": "shall cause the parties to appear before him or before a summary conviction court having jurisdiction in the same territorial division",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3",
+    "provision": "810(3)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The justice or summary conviction court before whom the parties appear may order a recognizance, with or without sureties, to keep the peace and be of good behaviour for up to 12 months. Section 2 defines a recognizance by reference to Form 32. For a young defendant, the separate YCJA ss. 14(2) and 20(2) forum rules apply. A justice acting under s. 20(2) refers failure or refusal to the youth justice court. This slice records those provisions as dependencies.",
+    "conditions": [
+      "Evidence satisfies the adjudicator that the person on whose behalf the information was laid has reasonable grounds for the listed fear."
+    ],
+    "overrides": [],
+    "quote": "with or without sureties, to keep the peace and be of good behaviour for a period of not more than 12 months",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.01",
+    "provision": "810(3.01)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The justice or summary conviction court may commit the defendant to prison for up to 12 months. Section 2 supplies the meaning of prison. YCJA ss. 14(2) and 20(2) supply separate youth sanctions or referral on non-entry.",
+    "conditions": [
+      "The defendant fails or refuses to enter the recognizance.",
+      "The Criminal Code committal route applies subject to YCJA sections 14(2) and 20(2), which supply the youth justice court sanction and the ordinary peace bond referral."
+    ],
+    "overrides": [],
+    "quote": "may commit the defendant to prison for a term of not more than 12 months",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.02",
+    "provision": "810(3.02)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The justice or summary conviction court may add any reasonable conditions considered desirable to secure the defendant's good conduct, including the conditions in paragraphs (a) through (c).",
+    "conditions": [
+      "The justice or court considers the condition desirable to secure the good conduct of the defendant."
+    ],
+    "overrides": [],
+    "quote": "may add any reasonable conditions to the recognizance",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.02-a",
+    "provision": "810(3.02)(a)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Require abstinence from drugs unless taken under a medical prescription, from alcohol, or from any other intoxicating substance.",
+    "conditions": [
+      "The condition meets subsection 810(3.02)."
+    ],
+    "overrides": [],
+    "quote": "except in accordance with a medical prescription",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.02-b",
+    "provision": "810(3.02)(b)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Require a prescribed bodily sample for analysis on demand by a peace officer, probation officer or person designated under paragraph 810.3(2)(a), at the place, time and day the demander specifies. The sampling designations and prescribed samples depend on section 810.3 and SOR/2014-304.",
+    "conditions": [
+      "The condition meets subsection 810(3.02).",
+      "An abstinence condition applies to consumption of drugs, alcohol or other intoxicating substances.",
+      "The authorized demander has reasonable grounds to believe the defendant breached the abstinence condition."
+    ],
+    "overrides": [],
+    "quote": "on the demand of a peace officer, a probation officer or someone designated under paragraph 810.3(2)(a)",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.02-c",
+    "provision": "810(3.02)(c)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Require a prescribed bodily sample for analysis at regular intervals specified by a probation officer or person designated under paragraph 810.3(2)(b) in a Form 51 notice served on the defendant. The sampling designations and prescribed samples depend on section 810.3 and SOR/2014-304.",
+    "conditions": [
+      "The condition meets subsection 810(3.02).",
+      "An abstinence condition applies to consumption of drugs, alcohol or other intoxicating substances.",
+      "A Form 51 notice specifying regular intervals is served on the defendant."
+    ],
+    "overrides": [],
+    "quote": "in a notice in Form 51 served on the defendant",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.1",
+    "provision": "810(3.1)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Under the English wording, before making a subsection (3) order, the justice or court must consider whether safety of the defendant or another person makes it desirable to prohibit possession of a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all of those things. The French wording states the safety finding and consequent duty for an adjudicator making the order. Firearm parts appear in both versions from September 1, 2024.",
+    "conditions": [
+      "The adjudicator is making an order under subsection 810(3)."
+    ],
+    "overrides": [],
+    "quote": "Before making an order under subsection (3), the justice or the summary conviction court shall consider whether it is desirable",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.1-ADD-CONDITION",
+    "provision": "810(3.1)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "If the justice or court decides on safety grounds that the prohibition is desirable, it must add a condition prohibiting possession of the selected things for the period specified in the recognizance. Relevant definitions are recorded as external dependencies under sections 2 and 84. Section 84(1) defines terms for Part III.",
+    "conditions": [
+      "The justice or court making the subsection (3) order decides the condition is desirable for the safety of the defendant or another person."
+    ],
+    "overrides": [],
+    "quote": "shall add such a condition to the recognizance",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.11",
+    "provision": "810(3.11)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "When imposing the possession condition, the adjudicator must specify in the order the manner and method of handling the covered things and surrendering the documents in the following paragraphs. French expresses both requirements together without separate paragraph labels.",
+    "conditions": [
+      "The adjudicator adds the condition described in subsection 810(3.1)."
+    ],
+    "overrides": [],
+    "quote": "shall specify in the order the manner and method by which",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.11-a",
+    "provision": "810(3.11)(a)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Specify how the things described in subsection (3.1) which the person possesses are to be surrendered, disposed of, detained or stored. English also provides for the things to be otherwise dealt with and describes the person as the accused. French uses defendant.",
+    "conditions": [
+      "The adjudicator adds the condition described in subsection 810(3.1)."
+    ],
+    "overrides": [],
+    "quote": "shall be surrendered, disposed of, detained, stored or dealt with",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.11-b",
+    "provision": "810(3.11)(b)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Specify how the authorizations, licences and registration certificates held by the person are to be surrendered.",
+    "conditions": [
+      "The adjudicator adds the condition described in subsection 810(3.1)."
+    ],
+    "overrides": [],
+    "quote": "the authorizations, licences and registration certificates held by the person shall be surrendered",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.12",
+    "provision": "810(3.12)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "Give reasons for omitting the subsection (3.1) condition and include the reasons in the record of the proceeding.",
+    "conditions": [
+      "The adjudicator makes a recognizance order without the condition described in subsection 810(3.1)."
+    ],
+    "overrides": [],
+    "quote": "shall include in the record a statement of the reasons for not adding the condition",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.2",
+    "provision": "810(3.2)",
+    "section": "810",
+    "kind": "duty",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The adjudicator must consider whether safety of the informant, the person represented, or the represented person's intimate partner or child makes either or both supplementary conditions desirable. English places the consideration before making the order, while French states the duty for an adjudicator making it. The intimate-partner definition is external under section 2.",
+    "conditions": [
+      "The adjudicator is making an order under subsection 810(3)."
+    ],
+    "overrides": [],
+    "quote": "shall consider whether it is desirable, in the interests of the safety of the informant",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-ORDER",
+      "CC-785-INFORMANT",
+      "CC-785-INFORMATION"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.2-a",
+    "provision": "810(3.2)(a)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The location condition allows the adjudicator to prohibit the defendant from being at or within a specified distance of a specified place regularly frequented by the person represented or that person's intimate partner or child.",
+    "conditions": [
+      "The location condition is considered under subsection 810(3.2)."
+    ],
+    "overrides": [],
+    "quote": "a condition prohibiting the defendant from being at, or within a distance specified in the recognizance from, a place specified in the recognizance",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-INFORMATION"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-3.2-b",
+    "provision": "810(3.2)(b)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The contact condition allows the adjudicator to prohibit direct or indirect communication with the person represented or that person's intimate partner or child. English expressly includes communication in whole or in part, while French states direct or indirect communication.",
+    "conditions": [
+      "The contact condition is considered under subsection 810(3.2)."
+    ],
+    "overrides": [],
+    "quote": "prohibiting the defendant from communicating, in whole or in part, directly or indirectly",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-INFORMATION"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-4",
+    "provision": "810(4)",
+    "section": "810",
+    "kind": "permission",
+    "actor": "the authority issuing the warrant of committal",
+    "statement": "A warrant of committal to prison for failure or refusal to enter the subsection (3) recognizance may be in Form 23. The form itself is outside the slice.",
+    "conditions": [
+      "The warrant concerns failure or refusal to enter the subsection 810(3) recognizance."
+    ],
+    "overrides": [],
+    "quote": "may be in Form 23",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-4.1",
+    "provision": "810(4.1)",
+    "section": "810",
+    "kind": "power",
+    "actor": "the justice or the summary conviction court",
+    "statement": "The justice or summary conviction court may vary the recognizance conditions on application of the informant or defendant.",
+    "conditions": [
+      "The informant or defendant applies for a variation."
+    ],
+    "overrides": [],
+    "quote": "may, on application of the informant or the defendant, vary the conditions",
+    "defLinks": [
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-785-INFORMANT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810-5",
+    "provision": "810(5)",
+    "section": "810",
+    "kind": "applicationGate",
+    "actor": "the authority conducting the proceeding",
+    "statement": "Part XXVII applies to proceedings under section 810 with any modifications the circumstances require.",
+    "conditions": [
+      "The proceeding is under section 810."
+    ],
+    "overrides": [],
+    "quote": "The provisions of this Part apply, with such modifications as the circumstances require",
+    "defLinks": [
+      "CC-785-PROCEEDINGS"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-1",
+    "provision": "810.01(1)",
+    "section": "810.01",
+    "kind": "permission",
+    "actor": "the person who fears the offence",
+    "statement": "With the consent of the Attorney General as defined in subsection (8), the person may lay an information before a provincial court judge. For the offences, consult section 423.1 and the section 2 definition of criminal organization offence.",
+    "conditions": [
+      "The person reasonably fears another person will commit a section 423.1 offence or a criminal organization offence.",
+      "The Attorney General as defined in subsection 810.01(8) consents."
+    ],
+    "overrides": [],
+    "quote": "may, with the Attorney General’s consent, lay an information before a provincial court judge",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-2-PERSON",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-810.01-8-AG"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-2",
+    "provision": "810.01(2)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "A provincial court judge who receives the information may cause the parties to appear before a provincial court judge.",
+    "conditions": [
+      "The judge receives an information under subsection 810.01(1)."
+    ],
+    "overrides": [],
+    "quote": "may cause the parties to appear before a provincial court judge",
+    "defLinks": [
+      "CC-785-INFORMATION",
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-3",
+    "provision": "810.01(3)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The provincial court judge before whom the parties appear may order a recognizance to keep the peace and be of good behaviour for up to 12 months. Section 2 defines a recognizance by reference to Form 32. For a young defendant, YCJA s. 14(2) gives the youth justice court exclusive jurisdiction and supplies a separate disposition on refusal or failure to enter. The justice route under YCJA s. 20(2) only names s. 810.",
+    "conditions": [
+      "Evidence satisfies the provincial court judge that the informant has reasonable grounds for the fear under subsection 810.01(1)."
+    ],
+    "overrides": [],
+    "quote": "a recognizance to keep the peace and be of good behaviour for a period of not more than 12 months",
+    "defLinks": [
+      "CC-785-INFORMANT",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-3.1",
+    "provision": "810.01(3.1)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may order a recognizance for up to two years when also satisfied the defendant has previously been convicted of an offence referred to in subsection (1).",
+    "conditions": [
+      "Evidence satisfies the provincial court judge that the informant has reasonable grounds for the fear under subsection 810.01(1).",
+      "The judge is also satisfied the defendant was previously convicted of an offence described in subsection 810.01(1)."
+    ],
+    "overrides": [
+      {
+        "kind": "exception",
+        "target": "810.01(3)",
+        "words": "However, if the provincial court judge is also satisfied",
+        "note": "The additional prior conviction finding opens the longer ceiling for this recognizance.",
+        "targetEncoded": true
+      }
+    ],
+    "quote": "the judge may order that the defendant enter into the recognizance for a period of not more than two years",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-785-ORDER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4",
+    "provision": "810.01(4)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may commit the defendant to prison for up to 12 months. Section 2 supplies the meaning of prison. YCJA s. 14(2) supplies a separate disposition for a young defendant.",
+    "conditions": [
+      "The defendant fails or refuses to enter the recognizance.",
+      "The Criminal Code committal route applies subject to the YCJA section 14(2) youth justice court sanction."
+    ],
+    "overrides": [],
+    "quote": "may commit the defendant to prison for a term not exceeding twelve months",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1",
+    "provision": "810.01(4.1)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may add any reasonable conditions considered desirable to prevent an offence referred to in subsection (1), including the conditions in paragraphs (a) through (g).",
+    "conditions": [
+      "The judge considers the condition desirable to prevent a subsection 810.01(1) offence."
+    ],
+    "overrides": [],
+    "quote": "may add any reasonable conditions to the recognizance",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-810.01-8-AG"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-a",
+    "provision": "810.01(4.1)(a)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may require participation in a treatment program.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1)."
+    ],
+    "overrides": [],
+    "quote": "participate in a treatment program",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-b",
+    "provision": "810.01(4.1)(b)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may require the defendant to wear an electronic monitoring device when the locally defined Attorney General requests it.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1).",
+      "The Attorney General as defined in subsection 810.01(8) requests electronic monitoring."
+    ],
+    "overrides": [],
+    "quote": "wear an electronic monitoring device, if the Attorney General makes the request",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-810.01-8-AG"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-c",
+    "provision": "810.01(4.1)(c)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may require the defendant to remain within a specified geographic area, except when the judge gives written permission to leave.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1)."
+    ],
+    "overrides": [],
+    "quote": "remain within a specified geographic area unless written permission to leave that area is obtained from the judge",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-d",
+    "provision": "810.01(4.1)(d)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "The judge may require the defendant to return to and remain at their residence at specified times.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1)."
+    ],
+    "overrides": [],
+    "quote": "return to and remain at their place of residence at specified times",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-e",
+    "provision": "810.01(4.1)(e)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "Require abstinence from drugs unless taken under a medical prescription, from alcohol, or from any other intoxicating substance.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1)."
+    ],
+    "overrides": [],
+    "quote": "except in accordance with a medical prescription",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-f",
+    "provision": "810.01(4.1)(f)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "Require a prescribed bodily sample for analysis on demand by a peace officer, probation officer or person designated under paragraph 810.3(2)(a), at the place, time and day the demander specifies. The sampling designations and prescribed samples depend on section 810.3 and SOR/2014-304.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1).",
+      "An abstinence condition applies to consumption of drugs, alcohol or other intoxicating substances.",
+      "The authorized demander has reasonable grounds to believe the defendant breached the abstinence condition."
+    ],
+    "overrides": [],
+    "quote": "on the demand of a peace officer, a probation officer or someone designated under paragraph 810.3(2)(a)",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-4.1-g",
+    "provision": "810.01(4.1)(g)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "the provincial court judge",
+    "statement": "Require a prescribed bodily sample for analysis at regular intervals specified by a probation officer or person designated under paragraph 810.3(2)(b) in a Form 51 notice served on the defendant. The sampling designations and prescribed samples depend on section 810.3 and SOR/2014-304.",
+    "conditions": [
+      "The condition meets subsection 810.01(4.1).",
+      "An abstinence condition applies to consumption of drugs, alcohol or other intoxicating substances.",
+      "A Form 51 notice specifying regular intervals is served on the defendant."
+    ],
+    "overrides": [],
+    "quote": "in a notice in Form 51 served on the defendant",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-5",
+    "provision": "810.01(5)",
+    "section": "810.01",
+    "kind": "duty",
+    "actor": "the provincial court judge",
+    "statement": "English requires the judge to consider whether safety of the defendant or another person makes it desirable to prohibit possession of a firearm, cross-bow, prohibited weapon, restricted weapon, prohibited device, firearm part, ammunition, prohibited ammunition or explosive substance, or all of those things. French expressly requires the judge to decide whether that prohibition is desirable. Firearm parts appear in both versions from September 1, 2024.",
+    "conditions": [
+      "The judge is making a recognizance under section 810.01."
+    ],
+    "overrides": [],
+    "quote": "shall consider whether it is desirable, in the interests of the defendant’s safety or that of any other person",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-5-ADD-CONDITION",
+    "provision": "810.01(5)",
+    "section": "810.01",
+    "kind": "duty",
+    "actor": "the provincial court judge",
+    "statement": "If the judge decides on safety grounds that a possession prohibition is desirable, the judge must add the condition and specify how long it applies. Relevant definitions are recorded as external dependencies under sections 2 and 84. Section 84(1) defines terms for Part III.",
+    "conditions": [
+      "The judge decides that the prohibition is desirable for the safety of the defendant or another person."
+    ],
+    "overrides": [],
+    "quote": "shall add that condition to the recognizance and specify the period during which the condition applies",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-5.1",
+    "provision": "810.01(5.1)",
+    "section": "810.01",
+    "kind": "duty",
+    "actor": "the provincial court judge",
+    "statement": "Specify in the recognizance how the things referred to in subsection 810.01(5) that the defendant possesses must be surrendered, disposed of, detained or stored. The English list also includes how those things are to be otherwise dealt with. Separately specify how the authorizations, licences and registration certificates held by the defendant must be surrendered.",
+    "conditions": [
+      "The judge adds the condition described in subsection 810.01(5)."
+    ],
+    "overrides": [],
+    "quote": "the judge shall specify in the recognizance how the things referred to in that subsection that are in the defendant’s possession shall be surrendered, disposed of, detained, stored or dealt with and how the authorizations, licences and registration certificates that are held by the defendant shall be surrendered",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-5.2",
+    "provision": "810.01(5.2)",
+    "section": "810.01",
+    "kind": "duty",
+    "actor": "the provincial court judge",
+    "statement": "Give reasons for omitting the subsection (5) possession condition and include those reasons in the record.",
+    "conditions": [
+      "The judge makes a recognizance without the condition described in subsection 810.01(5)."
+    ],
+    "overrides": [],
+    "quote": "shall include in the record a statement of the reasons for not adding the condition",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-6",
+    "provision": "810.01(6)",
+    "section": "810.01",
+    "kind": "power",
+    "actor": "a provincial court judge",
+    "statement": "A provincial court judge may vary conditions on application of the informant, the Attorney General as defined in subsection (8), or the defendant.",
+    "conditions": [
+      "An eligible applicant seeks a variation of conditions."
+    ],
+    "overrides": [],
+    "quote": "on application of the informant, the Attorney General or the defendant",
+    "defLinks": [
+      "CC-785-INFORMANT",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-810.01-8-AG"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-7",
+    "provision": "810.01(7)",
+    "section": "810.01",
+    "kind": "applicationGate",
+    "actor": "the authority administering the recognizance",
+    "statement": "Apply only subsections 810(4) and (5) under this express incorporation, adapting them as the circumstances require.",
+    "conditions": [
+      "The recognizance was made under section 810.01."
+    ],
+    "overrides": [],
+    "quote": "Subsections 810(4) and (5) apply, with any modifications that the circumstances require",
+    "defLinks": [
+      "CC-785-PROCEEDINGS"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-810.01-8-AG",
+    "provision": "810.01(8)",
+    "section": "810.01",
+    "kind": "definition",
+    "actor": "the Act",
+    "statement": "For section 810.01 proceedings, Attorney General means the Attorney General of Canada or of the province where the proceedings are taken, including the lawful deputy of either.",
+    "conditions": [
+      "The proceedings are under section 810.01."
+    ],
+    "overrides": [],
+    "quote": "Attorney General means either the Attorney General of Canada or the Attorney General of the province in which those proceedings are taken and includes the lawful deputy of any of them",
+    "defLinks": [
+      "CC-785-PROCEEDINGS"
+    ],
+    "amounts": [],
+    "formula": null
+  }
+]

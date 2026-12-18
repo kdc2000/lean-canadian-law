@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.67-2-gate-v1",
+  "provision": "Criminal Code 672.67(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.67(2)",
+      "language": "en",
+      "text": "Custodial disposition by court(2)Where a court imposes a custodial disposition on an accused who is, or thereby becomes, a dual status offender, the disposition takes precedence over any prior sentence of imprisonment pending any placement decision by the Review Board.",
+      "sha256": "c081b114a3dea73707a1270433d041c9c4ac2caf95c4293eca05a0c20443720d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.67(2)",
+      "language": "fr",
+      "text": "Décision de détention du tribunal(2)Lorsque le tribunal rend une décision de détention à l’égard d’un accusé qui est ou devient ainsi à double statut, la décision l’emporte sur toute peine d’emprisonnement antérieure jusqu’à ce que la commission d’examen rende une ordonnance de placement à l’égard du contrevenant.",
+      "sha256": "36befb412f3dde327e50ee2b871f907a1b8e583b589028ba2b66795b3baecbae"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A new court custodial disposition for an accused who is or thereby becomes a dual status offender prevails over a prior imprisonment sentence pending a Review Board placement decision.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.67(2) (CC-672.67-2). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A court imposes a custodial disposition on an accused who is or thereby becomes a dual status offender.",
+    "p2 = A prior imprisonment sentence exists and the Review Board has yet to make a placement decision."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

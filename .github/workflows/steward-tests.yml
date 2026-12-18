@@ -2,6 +2,14 @@ name: Steward policy tests
 on:
   pull_request:
     paths:
+      - tools/regional_merges.py
+      - docs/regional-sources.json
+      - .github/workflows/regional-merges.yml
+      - tests/test_regional_merges.py
+      - tools/claim_gate.py
+      - tests/test_claim_gate.py
+      - docs/claim-catalog.json
+      - docs/regional-reviews.json
       - tools/claim_cap.py
       - tests/test_claim_cap.py
       - tools/steward_cycle.py
@@ -20,3 +28,5 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -p test_steward_cycle.py
       - run: python3 -m unittest discover -s tests -p test_claim_cap.py
+      - run: python3 -m unittest discover -s tests -p test_claim_gate.py
+      - run: python3 -m unittest discover -s tests -p test_regional_merges.py

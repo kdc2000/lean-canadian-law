@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.81-3-gate-v1",
+  "provision": "Criminal Code 672.81(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.81(3)",
+      "language": "en",
+      "text": "Idem(3)Where an accused is detained in custody pursuant to a disposition made under paragraph 672.54(c) and a sentence of imprisonment is subsequently imposed on the accused in respect of another offence, the Review Board shall hold a hearing to review the disposition as soon as is practicable after receiving notice of that sentence.",
+      "sha256": "bc30339272536780c2de7f172861199c795bbfede201865812321bf78903df0e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.81(3)",
+      "language": "fr",
+      "text": "Idem(3)La commission d’examen doit tenir une audience de révision de la décision rendue en vertu de l’alinéa 672.54c) et portant détention de l’accusé dès que possible après qu’elle est informée qu’une peine d’emprisonnement lui a été infligée à l’égard d’une autre infraction.",
+      "sha256": "d2f94ea9984acbcc05edfd1f7e9dffebfcec783f57f0d1ab08e8b8bcadf7a70b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Hold a hearing to review the disposition as soon as practicable after receipt of notice of the later sentence.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.81(3) (CC-672.81-3). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is detained under a disposition made under paragraph 672.54(c).",
+    "p2 = A sentence of imprisonment is subsequently imposed for another offence and the Board receives notice of it."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

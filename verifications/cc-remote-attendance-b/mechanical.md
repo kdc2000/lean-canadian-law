@@ -1,0 +1,9 @@
+# Mechanical verification for the restored Remote Attendance B child
+
+Base `96bf846c113f94d88b6bcfdca882fbb60ad0c124` passed its main Lean build. The exact child elaborated over a byte-matched compiled `CaLaw.Rules` core from `law-attendance-evidence-a-review` and scratch builds of the current Foundations General and Appeals Supreme Court providers. This exercised the five combination and eight golden checks as well as the structural proofs. [Main Lean](https://github.com/richardsondx/lean-canadian-law/actions/runs/50162005109)
+
+The original rule ID sequence was checked by parsing the exact contributor generator as Python syntax without executing it. All 18 identifiers match both the corrected JSON array and Lean. Each restored rule has the same actor, statement, conditions, overrides and nullable formula in both artifacts. The corrected generator validates both source pins, paired provision nodes, chapeau and definition dates, the bilingual repeal inventory, the 2022 annual Act sources, operative quotes and override anchors. Regeneration reproduced both exact reviewed output files byte for byte.
+
+The final scan found 18 records and one raw T1. The statutory phrase ‘despite the fact that the court would not be able to see the accused’ is part of the audio plea inquiry-capability condition. The inquiry prescribed by s. 606(1.1) still applies. The blind and final reviewer accepted that disposition. No other items were reported. No formulas or numeric amounts are operative in this child.
+
+Focused Lean, Python compilation, committed-file golden and count checks, all 13 semantic unit tests, design rules (zero errors and 87 repository warnings), and the staged whitespace check passed. There is no `sorry` or `native_decide` in the generated slice. Fresh remote full-library and Semantica gates run on the actual PR head.

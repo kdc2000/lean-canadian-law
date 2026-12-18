@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-743-gate-v1",
+  "provision": "Criminal Code 743",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743",
+      "language": "en",
+      "text": "Imprisonment when no other provision743Every one who is convicted of an indictable offence for which no punishment is specially provided is liable to imprisonment for a term not exceeding five years.R.S., 1985, c. C-46, s. 743; 1992, c. 11, s. 16; 1995, c. 22, s. 6",
+      "sha256": "0b1981b8ce0eba6016ff69c8f43e338ec73974f0899f0ccdd8b9a9ecb025d61c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743",
+      "language": "fr",
+      "text": "Absence de peine743Quiconque est déclaré coupable d’un acte criminel pour lequel il n’est prévu aucune peine est passible d’un emprisonnement maximal de cinq ans.L.R. (1985), ch. C-46, art. 743; 1992, ch. 11, art. 16; 1995, ch. 22, art. 6",
+      "sha256": "da6ea6d6b671e9a765d33bc8dded32999791beb439fe3ca93ebe8b46c34f36e5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person convicted of an indictable offence for which no punishment is specially provided is liable to imprisonment for a term not exceeding five years.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743 (CC-743). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is convicted of an indictable offence.",
+    "p2 = No punishment is specially provided for the offence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

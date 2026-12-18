@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.37-1-gate-v1",
+  "provision": "Criminal Code 672.37(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.37(1)",
+      "language": "en",
+      "text": "(1)In this section, application for federal employment means an application form relating to(a)employment in any department, as defined in section 2 of the Financial Administration Act;(b)employment by any Crown corporation as defined in subsection 83(1) of the Financial Administration Act;(c)enrolment in the Canadian Forces; or(d)employment in connection with the operation of any work, undertaking or business that is within the legislative authority of Parliament.",
+      "sha256": "b335ccc51cf3e2114f703d00606d925d88b2de6ef5f1d43c9f663a3f29d9e386"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.37(1)",
+      "language": "fr",
+      "text": "(1)Au présent article, demande d’emploi relevant d’une autorité fédérale s’entend de l’un des documents suivants :a)une demande d’emploi dans un ministère au sens de la Loi sur la gestion des finances publiques;b)une demande d’emploi dans une société d’État au sens du paragraphe 83(1) de la Loi sur la gestion des finances publiques;c)une demande d’enrôlement dans les Forces canadiennes;d)une demande présentée en vue d’un emploi exercé dans une entreprise qui relève de la compétence législative du Parlement ou lié à une telle entreprise.",
+      "sha256": "63f22feceee5b8c83bc7474d245da95a8fd42624681b040ccef478160eaf9810"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For this section, an application for federal employment is an application form relating to employment in a department as defined by section 2 of the Financial Administration Act, employment by a Crown corporation as defined by subsection 83(1) of that Act, enrolment in the Canadian Forces, or employment connected with the operation of a work, undertaking or business within Parliament’s legislative authority.",
+    "formal_gate": "employmentForm&(department|crownCorporation|otherFederalEmployer)",
+    "scope": "Criminal Code 672.37(1) (CC-672.37-1). Declared findings for definition before overrides. Test: employmentForm&(department|crownCorporation|otherFederalEmployer)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

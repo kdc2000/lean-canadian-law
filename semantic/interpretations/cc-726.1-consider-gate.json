@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-726.1-consider-gate-v1",
+  "provision": "Criminal Code 726.1",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:726.1",
+      "language": "en",
+      "text": "Relevant information726.1In determining the sentence, a court shall consider any relevant information placed before it, including any representations or submissions made by or on behalf of the prosecutor or the offender.1995, c. 22, s. 6",
+      "sha256": "7282897720495ae7626d4420049d22e509d890e0158b27e68db896ff0ccfe59d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:726.1",
+      "language": "fr",
+      "text": "Renseignements pertinents726.1Pour déterminer la peine, le tribunal prend en considération les éléments d’information pertinents dont il dispose, notamment les observations et les arguments du poursuivant et du délinquant ou de leur représentant.1995, ch. 22, art. 6",
+      "sha256": "73a296e77257c95ea83145f86afe59e70474ca3f0270ec7859e60e2db5f027b1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Consider all relevant information placed before the court, including representations or submissions by or on behalf of the prosecutor or the offender.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 726.1 (CC-726.1-CONSIDER). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is determining the sentence.",
+    "p2 = Relevant information was placed before the court."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

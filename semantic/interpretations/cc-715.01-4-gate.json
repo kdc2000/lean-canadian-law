@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.01-4-gate-v1",
+  "provision": "Criminal Code 715.01(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.01(4)",
+      "language": "en",
+      "text": "Admission of evidence(4)Despite subsection (1), evidence that has been taken at a preliminary inquiry in the absence of an accused may be received in evidence for the purposes referred to in that subsection if the accused’s absence was authorized by a justice under paragraph 537(1)(j.1).",
+      "sha256": "2afab24c4d0196868dbb419dc42fff7cd1ec5a80eba15f95a4f3f84768ec076c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.01(4)",
+      "language": "fr",
+      "text": "Absence de l’accusé(4)Malgré le paragraphe (1), le témoignage fourni par un témoin lors de l’enquête préliminaire en l’absence de l’accusé peut être reçu en preuve aux fins visées à ce paragraphe si l’accusé était absent parce qu’il s’est vu accorder par un juge de paix, au titre de l’alinéa 537(1)j.1), la permission de ne pas comparaître.",
+      "sha256": "7afe71a655a600864208b4e84fb57ec491748b868356f249856b508ed363c651"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Under the subsection (1) police-officer transcript route, the accused’s trial court may receive testimony from the related preliminary inquiry taken while the accused was absent pursuant to a justice’s authorization.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 715.01(4) (CC-715.01-4). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused was absent from the preliminary inquiry pursuant to permission granted by a justice under paragraph 537(1)(j.1).",
+    "p2 = The transcript concerns testimony of the section 183 police officer taken during that absence at the preliminary inquiry held in relation to the trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-786-2-legacy-gate-v1",
+  "provision": "Criminal Code 786(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:786(2)",
+      "language": "en",
+      "text": "Limitation(2)No proceedings shall be instituted more than 12 months after the time when the subject matter of the proceedings arose, unless the prosecutor and the defendant so agree.",
+      "sha256": "72788ecf2b0e5b255c7f85cb7d978d0e8479ffca2a4e388b0d5369748570fe64"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:786(2)",
+      "language": "fr",
+      "text": "Prescription(2)À moins d’une entente à l’effet contraire entre le poursuivant et le défendeur, les procédures se prescrivent par douze mois à compter du fait en cause.",
+      "sha256": "babb599698e498a13094d7f5b5bc495eeb2daa4036e6e1322dd1e780ed42268c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "By S.C. 2019, c. 25, s. 360, a proceeding for a summary-conviction offence committed before September 19, 2019 must not be instituted more than six months after its subject matter arose unless the prosecutor and the defendant agree. The transition turns on the offence date and the clock runs from the subject matter.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 786(2) (CC-786-2-LEGACY). Declared findings for prohibition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is governed by Part XXVII.",
+    "p2 = The summary-conviction offence was committed before September 19, 2019.",
+    "p3 = Proceedings are instituted more than six calendar months after the subject matter arose.",
+    "p4 = The prosecutor and the defendant have not both agreed to depart from the filing limit."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

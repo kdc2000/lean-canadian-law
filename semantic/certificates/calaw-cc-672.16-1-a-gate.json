@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-672.16-1-a-gate",
+  "declaration": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate",
+  "module": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "78eb3bc1059e411b2f19b315eaa909484cda71e6ea01c886bf38e074c2a29810",
+    "interpretation_sha256": "d1b4c1e6bd1018891e19000d154c3976d8d8e3a9efe36fea6900de291b51ef05",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c860d382638ea04574d62bb970ed4e04d4c2ef9c7469b72d479d25ae3d61496b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-672.16-1-a-gate",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate",
+    "theorem": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "f46adc1dc543a86d1991697c983c59fabc141166ccb3ed3e236cbd1d9712652e",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings), (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-672.16-1-a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:672.16(1)",
+        "revision": "855cdfc",
+        "sha256": "2733d14ba46548b0dde27a0a5e39f94b9046fc8ade3ba7973032f8525c2cdeab",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:672.16(1)",
+        "revision": "855cdfc",
+        "sha256": "42c957d7680917f4d7ec34047cd4ec02d8976e7bc4003fceb84d974635cee645",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-672.16-1-a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.Findings",
+      "proposition": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.reference x",
+      "target": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMentalDisorderAssessmentOrdersMeaning.CC_672_dot_16_1_a.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 672.16(1)(a) (CC-672.16-1-a). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "envelope_id": "dff21b42747d71b18852090c8d1a3a52352b27fa26b7e0a7f5c93aca2730c871"
+}

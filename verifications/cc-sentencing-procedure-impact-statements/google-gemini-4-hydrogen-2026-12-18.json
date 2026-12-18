@@ -1,0 +1,800 @@
+{
+  "block": "cc-sentencing-procedure-impact-statements",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-bf97569f",
+  "layer": "cross-family-judge",
+  "layerNote": "Independent cross-family blind bilingual verification: docs/rules-blocks.json on upstream/main records a same-family OpenAI Codex GPT-6 second-reading run noting GPT-6 family as the drafter's family; this run uses Google Gemini (Gemini 4 Hydrogen (High) runner with isolated Gemini Pro statutory advisor on all 25 rules and borderline calls) judging all 25 rules blind against official English and French C-46.xml and statutory dependencies.",
+  "who": "independent cross-family blind bilingual judge (all 25 rules, EN and FR): Google Gemini (Gemini 4 Hydrogen (High) with isolated Gemini Pro statutory advisor)",
+  "model": "Google Gemini (Gemini 4 Hydrogen (High); Gemini Pro isolated advisor)",
+  "date": "2026-12-18",
+  "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; C-46 English (eng/acts/C-46.xml, SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and French (fra/lois/C-46.xml, SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679), lims:pit-date 2026-07-18, lims:current-date 2026-07-21",
+  "applicabilityPreflight": {
+    "checkedDate": "2026-12-18",
+    "sourcesChecked": [
+      "src-data/laws-lois-xml/eng/acts/C-46.xml (SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518, pit-date 2026-07-18, current-date 2026-07-21)",
+      "src-data/laws-lois-xml/fra/lois/C-46.xml (SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, pit-date 2026-07-18, current-date 2026-07-21)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/C-46.xml (ss. 2, 2.2, 715.37(4), 716, 730, Forms 34.2 & 34.3, and RelatedOrNotInForce 2015, c. 13, s. 43 and 2026, c. 19, ss. 96, 112)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/I-21.xml (Interpretation Act ss. 35(1), 43)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/Y-1.5.xml (YCJA ss. 50, 74)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/C-23.7.xml (Canadian Victims Bill of Rights s. 15)"
+    ],
+    "sectionIntervals": {
+      "722(1)-(4),(5)(a),(c),(d),(6),(8),(9)": "[2015-07-23, open) per lims:inforce-start-date=2015-07-23 (R.S., 1985, c. C-46, s. 722; 2015, c. 13, s. 25); pre-2015-07-23 filed statements saved under RelatedOrNotInForce 2015, c. 13, s. 43",
+      "722(5)(b),(7)": "[2026-07-18, open) per lims:enacted-date=2026-06-18, lims:inforce-start-date=2026-07-18 (2026, c. 19, s. 66); applies to ongoing matters/proceedings on commencement day per RelatedOrNotInForce 2026, c. 19, ss. 96, 112",
+      "722.1": "[2003-01-01, open) per lims:inforce-start-date=2003-01-01 (1995, c. 22, s. 6; 1999, c. 25, s. 18(Preamble))",
+      "722.2(1),(2),(3)(a),(c),(d),(5)": "[2015-07-23, open) per lims:inforce-start-date=2015-07-23 (1999, c. 25, s. 18(Preamble); 2015, c. 13, s. 26)",
+      "722.2(1.1),(1.2),(3)(b),(4),(6)": "[2026-07-18, open) per lims:enacted-date=2026-06-18, lims:inforce-start-date=2026-07-18 (2026, c. 19, s. 67); applies to ongoing matters/proceedings on commencement day per RelatedOrNotInForce 2026, c. 19, ss. 96, 112"
+    }
+  },
+  "scope": "25 of 25 rules (200 of 200 fields: kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French, every wrong and contestable verdict anchored to a verbatim substring of the official EN or FR XML packet",
+  "mechanical": {
+    "blockChecker": "python3 tools/rules_cc-sentencing-procedure-impact-statements.py: C-46 cc-sentencing-procedure-impact-statements: 25 rules {'applicationGate': 2, 'duty': 17, 'permission': 2, 'power': 4}; 2 edges (2 resolved, 0 marked unencoded); 34 definition links; 45 prose conditions; 2 combinations; 8 golden kind theorems; all quote, override-words and section checks pass",
+    "goldenCheck": "python3 tools/check_golden.py --committed-only: GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "countsCheck": "python3 tools/check_counts.py: COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)",
+    "leanChecks": "lake env lean CaLaw/Rules/SentencingImpactStatements.lean passed clean (exit 0); grep for sorry/native_decide in CaLaw/ and Rules/ returned 0 matches",
+    "accounting": "python3 tools/accounting.py --rules results/cc-sentencing-procedure-impact-statements-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml: 25 rules, 0 unaccounted items; running against fra/lois/C-46.xml raises 1 quote/T0 false positive on unsubsectioned CC-722.1-COPY because stored quote is English, which clears (25 rules, 0 unaccounted items) when anchored with French text of s. 722.1",
+    "comparators": "python3 tools/comparators.py: comparator accounting: 0 formula rules, 0 unaccounted items (not-applicable)",
+    "boundary": "not-applicable (no typed numeric formulas)",
+    "properties": "not-applicable (no typed numeric formulas)"
+  },
+  "summary": {
+    "rulesTotal": 25,
+    "rulesAllOk": 14,
+    "fieldsTotal": 200,
+    "countsByVerdict": {
+      "ok": 183,
+      "wrong": 3,
+      "missing": 0,
+      "contestable": 14
+    },
+    "countsByField": {
+      "kind": { "ok": 23, "wrong": 0, "missing": 0, "contestable": 2 },
+      "actor": { "ok": 24, "wrong": 1, "missing": 0, "contestable": 0 },
+      "statement": { "ok": 19, "wrong": 0, "missing": 0, "contestable": 6 },
+      "conditions": { "ok": 19, "wrong": 2, "missing": 0, "contestable": 4 },
+      "amounts": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "formula": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "overrides": { "ok": 23, "wrong": 0, "missing": 0, "contestable": 2 },
+      "defLinks": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 }
+    },
+    "anchorFailures": 0,
+    "bilingualSummary": {
+      "agree": 10,
+      "diverge-shared-meaning": 13,
+      "diverge-escalate": 2
+    },
+    "escalationsTotal": 4
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "bilingualMenuCheck": "French version checked across all 25 rules against fra/lois/C-46.xml; remaining 4 items of the fixed 5-item notChecked menu are listed in notChecked.",
+  "verdicts": [
+    {
+      "rule": "CC-722-1",
+      "provision": "722(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'in respect of any offence', 'any statement of a victim', and 'property damage', whereas FR omits 'in respect of any offence', uses definite 'la déclaration de la victime', and says 'dommages — matériels' (confirming 'property' here is an adjective, not Code s. 2 'property'/'bien')."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'the court shall consider' and FR mandatory present indicative 'le tribunal prend en considération'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the mandatory consideration of a compliant filed victim statement at sentencing or a s. 730 discharge decision and the required harms/loss and impact content; 'the offender's offence' reflects the offence for which the offender is being sentenced or discharged.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the sentencing/s. 730 discharge context, preparation in accordance with s. 722 and filing with the court, and the harm/loss and impact description requirements.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "Prose procedural rule with no numeric formula.", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override words; 'under section 730' identifies the discharge decision context rather than overriding s. 730.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim', which expressly includes s. 722); FR 'dommages — matériels' confirms 'property damage' does not invoke CC-2-PROP ('property'/'bien'). Code s. 2 'offender' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender', s. 2.2 victim representative eligibility (which applies to s. 722), and s. 730 discharge rules",
+          "where": "C-46 ss. 2, 2.2, 730",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-2",
+      "provision": "722(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 722(2) align on the court's mandatory inquiry of the prosecutor after a finding of guilt and before imposing sentence."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'the court shall inquire' and FR 'le tribunal est tenu de s'enquérir'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the duty to ask the prosecutor whether reasonable steps were taken to give the victim an opportunity to prepare a s. 722(1) statement (compressing 'in any event' / 'en tout état de cause' while preserving 'before sentencing').", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both temporal conditions: as soon as feasible after a finding of guilt, and before imposing sentence (though dropping the emphatic 'in any event' / 'en tout état de cause').", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-reference to 'subsection (1)' is descriptive, not an override.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim'); s. 2 'prosecutor' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'prosecutor' definition and s. 715.37(4)(b) remediation-agreement timing adaptation",
+          "where": "C-46 ss. 2, 715.37(4)(b)",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-3",
+      "provision": "722(3)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN uses indefinite 'a victim' and 'a statement referred to in subsection (1)', whereas FR uses definite 'de la victime', 'celle-ci', and 'sa déclaration'; both agree on the adjournment power and proper-administration-of-justice test."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches EN 'the court may adjourn' and FR 'Le tribunal peut ... ajourner'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'Le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the discretionary adjournment power, all three initiators (prosecutor, victim, court's own motion), both permitted purposes (prepare s. 722(1) statement or present s. 722(9) evidence), and the proper-administration-of-justice limit.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the three statutory prerequisites: initiator (prosecutor, victim, or court on its own motion), purpose (preparing the statement or presenting evidence under s. 722(9)), and court satisfaction that the adjournment would not interfere with the proper administration of justice.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-references to subsections (1) and (9) do not override them.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim'); s. 2 'prosecutor' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'prosecutor' definition",
+          "where": "C-46 s. 2",
+          "limitsFields": ["conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-4",
+      "provision": "722(4)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN specifies 'in writing', 'a program designated for that purpose', and 'province in which the court is exercising its jurisdiction', whereas FR omits 'in writing' and 'for that purpose', uses definite singular 'le programme désigné', and identifies 'la province où siège le tribunal'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'must be prepared' and FR mandatory present indicative 'est rédigée'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the preparer of the victim statement' properly supplies the implicit grammatical agent of the passive statutory command.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "While the statement usefully flags the EN/FR 'exercises jurisdiction' vs 'où siège le tribunal' difference and the external Form/program gap, it silently adopts FR definite 'le programme' ('the program') over EN indefinite 'a program' without recording the divergence, whereas 'a program' permits a province to designate more than one program.",
+          "anchor": "established by a program designated for that purpose by the lieutenant governor in council of the province in which the court is exercising its jurisdiction"
+        },
+        "conditions": { "verdict": "ok", "reason": "Unconditional passive form/procedure duty; written form, Form 34.2, and designated-program procedures are the content of the duty itself rather than external triggers, carve-outs, or extent limits.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "Form 34.2 and Part XXVIII are statutory designations, not numeric quantities.", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(4).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming phrases appear in s. 722(4).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); 'victim' does not appear in s. 722(4) text.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Part XXVIII Form 34.2 content, provincial LGIC program designations/procedures, Code s. 2 'writing', and Interpretation Act s. 35(1) 'lieutenant governor in council' / 'province'",
+          "where": "C-46 Part XXVIII Form 34.2, s. 2; I-21 s. 35(1); provincial designations",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-5A",
+      "provision": "722(5)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'reading it' and FR 'en la lisant' with the s. 722(5) chapeau align completely."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches chapeau EN 'The court shall, on the request of a victim, permit' / FR 'Le tribunal permet à la victime qui en fait la demande'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit the victim to present the statement by reading it.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the statutory request prerequisite from the s. 722(5) chapeau.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(5)(a).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(5)(a).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722(5)(a).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim') from the s. 722(5) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-5B",
+      "provision": "722(5)(b)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'in the presence and close proximity of any support person of the victim's choice or a support animal' and FR 'avec une personne de confiance de son choix ou un animal de soutien à ses côtés' convey the same accompaniment right."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722(5) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722(5) chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit reading in the presence and close proximity of a support person of the victim's choice or a support animal.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the victim's request condition from the s. 722(5) chapeau.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(5)(b).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(5)(b).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722(5)(b).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-2-VICTIM from the s. 722(5) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-5C",
+      "provision": "722(5)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'reading it outside the court room or behind a screen or other device that would allow the victim not to see the offender' and FR 'en la lisant à l'extérieur de la salle d'audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le délinquant' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722(5) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722(5) chapeau.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Replaces the statutory beneficiary 'the victim' ('lui' = 'la victime') with 'the presenter' ('lets the presenter avoid seeing the offender'), which diverges where someone acts on the victim's behalf under s. 2.2 while the victim attends, and appends 'The separate outside-courtroom safeguards apply.' without citing s. 722(7).",
+          "anchor": "that would allow the victim not to see the offender"
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[1] drops 'behind' ('derrière'), replacing 'behind a screen or other device' with 'uses a screen or another device' (converting a physical visual barrier into generic screen use), and substitutes 'the presenter' for 'the victim' ('lui').",
+          "anchor": "reading it outside the court room or behind a screen or other device that would allow the victim not to see the offender"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(5)(c).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(5)(c).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases sit on s. 722(5)(c); the limiting gate sits on s. 722(7) (CC-722-7).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-2-VICTIM; Code s. 2 'offender' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender' definition",
+          "where": "C-46 s. 2",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-5D",
+      "provision": "722(5)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'presenting it in any other manner that the court considers appropriate' and FR 'de toute autre façon que le tribunal estime indiquée' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722(5) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722(5) chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit presentation in another manner that the court considers appropriate.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both the victim's request and the court's appropriateness determination.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(5)(d).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(5)(d).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722(5)(d).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-2-VICTIM from the s. 722(5) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-6A",
+      "provision": "722(6)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'During the presentation (a) the victim may have with them a photograph of themselves taken before the commission of the offence if it would not, in the opinion of the court, disrupt the proceedings' and FR 'Pendant la présentation : a) la victime peut avoir avec elle...' align (minor conditional vs indicative mood nuance)."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches EN 'the victim may have' and FR 'la victime peut avoir'.", "anchor": "" },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encodes actor as 'the victim presenting the statement', adding a personal-presentation restriction absent from EN 'the victim' / FR 'la victime' under the chapeau 'During the presentation' (unlike s. 722(6)(b), which explicitly conditions on presentation by someone acting on the victim's behalf; e.g., an incapable victim may attend while a s. 2.2 representative presents, or presentation may occur under s. 722(5)(d)).",
+          "anchor": "During the presentation (a) the victim may have with them a photograph of themselves taken before the commission of the offence"
+        },
+        "statement": { "verdict": "ok", "reason": "Accurately summarizes the victim's permission during presentation to have a pre-offence photograph of themselves subject to the court's non-disruption opinion (though 'with them' is omitted).", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both the presentation-underway context/pre-offence photo scope and the court's non-disruption condition (though conditions[0] embeds 'has a photograph', which is the permitted act).", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(6)(a).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(6)(a).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722(6)(a).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim').", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-6B",
+      "provision": "722(6)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'someone acting on the victim's behalf, that individual' and FR 'la personne qui agit pour le compte de la victime, cette personne' align on the representative's permission."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches EN 'that individual may have' and FR 'cette personne peut avoir'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the individual presenting the statement for the victim' accurately identifies 'that individual' / 'cette personne' conditioned on presenting on the victim's behalf.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the presenter's permission to have a pre-offence photograph of the victim if non-disruptive in the court's opinion, and properly notes s. 2.2 representative eligibility.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures presentation on the victim's behalf, the pre-offence photograph scope, and the court's non-disruption condition.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(6)(b).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(6)(b).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722(6)(b).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim').", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2.2(1)-(2) representative eligibility and disqualifications",
+          "where": "C-46 s. 2.2",
+          "limitsFields": ["actor", "statement", "conditions"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-7",
+      "provision": "722(7)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'arrangements are made for ... to watch', generic 'counsel', and 'while watching the presentation', whereas FR says 'la possibilité est donnée ... d'assister', 'son avocat', and 'pendant la présentation'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as 'applicationGate' because it gates outside-room presentation under s. 722(5)(c), whereas the enacted text 'The victim shall not present the statement outside the court room unless...' / 'La victime ne peut présenter la déclaration à l'extérieur de la salle d'audience que si...' is drafted as a conditional 'prohibition' on the victim that also reaches outside-room presentation under s. 722(5)(d).",
+          "anchor": "The victim shall not present the statement outside the court room unless arrangements are made"
+        },
+        "actor": { "verdict": "ok", "reason": "Actor 'the victim presenting the statement' reflects 'The victim shall not present the statement' (subject to external s. 2.2 representative rules).", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Faithfully states the outside-room CCTV/videoconference viewing and counsel-communication prerequisites and explicitly flags the EN 'while watching' vs FR 'pendant la présentation' timing difference (under the gate reading).", "anchor": "" },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Lists the positive 'unless' safeguards (viewing and counsel communication) as prerequisites for permission under an applicationGate reading, which inverts trigger polarity if read as a prohibition (which triggers when presentation is outside the courtroom and either safeguard is absent); conditions[2] also silently adopts FR 'son avocat' ('their counsel') over EN 'counsel'.",
+          "anchor": "unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or videoconference and the offender is permitted to communicate with counsel while watching the presentation"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(7).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(7).", "anchor": "" },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Exception edge targets only '722(5)(c)' with note 'Limits only presentation outside the courtroom', omitting possible reach to outside-room presentation permitted under s. 722(5)(d) ('any other manner'), and exhibits tension between docs/rule-shape.md (DIV-83-2.2 using exception) and Error Pattern 44 (applicationGate using subjectTo).",
+          "anchor": "The victim shall not present the statement outside the court room"
+        },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-2-VICTIM ('victim') and properly omits CC-716-COURT ('court' does not appear; text uses 'court room' and 'judge or justice'). Code s. 2 'offender', 'justice', 'videoconference', and 'counsel' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 definitions of 'offender', 'justice', 'videoconference', and 'counsel', plus s. 2.2 representative interaction",
+          "where": "C-46 ss. 2, 2.2",
+          "limitsFields": ["actor", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should CC-722-7 (s. 722(7)) be encoded as kind='applicationGate' gating 722(5)(c) with positive safeguard conditions, or kind='prohibition' reaching all outside-courtroom presentation (including 722(5)(d))?",
+          "readingA": "applicationGate (with exception edge to 722(5)(c)): under docs/rule-shape.md (cf. DIV-83-2.2), s. 722(7) (marginal note 'Conditions of exclusion') gates when the outside-room mode authorized by s. 722(5)(c) may be used ('unless arrangements are made').",
+          "readingB": "prohibition (with exception edge to 722(5)(c) and optionally 722(5)(d)): 'The victim shall not present the statement outside the court room unless...' / 'La victime ne peut présenter la déclaration à l'extérieur de la salle d'audience que si...' states a direct conditional prohibition on the presenter that is not textually confined to paragraph (5)(c).",
+          "whatTurnsOnIt": "Rule kind classification, condition polarity (safeguards met vs safeguards absent), and whether outside-courtroom presentation under s. 722(5)(d) falls within the override target set."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-8",
+      "provision": "722(8)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN refers to 'the determination referred to in subsection (1)', whereas FR explicitly pairs 'pour la détermination ou la décision prévue au paragraphe (1)' (matching sentencing determination and s. 730 discharge decision in 722(1))."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'shall take into account ... and disregard' and FR 'tient compte ... et fait abstraction'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Compresses 'the determination referred to in subsection (1)' / 'la détermination ou la décision prévue au paragraphe (1)' to 'the decision in subsection (1)', dropping 'determination' / 'la détermination ou' (sentence determination vs s. 730 discharge decision) and clashing with conditions[0]'s 'a determination', and paraphrases 'In considering' as 'When assessing'.",
+          "anchor": "relevant to the determination referred to in subsection (1)"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] ('Its assessment of relevance governs which portions it takes into account; it disregards all other portions.') restates the operative duty itself inside conditions rather than recording a statutory trigger, carve-out, or extent limit under docs/rule-shape.md.",
+          "anchor": "shall take into account the portions of the statement that it considers relevant to the determination referred to in subsection (1) and disregard any other portion"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(8).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(8).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-reference to 'subsection (1)' guides how a statement is considered without overriding s. 722(1).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); 'victim' does not appear in s. 722(8) text.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722-9",
+      "provision": "722(9)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN allows 'any other evidence concerning any victim of the offence', whereas FR says 'tout élément de preuve qui concerne la victime', omitting both 'other' ('autre') and 'of the offence' and using definite singular 'la victime'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches EN 'the court may consider' and FR 'le tribunal peut prendre en considération'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Silently encodes EN 'other evidence concerning any victim of the offence' without recording the FR divergence 'tout élément de preuve qui concerne la victime' (which omits 'other' and 'of the offence' and uses singular 'la victime'); under R. v. Daoust, 'any other evidence' can be read to exclude a non-compliant statement itself whereas FR 'tout élément de preuve' has no 'other' exclusion.",
+          "anchor": "tout élément de preuve qui concerne la victime"
+        },
+        "conditions": { "verdict": "ok", "reason": "Accurately records the sentencing or s. 730 discharge determination condition while keeping 'Whether or not a statement has been prepared and filed...' as non-prerequisite context in statement.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722(9).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722(9).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "'Whether or not a statement has been prepared and filed...' confirms standalone admissibility without overriding s. 722(1).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') and CC-2-VICTIM ('victim'); s. 2 'offender' and s. 730 are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender' and s. 730 discharge rules",
+          "where": "C-46 ss. 2, 730",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does s. 722(9) cover 'any other evidence concerning any victim of the offence' (EN) or 'tout élément de preuve qui concerne la victime' (FR, without 'other' or 'of the offence')?",
+          "readingA": "EN 'any other evidence concerning any victim of the offence' ('other' than a compliant filed statement, across any victim of the offence).",
+          "readingB": "FR 'tout élément de preuve qui concerne la victime' (omits 'other', potentially admitting even a non-compliant statement as evidence, and uses definite singular 'la victime' without 'of the offence').",
+          "whatTurnsOnIt": "Whether a non-compliant victim statement can itself be considered under s. 722(9), and whether the shared meaning under R. v. Daoust must be recorded explicitly in statement."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.1-COPY",
+      "provision": "722.1",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'a statement referred to in subsection 722(1)' and 'as soon as practicable' vs FR definite 'une copie de la déclaration visée au paragraphe 722(1)' and 'Dans les meilleurs délais possible'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'The clerk of the court shall provide' and FR 'le greffier fait parvenir'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the clerk of the court' matches EN 'The clerk of the court' / FR 'le greffier'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the clerk's duty to send a copy of the s. 722(1) statement to the offender or counsel for the offender ('defence counsel') and to the prosecutor as soon as practicable after a finding of guilt.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the finding of guilt, existence of a s. 722(1) statement, and the 'as soon as practicable after the finding' timing constraint.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.1.", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.1.", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Reference to 'subsection 722(1)' identifies the statement to be copied without overriding s. 722(1).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court' in 'clerk of the court'); 'victim' does not appear in s. 722.1 text. Code s. 2 'offender', 'counsel', and 'prosecutor' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender', 'counsel', 'prosecutor', and s. 715.37(4)(c) remediation-agreement adaptation placing copy duty on prosecutor",
+          "where": "C-46 ss. 2, 715.37(4)(c)",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-1",
+      "provision": "722.2(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR expressly attaches filing to the individual acting for the community ('déposée auprès du tribunal par un particulier au nom d'une collectivité') and omits EN 'in respect of any offence'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'the court shall consider' and FR 'le tribunal prend en considération'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the duty to consider a compliant filed community impact statement made by an individual on a community's behalf, preserves the distinct 'harm or loss' wording (distinct from s. 722(1)), and explicitly records the French filing attribution.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the sentencing/s. 730 discharge context, individual-on-community-behalf authorship, s. 722.2 compliance and filing (with the FR note), and the harm/loss and community-impact description requirements.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "'under section 730' identifies the discharge context rather than overriding s. 730.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); 'community' is undefined in the Act and 'offender' / s. 730 are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender', s. 730 discharge rules, and undefined statutory term 'community'",
+          "where": "C-46 ss. 2, 722.2(1), 730",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-1.1",
+      "provision": "722.2(1.1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'provide an opportunity for the preparation of a statement' vs FR 'permettre la rédaction de la déclaration'; both enact the same mandatory inquiry before sentence."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'the court shall inquire' and FR 'le tribunal est tenu de s'enquérir'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty after a finding of guilt and before imposing sentence to inquire of the prosecutor whether reasonable steps were taken to provide an opportunity to prepare a s. 722.2(1) statement.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both temporal conditions: as soon as feasible after a finding of guilt, and before imposing sentence (compressing 'in any event' / 'en tout état de cause').", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(1.1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(1.1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-reference to 'subsection (1)' is descriptive, not an override.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'prosecutor' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'prosecutor' definition",
+          "where": "C-46 s. 2",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-1.2",
+      "provision": "722.2(1.2)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'to provide an opportunity for the preparation of a statement' vs FR 'pour permettre la rédaction de la déclaration'; both agree on the three initiators, both purposes, and the proper-administration-of-justice test."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches EN 'the court may adjourn' and FR 'Le tribunal peut ... ajourner'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'Le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the adjournment power on application of the prosecutor or the community or on the court's own motion, for s. 722.2(1) preparation or s. 722.2(6) evidence presentation, subject to the proper-administration-of-justice test.", "anchor": "" },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] inserts 'other' ('or other evidence to be presented under subsection (6)'), importing 'other' from EN s. 722.2(6) even though neither EN 'to present evidence in accordance with subsection (6)' nor FR 'de présenter tout élément de preuve en conformité avec le paragraphe (6)' in s. 722.2(1.2) (nor FR s. 722.2(6)) contains 'other'.",
+          "anchor": "to present evidence in accordance with subsection (6)"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(1.2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(1.2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-references to subsections (1) and (6) do not override them.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'prosecutor' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'prosecutor' definition and undefined 'community'",
+          "where": "C-46 ss. 2, 722.2(1.2)",
+          "limitsFields": ["conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-2",
+      "provision": "722.2(2)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN specifies 'in writing', 'a program designated for that purpose', and 'province in which the court is exercising its jurisdiction', whereas FR omits 'in writing' and 'for that purpose', uses definite singular 'le programme désigné', and identifies 'la province où siège le tribunal'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'must be prepared' and FR 'est rédigée'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the preparer of the community statement' properly supplies the implicit agent of the passive duty.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Records the EN/FR 'exercises jurisdiction' vs 'où siège le tribunal' difference and the external Form 34.3/program gap, but silently adopts FR definite 'le programme' ('the program') over EN indefinite 'a program' without noting the divergence.",
+          "anchor": "established by a program designated for that purpose by the lieutenant governor in council of the province in which the court is exercising its jurisdiction"
+        },
+        "conditions": { "verdict": "ok", "reason": "Unconditional passive form/procedure duty; written form, Form 34.3, and designated-program procedures are the content of the duty itself.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "Form 34.3 and Part XXVIII are statutory designations, not numeric quantities.", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming phrases appear in s. 722.2(2).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court').", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Part XXVIII Form 34.3 content, provincial LGIC program designations/procedures, Code s. 2 'writing', and Interpretation Act s. 35(1) 'lieutenant governor in council' / 'province'",
+          "where": "C-46 Part XXVIII Form 34.3, s. 2; I-21 s. 35(1); provincial designations",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-3A",
+      "provision": "722.2(3)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'reading it' and FR 'en la lisant' with the s. 722.2(3) chapeau align completely."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches chapeau EN 'The court shall, on the request of the individual making the statement, permit' / FR 'Le tribunal permet au particulier qui en fait la demande'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit the individual making the statement to present it by reading it.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the presenter's request condition from the s. 722.2(3) chapeau.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(3)(a).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(3)(a).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722.2(3)(a).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') from the s. 722.2(3) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-3B",
+      "provision": "722.2(3)(b)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'in the presence and close proximity of any support person of the individual's choice or a support animal' and FR 'avec une personne de confiance de son choix ou un animal de soutien à ses côtés' express the same accompaniment mode."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit reading in the presence and close proximity of a support person of the individual's choice or a support animal.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the presenter's request condition from the s. 722.2(3) chapeau.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(3)(b).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(3)(b).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722.2(3)(b).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') from the s. 722.2(3) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-3C",
+      "provision": "722.2(3)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'reading it outside the court room or behind a screen or other device that would allow the individual not to see the offender' and FR 'en la lisant à l'extérieur de la salle d'audience ou derrière un écran ou un dispositif lui permettant de ne pas voir le délinquant' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the mode and notes the separate outside-courtroom safeguards; 'the presenter' refers unambiguously to 'the individual making the statement' in the same sentence (since s. 722.2 has no s. 2.2 representative mechanism), though citing s. 722.2(4) explicitly would be clearer.", "anchor": "" },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[1] drops 'behind' ('derrière'), replacing 'behind a screen or other device' with 'uses a screen or another device', altering the statutory physical visual-barrier requirement.",
+          "anchor": "reading it outside the court room or behind a screen or other device that would allow the individual not to see the offender"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(3)(c).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(3)(c).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases sit on s. 722.2(3)(c); the limiting gate sits on s. 722.2(4) (CC-722.2-4).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); Code s. 2 'offender' is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender' definition",
+          "where": "C-46 s. 2",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-3D",
+      "provision": "722.2(3)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'presenting it in any other manner that the court considers appropriate' and FR 'de toute autre façon que le tribunal estime indiquée' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the s. 722.2(3) chapeau.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the court's duty on request to permit presentation in another manner that the court considers appropriate.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both the presenter's request and the court's appropriateness determination.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(3)(d).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(3)(d).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722.2(3)(d).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court') from the s. 722.2(3) chapeau.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-4",
+      "provision": "722.2(4)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'arrangements are made for ... to watch', generic 'counsel', and 'while watching the presentation', whereas FR says 'la possibilité est donnée ... d'assister', 'son avocat', and 'pendant la présentation'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as 'applicationGate' gating s. 722.2(3)(c), whereas 'The individual making the statement shall not present it outside the court room unless...' / 'Le particulier ne peut présenter la déclaration à l'extérieur de la salle d'audience que si...' is drafted as a conditional 'prohibition' that also reaches outside-room presentation under s. 722.2(3)(d).",
+          "anchor": "The individual making the statement shall not present it outside the court room unless arrangements are made"
+        },
+        "actor": { "verdict": "ok", "reason": "Actor 'the individual making the statement' matches EN 'The individual making the statement' (FR 'Le particulier').", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Faithfully states the outside-room viewing and counsel-communication prerequisites and records the EN 'while watching' vs FR 'pendant la présentation' timing difference (under the gate reading).", "anchor": "" },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Lists the positive 'unless' safeguards as prerequisites for permission under an applicationGate reading, which inverts trigger polarity under a prohibition reading; conditions[2] also silently adopts FR 'son avocat' ('their counsel') over EN generic 'counsel'.",
+          "anchor": "unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or videoconference and the offender is permitted to communicate with counsel while watching the presentation"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(4).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(4).", "anchor": "" },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Exception edge targets only '722.2(3)(c)' with note 'Limits only presentation outside the courtroom', omitting possible reach to outside-room presentation under s. 722.2(3)(d), and exhibits tension between docs/rule-shape.md (DIV-83-2.2 using exception) and Error Pattern 44 (applicationGate using subjectTo).",
+          "anchor": "The individual making the statement shall not present it outside the court room"
+        },
+        "defLinks": { "verdict": "ok", "reason": "Empty defLinks is accurate because 'court' and 'victim' do not appear in s. 722.2(4). Code s. 2 'offender', 'justice', 'videoconference', and 'counsel' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 definitions of 'offender', 'justice', 'videoconference', and 'counsel'",
+          "where": "C-46 s. 2",
+          "limitsFields": ["conditions", "defLinks"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should CC-722.2-4 (s. 722.2(4)) be encoded as kind='applicationGate' gating 722.2(3)(c) with positive safeguard conditions, or kind='prohibition' reaching all outside-courtroom presentation (including 722.2(3)(d))?",
+          "readingA": "applicationGate (with exception edge to 722.2(3)(c)): gates when the outside-room mode authorized by s. 722.2(3)(c) may be used ('Conditions of exclusion').",
+          "readingB": "prohibition (with exception edge to 722.2(3)(c) and optionally 722.2(3)(d)): 'The individual making the statement shall not present it outside the court room unless...' / 'Le particulier ne peut présenter la déclaration à l'extérieur de la salle d'audience que si...' states a direct conditional prohibition on the presenter not confined to paragraph (3)(c).",
+          "whatTurnsOnIt": "Rule kind classification, condition polarity (safeguards met vs safeguards absent), and whether outside-courtroom presentation under s. 722.2(3)(d) falls within the override target set."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-5",
+      "provision": "722.2(5)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'as soon as feasible after a finding of guilt, provide a copy ... to the offender or counsel for the offender, and to the prosecutor' and FR 'Dans les meilleurs délais suivant la déclaration de culpabilité, le greffier fait parvenir une copie ... au poursuivant et au délinquant ou à son avocat' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches EN 'The clerk of the court shall ... provide' and FR 'le greffier fait parvenir'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the clerk of the court' matches EN 'The clerk of the court' / FR 'le greffier'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the clerk's duty to send a copy of the community statement to the offender or counsel for the offender ('defence counsel') and to the prosecutor as soon as feasible after a finding of guilt.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the finding of guilt, existence of a community statement, and the 'as soon as feasible after the finding' timing constraint.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(5).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(5).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override phrases appear in s. 722.2(5).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court' in 'clerk of the court'); s. 2 'offender', 'counsel', and 'prosecutor' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender', 'counsel', 'prosecutor', and s. 715.37(4)(c) remediation-agreement adaptation",
+          "where": "C-46 ss. 2, 715.37(4)(c)",
+          "limitsFields": ["statement", "defLinks"]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-722.2-6",
+      "provision": "722.2(6)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN allows 'any other evidence concerning the community', whereas FR says 'tout élément de preuve qui concerne la collectivité', omitting 'other' ('autre')."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches EN 'the court may consider' and FR 'le tribunal peut prendre en considération'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' / FR 'le tribunal'.", "anchor": "" },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Silently encodes EN 'other evidence concerning the community' without recording the FR divergence 'tout élément de preuve qui concerne la collectivité' (which omits 'other' / 'autre'); under R. v. Daoust, 'other evidence' may exclude a non-compliant community statement itself whereas FR 'tout élément de preuve' does not.",
+          "anchor": "tout élément de preuve qui concerne la collectivité"
+        },
+        "conditions": { "verdict": "ok", "reason": "Accurately records the sentencing or s. 730 discharge determination condition while keeping 'Whether or not a statement has been prepared and filed...' in statement.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 722.2(6).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 722.2(6).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "'Whether or not a statement has been prepared and filed...' confirms standalone admissibility without overriding s. 722.2(1).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'offender' and s. 730 are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [
+        {
+          "what": "Code s. 2 'offender', s. 730 discharge rules, and undefined 'community'",
+          "where": "C-46 ss. 2, 722.2(6), 730",
+          "limitsFields": ["statement", "conditions", "defLinks"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does s. 722.2(6) cover 'any other evidence concerning the community' (EN) or 'tout élément de preuve qui concerne la collectivité' (FR, without 'other')?",
+          "readingA": "EN 'any other evidence concerning the community' ('other' than a compliant filed statement).",
+          "readingB": "FR 'tout élément de preuve qui concerne la collectivité' (omits 'other', potentially admitting even a non-compliant community statement as evidence).",
+          "whatTurnsOnIt": "Whether a non-compliant community statement can itself be considered under s. 722.2(6), and whether the EN/FR divergence must be explicitly noted in statement."
+        }
+      ],
+      "guidanceNotes": []
+    }
+  ]
+}

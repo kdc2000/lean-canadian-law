@@ -128,7 +128,8 @@ def rule_CC_265_1 : Rule :=
     quote := "A person commits an assault when (a) without the consent of another person, he applies force intentionally to that other person, directly or indirectly;",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-WPN"] }
+    defLinks := ["CC-2-WPN"],
+    assaultCond := some .assault }
 
 def rule_CC_265_2 : Rule :=
   { id := "CC-265-2",
@@ -158,7 +159,8 @@ def rule_CC_265_3 : Rule :=
     quote := "For the purposes of this section, no consent is obtained where the complainant submits or does not resist by reason of",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-COMP"] }
+    defLinks := ["CC-2-COMP"],
+    assaultCond := some .submissionWithoutConsent }
 
 def rule_CC_265_4 : Rule :=
   { id := "CC-265-4",
@@ -172,7 +174,8 @@ def rule_CC_265_4 : Rule :=
     quote := "Where an accused alleges that he believed that the complainant consented to the conduct that is the subject-matter of the charge, a judge, if satisfied that there is sufficient evidence and that, if believed by the jury, the evidence would constitute a defence, shall instruct the jury,",
     formula := none,
     amounts := [],
-    defLinks := ["CC-2-COMP"] }
+    defLinks := ["CC-2-COMP"],
+    assaultCond := some .juryInstructionForBeliefInConsent }
 
 def rule_CC_266 : Rule :=
   { id := "CC-266",
@@ -610,5 +613,81 @@ theorem golden_g2_excision_consent_edge : edgeExists rules "CC-268-4" "265" .exc
 theorem golden_g3_consecutive_sentence_is_penalty : rule_CC_270_03.kind = .penalty := by decide
 
 theorem combo_torture_penalty_tier_14y : rule_CC_269_1_1P.kind = .penalty := by decide
+
+/-- Evaluate the local typed condition for a lifted s. 265 rule. -/
+def evalAssaultGate (r : Rule) (c : AssaultCase) : Bool :=
+  r.assaultCond.any (AssaultCond.eval c)
+
+theorem lifted_assault_gates :
+    (rules.filter (fun r => r.assaultCond.isSome)).map Rule.id =
+      ["CC-265-1", "CC-265-3", "CC-265-4"] := by decide
+
+theorem lift_force_without_consent :
+    evalAssaultGate rule_CC_265_1
+      { intentionalApplicationOfForce := true, otherPersonConsented := some false } = true := by decide
+
+theorem lift_unknown_consent :
+    evalAssaultGate rule_CC_265_1 { intentionalApplicationOfForce := true } = false := by decide
+
+theorem lift_force_with_consent :
+    evalAssaultGate rule_CC_265_1
+      { intentionalApplicationOfForce := true, otherPersonConsented := some true } = false := by decide
+
+theorem lift_attempt_or_threat_present_ability :
+    evalAssaultGate rule_CC_265_1
+      { attemptedOrThreatenedForceByActOrGesture := true, presentAbility := true } = true := by decide
+
+theorem lift_attempt_or_threat_reasonable_belief :
+    evalAssaultGate rule_CC_265_1
+      { attemptedOrThreatenedForceByActOrGesture := true,
+        causedReasonableBeliefOfPresentAbility := true } = true := by decide
+
+theorem lift_attempt_or_threat_without_ability_or_belief :
+    evalAssaultGate rule_CC_265_1
+      { attemptedOrThreatenedForceByActOrGesture := true } = false := by decide
+
+theorem lift_ability_alone :
+    evalAssaultGate rule_CC_265_1 { presentAbility := true } = false := by decide
+
+theorem lift_open_carry_and_statutory_conduct :
+    evalAssaultGate rule_CC_265_1
+      { openlyWoreOrCarriedWeaponOrImitation := true, accostedImpededOrBegged := true } = true := by decide
+
+theorem lift_open_carry_alone :
+    evalAssaultGate rule_CC_265_1 { openlyWoreOrCarriedWeaponOrImitation := true } = false := by decide
+
+theorem lift_statutory_conduct_without_open_carry :
+    evalAssaultGate rule_CC_265_1 { accostedImpededOrBegged := true } = false := by decide
+
+theorem lift_each_statutory_submission_reason :
+    [AssaultSubmissionReason.force, .threatOrFearOfForce, .fraud, .exerciseOfAuthority].all
+      (fun reason => evalAssaultGate rule_CC_265_3
+        { complainantSubmittedOrDidNotResist := true, submissionReasons := [reason] }) = true := by decide
+
+theorem lift_submission_without_causal_finding :
+    evalAssaultGate rule_CC_265_3 { complainantSubmittedOrDidNotResist := true } = false := by decide
+
+theorem lift_submission_reason_without_submission :
+    evalAssaultGate rule_CC_265_3 { submissionReasons := [.fraud] } = false := by decide
+
+theorem lift_jury_instruction_all_findings :
+    evalAssaultGate rule_CC_265_4
+      { accusedAllegesBeliefInConsentToChargedConduct := true, judgeSatisfiedEvidenceSufficient := true,
+        judgeSatisfiedEvidenceWouldSupportDefenceIfBelieved := true } = true := by decide
+
+theorem lift_jury_instruction_without_allegation :
+    evalAssaultGate rule_CC_265_4
+      { judgeSatisfiedEvidenceSufficient := true,
+        judgeSatisfiedEvidenceWouldSupportDefenceIfBelieved := true } = false := by decide
+
+theorem lift_jury_instruction_without_sufficiency :
+    evalAssaultGate rule_CC_265_4
+      { accusedAllegesBeliefInConsentToChargedConduct := true,
+        judgeSatisfiedEvidenceWouldSupportDefenceIfBelieved := true } = false := by decide
+
+theorem lift_jury_instruction_without_defence :
+    evalAssaultGate rule_CC_265_4
+      { accusedAllegesBeliefInConsentToChargedConduct := true,
+        judgeSatisfiedEvidenceSufficient := true } = false := by decide
 
 end CaLaw.Rules.CcAssaults

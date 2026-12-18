@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-737.1-2-gate-v1",
+  "provision": "Criminal Code 737.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:737.1(2)",
+      "language": "en",
+      "text": "Inquiry by court(2)As soon as feasible after a finding of guilt and in any event before imposing the sentence, the court shall inquire of the prosecutor if reasonable steps have been taken to provide the victims with an opportunity to indicate whether they are seeking restitution for their losses and damages, the amount of which must be readily ascertainable.",
+      "sha256": "e93057eec7783d93e9aff838012ea92b7cf00fe9945bf2c520effda2a4521bb9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:737.1(2)",
+      "language": "fr",
+      "text": "Obligation de s’enquérir(2)Dans les meilleurs délais suivant la déclaration de culpabilité et, en tout état de cause, avant la détermination de la peine, le tribunal est tenu de s’enquérir auprès du poursuivant de la prise de mesures raisonnables pour permettre aux victimes d’indiquer si elles réclament un dédommagement pour leurs dommages ou pertes, dont la valeur doit pouvoir être déterminée facilement.",
+      "sha256": "44296aab9ac41407df9e5185d52e3499c7434d018deee93c99704d3ad7a60940"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "As soon as feasible after a finding of guilt and in any event before imposing the sentence, the court must inquire of the prosecutor if reasonable steps have been taken to provide the victims with an opportunity to indicate whether they are seeking restitution for their losses and damages, the amount of which must be readily ascertainable.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 737.1(2) (CC-737.1-2). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = there is a finding of guilt",
+    "p2 = the sentence has not yet been imposed"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

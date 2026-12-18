@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.6-1.1-gate-v1",
+  "provision": "Criminal Code 743.6(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.6(1.1)",
+      "language": "en",
+      "text": "Power of court to delay parole(1.1)Notwithstanding section 120 of the Corrections and Conditional Release Act, where an offender receives a sentence of imprisonment of two years or more, including a sentence of imprisonment for life imposed otherwise than as a minimum punishment, on conviction for a criminal organization offence other than an offence under section 467.11, 467.111, 467.12 or 467.13, the court may order that the portion of the sentence that must be served before the offender may be released on full parole is one half of the sentence or ten years, whichever is less.",
+      "sha256": "f975c8d32a531ae97259bc1eda853aea6aaa209e321846e84220dda95c2fde2f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.6(1.1)",
+      "language": "fr",
+      "text": "Exception dans le cas d’une organisation criminelle(1.1)Par dérogation à l’article 120 de la Loi sur le système correctionnel et la mise en liberté sous condition, le tribunal peut ordonner que le délinquant qui, pour une infraction d’organisation criminelle autre qu’une infraction prévue aux articles 467.11, 467.111, 467.12 ou 467.13, est condamné sur déclaration de culpabilité à une peine d’emprisonnement de deux ans ou plus — y compris une peine d’emprisonnement à perpétuité à condition que cette peine n’ait pas constitué un minimum en l’occurrence — purge, avant d’être admissible à la libération conditionnelle totale, la moitié de sa peine jusqu’à concurrence de dix ans.",
+      "sha256": "58a2e40900692eda69578c4d44d3c97109baaeb0d51554eb53f6b4fd8a0445f5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On conviction for a criminal organization offence other than an offence under sections 467.11, 467.111, 467.12 or 467.13, where the offender receives a sentence of at least two years, the court may order that the portion served before full parole is the lesser of one half of the sentence and ten years. English refers to when the offender may be released on full parole, while French expressly refers to eligibility. The common minimum-service rule is preserved and cases turning on that wording are reserved. The typed formula covers finite sentence terms; a life sentence is within the statutory trigger but is not represented by a finite sentenceYears input.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743.6(1.1) (CC-743.6-1.1). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The sentence is at least two years, including life imprisonment imposed otherwise than as a minimum punishment.",
+    "p2 = The offence is a criminal organization offence other than an offence under sections 467.11, 467.111, 467.12 or 467.13."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: On conviction for a criminal organization offence other than an offence under sections 467.11, 467.111, 467.12 or 467.13, where the offender receives a sentence of at least two years, the court may order that the portion served before full parole is the lesser of one half of the sentence and ten years. English refers to when the offender may be released on full parole, while French expressly refers to eligibility. The common minimum-service rule is preserved and cases turning on that wording are reserved. The typed formula covers finite sentence terms; a life sentence is within the statutory trigger but is not represented by a finite sentenceYears input."
+  ],
+  "authorities": []
+}

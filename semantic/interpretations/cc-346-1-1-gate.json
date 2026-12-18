@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-346-1-1-gate-v1",
+  "provision": "Criminal Code 346(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:346(1.1)",
+      "language": "en",
+      "text": "Extortion(1.1)Every person who commits extortion is guilty of an indictable offence and liable(a)if a restricted firearm or prohibited firearm is used in the commission of the offence or if any firearm is used in the commission of the offence and the offence is committed for the benefit of, at the direction of, or in association with, a criminal organization, to imprisonment for life and to a minimum punishment of imprisonment for a term of(i)in the case of a first offence, five years, and(ii)in the case of a second or subsequent offence, seven years;(a.1)[Repealed, 2022, c. 15, s. 13](b)in any other case, to imprisonment for life.",
+      "sha256": "f34dc496d41c28e601bd1f8a2d2ce44d6fa852c1f745461a8fe058059507927e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:346(1.1)",
+      "language": "fr",
+      "text": "Peine(1.1)Quiconque commet une extorsion est coupable d’un acte criminel passible :a)s’il y a usage d’une arme à feu à autorisation restreinte ou d’une arme à feu prohibée lors de la perpétration de l’infraction, ou s’il y a usage d’une arme à feu lors de la perpétration de l’infraction et que celle-ci est perpétrée au profit ou sous la direction d’une organisation criminelle ou en association avec elle, de l’emprisonnement à perpétuité, la peine minimale étant :(i)de cinq ans, dans le cas d’une première infraction,(ii)de sept ans, en cas de récidive;a.1)[Abrogé, 2022, ch. 15, art. 13]b)dans les autres cas, de l’emprisonnement à perpétuité.",
+      "sha256": "30972c74292b5ac27de4d9c725ab26e65455c6fa067a4cb8c8606ebe8747b57a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who commits extortion is guilty of an indictable offence and liable (a) if a restricted firearm or prohibited firearm is used in the commission of the offence or if any firearm is used in the commission of the offence and the offence is committed for the benefit of, at the direction of, or in association with, a criminal organization, to imprisonment for life and to a minimum punishment of imprisonment for (i) five years for a first offence, and (ii) seven years for a second or subsequent offence; or (b) in any other case, to imprisonment for life. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 346(1.1) (CC-346-1_1). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person commits extortion",
+    "p2 = for the paragraph (a) minimums: a restricted or prohibited firearm is used, or a firearm is used and the offence is committed for the benefit of, at the direction of, or in association with a criminal organization"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.98-4-gate-v1",
+  "provision": "Criminal Code 278.98(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.98(4)",
+      "language": "en",
+      "text": "Proceedings before judge(4)This section applies only in proceedings before a judge without a jury.",
+      "sha256": "09ccb3b8b4695715981b8959ba7188b3132083f098264281ed8fb729c636a1f7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.98(4)",
+      "language": "fr",
+      "text": "Poursuites intentées devant un juge(4)Le présent article s’applique seulement aux poursuites intentées dont le procès a lieu devant un juge sans jury.",
+      "sha256": "ae0c2b3f3381a23e03acc5df85b47e0f2707eeb231955e03d6be218f12d5cd73"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 278.98 applies only in proceedings before a judge without a jury.",
+    "formal_gate": "judge&!jury",
+    "scope": "Criminal Code 278.98(4) (CC-278.98-4). Declared findings for applicationGate before overrides. Test: judge&!jury."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

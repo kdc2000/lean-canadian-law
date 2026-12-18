@@ -448,7 +448,7 @@ const mergedPrsForLifts = (await getAll(`https://api.github.com/repos/${OWNER}/$
 // tier merged after the close, the earliest merged of them
 // stands, so the record still names a PR from the claim's own
 // lifetime rather than none.
-const closingPrFor = claim => {
+const closingPrFor = (claim, explicitOnly = false) => {
   const openedMs = Date.parse(claim.openedAt || claim.createdAt || "");
   const closedMs = Date.parse(claim.closedAtFull || claim.closedAt || "");
   const afterOpen = p => !(openedMs >= 0) || Date.parse(p.merged_at) >= openedMs;
@@ -464,7 +464,7 @@ const closingPrFor = claim => {
     new RegExp(`(?:Closes?|Fixes|Resolves?)\\s+#${claim.number}\\b`, "i").test(p.body || "") ||
     claimFromText(p.title, p.body) === claim.number));
   const byReference = pick(explicit);
-  if (byReference) return byReference;
+  if (byReference || explicitOnly) return byReference;
   const byBlockAuthor = mergedPrsForLifts.filter(p => afterOpen(p) && claim.block && claim.author &&
     blockFromText(p.title, p.body) === claim.block && p.user.login === claim.author);
   const byBlock = pick(byBlockAuthor);
@@ -742,7 +742,7 @@ const duplicateRulings = [/closed as (?:the |a )?duplicate/i, /is the duplicate/
 const releaseRulings = [/this claim is released/i, /releasing this claim/i, /claim releases on/i, /release the claims that have no code/i, /released under the 48/i];
 const closedClaimIssues = (closedIssuesForLifts || []).filter(i => !i.pull_request && /^Claim:/i.test(i.title)).map(i => {
   const m = i.title.match(/Claim:\s*`?([a-z0-9-]+)`?/i);
-  return { number: i.number, block: m ? m[1] : null, author: i.user.login, createdAt: torontoDay(i.created_at), closedAt: i.closed_at ? torontoDay(i.closed_at) : null, openedAt: i.created_at, closedAtFull: i.closed_at };
+  return { number: i.number, block: m ? m[1] : null, author: i.user.login, createdAt: torontoDay(i.created_at), closedAt: i.closed_at ? torontoDay(i.closed_at) : null, openedAt: i.created_at, closedAtFull: i.closed_at, declined: i.state_reason === "not_planned" };
 }).filter(c => c.block);
 const claimHistory = {};
 for (const b of blocks) claimHistory[b.id] = [];
@@ -764,14 +764,27 @@ for (const c of closedClaimIssues) {
     reason = sentence.trim().slice(0, 200) || null;
     break;
   }
+  // A cap release can precede a real submission (claim #1357).
+  // Retain both events. Only lift attribution uses proximity matching.
+  const capRelease = comments.find(x => x.user?.login === "github-actions[bot]" &&
+    x.body?.includes("This reservation is being released."));
   if (state === "closed") {
-    const closer = closingPrFor(c);
-    if (closer && torontoDay(closer.merged_at) === c.closedAt) {
-      state = "completed"; pr = closer.number;
+    const closer = closingPrFor(c, true);
+    const released = c.declined || capRelease;
+    if (closer && (!released || (closer.user.login === c.author &&
+        blockFromText(closer.title, closer.body) === c.block)) &&
+        torontoDay(closer.merged_at) === c.closedAt) {
+      state = "completed";
+      pr = closer.number;
       if (!home) { const pb = blockFromText(closer.title, closer.body); if (pb && knownBlocks.has(pb)) home = pb; }
+    } else if (capRelease) {
+      state = "released";
     }
   }
-  if (home) claimHistory[home].push({ claimant: c.author, issue: c.number, opened: c.createdAt, closed: c.closedAt, state, pr, reason });
+  if (home) claimHistory[home].push({
+    claimant: c.author, issue: c.number, opened: c.createdAt, closed: c.closedAt, state, pr, reason,
+    ...(capRelease ? { capReleasedOn: torontoDay(capRelease.created_at) } : {}),
+  });
 }
 for (const b of blocks) claimHistory[b.id].sort((a, b) => (a.opened < b.opened ? -1 : a.opened > b.opened ? 1 : a.issue - b.issue));
 
@@ -1002,9 +1015,9 @@ for (const { author, parents } of commitHistory) {
 }
 const contributors = [...people.values()].sort((a, b) => a.login.localeCompare(b.login));
 
-// --- findings, from the Finding issues: open waits for validation,
-// closed with a merged fix pull request naming the same code is fixed ---
-const closedIssues = await get(`https://api.github.com/repos/${OWNER}/${REPO}/issues?state=closed&per_page=100`) || [];
+// Retain the full history and use issue numbers, since rule prefixes collide.
+import { findingStatus } from "./finding-status.mjs";
+const closedIssues = closedIssuesForLifts;
 const sectionOf = (body, name) => { const m = (body || "").split(new RegExp(`^## ${name}\\s*$`, "m")); if (m.length < 2) return ""; return m[1].split(/^## /m)[0].trim(); };
 const bulletsOf = txt => txt.split("\n").filter(l => l.startsWith("- ")).map(l => l.slice(2).trim());
 const JUR_BY_REPO = { "lean-canadian-law": "Federal", "lean-ontario-law": "Ontario", "lean-alberta-law": "Alberta", "lean-british-columbia-law": "British Columbia", "lean-quebec-law": "Quebec", "lean-manitoba-law": "Manitoba", "lean-saskatchewan-law": "Saskatchewan", "lean-nova-scotia-law": "Nova Scotia", "lean-new-brunswick-law": "New Brunswick", "lean-newfoundland-law": "Newfoundland and Labrador", "lean-pei-law": "Prince Edward Island", "lean-yukon-law": "Yukon", "lean-northwest-territories-law": "Northwest Territories", "lean-nunavut-law": "Nunavut" };
@@ -1013,23 +1026,18 @@ for (const i of [...(issues || []), ...closedIssues]) {
   if (i.pull_request) continue;
   if (!/^Finding:\s/.test(i.title || "")) continue;
   const rest = i.title.replace(/^Finding:\s+/, "");
-  const idM = rest.match(/^([A-Z]{2,}-\d+-\d+|\S+\s+D\d+)\b/);
-  const id = idM ? idM[1] : rest.split(" ")[0];
+  const id = `federal-${i.number}`;
   const claimTxt = sectionOf(i.body, "Claim").split("\n")[0].trim() || rest;
-  const locTxt = sectionOf(i.body, "Locations");
-  const repoFull = (locTxt.match(/Repo:\s*(\S+)/) || [])[1] || `${OWNER}/${REPO}`;
-  const repo = repoFull.split("/")[1] || repoFull;
-  const sampleBullets = bulletsOf(sectionOf(i.body, "Sample"));
+  const repoFull = `${OWNER}/${REPO}`, repo = REPO;
+  const sampleText = sectionOf(i.body, "Sample") || sectionOf(i.body, "Validation Pack");
+  const sampleBullets = bulletsOf(sampleText);
+  const sample = sampleBullets.join(" ") || sampleText || i.html_url;
   const sizeM = (sampleBullets[0] || "").match(/Items checked:\s*(\d+)/);
   const methodBullets = bulletsOf(sectionOf(i.body, "Method"));
-  const sourceTxt = (methodBullets[0] || "").replace(/^Official source checked against:\s*/, "");
-  let status = "awaiting-validation", fixedBy = null, fixDate = null, fixUrl = null;
-  if (i.state === "closed") {
-    const fix = allMerged.find(pr => new RegExp(`\\b${id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`).test(pr.title || ""));
-    if (fix) { status = "fixed"; fixedBy = fix.user.login; fixDate = torontoDay(fix.merged_at); fixUrl = fix.html_url; }
-    else status = "confirmed";
-  }
-  findings.push({ id, claim: { en: claimTxt, fr: claimTxt }, repo, repoUrl: `https://github.com/${repoFull}`, jurisdiction: JUR_BY_REPO[repo] || "Federal", reporterGithub: i.user.login, sampleSize: sizeM ? Number(sizeM[1]) : null, sample: { en: sampleBullets.join(" "), fr: sampleBullets.join(" ") }, status, filedOn: torontoDay(i.created_at), issueUrl: i.html_url, source: { en: sourceTxt, fr: sourceTxt }, fixedBy, fixDate, fixUrl, determinationBy: null });
+  const sourceTxt = (methodBullets[0] || sectionOf(i.body, "Method") || i.html_url).replace(/^Official source checked against:\s*/, "");
+  const outcome = findingStatus(i, commentsFor(i.number), allMerged);
+  const fixDate = outcome.mergedAt ? torontoDay(outcome.mergedAt) : null;
+  findings.push({ id, claim: { en: claimTxt, fr: claimTxt }, repo, repoUrl: `https://github.com/${repoFull}`, jurisdiction: JUR_BY_REPO[repo] || "Federal", reporterGithub: i.user.login, sampleSize: sizeM ? Number(sizeM[1]) : null, sample: { en: sample, fr: sample }, ...outcome, filedOn: torontoDay(i.created_at), issueUrl: i.html_url, source: { en: sourceTxt, fr: sourceTxt }, fixDate });
 }
 findings.sort((a, b) => a.filedOn < b.filedOn ? -1 : 1);
 
@@ -1104,6 +1112,13 @@ const challenges = {
   },
 };
 const data = { note: "Generated by tools/make-site-data.mjs in richardsondx/lean-canadian-law, published to the site-data branch. The site reads this file at page load and falls back to its baked in values if the read fails.", generatedAt: new Date().toISOString(), counts, blocksSummary, blocks, judgementQueue, challenge, activity, submissions, waitingContributors, jurisdictions, agentsLive, finishedEvents, learned, contributors, findings, federalPicture, challenges, claimHistory, judgingHistory, blockClaims, meaningClaims };
+if (issues) {
+  const reservations = issues.filter(i => !i.pull_request).map(({number,title,user}) =>
+    ({number,title,user:{id:user.id, login:user.login, avatar_url:user.avatar_url}}));
+  data.regionalGates = JSON.parse(execFileSync("python3", ["tools/regional_feed.py"], {
+    cwd: root, input: JSON.stringify(reservations), encoding: "utf8"
+  }));
+}
 const outPath = process.argv[2] || join(root, "site-data.json");
 writeFileSync(outPath, JSON.stringify(data, null, 2) + "\n");
 console.log(`Wrote ${outPath}: ${open.length} open PRs, ${claims.length} claims, blocks ${blocksSummary.done}/${blocksSummary.total} done, ${activity.total} commits`);

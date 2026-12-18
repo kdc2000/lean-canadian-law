@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-303-3-gate-v1",
+  "provision": "Criminal Code 303(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:303(3)",
+      "language": "en",
+      "text": "Selling newspapers(3)No person shall be deemed to publish a defamatory libel by reason only that he sells a number or part of a newspaper that contains a defamatory libel, unless he knows that the number or part contains defamatory matter or that defamatory matter is habitually contained in the newspaper.",
+      "sha256": "12053857a9f7f8866c73be1a2399a833b40dfa4183ba3ba808d2155a317645f4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:303(3)",
+      "language": "fr",
+      "text": "Vente de journaux(3)Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il vend un numéro ou partie d’un journal renfermant un libelle diffamatoire, sauf s’il sait que le numéro ou la partie contient une matière diffamatoire ou que le journal renferme habituellement une matière diffamatoire.",
+      "sha256": "7aba127a2ae5294107856a32c5321f815d7bc0f7b2ff1aa846aa78ec31568399"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they sell a number or part of a newspaper that contains a defamatory libel, unless they know that the number or part contains defamatory matter or that defamatory matter is habitually contained in the newspaper. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "sellsNumberOrPartOfNewspaperContainingLibel&!knowsNumberOrPartContainsDefamatoryMatter&!knowsDefamatoryMatterHabituallyContainedInNewspaper&noOtherGroundForLibel",
+    "scope": "Criminal Code 303(3) (CC-303-3). Typed condition before overrides. Test: sellsNumberOrPartOfNewspaperContainingLibel&!knowsNumberOrPartContainsDefamatoryMatter&!knowsDefamatoryMatterHabituallyContainedInNewspaper&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

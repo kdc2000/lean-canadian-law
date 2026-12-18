@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-368.2-gate-v1",
+  "provision": "Criminal Code 368.2",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:368.2",
+      "language": "en",
+      "text": "Public officers acting in the course of their duties or employment368.2No public officer, as defined in subsection 25.1(1), is guilty of an offence under any of sections 366 to 368.1 if the acts alleged to constitute the offence were committed by the public officer for the sole purpose of establishing or maintaining a covert identity for use in the course of the public officer’s duties or employment.2009, c. 28, s. 9",
+      "sha256": "bcbe7ca8fc81820807ac2221c62ce37fb9b22009f1e039700188a72c551fa84e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:368.2",
+      "language": "fr",
+      "text": "Exemption : fonctionnaire public dans le cadre de ses fonctions368.2Le fonctionnaire public, au sens du paragraphe 25.1(1), ne peut être reconnu coupable d’une infraction prévue à l’un des articles 366 à 368.1 si les actes qui constitueraient l’infraction ont été accomplis dans le seul but d’établir ou de préserver une identité cachée pour son utilisation dans le cadre de ses fonctions ou de son emploi.2009, ch. 28, art. 9",
+      "sha256": "d636115c5e06cddc9f8fb9e4404dca80472cf2490dc04e091b71832b9df9823a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A public officer is not guilty of an offence under ss. 366 to 368.1 where the alleged acts were committed solely to establish or maintain a covert identity for use in the course of the officer's duties or employment. External gap: the definition of 'public officer' in s. 25.1(1) is outside this slice and is not encoded. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 368.2 (CC-368.2). Declared findings for exemption before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person is a public officer under s. 25.1(1)",
+    "p2 = the sole purpose is establishing or maintaining a covert identity for use in the course of the public officer's duties or employment"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

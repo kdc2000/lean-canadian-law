@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.16-7-gate-v1",
+  "provision": "Criminal Code 278.16(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.16(7)",
+      "language": "en",
+      "text": "Retention by court(7)If the judge refuses to order the production of the record or therapeutic record, or part of it, to the accused, the record or therapeutic record, or the part, must, unless a court orders otherwise, be kept in a sealed package by the court until the later of the end of the time for any appeal and the completion of any appeal in the proceedings against the accused, at which time the record or therapeutic record, or the part, must be returned to the person lawfully entitled to possession or control of it.",
+      "sha256": "a11c63a8687ccde56e112faebe8096a390ca24a89f4a1e001dc2b465ad976a9e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.16(7)",
+      "language": "fr",
+      "text": "Garde des dossiers ou dossiers thérapeutiques par le tribunal(7)Sauf ordre contraire d’un tribunal, tout dossier ou dossier thérapeutique — ou toute partie de l’un ou l’autre — dont le juge refuse la communication à l’accusé est scellé et reste en la possession du tribunal jusqu’à l’épuisement des voies de recours dans la procédure contre l’accusé; une fois les voies de recours épuisées, le dossier ou le dossier thérapeutique, en tout ou en partie, est remis à la personne qui a droit à la possession ou au contrôle légitime de celui-ci.",
+      "sha256": "f3af5b7fb1189dafeafcd624f3ab2bad149a08cfacd88c91f506c51a93754454"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the judge refuses production to the accused, the record or therapeutic record (or part) must, unless a court orders otherwise, be kept in a sealed package by the court until the later of the end of the appeal period and completion of any appeal, and then returned to the person lawfully entitled to possession or control.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 278.16(7) (CC-278.16-7). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The judge refuses to order production of the record or therapeutic record, or part of it, to the accused",
+    "p2 = No court orders otherwise"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

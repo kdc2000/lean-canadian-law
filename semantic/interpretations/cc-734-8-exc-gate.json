@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-734-8-exc-gate-v1",
+  "provision": "Criminal Code 734(8)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:734(8)",
+      "language": "en",
+      "text": "Application to other law(8)This section and sections 734.1 to 734.8 and 736 apply to a fine imposed under any Act of Parliament, except that subsections (4) and (5) do not apply if the term of imprisonment in default of payment of the fine provided for in that Act or regulation is(a)calculated by a different method; or(b)specified, either as a minimum or a maximum.",
+      "sha256": "8463b5976df51c14c1d7db50c0b5636018821406f95a0d39d97dc3e4e72b0c94"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:734(8)",
+      "language": "fr",
+      "text": "Application à d’autres lois(8)Le présent article et les articles 734.1 à 734.8 et 736 s’appliquent à toute amende imposée sous le régime d’une loi fédérale. Toutefois, les paragraphes (4) et (5) ne s’appliquent pas si le texte en cause prévoit relativement à la peine d’emprisonnement en cas de défaut de paiement de l’amende :a)soit d’autres modalités de calcul;b)soit une peine d’emprisonnement minimale ou maximale.",
+      "sha256": "95507227adeb45a35cd3e14f43a8dad5003f652e99cac6390711a4842da548f5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subsections 734(4) and (5) do not apply to a fine imposed under another Act of Parliament if the term of imprisonment in default of payment of the fine provided for in that Act or regulation is (a) calculated by a different method or (b) specified, either as a minimum or a maximum.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 734(8) (CC-734-8-EXC). Declared findings for exemption before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the fine is imposed under an Act of Parliament other than the Criminal Code",
+    "p2 = the term of imprisonment in default of payment provided for in that Act or regulation is calculated by a different method, or is specified either as a minimum or a maximum"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

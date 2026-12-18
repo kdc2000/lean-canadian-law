@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-242-gate-v1",
+  "provision": "Criminal Code 242",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:242",
+      "language": "en",
+      "text": "Neglect to obtain assistance in childbirth242A female person who, being pregnant and about to be delivered, with intent that the child shall not live or with intent to conceal the birth of the child, fails to make provision for reasonable assistance in respect of her delivery is, if the child is permanently injured as a result of the failure or dies immediately before, during or in a short time after birth, as a result of the failure, guilty of(a)an indictable offence and liable to imprisonment for a term of not more than five years; or(b)an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 2422019, c. 25, s. 82",
+      "sha256": "2811749173926211f66d6f397863fca5fa2a600015b7034a182f010ded41e1ce"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:242",
+      "language": "fr",
+      "text": "Négligence à se procurer de l’aide lors de la naissance d’un enfant242Une personne du sexe féminin qui, étant enceinte et sur le point d’accoucher, avec l’intention d’empêcher l’enfant de vivre ou dans le dessein de cacher sa naissance, néglige de prendre des dispositions en vue d’une aide raisonnable pour son accouchement, si l’enfant subit, par là, une lésion permanente ou si, par là, il meurt immédiatement avant, pendant ou peu de temps après sa naissance est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 2422019, ch. 25, art. 82",
+      "sha256": "a07b70a34db8fe7d24ea5365e9dd5b0ade48a29d5ad429f0759a79273db42344"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A female person who, being pregnant and about to be delivered, fails to make provision for reasonable assistance in respect of her delivery, with intent that the child shall not live or with intent to conceal its birth, is, if the child is permanently injured as a result of the failure or dies immediately before, during or a short time after birth as a result of it, (a) guilty of an indictable offence and liable to imprisonment for a term of not more than five years, or (b) guilty of an offence punishable on summary conviction. Relied on from cc-homicide-causation: when a child becomes a human being (s. 223). Gaps: reasonable assistance and a short time after birth (case law). External gap: the general summary conviction penalty (s. 787(1)). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isFemalePregnantAndAboutToBeDelivered&failsToProvideReasonableDeliveryAssistance&(intendsChildShallNotLive|intendsToConcealBirthOfChild)&(childPermanentlyInjuredAsResultOfFailure|childDiesNearBirthAsResultOfFailure)",
+    "scope": "Criminal Code 242 (CC-242). Typed condition before overrides. Test: isFemalePregnantAndAboutToBeDelivered&failsToProvideReasonableDeliveryAssistance&(intendsChildShallNotLive|intendsToConcealBirthOfChild)&(childPermanentlyInjuredAsResultOfFailure|childDiesNearBirthAsResultOfFailure)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

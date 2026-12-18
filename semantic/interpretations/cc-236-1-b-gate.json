@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-236-1-b-gate-v1",
+  "provision": "Criminal Code 236(1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:236(1)",
+      "language": "en",
+      "text": "(1)Every person who commits manslaughter is guilty of an indictable offence and liable(a)where a firearm is used in the commission of the offence, to imprisonment for life and to a minimum punishment of imprisonment for a term of four years; and(b)in any other case, to imprisonment for life.",
+      "sha256": "8c04f9f6b068b7bb2cacf763458e552217d3cb4df6fa13a7863b29b786537098"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:236(1)",
+      "language": "fr",
+      "text": "(1)Quiconque commet un homicide involontaire coupable est coupable d’un acte criminel passible :a)s’il y a usage d’une arme à feu lors de la perpétration de l’infraction, de l’emprisonnement à perpétuité, la peine minimale étant de quatre ans;b)dans les autres cas, de l’emprisonnement à perpétuité.",
+      "sha256": "90142a2cae68044627653d656bb933bdc37481908f090182cbef24d98fef0b22"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In any other case (no firearm used), a person who commits manslaughter is guilty of an indictable offence and liable to imprisonment for life.",
+    "formal_gate": "!anyFirearmUsed",
+    "scope": "Criminal Code 236(1)(b) (CC-236-1-b). Typed condition before overrides. Test: !anyFirearmUsed."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-302-2-gate-v1",
+  "provision": "Criminal Code 302(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:302(2)",
+      "language": "en",
+      "text": "Idem(2)Every one commits an offence who, as the result of the refusal of any person to permit money to be extorted or to confer or procure an appointment or office of profit or trust, publishes or threatens to publish a defamatory libel.",
+      "sha256": "d18cbb77ced19500882a7ee1b6e82d3abd7f397e47976a23ebc43ec57aac6505"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:302(2)",
+      "language": "fr",
+      "text": "Idem(2)Commet une infraction quiconque, par suite du refus d’une personne de permettre qu’on extorque de l’argent ou de conférer ou procurer une charge ou fonction rémunérée ou de confiance, publie ou menace de publier un libelle diffamatoire.",
+      "sha256": "865c863cec043d19f255fa9dbdd61b3a546fa519de47edeee2fdf53050d9e7f6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one commits an offence who, as the result of the refusal of any person to permit money to be extorted or to confer or procure an appointment or office of profit or trust, publishes or threatens to publish a defamatory libel; the punishment is in s. 302(3). Gaps: extort, and appointment or office of profit or trust (no statutory definition); the causal link (\"as the result of\") lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(personRefusedMoneyExtortion|personRefusedAppointmentOrOffice)&actsAsResultOfRefusal&(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel)",
+    "scope": "Criminal Code 302(2) (CC-302-2). Typed condition before overrides. Test: (personRefusedMoneyExtortion|personRefusedAppointmentOrOffice)&actsAsResultOfRefusal&(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

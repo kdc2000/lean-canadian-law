@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-1-gate-v1",
+  "provision": "Criminal Code 231(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(1)",
+      "language": "en",
+      "text": "(1)Murder is first degree murder or second degree murder.",
+      "sha256": "baaa4588e49ac250d11f1ad76e430ebd9e165e67aa09bbed9e31b1fd8b0615bf"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(1)",
+      "language": "fr",
+      "text": "(1)Il existe deux catégories de meurtres : ceux du premier degré et ceux du deuxième degré.",
+      "sha256": "e0c0e0068e2dc1ba69766945b2f08e968fdd8ee9e7298c4ea044842d54ff382c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Murder is classified as either first degree murder or second degree murder.",
+    "formal_gate": "murder&(firstDegree|secondDegree)",
+    "scope": "Criminal Code 231(1) (CC-231-1). Declared findings for definition before overrides. Test: murder&(firstDegree|secondDegree)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

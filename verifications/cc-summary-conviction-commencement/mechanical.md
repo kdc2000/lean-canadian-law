@@ -1,0 +1,9 @@
+# Mechanical verification for the first Summary Convictions child
+
+Draft base `2b47b73af71e9c6a45de73fab73d11042925fe18`. The base main Lean build passed. The exact child was checked using a process-local Lean path to the built `CaLaw.Rules` cache at `law-attendance-evidence-a-review` after byte-comparing its source with this worktree. The final determined artifact elaborated with its three combination and 14 golden checks. [Base main Lean](https://github.com/richardsondx/lean-canadian-law/actions/runs/50148838062)
+
+The generator checks paired source hashes, dates, operative section scope, grouped repeal, Form 2, the primary annual acts, and exact English quote and edge support. It reproduced the listed artifact hashes deterministically. The seven amount components retain 12 and six calendar months, $5,000, and the two independently sourced duration pairs of two years less a day. No fixed duration in days or additional typed formula was introduced.
+
+Rule accounting reported 25 rules and zero unaccounted items against the Criminal Code XML. The generator separately checks the §360 quote and override words against the annual Act. The exact reviewer rechecked the §786(2) association used for the external legacy record. Python compilation, committed-file golden checks, count checks, all 13 semantic unit tests, `git diff --check`, and the design check passed. The latter reported zero errors and 87 existing warnings. No `sorry` or `native_decide` occurs in this slice. The repository-wide fresh Lean and Semantica gates run on the filed PR head.
+
+The filed [split decision](https://github.com/richardsondx/lean-canadian-law/issues/1512#issuecomment-7819661668) governs coverage. The registry replaces the old single row with the first done child and 11 disjoint unclaimed children. Only the completed body is encoded. The full parent remains tracked under retained #1512 and #975.

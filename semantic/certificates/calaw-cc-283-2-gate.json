@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-283-2-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcKtaCond",
+  "module": "CaLaw.Semantics.KidnappingTraffickingAbductionMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcKtaCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "7b7a1061817cf3c535e0e0925446292194015792cce6aabd49aa326a7028a64e",
+    "interpretation_sha256": "5997f5bef84821e1f32ce5ba544e70c8631f1c8c4d9fa3ed953afa570038d840",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "cd9be9156e7e552da859806f98625d30183fa91e5a57c82f9963061844740fbb"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-283-2-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcKtaCond",
+    "theorem": "CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "9e400beda511136283ad0865d703bf940961d7953461b308483f631376bc5648",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcKtaCase), (CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x) ↔ (CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-283-2-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.KidnappingTraffickingAbductionMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcKtaCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:283(2)",
+        "revision": "855cdfc",
+        "sha256": "475f17a9358e2f7d9f9299b54a4c732605f668d555aa1999f586464e154545d4",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:283(2)",
+        "revision": "855cdfc",
+        "sha256": "da45fb17bcfd3b5d46f80653ab06376986d69099e2939adea11ddeac3a3f93ef",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-283-2-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcKtaCase",
+      "proposition": "CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.reference x",
+      "target": "CaLaw.Rules.evalRuleCcKtaCond CaLaw.Rules.KidnappingTraffickingAbduction.rule_CC_283_2 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "proceedingsToBeCommencedUnderS283_1": "x.facts.contains .proceedingsToBeCommencedUnderS283_1 = true",
+      "attorneyGeneralOrInstructedCounselConsented": "x.facts.contains .attorneyGeneralOrInstructedCounselConsented = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.KidnappingTraffickingAbductionMeaning.CC_283_2.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 283(2) (CC-283-2). Typed condition before overrides. Test: proceedingsToBeCommencedUnderS283_1&!attorneyGeneralOrInstructedCounselConsented."
+  },
+  "envelope_id": "d355b1ff98c04ee2c98f617430bcbe8fea19dee19251ec3be8603a73f973b27b"
+}

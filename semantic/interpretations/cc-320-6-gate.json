@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-320-6-gate-v1",
+  "provision": "Criminal Code 320(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:320(6)",
+      "language": "en",
+      "text": "Appeal(6)An appeal lies from an order made under subsection (4) or (5) by any person who appeared in the proceedings(a)on any ground of appeal that involves a question of law alone,(b)on any ground of appeal that involves a question of fact alone, or(c)on any ground of appeal that involves a question of mixed law and fact,as if it were an appeal against conviction or against a judgment or verdict of acquittal, as the case may be, on a question of law alone under Part XXI, and sections 673 to 696 apply with such modifications as the circumstances require.",
+      "sha256": "73719eac8d303af9b85332363eaeec698e51aa3406ee844a265ce3db669a3aa2"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:320(6)",
+      "language": "fr",
+      "text": "Appel(6)Il peut être interjeté appel d’une ordonnance rendue aux termes des paragraphes (4) ou (5) par toute personne qui a comparu dans les procédures :a)pour tout motif d’appel n’impliquant qu’une question de droit;b)pour tout motif d’appel n’impliquant qu’une question de fait;c)pour tout motif d’appel impliquant une question mixte de droit et de fait,comme s’il s’agissait d’un appel contre une déclaration de culpabilité ou contre un jugement ou verdict d’acquittement, selon le cas, sur une question de droit seulement en vertu de la partie XXI, et les articles 673 à 696 s’appliquent, compte tenu des adaptations de circonstance.",
+      "sha256": "a370f0e951b8990bef3ad8381086ed14fc392bb5b8c29a3ced7d4518eb3e06d1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Any person who appeared in the proceedings may appeal an order under subsection 320(4) or (5) on a question of law alone, fact alone, or mixed law and fact, deemed treated as an appeal against conviction or acquittal on a question of law alone under Part XXI, with sections 673 to 696 (outside this block) applying with modifications. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 320(6) (CC-320-6). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = an order has been made under subsection 320(4) or (5)",
+    "p2 = the appellant appeared in the proceedings",
+    "p3 = the ground of appeal involves (a) a question of law alone, (b) a question of fact alone, or (c) a question of mixed law and fact"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

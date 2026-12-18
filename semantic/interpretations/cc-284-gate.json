@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-284-gate-v1",
+  "provision": "Criminal Code 284",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:284",
+      "language": "en",
+      "text": "Defence284No one shall be found guilty of an offence under sections 281 to 283 if he establishes that the taking, enticing away, concealing, detaining, receiving or harbouring of any young person was done with the consent of the parent, guardian or other person having the lawful possession, care or charge of that young person.1980-81-82-83, c. 125, s. 20",
+      "sha256": "e64b21f6ab5a17de715aebf370d9c757eaab8032848404d07c5e874853aa59dd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:284",
+      "language": "fr",
+      "text": "Défense284Nul ne peut être déclaré coupable d’une infraction prévue aux articles 281 à 283 s’il démontre que le père, la mère, le tuteur ou l’autre personne qui avait la garde ou la charge légale de la personne âgée de moins de quatorze ans en question a consenti aux actes reprochés.1980-81-82-83, ch. 125, art. 20",
+      "sha256": "66e3060ea6c9db5fb54f724370738895e2692aa4b0c688008b8a74ba1c21acc2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No one is found guilty of an offence under ss. 281 to 283 if they establish that the taking, enticing away, concealing, detaining, receiving or harbouring of any young person was done with the consent of the parent, guardian or other person having the lawful possession, care or charge of that young person. The accused bears the burden (\"if he establishes\"). Gap: young person (not defined in English; the French reads « la personne âgée de moins de quatorze ans »). Guardian here is outside the s. 280(2) definition, which reaches only ss. 280 to 283. The French has no equivalent of \"lawful possession\"; the condition follows the English. Gaps: lawful possession, care or charge (no statutory definition). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(chargedUnderS281|chargedUnderS282|chargedUnderS283)&accusedEstablishesConsentOfParentGuardianOrLawfulCaregiver",
+    "scope": "Criminal Code 284 (CC-284). Typed condition before overrides. Test: (chargedUnderS281|chargedUnderS282|chargedUnderS283)&accusedEstablishesConsentOfParentGuardianOrLawfulCaregiver."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: No one is found guilty of an offence under ss. 281 to 283 if they establish that the taking, enticing away, concealing, detaining, receiving or harbouring of any young person was done with the consent of the parent, guardian or other person having the lawful possession, care or charge of that young person. The accused bears the burden (\"if he establishes\"). Gap: young person (not defined in English; the French reads « la personne âgée de moins de quatorze ans »). Guardian here is outside the s. 280(2) definition, which reaches only ss. 280 to 283. The French has no equivalent of \"lawful possession\"; the condition follows the English. Gaps: lawful possession, care or charge (no statutory definition). Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

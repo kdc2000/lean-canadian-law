@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-770-4-gate-v1",
+  "provision": "Criminal Code 770(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:770(4)",
+      "language": "en",
+      "text": "Transmission of deposit(4)If, in proceedings to which this section applies, the principal or surety has deposited money as security for the performance of a condition of an undertaking, release order or recognizance, that money must be sent to the clerk of the court with the defaulted undertaking, release order or recognizance, to be dealt with in accordance with this Part.",
+      "sha256": "156eccb152207a986bdc4e35acf5ce83a5fbe2576ed8854ddfd2326f84ece07d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:770(4)",
+      "language": "fr",
+      "text": "Transmission du dépôt(4)Lorsque, dans des procédures auxquelles s’applique le présent article, l’intéressé ou la caution a déposé une somme d’argent à titre de garantie pour l’accomplissement d’une condition d’une promesse, d’une ordonnance de mise en liberté ou d’un engagement, cette somme est envoyée au greffier du tribunal avec la promesse, l’ordonnance ou l’engagement qui a fait l’objet du manquement pour être traitée en conformité avec la présente partie.",
+      "sha256": "acff1264a4c81fc632c3ce66e1c1d21f23ecfb42748b1e9f060c6385d067b590"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Send the security money with the defaulted undertaking, release order or recognizance to the clerk of the court for handling under Part XXV.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 770(4) (CC-770-4). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceedings are governed by section 770.",
+    "p2 = The principal or a surety deposited money as security for performance of a condition of the defaulted instrument."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-727-2-evidence-gate-v1",
+  "provision": "Criminal Code 727(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:727(2)",
+      "language": "en",
+      "text": "Procedure(2)Where an offender is convicted of an offence for which a greater punishment may be imposed by reason of previous convictions, the court shall, on application by the prosecutor and on being satisfied that the offender was notified in accordance with subsection (1), ask whether the offender was previously convicted and, if the offender does not admit to any previous convictions, evidence of previous convictions may be adduced.",
+      "sha256": "119230eea3a1f267b66a138d721dc03deb3abf1c57066ef929a8a25a3c45e46c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:727(2)",
+      "language": "fr",
+      "text": "Procédure(2)Lorsque le délinquant est déclaré coupable d’une infraction pour laquelle une peine plus sévère peut être infligée en raison de condamnations antérieures, le tribunal, à la demande du poursuivant et lorsqu’il est convaincu que le délinquant a reçu l’avis prévu au paragraphe (1), demande à ce dernier s’il a été condamné antérieurement et, s’il n’admet pas avoir été condamné antérieurement, la preuve de ces condamnations antérieures peut être présentée.",
+      "sha256": "b3fb58d121c1a8720a1ce1ef2070f9fb6a76381ab2f1c337d20776f9461bf6c0"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Evidence of previous convictions may be adduced if the offender does not admit any previous convictions in this procedure.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 727(2) (CC-727-2-EVIDENCE). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is convicted of an offence eligible for greater punishment by reason of previous convictions.",
+    "p2 = The prosecutor applied and the court was satisfied with notice under subsection (1).",
+    "p3 = The offender does not admit any previous convictions."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

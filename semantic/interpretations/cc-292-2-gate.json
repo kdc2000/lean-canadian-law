@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-292-2-gate-v1",
+  "provision": "Criminal Code 292(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:292(2)",
+      "language": "en",
+      "text": "Corroboration(2)No person shall be convicted of an offence under this section on the evidence of only one witness unless the evidence of that witness is corroborated in a material particular by evidence that implicates the accused.",
+      "sha256": "75043b2fda2f64be61530ee35c7d04f976e1777a31a5342bfcf70b9d684d2026"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:292(2)",
+      "language": "fr",
+      "text": "Corroboration(2)Nul ne peut être déclaré coupable d’une infraction visée au présent article sur la déposition d’un seul témoin, à moins que la déposition de ce témoin ne soit corroborée sous un rapport essentiel par une preuve qui implique le prévenu.",
+      "sha256": "f903590d4398eda5d48d0b6812484cca67ee5a0d54e7d7c932c66e5e615f54ac"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person may be convicted of an offence under s. 292 on the evidence of only one witness unless that witness's evidence is corroborated in a material particular by evidence that implicates the accused.",
+    "formal_gate": "offenceUnderS292&witnessCountEquals_1&!oneWitnessCorroboratedInMaterialParticularImplicatingAccused",
+    "scope": "Criminal Code 292(2) (CC-292-2). Typed condition before overrides. Test: offenceUnderS292&witnessCountEquals_1&!oneWitnessCorroboratedInMaterialParticularImplicatingAccused."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

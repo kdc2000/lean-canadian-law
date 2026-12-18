@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-786-1-gate-v1",
+  "provision": "Criminal Code 786(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:786(1)",
+      "language": "en",
+      "text": "(1)Except where otherwise provided by law, this Part applies to proceedings as defined in this Part.",
+      "sha256": "c5cf0ebd8f00dd23346e288345c088af1abb380a1452297c300f39d78e31d1d4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:786(1)",
+      "language": "fr",
+      "text": "(1)Sauf disposition contraire de la loi, la présente partie s’applique aux procédures définies dans cette partie.",
+      "sha256": "b36b38e49bfb1159a761838ab56c5b596c9a67f5009b850273bc6ea5cd2308ef"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Part XXVII applies to proceedings as defined for that Part, except where otherwise provided by law.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 786(1) (CC-786-1). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The matter falls within the section 785 proceedings definition.",
+    "p2 = No applicable law otherwise provides."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

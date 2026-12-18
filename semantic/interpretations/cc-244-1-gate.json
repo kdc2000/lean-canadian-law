@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-244-1-gate-v1",
+  "provision": "Criminal Code 244(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:244(1)",
+      "language": "en",
+      "text": "(1)Every person commits an offence who discharges a firearm at a person with intent to wound, maim or disfigure, to endanger the life of or to prevent the arrest or detention of any person — whether or not that person is the one at whom the firearm is discharged.",
+      "sha256": "f3e24dc9cc2185d76e0dcd03272c197c0566204af191b7bbadfc588906e2da96"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:244(1)",
+      "language": "fr",
+      "text": "(1)Commet une infraction quiconque, dans l’intention de blesser, mutiler ou défigurer une personne, de mettre sa vie en danger ou d’empêcher son arrestation ou sa détention, décharge une arme à feu contre qui que ce soit.",
+      "sha256": "51091731a989d5b5ce868ef9c674c3c5ef40e3e7186d20fbd1e000bfd84d11ad"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person commits an offence who discharges a firearm at a person with intent to wound, maim or disfigure, to endanger the life of, or to prevent the arrest or detention of, any person, whether or not that person is the one at whom the firearm is discharged; the punishment tiers are in s. 244(2)(a) and (b), encoded separately. Firearm (s. 2) is relied on by reference. Gap: the intent element lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "dischargesFirearmAtPerson&(intendsToWoundMaimOrDisfigure|intendsToEndangerLife|intendsToPreventArrestOrDetention)",
+    "scope": "Criminal Code 244(1) (CC-244-1). Typed condition before overrides. Test: dischargesFirearmAtPerson&(intendsToWoundMaimOrDisfigure|intendsToEndangerLife|intendsToPreventArrestOrDetention)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

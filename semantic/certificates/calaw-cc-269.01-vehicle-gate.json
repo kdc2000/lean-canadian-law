@@ -1,0 +1,157 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-269.01-vehicle-gate",
+  "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate",
+  "module": "CaLaw.Semantics.CcAssaultsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e0b2f70eb134a5a05254a63f8221bc9df40384fc940e5f08bab29763db5c0ce5",
+    "interpretation_sha256": "77a937b53aa519b43da2f8c15b584fedbb6e81fd582e9f11f17f0456b1f8ccc8",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "679cf9cbb260cb23f0f1a83a2407e2435dfc834f9fdda46a0aa1c669cd7ee9cb"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-269.01-vehicle-gate",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate",
+    "theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "c14fe996a08136a7d643648d3a0c98a52b8eb6d1bd701f71f67a99cea5c8a28a",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-269.01-vehicle-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAssaultsMeaning",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:269.01(2)",
+        "revision": "855cdfc",
+        "sha256": "799f640adb24a74cf94d4ddb28247050f6158ecbe6474df772268ed8fa93c4ad",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:269.01(2)",
+        "revision": "855cdfc",
+        "sha256": "a80d08cd054bddfc66757154bbbad1289848e38dd4752b38dd54bbc8fed924a5",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-269.01-vehicle-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.Findings",
+      "proposition": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.reference x",
+      "target": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "bus": "x.hasBus = true",
+      "paratransit": "x.hasParatransit = true",
+      "licensedTaxi": "x.hasLicensedTaxi = true",
+      "train": "x.hasTrain = true",
+      "otherCoveredVehicle": "x.hasOtherCoveredVehicle = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_01_VEHICLE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 269.01(2) (CC-269.01-VEHICLE). Declared findings for definition before overrides. Test: (bus|paratransit|licensedTaxi|train|otherCoveredVehicle)."
+  },
+  "envelope_id": "3c75a1b688053f756bbcba03396a75295786d1ac70de1a1c88409e8b88babb7e"
+}

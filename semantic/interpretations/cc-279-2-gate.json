@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-279-2-gate-v1",
+  "provision": "Criminal Code 279(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:279(2)",
+      "language": "en",
+      "text": "Forcible confinement(2)Every one who, without lawful authority, confines, imprisons or forcibly seizes another person is guilty of(a)an indictable offence and liable to imprisonment for a term not exceeding ten years; or(b)an offence punishable on summary conviction.",
+      "sha256": "fbf2d47376d6ec17395974304b56d06d8beac8ae307d3d7ebef4de0e3e5aee8e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:279(2)",
+      "language": "fr",
+      "text": "Séquestration(2)Quiconque, sans autorisation légitime, séquestre, emprisonne ou saisit de force une autre personne est coupable :a)soit d’un acte criminel et passible d’un emprisonnement maximal de dix ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "c34f276901142b454dfa8693913d609bde91eab33fe742fefdf48c73272f74eb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who, without lawful authority, confines, imprisons or forcibly seizes another person is guilty of an indictable offence and liable to imprisonment for not more than ten years, or of an offence punishable on summary conviction. Gaps: lawful authority, confines, imprisons and forcibly seizes (no statutory definition; case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "confinesImprisonsOrForciblySeizesAnotherPerson&!actsWithLawfulAuthority",
+    "scope": "Criminal Code 279(2) (CC-279-2). Typed condition before overrides. Test: confinesImprisonsOrForciblySeizesAnotherPerson&!actsWithLawfulAuthority."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

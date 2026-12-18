@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-745-63-8-gate-v1",
+  "provision": "Criminal Code 745.63(8)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(8)",
+      "language": "en",
+      "text": "If no decision re new application(8)If the jury does not set a date on or after which another application may be made or decide that such an application may not be made, the applicant may make another application no earlier than five years after the date of the determination or conclusion under subsection (4).",
+      "sha256": "3654704c2ece420e54268474b6ed44df3dd4016af49a5f82c18777260cba9187"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(8)",
+      "language": "fr",
+      "text": "Aucune décision quant à la nouvelle demande(8)Si le jury ne fixe pas le délai à l’expiration duquel il sera loisible au requérant de présenter une nouvelle demande ou ne décide pas qu’aucune telle demande ne pourra être présentée, il sera loisible au requérant de présenter cette demande au plus tôt cinq ans après la date de la décision ou de la conclusion visées au paragraphe (4).",
+      "sha256": "63849b636910f6c9b2c9464a2d80cfc16f37b8fc31cf0e204ca3ed20e491bbb5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the parole-ineligibility period was not reduced and the jury neither sets a time for nor bars a further application, the applicant may make another subsection 745.6(1) application no earlier than five years after the subsection (4) determination or conclusion.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 745.63(8) (CC-745-63-8). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The parole-ineligibility period was not reduced.",
+    "p2 = The jury did not set a date for a further application and did not decide that a further application may not be made.",
+    "p3 = The further application is made no earlier than five years after the subsection (4) determination or conclusion."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

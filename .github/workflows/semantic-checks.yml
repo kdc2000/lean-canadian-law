@@ -43,7 +43,7 @@ on:
 jobs:
   semantic-checks:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - name: Test verdict policy
@@ -56,6 +56,8 @@ jobs:
         uses: leanprover/lean-action@v1
         with:
           build-args: "CaLaw CaLawSemantics"
+      - name: Check positive and negative Criminal Code examples
+        run: lake env lean tests/CriminalMeaningCases.lean
       - name: Resolve bilingual bundles and prepare the proof workspace
         run: python3 tools/semantics/v2.py prepare
       - name: Semantica binding checks
@@ -76,7 +78,7 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
       - name: Replay each v2 proof and compare committed certificates
-        run: python3 tools/semantics/v2.py replay
+        run: python3 tools/semantics/v2.py replay --jobs 2
       - name: Publish scoped federal coverage
         run: |
           python3 tools/semantic_coverage.py semantica-check.json current-coverage

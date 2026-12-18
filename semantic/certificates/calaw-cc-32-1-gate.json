@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-32-1-gate",
+  "declaration": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate",
+  "module": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "dc46b65c0633140b78dce77c011de4e2ebf7d12c1fa7f330b4dc8312acfe2d83",
+    "interpretation_sha256": "ab5a523ae4ea080e7dd4aed34b3df73e0d0c39f4a5570179989cfae71c3cd508",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "5149548e544bd0b31384506e23139dfcd31d2662b4cf8ee912599e846a7033a1"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-32-1-gate",
+    "declaration": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate",
+    "theorem": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "bf60603c65ac2ee524bda9fa663c6b54c2a01961694d323c9f56841e1f7de271",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings), (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x) ↔ (CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-32-1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning",
+    "declaration": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:32(1)",
+        "revision": "855cdfc",
+        "sha256": "242a97711135b5204248520fa54a9d885143d2a2f279fa0944c9e5da509fa74e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:32(1)",
+        "revision": "855cdfc",
+        "sha256": "e9773738f5ade2cf9f94093ef3b0892581da7ffa85ea3d239945e46b03bf9d8b",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-32-1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.Findings",
+      "proposition": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.reference x",
+      "target": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "peaceOfficer": "x.hasPeaceOfficer = true",
+      "goodFaithReasonableNecessityBelief": "x.hasGoodFaithReasonableNecessityBelief = true",
+      "goodFaithReasonableNonExcessBelief": "x.hasGoodFaithReasonableNonExcessBelief = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.AuthorityPeaceOfficersMeaning.CC_32_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 32(1) (CC-32-1). Declared findings for permission before overrides. Test: peaceOfficer&goodFaithReasonableNecessityBelief&goodFaithReasonableNonExcessBelief."
+  },
+  "envelope_id": "bf7d6e19ae4c9a79f6d8ed2e5ce4e194a616c9217c875fcaf2d34746ce5df6b0"
+}

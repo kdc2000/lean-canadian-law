@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-cc-714.5-gate-v1",
+  "provision": "Criminal Code 714.5",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:714.5",
+      "language": "en",
+      "text": "Oath or affirmation714.5The evidence referred to in section 714.2 or 714.3, that is given by a witness who is outside of Canada, shall be given(a)under oath or affirmation in accordance with Canadian law;(b)under oath or affirmation in accordance with the law in the place where the witness is physically present; or(c)in any other manner that demonstrates that the witness understands that they must tell the truth.1999, c. 18, s. 952019, c. 25, s. 290",
+      "sha256": "4489af77e13dd73ccd1d241ff67b1f6707c54c702967297bd0d6d2b8832bbf0a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:714.5",
+      "language": "fr",
+      "text": "Serment ou affirmation solennelle714.5Avant de déposer conformément aux articles 714.2 ou 714.3, le témoin qui se trouve à l’étranger doit, au moyen de l’instrument utilisé pour sa déposition, prêter serment ou faire une affirmation solennelle conformément soit au droit canadien, soit au droit du lieu où il se trouve. Il peut aussi déposer de toute autre façon prouvant qu’il comprend l’obligation de dire la vérité.1999, ch. 18, art. 952019, ch. 25, art. 290",
+      "sha256": "3999f7ebf36e3861e8dde14ea30bed90ab5d72b70b058d7dd02129c2c436c318"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Give the evidence under an oath or affirmation under Canadian law, under an oath or affirmation under the law of the place where the witness is physically present, or in another manner demonstrating that the witness understands the obligation to tell the truth. The French text expressly places the two oath or affirmation routes before testimony and requires the instrument used for testimony. Situations turning on an oath or affirmation given at a different time or through a different instrument are reserved.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 714.5 (CC-714.5). Declared findings for duty before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The witness is physically outside Canada.",
+    "p2 = The witness gives evidence under section 714.2 or 714.3.",
+    "p3 = Give the evidence under oath or affirmation in accordance with Canadian law, under oath or affirmation in accordance with the law of the place where the witness is physically present, or in another manner demonstrating that the witness understands the obligation to tell the truth.",
+    "p4 = Only for the two oath or affirmation alternatives, the shared reading uses the testimony instrument before the witness gives evidence. The French text expressly contains those qualifications."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Give the evidence under an oath or affirmation under Canadian law, under an oath or affirmation under the law of the place where the witness is physically present, or in another manner demonstrating that the witness understands the obligation to tell the truth. The French text expressly places the two oath or affirmation routes before testimony and requires the instrument used for testimony. Situations turning on an oath or affirmation given at a different time or through a different instrument are reserved."
+  ],
+  "authorities": []
+}

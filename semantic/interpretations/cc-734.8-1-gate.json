@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-734.8-1-gate-v1",
+  "provision": "Criminal Code 734.8(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:734.8(1)",
+      "language": "en",
+      "text": "(1)In this section, penalty means the aggregate of(a)the fine, and(b)the costs and charges of committing and conveying the defaulter to prison, calculated in accordance with regulations made under subsection 734(7).",
+      "sha256": "a362fab2078947ccd433ebe6d2cd098ba50de3b8562d368d145e3be8f8b5f7c3"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:734.8(1)",
+      "language": "fr",
+      "text": "(1)Au présent article, peine s’entend de la somme des montants suivants :a)les amendes;b)les frais et dépens de l’envoi et de la conduite en prison de la personne en défaut de paiement d’une amende calculés conformément aux règlements d’application du paragraphe 734(7).",
+      "sha256": "609113df9971c396c113b8fb1b6c9e20b01d15038e804de3948dddd26ffaca6d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In s. 734.8, penalty means the aggregate of (a) the fine and (b) the costs and charges of committing and conveying the defaulter to prison, calculated in accordance with regulations made under s. 734(7) (variables fine and committalCosts).",
+    "formal_gate": "fineComponent&regulatedCommittalCostsComponent",
+    "scope": "Criminal Code 734.8(1) (CC-734.8-1). Declared findings for definition before overrides. Test: fineComponent&regulatedCommittalCostsComponent."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

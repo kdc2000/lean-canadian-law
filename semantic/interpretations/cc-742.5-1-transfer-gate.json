@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.5-1-transfer-gate-v1",
+  "provision": "Criminal Code 742.5(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.5(1)",
+      "language": "en",
+      "text": "(1)Where an offender who is bound by a conditional sentence order becomes a resident of a territorial division, other than the territorial division where the order was made, on the application of a supervisor, the court that made the order may, subject to subsection (1.1), transfer the order to a court in that other territorial division that would, having regard to the mode of trial of the offender, have had jurisdiction to make the order in that other territorial division if the offender had been tried and convicted there of the offence in respect of which the order was made, and the order may thereafter be dealt with and enforced by the court to which it is so transferred in all respects as if that court had made the order.",
+      "sha256": "bc58c6b25629885996488f3d62d48753f721bf21a7c109554f25a9315ebdaa0e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.5(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’un délinquant soumis à une ordonnance de sursis devient résident d’une circonscription territoriale autre que celle où l’ordonnance a été rendue, le tribunal qui a rendu l’ordonnance peut, sous réserve du paragraphe (1.1), à la demande de l’agent de surveillance, transférer l’ordonnance à un tribunal de cette autre circonscription territoriale qui aurait, étant donné la forme du procès du délinquant, eu compétence pour rendre l’ordonnance dans cette autre circonscription territoriale si le délinquant y avait subi son procès et y avait été déclaré coupable de l’infraction au sujet de laquelle l’ordonnance a été rendue; le tribunal auquel l’ordonnance a été transférée peut, dès lors, statuer sur l’ordonnance et l’appliquer à tous égards comme s’il l’avait rendue.",
+      "sha256": "4d5caec1ce5e0c2c6e038984a888716260728f2fd99806f346cbd6e3dde67927"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On a supervisor's application, transfer the order to a court in the offender's new territorial division, subject to subsection (1.1). The receiving court must have had jurisdiction to make the order if the offender had been tried and convicted of the same offence there, given the mode of trial.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 742.5(1) (CC-742.5-1-TRANSFER). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is bound by a conditional sentence order and becomes a resident of a territorial division other than the one where the order was made.",
+    "p2 = A supervisor applies for transfer.",
+    "p3 = The receiving court meets the statutory hypothetical jurisdiction test."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

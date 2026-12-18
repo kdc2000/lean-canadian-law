@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-784-4-gate-v1",
+  "provision": "Criminal Code 784(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:784(4)",
+      "language": "en",
+      "text": "Where writ granted(4)Where a writ of habeas corpus ad subjiciendum is granted by any judge, no appeal therefrom shall lie at the instance of any party including the Attorney General of the province concerned or the Attorney General of Canada.",
+      "sha256": "aa243caea82e62fd28da3aba3e595556e55f6661d74e4ffc18c065ae215be33b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:784(4)",
+      "language": "fr",
+      "text": "Si le bref est émis(4)Lorsqu’un bref d’habeas corpus ad subjiciendum est émis par un juge, aucun appel de cette décision ne peut être interjeté à l’instance d’une partie quelconque, y compris le procureur général de la province en cause ou le procureur général du Canada.",
+      "sha256": "0657e5df32febbdce4f0bd9d7ccaab2729146d02753bc81fe40978f7a7dc0aa4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No party may appeal a judge's grant of the writ of habeas corpus ad subjiciendum.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 784(4) (CC-784-4). Declared findings for prohibition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A judge has granted the writ of habeas corpus ad subjiciendum."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

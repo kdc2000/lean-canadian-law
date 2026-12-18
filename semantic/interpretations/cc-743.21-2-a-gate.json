@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.21-2-a-gate-v1",
+  "provision": "Criminal Code 743.21(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.21(2)",
+      "language": "en",
+      "text": "Failure to comply with order(2)Every person who fails, without lawful excuse, to comply with the order(a)is guilty of an indictable offence and liable to imprisonment for a term not exceeding two years; or(b)is guilty of an offence punishable on summary conviction.",
+      "sha256": "1d63cd1de8e8dfcadf4b0c7534b48f18669f4e7c3bbf04b31da4fdf00e532e56"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.21(2)",
+      "language": "fr",
+      "text": "Infraction(2)Quiconque omet, sans excuse légitime, de se conformer à l’ordonnance visée au paragraphe (1) est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de deux ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "2c6f7676156641fa9b4cd77434cd6a4105986263e62f7f10d799407b58c98082"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person who, without lawful excuse, fails to comply with a subsection (1) order is guilty of an indictable offence and liable to imprisonment for a term not exceeding two years.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743.21(2) (CC-743.21-2-A). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person fails to comply with an order under subsection (1).",
+    "p2 = The person has no lawful excuse."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

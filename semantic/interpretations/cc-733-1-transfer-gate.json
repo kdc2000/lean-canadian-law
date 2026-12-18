@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-cc-733-1-transfer-gate-v1",
+  "provision": "Criminal Code 733(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:733(1)",
+      "language": "en",
+      "text": "(1)Where an offender who is bound by a probation order becomes a resident of, or is convicted or discharged under section 730 of an offence including an offence under section 733.1 in, a territorial division other than the territorial division where the order was made, on the application of a probation officer, the court that made the order may, subject to subsection (1.1), transfer the order to a court in that other territorial division that would, having regard to the mode of trial of the offender, have had jurisdiction to make the order in that other territorial division if the offender had been tried and convicted there of the offence in respect of which the order was made, and the order may thereafter be dealt with and enforced by the court to which it is so transferred in all respects as if that court had made the order.",
+      "sha256": "42cb9c39bbd5e9f7041d49a57c7f1ffb4132c7e851aa2c56f1845fff32c1efc6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:733(1)",
+      "language": "fr",
+      "text": "(1)Lorsque le délinquant soumis à une ordonnance de probation devient résident d’une circonscription territoriale autre que celle où l’ordonnance a été rendue, ou y est déclaré coupable ou absous en vertu de l’article 730 d’une infraction, y compris une infraction visée à l’article 733.1, le tribunal qui a rendu l’ordonnance peut, sous réserve du paragraphe (1.1), à la demande de l’agent de probation transférer l’ordonnance à un tribunal de cette autre circonscription territoriale qui aurait, étant donné la forme du procès du délinquant, eu compétence pour rendre l’ordonnance dans cette autre circonscription territoriale si le délinquant y avait subi son procès et y avait été déclaré coupable de l’infraction au sujet de laquelle l’ordonnance a été rendue; le tribunal auquel l’ordonnance a été transférée peut, dès lors, statuer sur l’ordonnance et l’appliquer à tous égards comme s’il l’avait rendue.",
+      "sha256": "1fbdf88e7cbcfcd1e7bb08f0234242ebca726a5d5b2fbc78d0816b6bf3bff5f3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On a probation officer's application, the issuing court may transfer the order to a qualifying court in the other territorial division, subject to subsection (1.1).",
+    "formal_gate": "p1&p2&p3&p4&p5",
+    "scope": "Criminal Code 733(1) (CC-733-1-TRANSFER). Declared findings for power before overrides. Test: p1&p2&p3&p4&p5."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is bound by a probation order.",
+    "p2 = The offender becomes resident in another territorial division, is convicted there of an offence, or is discharged there under s. 730 for an offence. A qualifying offence can include s. 733.1.",
+    "p3 = A probation officer applies.",
+    "p4 = Given the offender's mode of trial, the recipient court would have had jurisdiction to make the order if the offender had been tried and convicted in that division for the offence underlying the order.",
+    "p5 = Subsection (1.1) supplies the applicable consent requirement."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

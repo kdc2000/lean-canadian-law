@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-430-5-a-gate-v1",
+  "provision": "Criminal Code 430(5)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:430(5)",
+      "language": "en",
+      "text": "Mischief in relation to computer data(5)Everyone who commits mischief in relation to computer data(a)is guilty of an indictable offence and liable to imprisonment for a term not exceeding ten years; or(b)is guilty of an offence punishable on summary conviction.",
+      "sha256": "10ddce83600d8390bfd2c2f8ba9ed84dbfb7924d450b6c067cda1a1ff94497ff"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:430(5)",
+      "language": "fr",
+      "text": "Méfait à l’égard de données informatiques(5)Quiconque commet un méfait à l’égard de données informatiques est coupable :a)soit d’un acte criminel et passible d’un emprisonnement maximal de dix ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "d54cd89c97646f40d6b55719c6afb0cbf601d9bde3be27eabfc0b3c7c1cea4b6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Mischief in relation to computer data is punishable on indictment by imprisonment up to ten years.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 430(5)(a) (CC-430-5-a). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The mischief concerns computer data within subsection 430(8).",
+    "p2 = The offence is prosecuted by indictment."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.2-2-gate-v1",
+  "provision": "Criminal Code 278.2(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.2(2)",
+      "language": "en",
+      "text": "Permitted production(2)The prosecutor may produce to the accused(a)a record or part of a record, if the prosecutor intends to adduce the record or part in court or if the record or part directly relates to the activity that forms the subject matter of the charge against the accused;(b)a record or therapeutic record, or a part of one, if the complainant or witness to whom it relates agrees to its disclosure to the accused; and(c)any communication between the accused and the complainant.",
+      "sha256": "fba763c34205fc60e46c20f68034dcfaf7eb5d135564fbd3196f99c601132f48"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.2(2)",
+      "language": "fr",
+      "text": "Communication permise(2)Le poursuivant peut communiquer à l’accusé :a)un dossier, en tout ou en partie, s’il se rapporte directement à l’activité qui est à l’origine de l’accusation ou si le poursuivant se dispose à le présenter en preuve au procès;b)un dossier ou un dossier thérapeutique, en tout ou en partie, si le plaignant ou le témoin auquel il se rapporte consent à ce qu’il soit communiqué à l’accusé;c)toute communication entre l’accusé et le plaignant.",
+      "sha256": "78a002bb55623ca5483700e8013d7f06b8394f9db44e78c1b0b81ffb712f9cb2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The prosecutor may produce to the accused: (a) a record (or part) the prosecutor intends to adduce or that directly relates to the subject-matter activity of the charge; (b) a record or therapeutic record (or part) if the complainant or witness agrees to disclosure; and (c) any communication between the accused and the complainant.",
+    "formal_gate": "(intendsToAdduce|directlyRelatedRecord|otherPermittedCategory)",
+    "scope": "Criminal Code 278.2(2) (CC-278.2-2). Declared findings for permission before overrides. Test: (intendsToAdduce|directlyRelatedRecord|otherPermittedCategory)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

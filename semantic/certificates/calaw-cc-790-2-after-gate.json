@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-790-2-after-gate",
+  "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate",
+  "module": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "67b2466f55a0f1607303ac24163b8ea4844eef4238175b755dd91453e8c0e57c",
+    "interpretation_sha256": "a917d5a6032ba38a0772c5621b77c36258bb3ac9e2def16a1c0bbfb4683e6da2",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "1afccb73ce7dfa3ae4a1b4341bd760e4043a9d0574287f587262dc2891f00d86"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-790-2-after-gate",
+    "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate",
+    "theorem": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "39870f78ce628038a3f9f793daf3e553c60bc6b9bde60bbdc26a12f14bfc3a5b",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings), (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x) ↔ (CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-790-2-after-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning",
+    "declaration": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:790(2)",
+        "revision": "855cdfc",
+        "sha256": "a1b1f23e3451e6bd2a6a59bf45f65c31dffae41b880753dde42ecad919af312e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:790(2)",
+        "revision": "855cdfc",
+        "sha256": "4ee4863332b8e7d8c256e89541bd3c4792c34297c19da435adfd587df6093eb3",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-790-2-after-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.Findings",
+      "proposition": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.reference x",
+      "target": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcSummaryConvictionCommencementMeaning.CC_790_2_AFTER.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 790(2) (CC-790-2-AFTER). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "envelope_id": "1dc990ca2d6e779e6e813f14ac91ccc928ff8888ec11edfda018b516e7a7ca21"
+}

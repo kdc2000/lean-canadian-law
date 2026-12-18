@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-434-offence-gate",
+  "declaration": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate",
+  "module": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "ef11565ca4104c3f9b951bebe1db77973df9fa22f8969318b7995df5a514a41c",
+    "interpretation_sha256": "eb4538d509f8c9207ffe76f01b89b274cac89a3b6ecc9656dc53515d2b5e7c71",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d83645d5f66cde79c405ed509722df0ad6e850d9bf1885d0733a474ea8001fa3"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-434-offence-gate",
+    "declaration": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate",
+    "theorem": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "714c03c138efa50785f42fe2cb2e8198aa8dd7bd2632c5b1182de210d40b8ed6",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings), (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x) ↔ (CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-434-offence-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning",
+    "declaration": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:434",
+        "revision": "855cdfc",
+        "sha256": "27a43b19cfd100bd47729cc53ac7760eb97049eea71b38f17714ab3c6d08e5f3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:434",
+        "revision": "855cdfc",
+        "sha256": "b24cea6327b4ad0c48f4e70aa89a614d467758399b9b7833223399e498077644",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-434-offence-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.Findings",
+      "proposition": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.reference x",
+      "target": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcArsonFalseAlarmsMeaning.CC_434_OFFENCE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 434 (CC-434-OFFENCE). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "envelope_id": "28e300ff23ab6ca17423e873f0ce0d950d779a08541b4c535d3b7b019368d993"
+}

@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.77-gate-v1",
+  "provision": "Criminal Code 672.77",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.77",
+      "language": "en",
+      "text": "Effect of suspension of disposition672.77Where the application of a disposition or placement decision appealed from is suspended, a disposition, or in the absence of a disposition any order for the interim release or detention of the accused, that was in effect immediately before the disposition or placement decision appealed from took effect, shall be in force pending the determination of the appeal, subject to any disposition made under paragraph 672.76(2)(c).1991, c. 43, s. 4",
+      "sha256": "75dfc6140c0fdb7c784eefb9f4a91ab0de02262526de87ad7e4cde55b79e1d7a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.77",
+      "language": "fr",
+      "text": "Conséquences de la suspension672.77Lorsque l’application d’une décision ou d’une ordonnance de placement dont appel est suspendue, toute décision ou, en l’absence d’une décision, toute ordonnance de mise en liberté provisoire ou de détention de l’accusé qui était en vigueur immédiatement avant la prise d’effet de la décision ou de l’ordonnance de placement reste en vigueur pendant que l’appel est en instance, sous réserve de toute décision qui peut être rendue en vertu de l’alinéa 672.76(2)c).1991, ch. 43, art. 4",
+      "sha256": "a5b7f30c3d130ee98083abcdc57df6642d30ea3c0f6666c77d85549d831bdb36"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "During the appeal, maintain the disposition in force immediately before the appealed disposition or placement decision took effect. If there was no disposition, maintain any interim release or detention order for the accused that was in force at that point. Both effects are subject to a disposition under paragraph 672.76(2)(c).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 672.77 (CC-672.77). Declared findings for saving before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Application of the appealed disposition or placement decision is suspended."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

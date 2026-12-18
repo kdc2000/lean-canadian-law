@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-332-1-gate-v1",
+  "provision": "Criminal Code 332(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:332(1)",
+      "language": "en",
+      "text": "(1)Every one commits theft who, having received, either solely or jointly with another person, money or valuable security or a power of attorney for the sale of real or personal property, with a direction that the money or a part of it, or the proceeds or a part of the proceeds of the security or the property shall be applied to a purpose or paid to a person specified in the direction, fraudulently and contrary to the direction applies to any other purpose or pays to any other person the money or proceeds or any part of it.",
+      "sha256": "f17ee73b577a784724a030f677c81df45d8e1a00ca52ca0f482fe6c29b9df7ab"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:332(1)",
+      "language": "fr",
+      "text": "(1)Commet un vol quiconque, ayant reçu, soit seul, soit conjointement avec une autre personne, de l’argent ou une valeur ou une procuration l’autorisant à vendre des biens meubles ou immeubles, avec instructions d’affecter à une fin ou de verser à une personne que spécifient les instructions la totalité ou une partie de cet argent ou la totalité ou une partie du produit de la valeur ou des biens, frauduleusement et en violation des instructions reçues affecte à une autre fin ou verse à une autre personne l’argent ou le produit, ou toute partie de cet argent ou de ce produit.",
+      "sha256": "1669d907730ecc14d85b08368cedb9a41bc9e409cd52159b86730a367180a271"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A receiver commits theft by fraudulently applying the directed money or proceeds to another purpose or paying another person contrary to the direction.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 332(1) (CC-332-1). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Alone or jointly, the person receives money, valuable security or a power of attorney to sell real or personal property.",
+    "p2 = The direction governs all or part of the money, or all or part of the proceeds of the security or property, and specifies a purpose or payee.",
+    "p3 = The person fraudulently departs from that purpose or payee and uses or pays the money, proceeds or a part."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

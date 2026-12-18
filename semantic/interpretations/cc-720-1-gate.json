@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-720-1-gate-v1",
+  "provision": "Criminal Code 720(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:720(1)",
+      "language": "en",
+      "text": "(1)A court shall, as soon as practicable after an offender has been found guilty, conduct proceedings to determine the appropriate sentence to be imposed.",
+      "sha256": "3f2b8f64c8ccb603456428e76ae424cfdf1bb06059df29ca4402bc0a612368ca"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:720(1)",
+      "language": "fr",
+      "text": "(1)Dans les meilleurs délais possibles suivant la déclaration de culpabilité, le tribunal procède à la détermination de la peine à infliger au délinquant.",
+      "sha256": "b56431dda260aad2ac68d52697a53671bbfdef0b15a52ce408b0820392c9ce7f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court must conduct proceedings to determine the appropriate sentence as soon as practicable after a finding of guilt. The s. 2 offender definition is outside this slice.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 720(1) (CC-720-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An offender has been found guilty.",
+    "p2 = Conduct the proceedings as soon as practicable after that finding."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-302-1-gate-v1",
+  "provision": "Criminal Code 302(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:302(1)",
+      "language": "en",
+      "text": "(1)Every one commits an offence who, with intent(a)to extort money from any person, or(b)to induce a person to confer on or procure for another person an appointment or office of profit or trust,publishes or threatens to publish or offers to abstain from publishing or to prevent the publication of a defamatory libel.",
+      "sha256": "5a4a62833123887fa270dd519b49e9702168bb033521b3c60dd5d16dadc9607f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:302(1)",
+      "language": "fr",
+      "text": "(1)Commet une infraction quiconque, avec l’intention :a)ou bien d’extorquer de l’argent de quelqu’un;b)ou bien d’induire quelqu’un à conférer à une autre personne une charge ou fonction rémunérée ou de confiance, ou à obtenir pour cette autre personne une telle charge ou fonction,publie ou menace de publier, ou offre de s’abstenir de publier un libelle diffamatoire ou d’en empêcher la publication.",
+      "sha256": "43d885492eb993c2ca1fa728b6a14720c95b0d1e20a8560096821fafd7702507"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one commits an offence who, with intent (a) to extort money from any person, or (b) to induce a person to confer on or procure for another person an appointment or office of profit or trust, publishes or threatens to publish or offers to abstain from publishing or to prevent the publication of a defamatory libel; the punishment is in s. 302(3). Gaps: extort, and appointment or office of profit or trust (no statutory definition); the intent element lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel|offersToAbstainFromPublishingDefamatoryLibel|offersToPreventPublicationOfDefamatoryLibel)&(intendsToExtortMoney|intendsToInduceAppointmentOrOfficeOfProfitOrTrust)",
+    "scope": "Criminal Code 302(1) (CC-302-1). Typed condition before overrides. Test: (publishesDefamatoryLibel|threatensToPublishDefamatoryLibel|offersToAbstainFromPublishingDefamatoryLibel|offersToPreventPublicationOfDefamatoryLibel)&(intendsToExtortMoney|intendsToInduceAppointmentOrOfficeOfProfitOrTrust)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -195,6 +195,102 @@ def words(value):
     return " ".join(value.split())
 
 
+TYPED_CONDITIONS = {
+    "CC-714": "equivalentCivilProcedure",
+    "CC-714.1": "domesticOrder",
+    "CC-714.2-1": "receiveForeignVideo",
+    "CC-714.2-2": "noticeDuty",
+    "CC-714.3": "receiveForeignAudio",
+    "CC-714.4": "reasonsOnRecord",
+    "CC-714.41": "discontinueTechnology",
+    "CC-714.5": "testimonyAssuranceDuty",
+    "CC-714.6": "deemedCanadianTestimony",
+    "CC-714.7": "callingPartyCosts",
+    "CC-714.8": "consentSaving",
+}
+
+
+LIFT_CASES = """
+private def applies (r : Rule) (c : RemoteWitnessCase) : Bool :=
+  (r.remoteWitnessCond.map (RemoteWitnessCond.eval c)).getD false
+
+private def commissioner : RemoteWitnessCase :=
+  { partXXIICommissionerMatter := true, civilPracticeCanBeFollowed := true }
+
+example : applies rule_CC_714 commissioner = true := by decide
+example : applies rule_CC_714 { commissioner with partXXIIOrCourtRulesProvideOtherwise := true } = false := by decide
+example : applies rule_CC_714 { commissioner with civilPracticeCanBeFollowed := false } = false := by decide
+
+private def assessed : RemoteWitnessCase :=
+  { route := some .domesticVideo, courtFindsMethodAppropriateInAllCircumstances := true
+    consideredFactors := [.witnessLocationAndCircumstances, .inPersonCosts, .natureOfEvidence,
+      .suitabilityOfPlace, .fairAndPublicHearing, .natureAndSeriousnessOfOffence] }
+
+example : applies rule_CC_714_dot_1 assessed = true := by decide
+example : applies rule_CC_714_dot_1 { assessed with route := some .domesticAudio } = false := by decide
+example : applies rule_CC_714_dot_1 { assessed with consideredFactors := [] } = false := by decide
+example : applies rule_CC_714_dot_1 { assessed with courtFindsMethodAppropriateInAllCircumstances := false } = false := by decide
+example : applies rule_CC_714_dot_3 { assessed with route := some .foreignAudio } = false := by decide
+example : applies rule_CC_714_dot_3
+    { assessed with
+      route := some .foreignAudio
+      consideredFactors := .prejudiceFromInabilityToSee :: assessed.consideredFactors } = true := by decide
+
+private def foreignVideo : RemoteWitnessCase :=
+  { route := some .foreignVideo, witnessRouteUnder714OneToThree := true }
+
+example : applies rule_CC_714_dot_2_1 foreignVideo = true := by decide
+example : applies rule_CC_714_dot_2_1
+    { foreignVideo with contraryToFundamentalJusticeEstablishedByParty := true } = false := by decide
+example : applies rule_CC_714_dot_2_1 { foreignVideo with route := some .foreignAudio } = false := by decide
+
+private def notice : RemoteWitnessCase :=
+  { intendsToCallUnder714TwoOne := true, noticeToReceivingCourt := true
+    noticeToAllOtherParties := true, daysFromNoticeToScheduledTestimony := 10 }
+
+example : applies rule_CC_714_dot_2_2 { intendsToCallUnder714TwoOne := true } = true := by decide
+example : applies rule_CC_714_dot_2_2 {} = false := by decide
+example : notice.noticeComplies = true := by decide
+example : ({ notice with daysFromNoticeToScheduledTestimony := 9 }).noticeComplies = false := by decide
+example : ({ notice with daysFromNoticeToScheduledTestimony := -1 }).noticeComplies = false := by decide
+example : ({ notice with noticeToReceivingCourt := false }).noticeComplies = false := by decide
+example : ({ notice with noticeToAllOtherParties := false }).noticeComplies = false := by decide
+
+example : applies rule_CC_714_dot_4 { refusal := some .refuseForeignAudio } = true := by decide
+example : applies rule_CC_714_dot_4 {} = false := by decide
+-- The court may stop technology in use before testimony starts.
+example : applies rule_CC_714_dot_41
+    { witnessRouteUnder714OneToThree := true, technologyInUse := true } = true := by decide
+example : applies rule_CC_714_dot_41 { technologyInUse := true } = false := by decide
+example : applies rule_CC_714_dot_41 foreignVideo = false := by decide
+
+private def sworn : RemoteWitnessCase :=
+  { foreignVideo with
+    assurance := some .canadianOathOrAffirmation
+    oathOrAffirmationBeforeTestimony := true
+    oathOrAffirmationThroughTestimonyInstrument := true }
+
+example : applies rule_CC_714_dot_5 foreignVideo = true := by decide
+example : applies rule_CC_714_dot_5 { foreignVideo with route := some .domesticVideo } = false := by decide
+example : sworn.assuranceComplies = true := by decide
+example : ({ sworn with assurance := some .localOathOrAffirmation }).assuranceComplies = true := by decide
+example : ({ sworn with oathOrAffirmationBeforeTestimony := false }).assuranceComplies = false := by decide
+example : ({ sworn with oathOrAffirmationThroughTestimonyInstrument := false }).assuranceComplies = false := by decide
+example : ({ foreignVideo with assurance := some .demonstratesDutyOfTruth }).assuranceComplies = true := by decide
+example : foreignVideo.assuranceComplies = false := by decide
+
+example : applies rule_CC_714_dot_6 { foreignVideo with legalPurpose := some .perjury } = true := by decide
+example : applies rule_CC_714_dot_6 foreignVideo = false := by decide
+example : applies rule_CC_714_dot_7 { foreignVideo with callingPartyUsesTechnology := true } = true := by decide
+example : applies rule_CC_714_dot_7
+    { foreignVideo with
+      callingPartyUsesTechnology := true
+      courtOrdersDifferentCostAllocation := true } = false := by decide
+example : applies rule_CC_714_dot_8 { partiesConsentToAudioOrVideoEvidence := true } = true := by decide
+example : applies rule_CC_714_dot_8 {} = false := by decide
+"""
+
+
 def render(rules, definitions):
     lines = [
         f"-- Generated by tools/rules_{BLOCK}.py. Do not edit by hand.",
@@ -219,6 +315,8 @@ def render(rules, definitions):
             lines.append(f"    {field} := {lean_str(item[field])},")
         conditions = ", ".join(map(lean_str, item["conditions"]))
         lines.append(f"    conditions := [{conditions}],")
+        predicate = item["remoteWitnessCond"]
+        lines.append(f"    remoteWitnessCond := some .{predicate},")
         edges = []
         for override in item["overrides"]:
             encoded = str(override["targetEncoded"]).lower()
@@ -255,7 +353,7 @@ def render(rules, definitions):
         lines.append(
             f"theorem golden_{label} : {lean_str(condition)} ∈ {lean_name(rule_id)}.conditions := by decide"
         )
-    lines.extend(["", f"end CaLaw.Rules.{MODULE}", ""])
+    lines.extend(["", LIFT_CASES.strip(), "", f"end CaLaw.Rules.{MODULE}", ""])
     LEAN.write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -305,6 +403,10 @@ def main():
     for name, rid, condition in GOLDEN_CONDITIONS:
         if condition not in rules[rid]["conditions"]:
             raise ValueError(f"Missing golden condition: {name}")
+    if set(TYPED_CONDITIONS) != set(rules):
+        raise ValueError("Typed conditions must account for each conditional rule")
+    for rule_id, predicate in TYPED_CONDITIONS.items():
+        rules[rule_id]["remoteWitnessCond"] = predicate
     render(DATA, definitions)
     RULE_JSON.write_text(json.dumps(DATA, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     edges = [o for item in DATA for o in item["overrides"]]

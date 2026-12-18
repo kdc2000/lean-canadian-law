@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-331-gate-v1",
+  "provision": "Criminal Code 331",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:331",
+      "language": "en",
+      "text": "Theft by person holding power of attorney331Every one commits theft who, being entrusted, whether solely or jointly with another person, with a power of attorney for the sale, mortgage, pledge or other disposition of real or personal property, fraudulently sells, mortgages, pledges or otherwise disposes of the property or any part of it, or fraudulently converts the proceeds of a sale, mortgage, pledge or other disposition of the property, or any part of the proceeds, to a purpose other than that for which he was entrusted by the power of attorney.R.S., c. C-34, s. 291",
+      "sha256": "ee576dd93ea87b64edcd9d8a340bda957108b5bdaf83d5d127a9fc7584a82f53"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:331",
+      "language": "fr",
+      "text": "Vol par une personne détenant une procuration331Commet un vol quiconque, étant investi, soit seul, soit conjointement avec une autre personne, d’une procuration l’autorisant à vendre, hypothéquer, engager ou autrement aliéner un bien meuble ou immeuble, frauduleusement vend, hypothèque, engage ou aliène autrement ce bien, en totalité ou en partie, ou frauduleusement détourne le produit de la vente, de l’hypothèque, de l’engagement ou autre aliénation de ce bien ou toute partie de ce produit, à d’autres fins que celles pour lesquelles cette procuration lui a été confiée.S.R., ch. C-34, art. 291",
+      "sha256": "e266fbed735c21cbf75ff81903b5b85f3ae6abc7ed470ecc8cb66f967db70d24"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An entrusted attorney commits theft by fraudulently disposing of all or part of the property or fraudulently diverting all or part of the proceeds to a purpose outside the entrustment.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 331 (CC-331). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is entrusted alone or jointly with a power of attorney to sell, mortgage, pledge or otherwise dispose of real or personal property.",
+    "p2 = The person fraudulently disposes of the property or a part, or fraudulently converts proceeds or a part to a purpose outside the entrustment."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-732-2-gate-v1",
+  "provision": "Criminal Code 732(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732(2)",
+      "language": "en",
+      "text": "Application to vary intermittent sentence(2)An offender who is ordered to serve a sentence of imprisonment intermittently may, on giving notice to the prosecutor, apply to the court that imposed the sentence to allow it to be served on consecutive days.",
+      "sha256": "4f0d2ae6b9ebb0f9213828a8a4543763705948064c61c8574bfe05da286a5c15"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732(2)",
+      "language": "fr",
+      "text": "Demande de l’accusé(2)À la condition d’en informer au préalable le poursuivant, le délinquant qui purge une peine à exécution discontinue peut demander au tribunal qui a infligé la peine de lui permettre de la purger de façon continue.",
+      "sha256": "c2243e638bb1a091c813ac269bbbbd6269684cdef2471f5587a86b9c23eab4d1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The offender may apply to the court that imposed the sentence for leave to serve the sentence on consecutive days. The English describes an offender ordered to serve intermittently, while the French describes an offender already serving the sentence. Applicability to a pre-service request is a bilingual gap.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 732(2) (CC-732-2). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The English describes an offender ordered to serve intermittently. The French describes an offender already serving intermittently. An application made before the offender begins serving the intermittent sentence presents a bilingual gap.",
+    "p2 = The offender gives notice to the prosecutor.",
+    "p3 = The application is made to the court that imposed the sentence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The offender may apply to the court that imposed the sentence for leave to serve the sentence on consecutive days. The English describes an offender ordered to serve intermittently, while the French describes an offender already serving the sentence. Applicability to a pre-service request is a bilingual gap."
+  ],
+  "authorities": []
+}

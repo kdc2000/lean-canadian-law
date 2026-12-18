@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-319-6.1-gate-v1",
+  "provision": "Criminal Code 319(6.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:319(6.1)",
+      "language": "en",
+      "text": "Consent(6.1)No proceeding for an offence under subsection (2), (2.1) or (2.2) shall be instituted without the consent of the Attorney General.",
+      "sha256": "4e3dd94234687050329dd39b434234e0bddc1b73232b4fffd79386e67ba70cd5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:319(6.1)",
+      "language": "fr",
+      "text": "Consentement(6.1)Il ne peut être engagé de poursuites pour une infraction prévue aux paragraphes (2), (2.1) ou (2.2) sans le consentement du procureur général.",
+      "sha256": "f5cf20151bd9174f244b49807bf8c832523efe11f13360e5381fe67de3b43270"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No proceeding for an offence under subsection 319(2), (2.1) or (2.2) shall be instituted without the consent of the Attorney General (defined in s. 2, outside this block). Section 319(1) requires no Attorney General consent. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 319(6.1) (CC-319-6.1). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the Attorney General has not consented to instituting the proceeding"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

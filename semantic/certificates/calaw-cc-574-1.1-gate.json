@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-574-1.1-gate",
+  "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate",
+  "module": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "f8a3ee07c2611f66059f6d7f84130e8d6f7f3951d314628beb1dcd3226a387ab",
+    "interpretation_sha256": "a84445b7ddb573113dda69bd22102c2221d943541b6bc77b911bf801af79de49",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b6dd50f5af33a7bd3e06a21c60efc83b5c3388204d887ae81514159d7ffa48c4"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-574-1.1-gate",
+    "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate",
+    "theorem": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "6f22ddb20d4d73e9ff657a048ef7f429a423042d58d84627755c569d9c95cff8",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-574-1.1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning",
+    "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:574(1.1)",
+        "revision": "855cdfc",
+        "sha256": "da46ee94a7c7c60cb48e5442e02a14f0ca90f6809b6342a55a36d468e91d865f",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:574(1.1)",
+        "revision": "855cdfc",
+        "sha256": "776276af8b518f7a276c49861eda6a0b3461952dce0fc1d2ee530bf6ed368032",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-574-1.1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.Findings",
+      "proposition": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.reference x",
+      "target": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true",
+      "p3": "x.p3 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_574_1_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 574(1.1) (CC-574-1.1). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "envelope_id": "566e1fcd8837b363c66fb263b1bb7da501b0a36870a1868f343d1fb67ededf36"
+}

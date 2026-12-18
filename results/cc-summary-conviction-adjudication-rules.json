@@ -1,0 +1,372 @@
+[
+ {
+  "id": "CC-804",
+  "provision": "804",
+  "section": "804",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "After hearing the prosecutor, defendant and witnesses and considering the matter, the court must convict the defendant, discharge the defendant under section 730, make an order against the defendant or dismiss the information, as applicable.",
+  "conditions": [
+   "The court has heard the prosecutor, defendant and witnesses.",
+   "The court has considered the matter."
+  ],
+  "overrides": [],
+  "quote": "it shall, after considering the matter, convict the defendant, discharge the defendant under section 730, make an order against the defendant or dismiss the information, as the case may be.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-PROSECUTOR",
+   "CC-785-ORDER",
+   "CC-785-INFORMATION"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "adjudicate"
+ },
+ {
+  "id": "CC-806-1-MINUTE",
+  "provision": "806(1)",
+  "section": "806",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "The court must make a minute or memorandum of the conviction or order indicating that it dealt with the matter under Part XXVII. The French text expressly specifies that this minute or memorandum is made without charge.",
+  "conditions": [
+   "A defendant is convicted or an order is made in relation to the defendant."
+  ],
+  "overrides": [],
+  "quote": "a minute or memorandum of the conviction or order must be made by the summary conviction court indicating that the matter was dealt with under this Part",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "minute"
+ },
+ {
+  "id": "CC-806-1-COPY",
+  "provision": "806(1)",
+  "section": "806",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "The court must draw up the conviction or order in Form 35 or 36, as appropriate, draw up a certified copy, and deliver it to the requester.",
+  "conditions": [
+   "A defendant is convicted or an order is made in relation to the defendant.",
+   "The defendant, prosecutor or another person requests the record."
+  ],
+  "overrides": [],
+  "quote": "a conviction or order in Form 35 or 36, as the case may be, and a certified copy of the conviction or order must be drawn up and the certified copy must be delivered to the person making the request.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-PROSECUTOR",
+   "CC-2-PERSON",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "certifiedConvictionOrOrder"
+ },
+ {
+  "id": "CC-806-2",
+  "provision": "806(2)",
+  "section": "806",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "The court must issue a warrant of committal in Form 21 or 22. Section 528 applies to that warrant.",
+  "conditions": [
+   "A defendant is convicted or an order is made against the defendant."
+  ],
+  "overrides": [],
+  "quote": "shall issue a warrant of committal in Form 21 or 22, and section 528 applies in respect of a warrant of committal issued under this subsection.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "committalWarrant"
+ },
+ {
+  "id": "CC-806-3",
+  "provision": "806(3)",
+  "section": "806",
+  "kind": "applicationGate",
+  "actor": "Parties and courts in any proceeding",
+  "statement": "A copy of the Form 21 warrant of committal is admissible in evidence in any proceeding if it was signed by a clerk of a court and the copy is certified by that clerk.",
+  "conditions": [
+   "A clerk of a court signed a Form 21 warrant of committal.",
+   "That clerk certified the copy."
+  ],
+  "overrides": [],
+  "quote": "a copy of the warrant of committal, certified by the clerk, is admissible in evidence in any proceeding.",
+  "defLinks": [
+   "CC-2-CLERK"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "admitCertifiedForm21"
+ },
+ {
+  "id": "CC-807-CAP",
+  "provision": "807",
+  "section": "807",
+  "kind": "prohibition",
+  "actor": "Person disbursing amounts adjudged payable",
+  "statement": "The aggregate disbursement to the aggrieved person must not exceed the applicable value of the destroyed or injured property or the amount of the injury done, together with costs, if any.",
+  "conditions": [
+   "Several persons joined in committing the same offence.",
+   "On conviction each was adjudged to pay an amount to the aggrieved person."
+  ],
+  "overrides": [],
+  "quote": "no more shall be paid to that person than an amount equal to the value of the property destroyed or injured or the amount of the injury done, together with costs, if any",
+  "defLinks": [
+   "CC-2-PERSON"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "disbursementCap"
+ },
+ {
+  "id": "CC-807-RESIDUE",
+  "provision": "807",
+  "section": "807",
+  "kind": "duty",
+  "actor": "Person applying the residue",
+  "statement": "Any residue of the amount adjudged to be paid must be applied in the manner directed for other penalties imposed by law.",
+  "conditions": [
+   "Several persons joined in committing the same offence.",
+   "On conviction each was adjudged to pay an amount to the aggrieved person.",
+   "There is a residue of the amount adjudged to be paid."
+  ],
+  "overrides": [],
+  "quote": "the residue of the amount adjudged to be paid shall be applied in the manner in which other penalties imposed by law are directed to be applied.",
+  "defLinks": [
+   "CC-2-PERSON"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "disbursementResidue"
+ },
+ {
+  "id": "CC-808-1-ORDER",
+  "provision": "808(1)",
+  "section": "808",
+  "kind": "power",
+  "actor": "Summary conviction court",
+  "statement": "The court may draw up a dismissal order at the defendant's request.",
+  "conditions": [
+   "The summary conviction court dismisses the information.",
+   "The defendant requests the order."
+  ],
+  "overrides": [],
+  "quote": "it may, if requested by the defendant, draw up an order of dismissal",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-INFORMATION",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "dismissalOrder"
+ },
+ {
+  "id": "CC-808-1-CERTIFIED-COPY",
+  "provision": "808(1)",
+  "section": "808",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "The court must give the defendant a certified copy of the dismissal order it draws up under subsection 808(1).",
+  "conditions": [
+   "The court has drawn up a dismissal order under subsection 808(1)."
+  ],
+  "overrides": [],
+  "quote": "shall give to the defendant a certified copy of the order of dismissal.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "deliverDismissalCopy"
+ },
+ {
+  "id": "CC-808-2",
+  "provision": "808(2)",
+  "section": "808",
+  "kind": "prohibition",
+  "actor": "Subsequent proceedings against the defendant",
+  "statement": "A dismissal order copy certified under subsection 808(1) bars subsequent proceedings against the same defendant for the same cause, without further proof.",
+  "conditions": [
+   "The dismissal order copy is certified in accordance with subsection 808(1).",
+   "The subsequent proceedings are against the defendant for the same cause."
+  ],
+  "overrides": [],
+  "quote": "is, without further proof, a bar to any subsequent proceedings against the defendant in respect of the same cause.",
+  "defLinks": [
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "dismissalBar"
+ },
+ {
+  "id": "CC-809-1-a",
+  "provision": "809(1)(a)",
+  "section": "809",
+  "kind": "power",
+  "actor": "Summary conviction court",
+  "statement": "The court may in its discretion award reasonable costs not inconsistent with the applicable section 840 fees and order the defendant to pay them to the informant.",
+  "conditions": [
+   "The court convicts the defendant or makes an order against the defendant.",
+   "The court considers the costs reasonable and not inconsistent with the section 840 fees that may be taken or allowed in proceedings before it."
+  ],
+  "overrides": [],
+  "quote": "to the informant by the defendant, where the summary conviction court convicts or makes an order against the defendant",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-INFORMANT",
+   "CC-785-ORDER",
+   "CC-809-5"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "defendantCosts"
+ },
+ {
+  "id": "CC-809-1-b",
+  "provision": "809(1)(b)",
+  "section": "809",
+  "kind": "power",
+  "actor": "Summary conviction court",
+  "statement": "The court may in its discretion award reasonable costs not inconsistent with the applicable section 840 fees and order the informant to pay them to the defendant.",
+  "conditions": [
+   "The summary conviction court dismisses the information.",
+   "The court considers the costs reasonable and not inconsistent with the section 840 fees that may be taken or allowed in proceedings before it."
+  ],
+  "overrides": [],
+  "quote": "to the defendant by the informant, where the summary conviction court dismisses an information.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-INFORMANT",
+   "CC-785-INFORMATION",
+   "CC-809-5"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "informantCosts"
+ },
+ {
+  "id": "CC-809-2",
+  "provision": "809(2)",
+  "section": "809",
+  "kind": "duty",
+  "actor": "Summary conviction court",
+  "statement": "The court must set out an order under subsection 809(1) in the conviction, order or order of dismissal, as applicable.",
+  "conditions": [
+   "The court made an order under subsection 809(1)."
+  ],
+  "overrides": [],
+  "quote": "An order under subsection (1) shall be set out in the conviction, order or order of dismissal, as the case may be.",
+  "defLinks": [
+   "CC-785-SUMMARY-CONVICTION-COURT",
+   "CC-785-ORDER"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "recordCosts"
+ },
+ {
+  "id": "CC-809-3-DEFAULT",
+  "provision": "809(3)",
+  "section": "809",
+  "kind": "penalty",
+  "actor": "Defendant",
+  "statement": "When a fine, sum of money or both are adjudged payable by the defendant and a default term is imposed, the defendant is liable to serve that term on default. For this subsection, costs awarded against the defendant form part of the adjudged fine or sum.",
+  "conditions": [
+   "A fine, sum of money or both are adjudged payable by the defendant.",
+   "A term of imprisonment in default of payment is imposed.",
+   "The defendant defaults on payment of the adjudged fine or sum, which includes awarded costs for this subsection."
+  ],
+  "overrides": [],
+  "quote": "the defendant is, in default of payment, liable to serve the term of imprisonment imposed",
+  "defLinks": [
+   "CC-809-5"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "defaultTerm"
+ },
+ {
+  "id": "CC-809-3-DEEMING",
+  "provision": "809(3)",
+  "section": "809",
+  "kind": "definition",
+  "actor": "Subsection 809(3)",
+  "statement": "For subsection 809(3), costs awarded against the defendant are deemed part of the adjudged fine or sum of money.",
+  "conditions": [
+   "A fine, sum of money or both are adjudged payable by the defendant.",
+   "A term of imprisonment in default of payment is imposed.",
+   "Costs are awarded against the defendant."
+  ],
+  "overrides": [
+   {
+    "kind": "deeming",
+    "target": "costs awarded against the defendant, deemed part of the adjudged fine or sum",
+    "targetEncoded": false,
+    "words": "shall be deemed to be part of the fine or sum of money adjudged to be paid",
+    "note": "Applies solely for subsection 809(3)."
+   }
+  ],
+  "quote": "any costs that are awarded against the defendant shall be deemed to be part of the fine or sum of money adjudged to be paid.",
+  "defLinks": [
+   "CC-809-5"
+  ],
+  "amounts": [],
+  "formula": null,
+  "summaryAdjudicationCond": "costsDeeming"
+ },
+ {
+  "id": "CC-809-4",
+  "provision": "809(4)",
+  "section": "809",
+  "kind": "penalty",
+  "actor": "Defendant or informant liable to pay costs",
+  "statement": "Where no fine or sum of money is adjudged payable by the defendant, the defendant or informant ordered to pay costs is liable to one month of imprisonment on default.",
+  "conditions": [
+   "No fine or sum of money is adjudged payable by the defendant.",
+   "Costs are awarded against the defendant or the informant.",
+   "The liable person defaults on payment."
+  ],
+  "overrides": [],
+  "quote": "the person who is liable to pay them is, in default of payment, liable to imprisonment for one month.",
+  "defLinks": [
+   "CC-785-INFORMANT",
+   "CC-2-PERSON",
+   "CC-809-5"
+  ],
+  "amounts": [
+   [
+    "default imprisonment (months)",
+    1,
+    1
+   ]
+  ],
+  "formula": null,
+  "summaryAdjudicationCond": "costsOnlyDefault"
+ },
+ {
+  "id": "CC-809-5",
+  "provision": "809(5)",
+  "section": "809",
+  "kind": "definition",
+  "actor": "Section 809",
+  "statement": "For section 809, costs include the ascertained costs and charges of committing and conveying the person against whom costs were awarded to prison.",
+  "conditions": [],
+  "overrides": [],
+  "quote": "costs includes the costs and charges, after they have been ascertained, of committing and conveying to prison the person against whom costs have been awarded.",
+  "defLinks": [
+   "CC-2-PERSON"
+  ],
+  "amounts": [],
+  "formula": null
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-724-3b-gate-v1",
+  "provision": "Criminal Code 724(3)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:724(3)",
+      "language": "en",
+      "text": "Disputed facts(3)Where there is a dispute with respect to any fact that is relevant to the determination of a sentence,(a)the court shall request that evidence be adduced as to the existence of the fact unless the court is satisfied that sufficient evidence was adduced at the trial;(b)the party wishing to rely on a relevant fact, including a fact contained in a presentence report, has the burden of proving it;(c)either party may cross-examine any witness called by the other party;(d)subject to paragraph (e), the court must be satisfied on a balance of probabilities of the existence of the disputed fact before relying on it in determining the sentence; and(e)the prosecutor must establish, by proof beyond a reasonable doubt, the existence of any aggravating fact or any previous conviction by the offender.",
+      "sha256": "8b0995f5db91c0c8de5ba240e7d8da437c604898a8a6b3d1b415b859d19c30eb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:724(3)",
+      "language": "fr",
+      "text": "Faits contestés(3)Les règles suivantes s’appliquent lorsqu’un fait pertinent est contesté :a)sauf s’il est convaincu que des éléments de preuve suffisants ont été présentés lors du procès, le tribunal exige que le fait soit établi en preuve;b)la partie qui a l’intention de se fonder sur le fait pertinent, notamment si celui-ci figure au rapport présentenciel, a la charge de l’établir en preuve;c)chaque partie est autorisée à contre-interroger les témoins convoqués par l’autre partie;d)sous réserve de l’alinéa e), le tribunal doit être convaincu, par une preuve prépondérante, de l’existence du fait contesté sur lequel il se fonde pour déterminer la peine;e)le poursuivant est tenu de prouver hors de tout doute raisonnable tout fait aggravant ou toute condamnation antérieure du délinquant.",
+      "sha256": "c1c629412474443568ed38715249fe551f5abe4281fa089e9d480ac3c85ba66a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The party wishing to rely on a disputed relevant fact bears the burden of proving it, including when the fact appears in a presentence report.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 724(3)(b) (CC-724-3B). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A fact relevant to determining the sentence is disputed.",
+    "p2 = The party wishes to rely on the fact."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-447.1-1-b-gate-v1",
+  "provision": "Criminal Code 447.1(1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:447.1(1)",
+      "language": "en",
+      "text": "(1)The court may, in addition to any other sentence that it may impose under subsection 445(2), 445.1(2), 446(2) or 447(2),(a)make an order prohibiting the accused from owning, having the custody or control of or residing in the same premises as an animal or a bird during any period that the court considers appropriate but, in the case of a second or subsequent offence, for a minimum of five years; and(b)on application of the Attorney General or on its own motion, order that the accused pay to a person or an organization that has taken care of an animal or a bird as a result of the commission of the offence the reasonable costs that the person or organization incurred in respect of the animal or bird, if the costs are readily ascertainable.",
+      "sha256": "4d862088e22eabb80e973c88d70333176babc3508ebc48b8419052d0bf83a880"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:447.1(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal peut, en plus de toute autre peine infligée en vertu des paragraphes 445(2), 445.1(2), 446(2) ou 447(2) :a)rendre une ordonnance interdisant au prévenu, pour la période qu’il estime indiquée, d’être propriétaire d’un animal ou d’un oiseau, d’en avoir la garde ou le contrôle ou d’habiter un lieu où se trouve un animal, la durée de celle-ci étant, en cas de récidive, d’au moins cinq ans;b)à la demande du procureur général ou d’office, ordonner au prévenu de rembourser à la personne ou à l’organisme qui a pris soin de l’animal ou de l’oiseau les frais raisonnables engagés par suite de la perpétration de l’infraction, si ceux-ci peuvent être facilement déterminables.",
+      "sha256": "4507e5a9ab1fec93912e10cd4c40928b70a96b9990cb38ced84e07f2dcb7745a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On the Attorney General’s application or on the court’s own motion, the court may order the accused to pay the readily ascertainable reasonable costs incurred by the person or organization in caring for the animal or bird because of the offence.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 447.1(1)(b) (CC-447.1-1-b). Declared findings for power before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Sentencing concerns a conviction punishable under subsection 445(2), 445.1(2), 446(2) or 447(2).",
+    "p2 = The Attorney General applies or the court acts on its own motion.",
+    "p3 = The payee is a person or organization that took care of the animal or bird because of the offence.",
+    "p4 = The care costs are reasonable and readily ascertainable."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

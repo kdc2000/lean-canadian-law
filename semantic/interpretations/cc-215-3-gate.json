@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-215-3-gate-v1",
+  "provision": "Criminal Code 215(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:215(3)",
+      "language": "en",
+      "text": "Punishment(3)Every one who commits an offence under subsection (2)(a)is guilty of an indictable offence and liable to imprisonment for a term not exceeding five years; or(b)is guilty of an offence punishable on summary conviction.",
+      "sha256": "d8b75e1e10c2896e7c45b7076741bb56deba5d5a2bc644af60067007ec686379"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:215(3)",
+      "language": "fr",
+      "text": "Peine(3)Quiconque commet une infraction visée au paragraphe (2) est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "c9214e18e040c2a5de2cfd2158332802cd932f57969b43b12d4f8115b52e4a88"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who commits an offence under s. 215(2) is (a) guilty of an indictable offence and liable to imprisonment for a term not exceeding five years, or (b) guilty of an offence punishable on summary conviction. External gap: the general summary conviction penalty (s. 787(1)).",
+    "formal_gate": "offenceUnder215_2&(indictmentWithinFiveYears|summary)",
+    "scope": "Criminal Code 215(3) (CC-215-3). Declared findings for penalty before overrides. Test: offenceUnder215_2&(indictmentWithinFiveYears|summary)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,17 @@
+import assert from "node:assert/strict";
+import { findingStatus } from "./finding-status.mjs";
+const pack="## Validation pack", verdict="## Gate 3 Determination: Confirmed\nModel family: Google Gemini";
+const check=(bodies,state="open",prs=[])=>findingStatus({state,number:234},bodies.map(body=>({body,user:{login:"reviewer"}})),prs).status;
+assert.equal(check([]),"awaiting-validation");
+assert.equal(check([pack]),"in-review");
+assert.equal(check([pack,verdict]),"confirmed");
+assert.equal(check([pack,verdict,"## Correction: prior Gate 3 determination withdrawn"]),"in-review");
+assert.equal(check([pack,verdict.replace("Confirmed","Already known")]),"already-known");
+assert.equal(check([pack,verdict.replace("Confirmed","Not reproduced")+" third-family adjudication"]),"in-review");
+const pr={body:"Fixes #234",merged_at:"2026-12-17",user:{login:"fixer"}};
+assert.equal(check([verdict],"open",[pr]),"confirmed");
+assert.equal(check([verdict],"closed",[{...pr,body:"Fixes #2340"}]),"confirmed");
+assert.equal(check([verdict],"closed",[pr]),"fixed");
+assert.equal(check(["Closing #331 per the third-family Gate 3 adjudication (Out of scope)"],"closed"),"out-of-scope");
+assert.equal(check([verdict,"## Gate 4 completion\nMerged PR #812"],"closed",[{...pr,body:"",number:812}]),"fixed");
+assert.equal(check([verdict,"## Gate 4 completion\nMerged PR #812"],"closed",[]),"confirmed");

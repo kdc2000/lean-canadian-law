@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.851-1-gate-v1",
+  "provision": "Criminal Code 672.851(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.851(1)",
+      "language": "en",
+      "text": "(1)The Review Board may, of its own motion, make a recommendation to the court that has jurisdiction in respect of the offence charged against an accused found unfit to stand trial to hold an inquiry to determine whether a stay of proceedings should be ordered if(a)the Review Board has held a hearing under section 672.81 or 672.82 in respect of the accused; and(b)on the basis of any relevant information, including disposition information within the meaning of subsection 672.51(1) and an assessment report made under an assessment ordered under paragraph 672.121(a), the Review Board is of the opinion that(i)the accused remains unfit to stand trial and is not likely to ever become fit to stand trial, and(ii)the accused does not pose a significant threat to the safety of the public.",
+      "sha256": "2d48b45409e99c10515b08d90022b0b308623d8244fe868e9a67eb07e2273d47"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.851(1)",
+      "language": "fr",
+      "text": "(1)La commission d’examen peut, de sa propre initiative, recommander au tribunal qui a compétence à l’égard de l’infraction dont un accusé déclaré inapte à subir son procès était inculpé de tenir une audience pour décider si la suspension de l’instance devrait être prononcée, lorsque, à la fois :a)elle a tenu une audience en vertu des articles 672.81 ou 672.82 à l’égard de l’accusé;b)elle est d’avis, à la lumière de tout renseignement utile, y compris les renseignements décisionnels au sens du paragraphe 672.51(1) et tout rapport d’évaluation fait à la suite d’une ordonnance d’évaluation rendue en vertu de l’alinéa 672.121a), que :(i)d’une part, l’accusé n’est toujours pas apte à subir son procès et ne le sera vraisemblablement jamais,(ii)d’autre part, il ne présente aucun danger important pour la sécurité du public.",
+      "sha256": "fcab91813f445c870b653effe10412591cc4c1ccf411d7874467c7662dfebdd4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The Review Board may, on its own motion, recommend a stay inquiry to the court with jurisdiction over the offence charged against the accused found unfit to stand trial. It must have held a hearing for that accused under section 672.81 or 672.82 and consider that the accused remains unfit, is unlikely ever to become fit, and poses no significant threat to public safety. Its opinion is based on any relevant information, including disposition information within subsection 672.51(1) and an assessment report from an assessment ordered under paragraph 672.121(a).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.851(1) (CC-672.851-1). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused has been found unfit to stand trial.",
+    "p2 = The Review Board has held a hearing under section 672.81 or 672.82 in respect of the accused.",
+    "p3 = On the basis of any relevant information, in the Board's opinion the accused remains unfit, is not likely ever to become fit, and poses no significant threat to public safety."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

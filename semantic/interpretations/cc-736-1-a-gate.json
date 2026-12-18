@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-736-1-a-gate-v1",
+  "provision": "Criminal Code 736(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:736(1)",
+      "language": "en",
+      "text": "(1)An offender who is fined under section 734 may, whether or not the offender is serving a term of imprisonment imposed in default of payment of the fine, discharge the fine in whole or in part by earning credits for work performed during a period not greater than two years in a program established for that purpose by the lieutenant governor in council(a)of the province in which the fine was imposed, or(b)of the province in which the offender resides, where an appropriate agreement is in effect between the government of that province and the government of the province in which the fine was imposed,if the offender is admissible to such a program.",
+      "sha256": "93c70d302958367349ab22995fd84d89bfe6f15d1dc09798a4bedf9bea11f550"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:736(1)",
+      "language": "fr",
+      "text": "(1)Le délinquant condamné au paiement d’une amende au terme de l’article 734, qu’il purge ou non une peine d’emprisonnement pour défaut de paiement de celle-ci, peut s’acquitter de l’amende en tout ou en partie par acquisition de crédits au titre de travaux réalisés, sur une période maximale de deux ans, dans le cadre d’un programme, auquel il est admissible, établi à cette fin par le lieutenant-gouverneur en conseil :a)soit de la province où l’amende a été infligée;b)soit de la province de résidence du délinquant, lorsque le gouvernement de celle-ci et celui de la province où la peine a été infligée ont conclu un accord en vigueur à cet effet.",
+      "sha256": "ae4b37c89a644600132d8b453f77e06d8f880cd24bf42edb7dffe2be0b9adb91"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An offender who is fined under s. 734 may, whether or not the offender is serving a term of imprisonment imposed in default of payment of the fine, discharge the fine in whole or in part by earning credits for work performed during a period not greater than two years in a program established for that purpose by the lieutenant governor in council of the province in which the fine was imposed, if the offender is admissible to such a program.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 736(1)(a) (CC-736-1-a). Declared findings for permission before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the offender is fined under s. 734",
+    "p2 = the program is established by the lieutenant governor in council of the province in which the fine was imposed",
+    "p3 = the credits are earned for work performed during a period not greater than two years",
+    "p4 = the offender is admissible to the program"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

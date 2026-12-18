@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-777-1-protect-gate-v1",
+  "provision": "Criminal Code 777(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:777(1)",
+      "language": "en",
+      "text": "(1)No conviction, order or warrant for enforcing a conviction or order shall, on being removed by certiorari, be held to be invalid by reason of any irregularity, informality or insufficiency therein, where the court before which or the judge before whom the question is raised, on perusal of the evidence, is satisfied(a)that an offence of the nature described in the conviction, order or warrant, as the case may be, was committed,(b)that there was jurisdiction to make the conviction or order or issue the warrant, as the case may be, and(c)that the punishment imposed, if any, was not in excess of the punishment that might lawfully have been imposed,but the court or judge has the same powers to deal with the proceedings in the manner that the court or judge considers proper that are conferred on a court to which an appeal might have been taken.",
+      "sha256": "3395989558990b321b2bf7a0bb4781c3a9ec7fb7b95a20ebdb4944585968b45e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:777(1)",
+      "language": "fr",
+      "text": "(1)Aucune condamnation, aucune ordonnance ou aucun mandat pour l’exécution d’une condamnation ou ordonnance ne peut, lorsqu’il est évoqué par certiorari, être réputé invalide pour cause d’irrégularité, vice de forme ou insuffisance, si le tribunal ou le juge devant qui la question est soulevée, après avoir examiné les dépositions, est convaincu, à la fois :a)qu’une infraction de la nature décrite dans la condamnation, l’ordonnance ou le mandat, selon le cas, a été commise;b)qu’il existait une juridiction pour prononcer la condamnation, ou rendre l’ordonnance ou émettre le mandat, selon le cas;c)que la peine imposée, s’il en est, n’excédait pas celle qui légalement aurait pu l’être;toutefois, le tribunal ou le juge possède, pour agir à l’égard des procédures de la manière qu’il estime convenable, les mêmes pouvoirs que ceux qui sont conférés à un tribunal devant lequel un appel aurait pu être interjeté.",
+      "sha256": "893117090752c6340ff80c3095a85fee71257efe87c58108e57ba86750deae90"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A conviction, order or enforcing warrant removed by certiorari cannot be held invalid by reason of its irregularity, informality or insufficiency if the three statutory findings are made after reviewing the evidence.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 777(1) (CC-777-1-PROTECT). Declared findings for prohibition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The conviction, order or warrant for enforcing a conviction or order has been removed by certiorari.",
+    "p2 = On perusal of the evidence, the reviewing court or judge is satisfied that an offence of the nature described was committed.",
+    "p3 = The reviewing court or judge is satisfied that there was jurisdiction to make the conviction or order or issue the warrant, as applicable.",
+    "p4 = The reviewing court or judge is satisfied that any punishment imposed did not exceed the punishment that might lawfully have been imposed."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

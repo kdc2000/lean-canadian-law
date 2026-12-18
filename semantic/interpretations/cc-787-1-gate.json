@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-787-1-gate-v1",
+  "provision": "Criminal Code 787(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:787(1)",
+      "language": "en",
+      "text": "(1)Unless otherwise provided by law, every person who is convicted of an offence punishable on summary conviction is liable to a fine of not more than $5,000 or to a term of imprisonment of not more than two years less a day, or to both.",
+      "sha256": "833c797fb3b7d60e9df90686a8bb015ef3a609fe3d6c75f92ee83dd2248b9a2c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:787(1)",
+      "language": "fr",
+      "text": "(1)Sauf disposition contraire de la loi, toute personne déclarée coupable d’une infraction punissable sur déclaration de culpabilité par procédure sommaire est passible d’une amende maximale de cinq mille dollars et d’un emprisonnement maximal de deux ans moins un jour, ou de l’une de ces peines.",
+      "sha256": "7963c99b6b0f7ed1e685b25aaa0f50c148cd7d4ba1ea4d4d8e4c623524880dd3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Unless law otherwise provides, a person convicted of a summary-conviction offence is liable to a fine up to $5,000, imprisonment up to two years less one day, or both. This is the penalty in the pinned text. The statutory version and any lesser-punishment right under Charter s. 11(i) must be assessed for an offence crossing the amendment date.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 787(1) (CC-787-1). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is convicted of an offence punishable on summary conviction.",
+    "p2 = No applicable law otherwise provides the punishment."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.5-3-a-gate-v1",
+  "provision": "Criminal Code 743.5(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.5(3)",
+      "language": "en",
+      "text": "Sentences deemed to constitute one sentence — section 743.1(3)For greater certainty, the following are deemed to constitute one sentence of imprisonment for the purposes of section 139 of the Corrections and Conditional Release Act:(a)for the purposes of subsection (1), the remainder of the youth sentence or disposition and the subsequent term of imprisonment; and(b)for the purposes of subsection (2), the term of imprisonment and the subsequent youth sentence or disposition.",
+      "sha256": "666b6335d3cb02ed849923a5ff4810ba01f04d15d84ba805a9f881e6854807e6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.5(3)",
+      "language": "fr",
+      "text": "Peine multiple(3)Il est entendu que, pour l’application de l’article 139 de la Loi sur le système correctionnel et la mise en liberté sous condition, sont réputés être une seule peine d’emprisonnement :a)pour l’application du paragraphe (1), le reste des décisions et des peines spécifiques, ainsi que les peines d’emprisonnement subséquentes;b)pour l’application du paragraphe (2), la peine d’emprisonnement, ainsi que les décisions et les peines spécifiques subséquentes.",
+      "sha256": "185f9f9b7637d100666756ab31216697fc6c5537961d9edc61ebbb2717530656"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For section 139 of the Corrections and Conditional Release Act, the remainder of the youth disposition or sentence and the later imprisonment term under subsection (1) are deemed to be one sentence of imprisonment.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 743.5(3) (CC-743.5-3-A). Declared findings for definition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The rule is applied for section 139 of the Corrections and Conditional Release Act.",
+    "p2 = The person is or has been sentenced to imprisonment for an offence while subject to a Young Offenders Act disposition under paragraph 20(1)(k) or (k.1), or a Youth Criminal Justice Act youth sentence under paragraph 42(2)(n), (o), (q) or (r).",
+    "p3 = This is the paragraph (a) pairing: the remainder of that youth disposition or sentence and the subsequent imprisonment term are deemed to be one sentence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

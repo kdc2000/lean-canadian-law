@@ -1,0 +1,81 @@
+{
+  "reviewerMetadata": {
+    "role": "independent second-reading agent",
+    "model": "OpenAI Codex, GPT-6",
+    "date": "2026-12-17",
+    "sourceVersion": {
+      "source": "Justice Canada XML",
+      "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+      "enSha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+      "frSha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+      "currentTo": "2026-07-21",
+      "pointInTime": "2026-07-18"
+    },
+    "humanSignoff": null,
+    "credentials": null
+  },
+  "block": "cc-appeals-indictable-rights",
+  "statementHash": "stmt-e0f39e28",
+  "layer": "second-reading",
+  "packetPath": [
+    "results/cc-appeals-indictable-rights-rules.json",
+    "src-data/laws-lois-xml/eng/acts/C-46.xml",
+    "src-data/laws-lois-xml/fra/lois/C-46.xml",
+    "docs/rule-shape.md",
+    "docs/error-patterns.md"
+  ],
+  "applicability": "Text-version review of the cited XML point-in-time snapshot. No event-specific historical appeal facts were supplied; commencement, savings, and transition boundaries were not independently tested in this run.",
+  "mechanicalLayers": {
+    "golden": "passed, committed-only",
+    "counts": "passed",
+    "designRules": "zero errors; pre-existing warnings outside this block",
+    "accounting": "32 rules, zero unaccounted items",
+    "comparators": "0 formula rules; 0 unaccounted items",
+    "sliceChecker": "32 rules, 6 definitions; 5 override edges; 51 defLinks; quote, edge-word and section checks passed",
+    "lean": "targeted lake env lean check passed; full CaLaw build had already passed in the handoff"
+  },
+  "verdicts": [
+    {"id":"CC-673-1A","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-673-1B","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"notApplicable"},"corrections":[],"provenance":[]},
+    {"id":"CC-673-1C","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"missing"},"corrections":[{"field":"defLinks","anchor":"registrar means the registrar or clerk of the court of appeal","shouldBe":"Link the use of court of appeal to CC-673-1A."}],"provenance":[]},
+    {"id":"CC-673-1D","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"notApplicable"},"corrections":[],"provenance":[]},
+    {"id":"CC-673-1E","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"notApplicable"},"corrections":[],"provenance":[]},
+    {"id":"CC-674","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"notApplicable"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-1A-I","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"missing"},"corrections":[{"field":"defLinks","anchor":"A person who is convicted by a trial court in proceedings by indictment","shouldBe":"Link trial court to CC-673-1E and indictment to CC-673-1B."}],"provenance":[]},
+    {"id":"CC-675-1A-II","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-1A-III","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"missing"},"corrections":[{"field":"defLinks","anchor":"A person who is convicted by a trial court in proceedings by indictment","shouldBe":"Add links to CC-673-1E and CC-673-1B; the existing court-of-appeal link does not cover these terms."}],"provenance":[]},
+    {"id":"CC-675-1B","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"missing"},"corrections":[{"field":"defLinks","anchor":"against the sentence passed by the trial court","shouldBe":"Link the s. 675(1) chapeau’s proceedings by indictment to CC-673-1B."}],"provenance":[]},
+    {"id":"CC-675-1.1","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"right","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-2","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-2.1","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-2.2","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-2.3","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-3","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"right","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-675-4","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"missing","defLinks":"right"},"corrections":[{"field":"overrides","anchor":"otherwise than under paragraph (1)(b)","shouldBe":"Add an exception edge on s. 675(4) targeting CC-675-1B, the leave route expressly excluded from this review route."}],"provenance":[]},
+    {"id":"CC-676-1A","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-1B","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-1C","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-1D","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-1.1","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"right","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-2","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"notApplicable"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-3","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-4","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-5","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676-6","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-676.1","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-677","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"missing"},"corrections":[{"field":"defLinks","anchor":"a judge of the court of appeal expresses an opinion dissenting","shouldBe":"Link court of appeal to CC-673-1A."}],"provenance":[]},
+    {"id":"CC-678-1","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-678-2","verdict":{"kind":"right","actor":"right","statement":"right","conditions":"right","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[],"provenance":[]},
+    {"id":"CC-678-1A","verdict":{"kind":"right","actor":"contestable","statement":"contestable","conditions":"contestable","amounts":"notApplicable","formula":"notApplicable","overrides":"notApplicable","defLinks":"right"},"corrections":[{"field":"actor","anchor":"service of the notice of appeal or the notice of the application for leave to appeal may be effected substitutionally","shouldBe":"Contestable: the passive provision does not identify a person as permission-holder; the actor names an inferred person effecting service."},{"field":"statement","anchor":"in the manner and within the period directed by a judge of the court of appeal","shouldBe":"Contestable bilingual scope. English expressly specifies judge-directed manner and period; French says service may be made conformément à une ordonnance d’un juge de la cour d’appel without expressly naming a period."},{"field":"conditions","anchor":"in the manner and within the period directed by a judge of the court of appeal","shouldBe":"The English period requirement is explicit; French requires compliance with a judge’s order but does not expressly state a period. The shared scope is contestable on the supplied texts."}],"provenance":[]}
+  ],
+  "gapCalls": [
+    {"what":"Definitions and incorporated rules outside this slice, including unresolved statutory terms and external CDSA/Cannabis Act references in the definition of sentence.","where":"Criminal Code provisions outside ss. 673–678.1; CDSA s. 16; Cannabis Act s. 94; case law.","limits":["definition closure","interpretive scope"]}
+  ],
+  "escalations": [
+    {"question":"Does s. 678.1’s English judge-directed manner and period requirement add a period constraint absent expressly from French, and who bears the passive permission?","readingA":"English: substituted service may be effected in the manner and within the period directed by a judge. French: service is permitted pursuant to a judge’s order after reasonable efforts.","readingB":"The shared text requires reasonable efforts and judicially ordered substituted service; the French does not expressly state a period or identify the server as permission-holder. The texts alone do not establish whether the order necessarily includes a period.","turnsOn":"Whether statement/conditions can carry the explicit period limitation as shared meaning and whether the actor may be named as a person effecting service.","disposition":"Contestable; preserve for adjudication."}
+  ],
+  "guidanceNotes": [],
+  "checked": ["French version: all 32 provisions were compared EN/FR"],
+  "notChecked": ["case law","guidance divergence","provisions outside the closure","versions after the pinned date","commencement, savings, transition and event-specific historical applicability"],
+  "reviewNotes":"Two isolated Codex batches reviewed 16 rules each without prior verdict access. The coordinating agent had opened prior artifacts before assigning those batches. CC-673-1A retains its link to CC-673-1B because s. 673(1)(a) itself uses ‘by indictment’, defined at s. 673(1)(b). Disagreement with the prior post-fix check: CC-678-1A actor remains contestable because the text is passive; the bilingual period asymmetry is also newly recorded."
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-719-3a-gate-v1",
+  "provision": "Criminal Code 719(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:719(3)",
+      "language": "en",
+      "text": "Determination of sentence(3)In determining the sentence to be imposed on a person convicted of an offence, a court may take into account any time spent in custody by the person as a result of the offence but the court shall limit any credit for that time to a maximum of one day for each day spent in custody.",
+      "sha256": "41a9ca62f3be1965a3df70985dcbb2ef021506064f056e307f6e098719ac7128"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:719(3)",
+      "language": "fr",
+      "text": "Infliction de la peine(3)Pour fixer la peine à infliger à une personne déclarée coupable d’une infraction, le tribunal peut prendre en compte toute période que la personne a passée sous garde par suite de l’infraction; il doit, le cas échéant, restreindre le temps alloué pour cette période à un maximum d’un jour pour chaque jour passé sous garde.",
+      "sha256": "95178f5889c6c61ae3ca3ebc25a9454d49f738882981fc86ec886b5244d13711"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In determining the sentence, the court may credit time the convicted person spent in custody as a result of the offence, within the statutory ceiling.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 719(3) (CC-719-3A). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is determining sentence for a person convicted of the offence.",
+    "p2 = The person spent the time in custody as a result of that offence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

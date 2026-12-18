@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.67-1-gate-v1",
+  "provision": "Criminal Code 672.67(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.67(1)",
+      "language": "en",
+      "text": "(1)Where a court imposes a sentence of imprisonment on an offender who is, or thereby becomes, a dual status offender, that sentence takes precedence over any prior custodial disposition, pending any placement decision by the Review Board.",
+      "sha256": "7dcfe0167b7b11d2782bf00ae82b7aa87341e3f2aaec5cf27801aae908aaeaed"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.67(1)",
+      "language": "fr",
+      "text": "(1)Lorsque le tribunal inflige une peine à un contrevenant qui est ou devient ainsi à double statut, la peine prévaut sur toute autre ordonnance de détention antérieure jusqu’à ce que la commission d’examen rende une ordonnance de placement à son égard.",
+      "sha256": "cd2e628718a6881b6a4944d18072cc3b498b1812b69649f4d3c01ef3e7a41de6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A new court sentence of imprisonment imposed on an offender who is or thereby becomes a dual status offender prevails over a prior custodial disposition pending a placement decision by the Review Board. The French uses peine for the new sentence. Reserve a case turning on the unqualified French and specific English wording.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.67(1) (CC-672.67-1). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A court imposes a sentence of imprisonment on an offender who is or thereby becomes a dual status offender.",
+    "p2 = A prior custodial disposition exists and the Review Board has yet to make a placement decision."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: A new court sentence of imprisonment imposed on an offender who is or thereby becomes a dual status offender prevails over a prior custodial disposition pending a placement decision by the Review Board. The French uses peine for the new sentence. Reserve a case turning on the unqualified French and specific English wording."
+  ],
+  "authorities": []
+}

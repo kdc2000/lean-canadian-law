@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-364-2-gate-v1",
+  "provision": "Criminal Code 364(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:364(2)",
+      "language": "en",
+      "text": "Presumption(2)In proceedings under this section, evidence that the accused obtained food, a beverage or accommodation at a place that is in the business of providing those things and did not pay for it and(a)made a false or fictitious show or pretence of having baggage,(b)had any false or pretended baggage,(c)surreptitiously removed or attempted to remove his baggage or any material part of it,(d)absconded or surreptitiously left the premises,(e)knowingly made a false statement to obtain credit or time for payment, or(f)offered a worthless cheque, draft or security in payment for the food, beverage or accommodation,is, in the absence of any evidence to the contrary, proof of fraud.",
+      "sha256": "ed2750623e936696eaa884112f2a40dd51db3bb1130af0b275f99ed79176cbf5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:364(2)",
+      "language": "fr",
+      "text": "Présomption(2)Dans des poursuites engagées en vertu du présent article, la preuve qu’un prévenu a obtenu des aliments, des boissons ou d’autres commodités dans un établissement qui en fait le commerce, n’a pas payé ces choses et, selon le cas :a)a donné faussement à croire ou a feint qu’il possédait du bagage;b)avait quelque faux ou prétendu bagage;c)subrepticement a enlevé ou tenté d’enlever son bagage ou une partie importante de ce bagage;d)a disparu ou a quitté subrepticement les lieux;e)sciemment a fait une fausse déclaration afin d’obtenir du crédit ou du délai pour payer;f)a offert un chèque, une traite ou un titre sans valeur en paiement des aliments, des boissons ou d’autres commodités,constitue une preuve de fraude, en l’absence de toute preuve contraire.",
+      "sha256": "4486949c8a5bcefbc880e596d3c96c7ba327cd71ca4adfbfb4772013d8285f6d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Proof of nonpayment and at least one listed circumstance is proof of fraud in the absence of any contrary evidence. Food, beverages and accommodation are covered. French uses 'd’autres commodités' for the third category. Any application to amenities beyond accommodation is reserved.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 364(2) (CC-364-2). Declared findings for definition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = In proceedings under this section, the evidence shows the accused obtained food, a beverage or accommodation at a business providing it and did not pay for it.",
+    "p2 = The evidence also shows at least one of these circumstances: feigned possession of baggage, false or pretended baggage, surreptitious removal or attempted removal of the accused’s baggage or a material part of it, absconding or leaving those premises surreptitiously, knowingly making a false statement to get credit or time to pay, or offering a worthless cheque, draft or security in payment for the food, beverage or accommodation obtained.",
+    "p3 = No contrary evidence exists."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Proof of nonpayment and at least one listed circumstance is proof of fraud in the absence of any contrary evidence. Food, beverages and accommodation are covered. French uses 'd’autres commodités' for the third category. Any application to amenities beyond accommodation is reserved."
+  ],
+  "authorities": []
+}

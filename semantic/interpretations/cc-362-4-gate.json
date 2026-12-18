@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-362-4-gate-v1",
+  "provision": "Criminal Code 362(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:362(4)",
+      "language": "en",
+      "text": "Presumption from cheque issued without funds(4)Where, in proceedings under paragraph (1)(a), it is shown that anything was obtained by the accused by means of a cheque that, when presented for payment within a reasonable time, was dishonoured on the ground that no funds or insufficient funds were on deposit to the credit of the accused in the bank or other institution on which the cheque was drawn, it shall be presumed to have been obtained by a false pretence, unless the court is satisfied by evidence that when the accused issued the cheque he believed on reasonable grounds that it would be honoured if presented for payment within a reasonable time after it was issued.",
+      "sha256": "ce10ae0a1e715fcdf46b07f05ad01dabfad55f5def7a03dad46e6853c4e7d4b0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:362(4)",
+      "language": "fr",
+      "text": "Présomption découlant d’un chèque sans provision(4)Lorsque, dans des poursuites engagées en vertu de l’alinéa (1)a), il est démontré que le prévenu a obtenu une chose au moyen d’un chèque qui, sur présentation au paiement dans un délai raisonnable, a subi un refus de paiement pour le motif qu’il n’y avait pas de provision ou de provision suffisante en dépôt au crédit du prévenu à la banque ou autre institution sur laquelle le chèque a été tiré, il est présumé que la chose a été obtenue par un faux semblant, sauf si la preuve établit, à la satisfaction du tribunal, que lorsque le prévenu a émis le chèque il avait des motifs raisonnables de croire que ce chèque serait honoré lors de la présentation au paiement dans un délai raisonnable après son émission.",
+      "sha256": "f3a756161677b8edcfde7741d7406ecfcafff6fc8c99adffbaaaa677a0c2db4d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Presume the accused obtained the thing by false pretence when the cheque conditions are satisfied, subject to the statutory rebuttal.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 362(4) (CC-362-4). Declared findings for definition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is under paragraph 362(1)(a).",
+    "p2 = The evidence in that proceeding shows the accused obtained a thing by the qualifying cheque.",
+    "p3 = On presentation for payment within a reasonable time, the cheque was dishonoured for no or insufficient funds on deposit to the accused’s credit at the drawee bank or other institution.",
+    "p4 = The court is not satisfied on the evidence that at issuance the accused reasonably believed it would be honoured if presented within a reasonable time after issuance."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

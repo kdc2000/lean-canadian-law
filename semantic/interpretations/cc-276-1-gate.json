@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-276-1-gate-v1",
+  "provision": "Criminal Code 276(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:276(1)",
+      "language": "en",
+      "text": "(1)In proceedings in respect of an offence under section 151, 152, 153, 153.1 or 155, subsection 160(2) or (3) or section 170, 171, 172, 173, 271, 272 or 273 or any other offence under this Act, or any other Act of Parliament, that is of a sexual nature or that is committed for a sexual purpose, evidence that the complainant has engaged in sexual activity, whether with the accused or with any other person, is not admissible to support an inference that, by reason of the sexual nature of that activity, the complainant(a)is more likely to have consented to the sexual activity that forms the subject-matter of the charge; or(b)is less worthy of belief.",
+      "sha256": "c7eb799398b14cd8bfa6dc4f054f57f3afab755bfbfa5877a7b90c7d2a9b963a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:276(1)",
+      "language": "fr",
+      "text": "(1)Dans les poursuites pour une infraction prévue aux articles 151, 152, 153, 153.1 ou 155, aux paragraphes 160(2) ou (3) ou aux articles 170, 171, 172, 173, 271, 272 ou 273, ou pour toute autre infraction prévue par la présente loi, ou par toute autre loi fédérale, qui est de nature sexuelle ou qui est commise dans un but sexuel, la preuve que le plaignant a eu une activité sexuelle avec l’accusé ou un tiers est inadmissible pour permettre de déduire du caractère sexuel de cette activité qu’il est :a)soit plus susceptible d’avoir consenti à l’activité à l’origine de l’accusation;b)soit moins digne de foi.",
+      "sha256": "164347f0da9a7f430e27006739678bcc97e125d6e2e92f00086c65b6f28b8642"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In proceedings for a listed sexual offence (ss. 151, 152, 153, 153.1, 155, 160(2), 160(3), 170, 171, 172, 173, 271, 272 or 273) or any other offence under the Criminal Code or another Act of Parliament of a sexual nature or committed for a sexual purpose, evidence that the complainant has engaged in sexual activity (with the accused or anyone else) is not admissible to support an inference that, by reason of the sexual nature of that activity, the complainant (a) is more likely to have consented to the sexual activity forming the subject-matter of the charge, or (b) is less worthy of belief. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 276(1) (CC-276-1). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = proceedings are in respect of an offence under s. 151, 152, 153, 153.1 or 155, s. 160(2) or (3), or s. 170, 171, 172, 173, 271, 272 or 273, or any other offence under the Criminal Code or another Act of Parliament that is of a sexual nature or committed for a sexual purpose",
+    "p2 = the evidence is that the complainant has engaged in sexual activity, whether with the accused or with any other person",
+    "p3 = the evidence is adduced to support an inference that, by reason of the sexual nature of that activity, the complainant is more likely to have consented to the charged sexual activity or is less worthy of belief"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

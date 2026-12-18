@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-344-1-gate-v1",
+  "provision": "Criminal Code 344(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:344(1)",
+      "language": "en",
+      "text": "(1)Every person who commits robbery is guilty of an indictable offence and liable(a)if a restricted firearm or prohibited firearm is used in the commission of the offence or if any firearm is used in the commission of the offence and the offence is committed for the benefit of, at the direction of, or in association with, a criminal organization, to imprisonment for life and to a minimum punishment of imprisonment for a term of(i)in the case of a first offence, five years, and(ii)in the case of a second or subsequent offence, seven years;(a.1)[Repealed, 2022, c. 15, s. 12](b)in any other case, to imprisonment for life.",
+      "sha256": "0ecd621749cee87fbde8af145dea67f818087ddc823ec560941d06ac8494bf76"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:344(1)",
+      "language": "fr",
+      "text": "(1)Quiconque commet un vol qualifié est coupable d’un acte criminel passible :a)s’il y a usage d’une arme à feu à autorisation restreinte ou d’une arme à feu prohibée lors de la perpétration de l’infraction, ou s’il y a usage d’une arme à feu lors de la perpétration de l’infraction et que celle-ci est perpétrée au profit ou sous la direction d’une organisation criminelle ou en association avec elle, de l’emprisonnement à perpétuité, la peine minimale étant :(i)de cinq ans, dans le cas d’une première infraction,(ii)de sept ans, en cas de récidive;a.1)[Abrogé, 2022, ch. 15, art. 12]b)dans les autres cas, de l’emprisonnement à perpétuité.",
+      "sha256": "7619f7bfe26d107becd98d9a14fbed922bdf7c966d76ed73d799005e23db4717"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who commits robbery is guilty of an indictable offence and liable (a) if a restricted firearm or prohibited firearm is used in the commission of the offence or if any firearm is used in the commission of the offence and the offence is committed for the benefit of, at the direction of, or in association with, a criminal organization, to imprisonment for life and to a minimum punishment of imprisonment for (i) five years for a first offence, and (ii) seven years for a second or subsequent offence; or (b) in any other case, to imprisonment for life. External gaps: firearm classes and 'criminal organization' (ss. 2 and 467.1, outside this block). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 344(1) (CC-344-1). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person commits robbery",
+    "p2 = for the paragraph (a) minimums: a restricted or prohibited firearm is used, or a firearm is used and the offence is committed for the benefit of, at the direction of, or in association with a criminal organization"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

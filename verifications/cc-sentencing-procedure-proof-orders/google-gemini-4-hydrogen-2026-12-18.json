@@ -1,0 +1,705 @@
+{
+  "block": "cc-sentencing-procedure-proof-orders",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-c0c70f5a",
+  "layer": "cross-family-judge",
+  "layerNote": "Independent cross-family blind bilingual verification: upstream/main docs/rules-blocks.json records writerFamily 'OpenAI' (and a same-family OpenAI Codex GPT-6 bilingual second reading); this run uses Google Gemini (Gemini 4 Hydrogen (High) runner with isolated Gemini Pro adjudicator escalation on 6 borderline calls) judging all 27 rules blind against official English and French C-46.xml and statutory dependencies.",
+  "who": "independent cross-family blind bilingual judge (all 27 rules, EN and FR): Google Gemini (Gemini 4 Hydrogen (High) with isolated Gemini Pro statutory adjudicator)",
+  "model": "Google Gemini (Gemini 4 Hydrogen (High); Gemini Pro isolated adjudicator)",
+  "date": "2026-12-18",
+  "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; C-46 English (eng/acts/C-46.xml, SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and French (fra/lois/C-46.xml, SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679), lims:pit-date 2026-07-18, lims:current-date 2026-07-21",
+  "applicabilityPreflight": {
+    "checkedDate": "2026-12-18",
+    "sourcesChecked": [
+      "src-data/laws-lois-xml/eng/acts/C-46.xml (SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518, pit-date 2026-07-18, current-date 2026-07-21)",
+      "src-data/laws-lois-xml/fra/lois/C-46.xml (SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679, pit-date 2026-07-18, current-date 2026-07-21)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/N-5.xml (NDA ss. 130, 203.73 and 2026, c. 19, ss. 171, 177)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/C-38.8.xml (CDSA ss. 2, 44)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/C-24.5.xml (Cannabis Act ss. 2, 130)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/I-21.xml (Interpretation Act ss. 35, 43)",
+      "src-data/laws-lois-xml/{eng/acts,fra/lois}/Y-1.5.xml (YCJA ss. 50, 74)"
+    ],
+    "sectionIntervals": {
+      "727": "[2004-03-31, open) per lims:inforce-start-date=2004-03-31 (R.S., 1985, c. C-46, s. 727; 2003, c. 21, s. 16)",
+      "728": "[2003-01-01, open) per lims:inforce-start-date=2003-01-01 (R.S., 1985, c. C-46, s. 728; 1995, c. 22, s. 6)",
+      "729": "[2018-10-17, open) per lims:inforce-start-date=2018-10-17 (2018, c. 16, s. 221); ss. 729(4)-(5) repealed [2008, c. 18, s. 36] and properly omitted",
+      "729.1": "[2018-12-18, open) per lims:inforce-start-date=2018-12-18 (2018, c. 21, s. 23); S.C. 2018, c. 21, s. 38 transitional saving verified in RelatedOrNotInForce",
+      "729.2": "[2026-07-18, open) for offences committed on or after 2026-07-18 per lims:enacted-date=2026-06-18, lims:inforce-start-date=2026-07-18 (2026, c. 19, s. 69) and RelatedOrNotInForce 2026, c. 19, ss. 96, 114 (and N-5 ss. 171, 177)"
+    }
+  },
+  "scope": "27 of 27 rules (216 of 216 fields: kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French, every wrong and contestable verdict anchored to a verbatim substring of the official EN or FR XML packet",
+  "mechanical": {
+    "blockChecker": "python3 tools/rules_cc-sentencing-procedure-proof-orders.py: C-46 cc-sentencing-procedure-proof-orders: 27 rules {'applicationGate': 3, 'definition': 5, 'duty': 3, 'penalty': 2, 'permission': 5, 'power': 8, 'prohibition': 1}; 12 edges (12 resolved, 0 marked unencoded); 31 definition links; 60 prose conditions; 5 combinations; 7 golden kind theorems; all quote, override-words and section checks pass",
+    "goldenCheck": "python3 tools/check_golden.py --committed-only: GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "countsCheck": "python3 tools/check_counts.py: COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)",
+    "leanChecks": "lake env lean CaLaw/Rules/SentencingProofOrders.lean passed clean; grep for sorry/native_decide in CaLaw/ and Rules/ returned 0 matches",
+    "accounting": "python3 tools/accounting.py --rules results/cc-sentencing-procedure-proof-orders-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml: 27 rules, 8 unaccounted items (4 T1 false positives on 'in the absence of evidence to the contrary' in CC-729-1-ADMIT/PROOF and CC-729.1-1-ADMIT/PROOF; 4 D1 false positives flagging s. 729(2)-scoped 'analyst' on s. 729.1 rules that properly link CC-729.1-2); FR XML run yields 1 quote/T0 false positive because quotes are in English",
+    "comparators": "python3 tools/comparators.py: comparator accounting: 0 formula rules, 0 unaccounted items (not-applicable)",
+    "boundary": "not-applicable (no typed numeric formulas)",
+    "properties": "not-applicable (no typed numeric formulas)"
+  },
+  "summary": {
+    "rulesTotal": 27,
+    "rulesAllOk": 20,
+    "fieldsTotal": 216,
+    "countsByVerdict": {
+      "ok": 206,
+      "wrong": 3,
+      "missing": 0,
+      "contestable": 7
+    },
+    "countsByField": {
+      "kind": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 2 },
+      "actor": { "ok": 23, "wrong": 2, "missing": 0, "contestable": 2 },
+      "statement": { "ok": 27, "wrong": 0, "missing": 0, "contestable": 0 },
+      "conditions": { "ok": 26, "wrong": 1, "missing": 0, "contestable": 0 },
+      "amounts": { "ok": 27, "wrong": 0, "missing": 0, "contestable": 0 },
+      "formula": { "ok": 27, "wrong": 0, "missing": 0, "contestable": 0 },
+      "overrides": { "ok": 27, "wrong": 0, "missing": 0, "contestable": 0 },
+      "defLinks": { "ok": 24, "wrong": 0, "missing": 0, "contestable": 3 }
+    },
+    "anchorFailures": 0,
+    "bilingualSummary": {
+      "agree": 15,
+      "diverge-shared-meaning": 10,
+      "diverge-escalate": 2
+    },
+    "escalationsTotal": 2
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "bilingualMenuCheck": "French version checked across all 27 rules against fra/lois/C-46.xml; remaining 4 items of the fixed 5-item notChecked menu are listed in notChecked.",
+  "verdicts": [
+    {
+      "rule": "CC-727-1",
+      "provision": "727(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 727(1) align in scope, conditions, and notice-before-plea bar."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'prohibition' accurately captures 'no greater punishment shall be imposed' / 'aucune peine plus sévère ne peut lui être infligée'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the sentencing authority referenced by 'satisfies the court' and imposing punishment.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the prohibition on greater punishment due to previous convictions unless the prosecutor satisfies the court of pre-plea notice, subject to ss. (3)-(4).", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures eligibility for greater punishment by reason of previous convictions, non-displacement by (3)/(4), and failure of the prosecutor to satisfy the court of pre-plea notice.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "Prose procedural prohibition with no numeric formula.", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Carries subjectTo edges to 727(3) and 727(4) matching 'Subject to subsections (3) and (4)' and receives exception edges from 727(3), 727(4), and 727(5).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'offender' and 'prosecutor' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-2-ASK",
+      "provision": "727(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'the court shall ... ask' and FR 'le tribunal ... demande' align in mandatory duty and triggers."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'duty' matches 'the court shall ... ask' / 'le tribunal ... demande'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches the statutory subject.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the court's duty to ask whether the offender was previously convicted upon prosecutor application and notice satisfaction.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures all three statutory triggers: conviction of an eligible offence, prosecutor application, and court satisfaction with s. 727(1) notice.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Reference to 'in accordance with subsection (1)' is a cross-reference rather than an override; incoming exception edge from 727(5) is recorded on CC-727-5.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'offender' and 'prosecutor' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-2-EVIDENCE",
+      "provision": "727(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'evidence of previous convictions may be adduced' and FR 'la preuve de ces condamnations antérieures peut être présentée' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches 'may be adduced' / 'peut être présentée'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the party adducing evidence of previous convictions' faithfully reflects the passive statutory phrasing without narrowing.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately expresses permission to adduce evidence of previous convictions if the offender does not admit them in the s. 727(2) procedure.", "anchor": "" },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Conditions omit the mandatory intervening statutory prerequisite that the court first ask the offender whether the offender was previously convicted ('ask ... and, if the offender does not admit'), making mere non-admission after application and notice satisfaction appear sufficient without the inquiry step.",
+          "anchor": "ask whether the offender was previously convicted and, if the offender does not admit to any previous convictions, evidence of previous convictions may be adduced"
+        },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override words exist on s. 727(2); incoming exception sits on CC-727-5.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('court'); s. 2 'offender' and 'prosecutor' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-3-INQUIRE",
+      "provision": "727(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 727(3) align on summary conviction court ex parte inquiries and evidence under s. 803(2)."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'may ... make inquiries and hear evidence' / 'peut faire des enquêtes et entendre des témoignages'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the summary conviction court' matches both EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the discretionary inquiry/evidence power regardless of prior notice, noting the s. 785 definition reference.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Accurately requires holding a trial under s. 803(2) and convicting the offender.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Exception edge to 727(1) anchored to 'whether or not the offender was notified' accurately reflects displacement of s. 727(1) notice.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT (covering s. 716(c) summary conviction court); s. 785 definition is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-3-INCREASE",
+      "provision": "727(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR align on power to impose greater punishment when a previous conviction is proved."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'may impose a greater punishment' / 'peut infliger une peine plus sévère'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the summary conviction court' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the power to impose greater punishment on proof of a previous conviction without prior notice.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both the s. 803(2) trial/conviction trigger and proof of a previous conviction.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Exception edge to 727(1) anchored to 'whether or not the offender was notified' is accurate.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT; s. 785 and s. 2 'offender' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-4-INQUIRE",
+      "provision": "727(4)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN expressly states 'make inquiries and hear evidence' and 'convicts the organization', whereas FR omits separate evidence-taking words and subordinates inquiry ('après avoir fait enquête à cet égard') to punishment; rule explicitly preserves both."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' tracks EN 'may ... make inquiries and hear evidence'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN 'the court' and FR 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately records EN inquiry/evidence power and explicitly notes FR's prior-inquiry requirement and implicit evidence-taking.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures s. 623 trial of a non-appearing/non-pleading organization and explicitly attributes the conviction condition to EN's express wording.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(4).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(4).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Exception edge to 727(1) anchored to 'whether or not the organization was notified' is accurate.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links both CC-716-COURT and CC-2-ORG.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-4-INCREASE",
+      "provision": "727(4)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN requires conviction and proof of a previous conviction ('if any such conviction is proved'), whereas FR expressly requires prior inquiry ('après avoir fait enquête à cet égard'); rule explicitly records both."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches EN 'may impose a greater punishment' and FR 'peut ... infliger une peine plus sévère'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Faithfully states the power and transparently distinguishes the EN conviction/proof wording from the FR prior-inquiry wording.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Records s. 623 non-appearance trial, EN conviction/proof conditions, and FR prior-inquiry condition.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(4).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(4).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Exception edge to 727(1) anchored to 'whether or not the organization was notified' is accurate.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-2-ORG.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-727-5",
+      "provision": "727(5)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'This section does not apply to a person referred to in paragraph 745(b)' and FR 'Le présent article ne s’applique pas à une personne visée à l’alinéa 745b)' align identically."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'applicationGate' accurately classifies s. 727(5)'s exclusion of s. 727.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' fits an applicationGate addressing section-wide applicability.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Exact statement of s. 727(5).", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures the sole statutory trigger ('The person is referred to in s. 745(b).').", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 727(5).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 727(5).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Carries exception edges to all four encoded subsections 727(1)–(4) anchored to 'This section does not apply', matching docs/rule-shape.md.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "No in-slice defined terms appear in s. 727(5).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-728-VALID",
+      "provision": "728",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 728 align identically on validity of a single sentence across two or more indictment counts."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'definition' follows the docs/rule-shape.md convention for general statutory validity/status rules where no other RuleKind applies.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' matches kind 'definition' under docs/rule-shape.md.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures validity of a single sentence on a guilty verdict on two or more counts of an indictment if any count justifies it.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both passing one sentence on a guilty verdict for at least two indictment counts and at least one count justifying the sentence.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "Prose rule without typed formula; 'two or more' / 'at least two' is carried in statement and conditions.", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 728.", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No override words appear in s. 728.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Code s. 2 'indictment' and 'count' are named external gaps outside this slice.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729-1-ADMIT",
+      "provision": "729(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN uses 'accused' in para. (a) and 'offender' in para. (b), whereas FR uses 'délinquant' for both; statement explicitly notes this difference."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' accurately reflects 'is admissible in evidence' / 'est admissible en preuve'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court applying the certificate rule' accurately names the admissibility decision-maker.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures admissibility of an analyst's certificate on drug-possession/use probation or conditional-sentence breaches, subject to s. 729(3), and notes the EN/FR accused/offender vs délinquant phrasing.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both para. (a) and (b) proceeding limbs, apparent analyst signature and required statements, and s. 729(3) notice/copy prerequisites.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Empty overrides is correct: the s. 729(3) gate sits on CC-729-3, and 'in the absence of evidence to the contrary' (flagged by accounting.py T1) is a rebuttable evidentiary standard rather than an override.", "anchor": "" },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links CC-716-COURT even though neither EN nor FR s. 729(1) prints 'court' or 'tribunal' (unlike s. 729(6)), deriving the link solely from the encoded actor while sibling CC-729-1-PROOF omits CC-716-COURT.",
+          "anchor": "is admissible in evidence"
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729-1-PROOF",
+      "provision": "729(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "Shares s. 729(1) EN 'accused'/'offender' vs FR 'délinquant' framing; FR 'fait foi de son contenu' aligns with EN 'is proof of the statements contained in the certificate'."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'definition' follows the project's status-rule convention for evidentiary proof effect ('is proof of' / 'fait foi de').", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' follows docs/rule-shape.md for definition rules.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures proof of contents absent contrary evidence without proof of signature or official character.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both s. 729(1)(a)/(b) limbs, satisfaction of (1) and (3), and absence of evidence to the contrary.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Empty overrides is correct: accounting.py T1 flag on 'in the absence of evidence to the contrary' is an evidentiary condition, not an override.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-ACCUSED and CC-729-2 ('analyst').", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729-2",
+      "provision": "729(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN spells out 'person designated as an analyst under the CDSA or Cannabis Act' and FR cross-references 's'entend au sens de la [LRCDAS] ou de la Loi sur le cannabis'; verified against CDSA ss. 2/44 and Cannabis Act ss. 2/130 that both mean the same designated analysts."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'definition' matches 'In this section, analyst means' / 'Dans le présent article, analyste s’entend'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' matches docs/rule-shape.md for definition rules.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures both the 'For s. 729 only' section-scoped restriction and the dual CDSA / Cannabis Act designation.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729(2).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "No in-slice defined terms referenced inside s. 729(2).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729-3",
+      "provision": "729(3)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR 'dans un délai raisonnable avant le procès ou l’audience ... un préavis de son intention de produire le certificat et une copie de celui-ci' attaches 'reasonable time' to both notice and copy and specifies notice of intent, whereas EN says 'reasonable notice and a copy'; statement and conditions preserve both."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'applicationGate' accurately represents s. 729(3) gating admissibility under s. 729(1).", "anchor": "" },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encodes 'the party intending to produce the certificate' as actor, whereas 'No certificate shall be admitted in evidence unless' / 'Le certificat n’est recevable en preuve que si' binds the court deciding admissibility (or 'the Act' for an applicationGate), not the producing party who only satisfies the condition precedent if tendering a certificate.",
+          "anchor": "No certificate shall be admitted in evidence unless the party intending to produce it has, before the trial or hearing, as the case may be, given reasonable notice and a copy of the certificate to the party against whom it is to be produced"
+        },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the admissibility gate and explicitly notes FR's reasonable-period timing for both notice of intent and copy.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures reasonable notice of intent, copy delivery, and FR's reasonable-time modifier for both items prior to trial or hearing, matching the 'only if' framing of statement.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Carries an exception edge to 729(1) anchored to 'No certificate shall be admitted in evidence unless'.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Term 'analyst' does not appear in s. 729(3).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729-6",
+      "provision": "729(6)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729(6) align identically on requiring analyst attendance for cross-examination with leave of the court."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches 'may, with leave of the court, require' / 'peut, avec l’autorisation du tribunal, exiger'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the party against whom the certificate is produced' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the permission to require the analyst's attendance for cross-examination with leave.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both certificate production against the party and leave of the court.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729(6).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729(6).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729(6).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links both CC-716-COURT and CC-729-2 ('analyst').", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.1-1-ADMIT",
+      "provision": "729.1(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN uses 'accused' for probation and 'offender' for conditional sentence, whereas FR uses 'délinquant' throughout; statement explicitly records this."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches 'is admissible in evidence' / 'est admissible en preuve'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court applying the certificate rule' matches the admissibility decision-maker.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures admissibility of a bodily-substance analysis certificate subject to s. 729.1(3) and records the EN/FR accused/offender vs délinquant difference.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both probation and conditional-sentence abstinence conditions (drugs, alcohol, or any other intoxicating substance), certificate contents, and s. 729.1(3) notice/copy.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.1(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.1(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Empty overrides is correct: s. 729.1(3) gate sits on CC-729.1-3, and accounting.py T1 'in the absence of' is an evidentiary rebuttable presumption.", "anchor": "" },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links CC-716-COURT via encoded actor even though 'court'/'tribunal' does not appear in s. 729.1(1) text (omitted on sibling CC-729.1-1-PROOF). Properly links CC-729.1-2 (not s. 729-scoped CC-729-2), resolving accounting.py D1 false positive.",
+          "anchor": "is admissible in evidence"
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.1-1-PROOF",
+      "provision": "729.1(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "Shares s. 729.1(1) EN 'accused'/'offender' vs FR 'délinquant' phrasing; proof effect aligns identically."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'definition' follows the project's status-rule convention for statutory proof effect.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' matches docs/rule-shape.md.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures proof of contents absent contrary evidence without proof of signature or official character.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures abstinence breach proceedings, satisfaction of (1) and (3), and absence of evidence to the contrary.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.1(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.1(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Empty overrides is correct (adjudicates accounting.py T1 false positive).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-ACCUSED and CC-729.1-2 (properly excluding s. 729-scoped CC-729-2).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.1-2",
+      "provision": "729.1(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729.1(2), s. 320.11, s. 320.4, and S.C. 2018, c. 21, s. 38 align identically."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'definition' matches 'In this section, analyst has the same meaning as in section 320.11'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the Act' matches docs/rule-shape.md.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the s. 320.11 cross-reference, s. 320.4(b)(ii)/(c) Attorney General designation, and S.C. 2018, c. 21, s. 38 transitional saving (verified in C-46.xml RelatedOrNotInForce).", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.1(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.1(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-reference to s. 320.11 does not override anything.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-2-AG for 'Attorney General' invoked via s. 320.11 in statement; accounting.py D1 flag for CC-729-2 is a false positive because CC-729-2 is scoped to s. 729 only.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.1-3",
+      "provision": "729.1(3)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR 'un préavis raisonnable de son intention de produire le certificat' specifies notice of intent (unlike FR 729(3), FR 729.1(3) places 'raisonnable' on notice rather than 'délai'); conditions[0] records this."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'applicationGate' accurately classifies s. 729.1(3) gating s. 729.1(1) admissibility.", "anchor": "" },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encodes 'the party intending to produce the certificate' as actor, whereas 'No certificate shall be admitted in evidence unless' / 'Le certificat n’est recevable en preuve que si' binds the court deciding admissibility (or 'the Act' for an applicationGate), not the producing party.",
+          "anchor": "No certificate shall be admitted in evidence unless the party intending to produce it has, before the trial or hearing, as the case may be, given reasonable notice and a copy of the certificate to the party against whom it is to be produced"
+        },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the notice-of-intent and copy admissibility gate before trial or hearing without falsely importing s. 729(3) FR's 'délai raisonnable'.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures reasonable notice (noting FR notice-of-intent phrasing) and copy delivery before trial or hearing.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.1(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.1(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Exception edge to 729.1(1) anchored to 'No certificate shall be admitted in evidence unless' is accurate.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Term 'analyst' does not appear in s. 729.1(3).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.1-4",
+      "provision": "729.1(4)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729.1(4) align identically."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'permission' matches 'may, with leave of the court, require' / 'peut, avec l’autorisation du tribunal, exiger'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the party against whom the certificate is produced' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures permission to require the analyst's attendance for cross-examination with leave.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both production of the analyst's certificate against the party and grant of leave.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.1(4).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.1(4).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.1(4).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-729.1-2 (properly excluding CC-729-2; adjudicates accounting.py D1 false positive).", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-1",
+      "provision": "729.2(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729.2(1) align in qualifying dispositions, offences, protected persons, and condition carve-outs."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'may make an order prohibiting' / 'peut rendre une ordonnance lui interdisant'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the sentencing or discharging court' accurately captures 'the court that imposes a sentence on the offender or directs the discharge' / 'le tribunal'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures no-contact prohibition (including communication by any means) with identified victim, witness, or other person except under necessary specified conditions, noting s. 2 intimate partner.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures July 18, 2026 offence-date boundary (verified via C-46.xml inforce-start-date and RelatedOrNotInForce 2026, c. 19, ss. 96, 114), conviction or s. 730 conditional-probation discharge, all four offence branches, and person identification / condition exception.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(1).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(1).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Internal 'except in accordance with any conditions specified in the order' is an order-term carve-out captured in statement and conditions, not an inter-provision override.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT and CC-2-VICTIM; s. 2 'offender' and 'intimate partner' are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-2",
+      "provision": "729.2(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'for life or for any shorter duration that the court considers desirable' and FR 'perpétuelle ou pour la période que le tribunal juge souhaitable' align."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'may be for life or for any shorter duration that the court considers desirable'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states life or shorter desirable duration power.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Properly requires an order under s. 729.2(1) (inheriting the July 18, 2026 offence-date boundary).", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(2).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(2).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.2(2).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-3-APPEAR",
+      "provision": "729.2(3)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR 'peut, à tout moment, sur demande...' places 'at any time' ahead of the application and both powers, whereas EN attaches 'at any time' to 'require the offender to appear before it at any time'; statement explicitly records this."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'may ... require the offender to appear' / 'peut ... requérir le contrevenant de comparaître'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court of competent jurisdiction' matches EN and FR ('Le tribunal compétent').", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the appearance-order power and notes FR's placement of 'à tout moment'.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Accurately limits applicants to a person identified in the order or the prosecutor (excluding the offender) and requires s. 729.2(4) jurisdiction.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.2(3).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-3-VARY",
+      "provision": "729.2(3)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN attaches 'at any time' to the appearance power while FR attaches 'à tout moment' before both powers; statement explicitly records this."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'power' matches 'the court may vary the order' / 'peut ... modifier l’ordonnance'.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the court of competent jurisdiction' matches EN and FR.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures variation after hearing the parties if desirable due to changed circumstances after conditions were prescribed, plus the bilingual timing note.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures eligible applicant, s. 729.2(4) jurisdiction, hearing the parties, and opinion that variation is desirable due to changed circumstances after conditions were prescribed.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(3).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(3).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.2(3).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-4A",
+      "provision": "729.2(4)(a)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN frames s. 729.2(4) as a mandatory applicant duty ('The application shall be made to'), whereas FR frames it as a jurisdictional definition ('Le tribunal compétent est :')."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as 'duty' following EN 'The application shall be made to', whereas FR 'Le tribunal compétent est :' (matching both marginal notes 'Court of competent jurisdiction' / 'Tribunal compétent') frames s. 729.2(4) as a jurisdictional 'definition' defining 'court of competent jurisdiction' in s. 729.2(3).",
+          "anchor": "Le tribunal compétent est : a) si une ordonnance a été rendue en vertu du paragraphe (1), le tribunal qui a rendu l’ordonnance"
+        },
+        "actor": {
+          "verdict": "contestable",
+          "reason": "Actor 'the person applying to vary a civilian order' follows EN's applicant-duty syntax, whereas FR 'Le tribunal compétent est :' addresses the court/Act rather than imposing a norm on the applicant.",
+          "anchor": "Le tribunal compétent est :"
+        },
+        "statement": { "verdict": "ok", "reason": "Accurately states both the issuing court and same-province equivalent-jurisdiction fallback, and notes FR's competent-court framing.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures s. 729.2(1) order origin and inability-to-act fallback condition (with variation application context carried in actor).", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(4)(a).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(4)(a).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "Cross-reference to s. 729.2(1) does not override anything.", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-716-COURT ('the court' / 'le tribunal'); 'province' (I-21 s. 35) is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "Should s. 729.2(4)(a) be classified as kind='duty' (actor='the person applying to vary a civilian order') or kind='definition' (actor='the Act')?",
+          "readingA": "kind='duty' based on EN 'The application shall be made to (a) if an order was made under subsection (1), the court that made the order...'",
+          "readingB": "kind='definition' (defining 'court of competent jurisdiction' for s. 729.2(3)) based on FR 'Le tribunal compétent est : a)...' and marginal notes 'Court of competent jurisdiction' / 'Tribunal compétent'.",
+          "whatTurnsOnIt": "Rule classification and actor attribution in CaLaw/Rules/SentencingProofOrders.lean (and golden_military_venue on sibling 4B)."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-4B",
+      "provision": "729.2(4)(b)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN frames s. 729.2(4) as a mandatory applicant duty ('The application shall be made to'), whereas FR frames it as identifying the competent court ('Le tribunal compétent est :')."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as 'duty' following EN 'The application shall be made to', whereas FR 'Le tribunal compétent est :' frames s. 729.2(4)(b) as a jurisdictional 'definition' defining which court is competent when the Chief Military Judge lacks NDA s. 203.73(4) jurisdiction.",
+          "anchor": "Le tribunal compétent est :"
+        },
+        "actor": {
+          "verdict": "contestable",
+          "reason": "Actor 'the person applying to vary a military order' tracks EN's 'shall be made to' syntax, whereas FR 'Le tribunal compétent est :' specifies court competence ('the Act').",
+          "anchor": "Le tribunal compétent est :"
+        },
+        "statement": { "verdict": "ok", "reason": "Accurately states application to a superior court of criminal jurisdiction (noting Code s. 2 definition), the NDA ss. 203.73(1) and (4) conditions, and FR's competent-court framing.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures both NDA s. 203.73(1) order origin and lack of Chief Military Judge jurisdiction under NDA s. 203.73(4).", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts appear in s. 729.2(4)(b).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(4)(b).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "External reference to NDA ss. 203.73(1) and (4) is a jurisdictional condition, not an override.", "anchor": "" },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links CC-716-COURT (supportable via FR chapeau 'Le tribunal compétent est :'), whereas para. (4)(b) itself restricts venue to 'a superior court of criminal jurisdiction' / 'la cour supérieure de juridiction criminelle', which is a distinct Code s. 2 definition (outside this slice) rather than all s. 716 Part XXIII courts.",
+          "anchor": "a superior court of criminal jurisdiction"
+        }
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Code s. 2 definition of 'superior court of criminal jurisdiction' (cited in statement) and NDA ss. 130, 203.73(1)-(6) military route",
+          "whereItLives": "Criminal Code s. 2; National Defence Act ss. 130, 203.73; S.C. 2026, c. 19, ss. 171, 177",
+          "whichRuleFieldsItLimits": "CC-729.2-4B defLinks and conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should s. 729.2(4)(b) be classified as kind='duty' (actor='the person applying to vary a military order') or kind='definition' (actor='the Act'), and should CC-716-COURT be linked on (4)(b)?",
+          "readingA": "kind='duty' based on EN 'The application shall be made to ... (b) ... a superior court of criminal jurisdiction'; CC-716-COURT linked via FR chapeau 'Le tribunal compétent est :'.",
+          "readingB": "kind='definition' based on FR 'Le tribunal compétent est :'; para. (4)(b) uses Code s. 2 'superior court of criminal jurisdiction' rather than s. 716 'court'.",
+          "whatTurnsOnIt": "Rule kind (tested by golden_military_venue), actor attribution, and defLinks precision on CC-729.2-4B."
+        }
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-5A",
+      "provision": "729.2(5)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729.2(5)(a) align identically on indictable breach liability up to two years' imprisonment."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'penalty' matches indictable offence liability and maximum two-year imprisonment.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the person bound by the contact order' accurately identifies who can fail to comply with an s. 729.2(1) order (which prohibits 'the offender'), while conditions[0] preserves 'The person'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures indictable offence and two-year maximum imprisonment for failure to comply without lawful excuse.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures failure without lawful excuse to comply with an s. 729.2(1) order and proceeding by indictment.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "Prose rule without typed formula; 'two years' maximum is carried in statement.", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(5)(a).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.2(5)(a).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "No in-slice defined terms; 'person' (s. 2 / I-21 s. 35) is a named external gap.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    },
+    {
+      "rule": "CC-729.2-5B",
+      "provision": "729.2(5)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 729.2(5)(b) align identically on summary conviction offence liability."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Kind 'penalty' matches summary conviction offence liability.", "anchor": "" },
+        "actor": { "verdict": "ok", "reason": "Actor 'the person bound by the contact order' accurately identifies the person subject to the s. 729.2(1) order while conditions[0] preserves 'The person'.", "anchor": "" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures summary conviction liability for failure to comply without lawful excuse and properly marks the s. 787 general summary penalty as outside the slice.", "anchor": "" },
+        "conditions": { "verdict": "ok", "reason": "Captures failure without lawful excuse to comply with an s. 729.2(1) order and proceeding by summary conviction.", "anchor": "" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 729.2(5)(b) (s. 787 general penalty is outside the slice).", "anchor": "" },
+        "formula": { "verdict": "ok", "reason": "No numeric formula in s. 729.2(5)(b).", "anchor": "" },
+        "overrides": { "verdict": "ok", "reason": "No overrides in s. 729.2(5)(b).", "anchor": "" },
+        "defLinks": { "verdict": "ok", "reason": "No in-slice defined terms; 'person' and s. 787 general penalty are named external gaps.", "anchor": "" }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": []
+    }
+  ]
+}

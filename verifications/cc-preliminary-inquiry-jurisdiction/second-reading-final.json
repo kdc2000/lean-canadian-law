@@ -1,0 +1,44 @@
+{
+  "reviewer": {
+    "role": "independent blind second reader",
+    "modelFamilyVersion": "OpenAI Codex, GPT-6 Luna",
+    "date": "2026-12-17",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356, Criminal Code C-46 EN/FR, pit-date 2026-07-18; English SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; French SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"
+  },
+  "method": "Fresh isolated run received only the exact final draft JSON, the full English and French text of ss. 535, 536, 536.1 and 536.2, and docs/rule-shape.md.",
+  "draftSha256": "cdb7204dbb1de7a72d2f77d69d12431b78331b113097023b294cc1a2d359b16d",
+  "counts": {"right": 19, "wrong": 0, "contestable": 6, "missing": 0},
+  "summary": "All 25 rules were broadly faithful across legal fields; 0 definite material errors and 0 missing rules. Six valid but partial quote anchors were suggested for refinement; no correction was required.",
+  "verdicts": [
+    {"ruleId":"CC-535","verdict":"right"},
+    {"ruleId":"CC-535-OTHER","verdict":"right"},
+    {"ruleId":"CC-536-1","verdict":"right"},
+    {"ruleId":"CC-536-2","verdict":"contestable","finding":"The quote is the lead-in, while the separate oath segment carries the election options and deeming instruction. It is a valid substring; quoting the oath would support the statement more fully."},
+    {"ruleId":"CC-536-2.1","verdict":"contestable","finding":"The quote is the lead-in, while the separate oath segment carries the election options and deeming instruction. It is a valid substring; quoting the oath would support the statement more fully."},
+    {"ruleId":"CC-536-3","verdict":"contestable","finding":"The quote ends at the lead-in ‘and shall’; it is a valid substring but only partially supports the statement's branch outcomes."},
+    {"ruleId":"CC-536-4","verdict":"right"},
+    {"ruleId":"CC-536-4.1","verdict":"right"},
+    {"ruleId":"CC-536-4.11","verdict":"right"},
+    {"ruleId":"CC-536-4.12","verdict":"right"},
+    {"ruleId":"CC-536-4.2","verdict":"right"},
+    {"ruleId":"CC-536-4.3","verdict":"right"},
+    {"ruleId":"CC-536-5","verdict":"right"},
+    {"ruleId":"CC-536.1-1","verdict":"right"},
+    {"ruleId":"CC-536.1-2","verdict":"contestable","finding":"The quote is the lead-in, while the separate oath segment carries the election options and deeming instruction. It is a valid substring; quoting the oath would support the statement more fully."},
+    {"ruleId":"CC-536.1-2.1","verdict":"contestable","finding":"The quote is the lead-in, while the separate oath segment carries the election options and deeming instruction. It is a valid substring; quoting the oath would support the statement more fully."},
+    {"ruleId":"CC-536.1-3","verdict":"right"},
+    {"ruleId":"CC-536.1-4","verdict":"right"},
+    {"ruleId":"CC-536.1-4.01","verdict":"right"},
+    {"ruleId":"CC-536.1-4.02","verdict":"right"},
+    {"ruleId":"CC-536.1-4.1","verdict":"right"},
+    {"ruleId":"CC-536.1-4.2","verdict":"contestable","finding":"The quote is the introductory request condition, not one of the operative branches. The statement correctly includes the actual and deemed jury election route; a branch quote would support it more fully."},
+    {"ruleId":"CC-536.1-5","verdict":"right"},
+    {"ruleId":"CC-536.1-6","verdict":"right"},
+    {"ruleId":"CC-536.2","verdict":"right"}
+  ],
+  "electionReadQualifier": "All four election conditions state that the information has been read to the accused, consistent with English and French text.",
+  "limitations": [
+    "The reader did not receive Steward review notes or prior verification records.",
+    "The reader did not inspect repository state, external cross-references, or transition facts."
+  ]
+}

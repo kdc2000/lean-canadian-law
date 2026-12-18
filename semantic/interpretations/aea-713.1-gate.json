@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-aea-713.1-gate-v1",
+  "provision": "Criminal Code 713.1",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:713.1",
+      "language": "en",
+      "text": "Evidence not excluded713.1Evidence taken by a commissioner appointed under section 712 shall not be excluded by reason only that it would have been taken differently in Canada, provided that the process used to take the evidence is consistent with the law of the country where it was taken and that the process used to take the evidence was not contrary to the principles of fundamental justice.1994, c. 44, s. 76",
+      "sha256": "8884eb08b6ba6997909d914e9545d66f850dddd02c9fbc6c14ec540ea2e53402"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:713.1",
+      "language": "fr",
+      "text": "Admission de la preuve recueillie713.1La preuve recueillie par un commissaire nommé sous le régime de l’article 712 ne peut être écartée pour le motif que la procédure suivie était différente de celle suivie au Canada si cette procédure est conforme, d’une part, au droit en vigueur dans le pays où elle a été recueillie et, d’autre part, aux principes de justice fondamentale.1994, ch. 44, art. 76",
+      "sha256": "1690b3ea2c58dc89ed54493dec862b02c89e0eaad6977fc97999f2b7147665a1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Evidence taken by a commissioner appointed under s. 712 shall not be excluded by reason only that it would have been taken differently in Canada, provided that the process used to take the evidence is consistent with the law of the country where it was taken and not contrary to the principles of fundamental justice.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 713.1 (AEA-713.1). Declared findings for saving before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Evidence was taken by a commissioner appointed under section 712",
+    "p2 = Process used to take the evidence is consistent with the law of the country where it was taken",
+    "p3 = Process used to take the evidence was not contrary to the principles of fundamental justice"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

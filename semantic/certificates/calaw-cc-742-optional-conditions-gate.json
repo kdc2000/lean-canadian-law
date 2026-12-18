@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-742-optional-conditions-gate",
+  "declaration": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate",
+  "module": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "3905d94d60945004a0b8f7ab4edfe50232930e4781cc55fa1905c3952eb44491",
+    "interpretation_sha256": "2202c9bd7a936e1859458fa6095e77deb7691ddbfa63f06fbea1254455ccd011",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "ef56dd479545641b98d0e7f48fa5f65d248ffa7d74ccf6d3fdc1dc9ca9554208"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-742-optional-conditions-gate",
+    "declaration": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate",
+    "theorem": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "8c16e3f69c9ec4ac982fbc37af7b67ef637df7734242458924d6e503b8bbb1a3",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings), (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-742-optional-conditions-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning",
+    "declaration": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:742",
+        "revision": "855cdfc",
+        "sha256": "2956ee9c964cbf69f123c13169e7380dd271d9545b5b9844517e88d8bf9bb391",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:742",
+        "revision": "855cdfc",
+        "sha256": "30b7b62ed183d1049c7dff2b965c48ac943dfe2068dd8920bd32f0009b6ddb43",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-742-optional-conditions-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.Findings",
+      "proposition": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.reference x",
+      "target": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "conditionalSentence": "x.hasConditionalSentence = true",
+      "condition742_3_2": "x.hasCondition742_3_2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcConditionalSentenceEligibilityMeaning.CC_742_OPTIONAL_CONDITIONS.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 742 (CC-742-OPTIONAL-CONDITIONS). Declared findings for definition before overrides. Test: conditionalSentence&condition742_3_2."
+  },
+  "envelope_id": "c55eaca85cbb0b1b71358492603666a4086e52626f36bb66c5974743560998ae"
+}

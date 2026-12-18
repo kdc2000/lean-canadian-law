@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-720-2-gate-v1",
+  "provision": "Criminal Code 720(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:720(2)",
+      "language": "en",
+      "text": "Court-supervised programs(2)The court may, with the consent of the Attorney General and the offender and after considering the interests of justice and of any victim of the offence, delay sentencing to enable the offender to participate in, under the supervision of the court,(a)a treatment program approved by the province, such as an addiction treatment program or a domestic violence counselling program; or(b)a restorative justice process, as defined in section 715.44, approved by the province.",
+      "sha256": "410eb112df1d41bc0ad8f091c6ef570eee979dd73e98e5b5d921b74771c1afec"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:720(2)",
+      "language": "fr",
+      "text": "Report(2)Le tribunal peut, en tenant compte de l’intérêt de la justice et de toute victime de l’infraction, et si le procureur général et le délinquant y consentent, reporter la détermination de la peine pour permettre au délinquant de participer, sous la surveillance du tribunal :a)à un programme de traitement agréé par la province, tel un programme de traitement de la toxicomanie ou un programme d’aide en matière de violence conjugale;b)à un processus de justice réparatrice, au sens de l’article 715.44, agréé par la province.",
+      "sha256": "6e9b89396621f798db986b13cdeb28e63f11fb5251d5569fbe0a1d8f287a6913"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "With both consents and after considering the interests of justice and of any victim, the court may delay sentencing so the offender can participate under court supervision in a provincially approved treatment program, such as addiction treatment or domestic violence counselling, or in a provincially approved restorative justice process. The s. 2 offender and s. 715.44 restorative justice process definitions are outside this slice. This version applies from July 18, 2026, including to any matter or proceeding ongoing on that day under S.C. 2026, c. 19, s. 111(2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 720(2) (CC-720-2). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Attorney General and the offender consent.",
+    "p2 = The court considers the interests of justice and of any victim of the offence.",
+    "p3 = The delay enables court-supervised participation in either a provincially approved treatment program or a provincially approved restorative justice process as defined in s. 715.44."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

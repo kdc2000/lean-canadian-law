@@ -25,6 +25,7 @@ let failPageTwo = false;
 const ok = data => ({ ok: true, status: 200, json: async () => data });
 globalThis.fetch = async url => {
   const path = url.slice(repo.length);
+  if (path.startsWith("/commits?")) return ok(commitHistory);
   if (path.startsWith("/issues/comments?")) {
     const params = new URL(url).searchParams;
     assert.equal(params.get("per_page"), "100");
@@ -42,7 +43,7 @@ globalThis.fetch = async url => {
 };
 
 const dir = mkdtempSync(join(tmpdir(), "site-comments-"));
-const generator = fixture(dir);
+const { generator, commitHistory } = fixture(dir);
 const out = join(dir, "data.json");
 process.argv[2] = out;
 try {

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-429-2-gate-v1",
+  "provision": "Criminal Code 429(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:429(2)",
+      "language": "en",
+      "text": "Colour of right(2)A person shall not be convicted of an offence under sections 430 to 446 if they act with legal justification or excuse or colour of right.",
+      "sha256": "55dc4a6d331faeda63e274f2e2b154e518a0c7248b0e0063813da08808c51a34"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:429(2)",
+      "language": "fr",
+      "text": "Apparence de droit(2)Nul ne peut être déclaré coupable d’une infraction visée aux articles 430 à 446 s’il a agi soit avec une justification, soit avec une excuse légale, soit avec apparence de droit.",
+      "sha256": "524c2530aaf5cc691e2c5534582b64b8e369fd8d6e31015433f6ef433560c3fc"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Do not convict a person of an offence under sections 430 to 446 if they acted with legal justification, legal excuse or colour of right. Sections 447 and 447.1 lie outside that statutory range.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 429(2) (CC-429-2). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The alleged offence is under sections 430 to 446.",
+    "p2 = The person acted with legal justification, legal excuse or colour of right."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

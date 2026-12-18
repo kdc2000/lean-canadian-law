@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-342.01-1-a-gate-v1",
+  "provision": "Criminal Code 342.01(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:342.01(1)",
+      "language": "en",
+      "text": "(1)Every person is guilty of an indictable offence and liable to imprisonment for a term of not more than 10 years, or is guilty of an offence punishable on summary conviction, who, without lawful justification or excuse, makes, repairs, buys, sells, exports from Canada, imports into Canada or possesses any instrument, device, apparatus, material or thing that they know has been used or know is adapted or intended for use(a)in the copying of credit card data for use in the commission of an offence under subsection 342(3); or(b)in the forging or falsifying of credit cards.",
+      "sha256": "ed86abce456e2e6a684b4308f0e7952f9ff51d671bfcfd5bcd0062c3e03b74df"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:342.01(1)",
+      "language": "fr",
+      "text": "(1)Est coupable soit d’un acte criminel passible d’un emprisonnement maximal de dix ans, soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire quiconque, sans justification ou excuse légitime, fabrique, répare, achète, vend, exporte du Canada, importe au Canada ou a en sa possession quelque instrument, dispositif, appareil, matière ou chose qu’il sait utilisé, modifié ou destiné à l’une ou l’autre des fins suivantes :a)copier des données relatives à une carte de crédit devant servir à la commission d’une infraction visée au paragraphe 342(3);b)falsifier des cartes de crédit ou en fabriquer des fausses.",
+      "sha256": "1b6e40ecdac63004dfe554b464128abf1ea345328e75d3d809a10609d8a8f038"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who, without lawful justification or excuse, makes, repairs, buys, sells, exports from Canada, imports into Canada or possesses any instrument, device, apparatus, material or thing that they know has been used, or know is adapted or intended, for use in copying credit card data for use in the commission of an offence under s. 342(3) commits a hybrid offence: on indictment, imprisonment for a term of not more than 10 years, or on summary conviction.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 342.01(1)(a) (CC-342.01-1-a). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person makes, repairs, buys, sells, exports from Canada, imports into Canada or possesses an instrument, device, apparatus, material or thing",
+    "p2 = the person knows it has been used, or knows it is adapted or intended, for use in the copying of credit card data for use in the commission of an offence under s. 342(3)",
+    "p3 = the person has no lawful justification or excuse"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

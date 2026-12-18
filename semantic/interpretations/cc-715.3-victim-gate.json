@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.3-victim-gate-v1",
+  "provision": "Criminal Code 715.3",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.3",
+      "language": "en",
+      "text": "Definitions715.3(1)The following definitions apply in this Part.court means a superior court of criminal jurisdiction but does not include a court of appeal. (tribunal)offence means any offence listed in the schedule to this Part. (infraction)organization has the same meaning as in section 2 but does not include a public body, trade union or municipality. (organisation)remediation agreement means an agreement, between an organization accused of having committed an offence and a prosecutor, to stay any proceedings related to that offence if the organization complies with the terms of the agreement. (accord de réparation)victim has the same meaning as in section 2 but, with respect to an offence under section 3 or 4 of the Corruption of Foreign Public Officials Act, it includes any person outside Canada. (victime)Acting on victim’s behalf(2)For the purposes of this Part, a third party not referred to in section 2.2 may also act on a victim’s behalf when authorized to do so by the court, if the victim requests it or the prosecutor deems it appropriate.2018, c. 12, s. 404",
+      "sha256": "366abc2e1a4dcc97e22635f1a0aa2141fd681ff052bc5a2029f26ee7772d1101"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.3",
+      "language": "fr",
+      "text": "Définitions715.3(1)Les définitions qui suivent s’appliquent à la présente partie.accord de réparation Accord entre une organisation accusée d’avoir perpétré une infraction et le poursuivant dans le cadre duquel les poursuites relatives à cette infraction sont suspendues pourvu que l’organisation se conforme aux conditions de l’accord. (remediation agreement)infraction Toute infraction mentionnée à l’annexe de la présente partie. (offence)organisation S’entend au sens de l’article 2, exception faite des corps constitués, des syndicats professionnels et des municipalités. (organization)tribunal Une cour supérieure de juridiction criminelle, à l’exception de toute cour d’appel. (court)victime S’entend au sens de l’article 2, mais, à l’égard d’une infraction visée aux articles 3 ou 4 de la Loi sur la corruption d’agents publics étrangers, vise notamment une personne qui se trouve à l’étranger. (victim)Agir pour le compte de la victime(2)Pour l’application de la présente partie, une tierce partie non visée à l’article 2.2 peut aussi agir, avec l’autorisation du tribunal, pour le compte de la victime, si celle-ci le demande ou le poursuivant l’estime indiqué.2018, ch. 12, art. 404",
+      "sha256": "64717d41e5d816c0843074b75635d4c4a8d49952e9aa4814601a47ebcca012d2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For this Part, victim has the same meaning as in section 2 but, for an offence under section 3 or 4 of the Corruption of Foreign Public Officials Act, includes any person outside Canada.",
+    "formal_gate": "(victimUnderTwo|(outsideCanada&corruptionOffenceThreeOrFour))",
+    "scope": "Criminal Code 715.3 (CC-715.3-VICTIM). Declared findings for definition before overrides. Test: (victimUnderTwo|(outsideCanada&corruptionOffenceThreeOrFour))."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-722.2-4-gate-v1",
+  "provision": "Criminal Code 722.2(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:722.2(4)",
+      "language": "en",
+      "text": "Conditions of exclusion(4)The individual making the statement shall not present it outside the court room unless arrangements are made for the offender and the judge or justice to watch the presentation by means of closed-circuit television or videoconference and the offender is permitted to communicate with counsel while watching the presentation.",
+      "sha256": "205039279e72cbd67734c2c1d92ce25c4f745fdb82fa3be61fba3b0a3f2bae80"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:722.2(4)",
+      "language": "fr",
+      "text": "Conditions de l’exclusion(4)Le particulier ne peut présenter la déclaration à l’extérieur de la salle d’audience que si la possibilité est donnée au délinquant ainsi qu’au juge ou au juge de paix d’assister à la présentation de la déclaration par télévision en circuit fermé ou par vidéoconférence et que si le délinquant peut communiquer avec son avocat pendant la présentation.",
+      "sha256": "9816d3e5466054166f73f2b2f4db4e633ccf1c24a4be6171f4836b60195ca616"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Outside-room presentation is permitted only if the offender and the judge or justice can watch by closed-circuit television or videoconference and the offender is permitted to communicate with their counsel while watching. The French text ties that permission to the presentation.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 722.2(4) (CC-722.2-4). Declared findings for applicationGate before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The presentation is outside the courtroom.",
+    "p2 = Arrangements allow both the offender and the judge or justice to watch by closed-circuit television or videoconference.",
+    "p3 = The offender is permitted to communicate with their counsel while watching (French: during the presentation)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Outside-room presentation is permitted only if the offender and the judge or justice can watch by closed-circuit television or videoconference and the offender is permitted to communicate with their counsel while watching. The French text ties that permission to the presentation."
+  ],
+  "authorities": []
+}

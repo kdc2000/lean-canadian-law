@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-732.1-3-b-gate",
+  "declaration": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate",
+  "module": "CaLaw.Semantics.ProbationConditionsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "934171db3b898a3dddb7f2303e7df646e1e1d8795447dcf86a390424228d73ac",
+    "interpretation_sha256": "1c77f46bf331cdc5153eb61c06dc4ea43d0ac77c1d63550e16c14f969159aa81",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b0a006d9cafc5b19b218b743b637bcd62d97ceb9d9631c47c98e57ec1b81a228"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-732.1-3-b-gate",
+    "declaration": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate",
+    "theorem": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "45f473c344f45855cba8abccf9e5c1b008b14945cfee6b85954f9a1c5aac2d7a",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings), (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x) ↔ (CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-732.1-3-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ProbationConditionsMeaning",
+    "declaration": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:732.1(3)",
+        "revision": "855cdfc",
+        "sha256": "b6b9e9f6af61d8be24e99a85837ee53a0bb851ad8810202ba2d63b887a3187f1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:732.1(3)",
+        "revision": "855cdfc",
+        "sha256": "557bfa631dae538d7dd597f7fa248b051e62cbbc49fb6046e3f3c1609665a88d",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-732.1-3-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.Findings",
+      "proposition": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.reference x",
+      "target": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ProbationConditionsMeaning.r_CC_732_1_3_B.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 732.1(3)(b) (CC-732.1-3-B). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "envelope_id": "f001a588562274854470dc476b177d602649f0afaa50c0e9a83359cd36b85b48"
+}

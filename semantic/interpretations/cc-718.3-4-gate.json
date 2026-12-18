@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-718.3-4-gate-v1",
+  "provision": "Criminal Code 718.3(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:718.3(4)",
+      "language": "en",
+      "text": "Cumulative punishments(4)The court that sentences an accused shall consider directing(a)that the term of imprisonment that it imposes be served consecutively to a sentence of imprisonment to which the accused is subject at the time of sentencing; and(b)that the terms of imprisonment that it imposes at the same time for more than one offence be served consecutively, including when(i)the offences do not arise out of the same event or series of events,(ii)one of the offences was committed while the accused was on judicial interim release, including pending the determination of an appeal,(iii)one of the offences was committed while the accused was fleeing from a peace officer, or(iv)one of the offences was committed with the use of violence, threats or attempts of violence against another person and the accused has been convicted, within the previous five years, of one or more such offences.",
+      "sha256": "2ee6c9a5c5e7515254477f64004b6a04e1e3e178931ded84797388cc01ec9a83"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:718.3(4)",
+      "language": "fr",
+      "text": "Peines cumulatives(4)Le tribunal envisage d’ordonner :a)que la période d’emprisonnement qu’il inflige à l’accusé soit purgée consécutivement à toute autre peine d’emprisonnement à laquelle celui-ci est assujetti;b)que les périodes d’emprisonnement qu’il inflige à l’accusé au même moment pour diverses infractions soient purgées consécutivement, notamment lorsque :(i)les infractions ne découlent pas des mêmes faits,(ii)l’une des infractions a été commise alors que l’accusé était en liberté provisoire par voie judiciaire, notamment dans l’attente de l’issue d’un appel,(iii)l’une des infractions a été commise alors que l’accusé fuyait devant un agent de la paix,(iv)l’une des infractions a été perpétrée avec usage, tentative ou menace de violence contre autrui par un accusé qui, au cours des cinq années précédentes, a été condamné pour une ou plusieurs infractions de cette nature.",
+      "sha256": "b3a669d1c8f13e4dc5f40ff2859afdbf90aaf0634959be21c7b45baa6549b9ac"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court that sentences an accused shall consider directing that the term of imprisonment that it imposes be served consecutively to a sentence of imprisonment to which the accused is subject at the time of sentencing, and that the terms of imprisonment that it imposes at the same time for more than one offence be served consecutively, including when the offences do not arise out of the same event or series of events, one of the offences was committed while the accused was on judicial interim release (including pending the determination of an appeal), one of the offences was committed while the accused was fleeing from a peace officer, or one of the offences was committed with the use of violence, threats or attempts of violence against another person and the accused has been convicted, within the previous five years, of one or more such offences. External gap: 'peace officer' (s. 2) is not encoded in this slice. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 718.3(4) (CC-718.3-4). Declared findings for duty before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Either (a) the court imposes a term of imprisonment and the accused is already subject to an imprisonment sentence at sentencing, or (b) the court imposes terms of imprisonment at the same time for more than one offence"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

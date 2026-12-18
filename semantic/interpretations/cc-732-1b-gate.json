@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-732-1b-gate-v1",
+  "provision": "Criminal Code 732(1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732(1)",
+      "language": "en",
+      "text": "(1)Where the court imposes a sentence of imprisonment of ninety days or less on an offender convicted of an offence, whether in default of payment of a fine or otherwise, the court may, having regard to the age and character of the offender, the nature of the offence and the circumstances surrounding its commission, and the availability of appropriate accommodation to ensure compliance with the sentence, order(a)that the sentence be served intermittently at such times as are specified in the order; and(b)that the offender comply with the conditions prescribed in a probation order when not in confinement during the period that the sentence is being served and, if the court so orders, on release from prison after completing the intermittent sentence.",
+      "sha256": "68a9d3f2498f6e2b1ab8e8627aa864e695d9ed20c8abfe669f6237a5f0d9c252"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal qui déclare le délinquant coupable d’une infraction et le condamne à un emprisonnement maximal de quatre-vingt-dix jours pour défaut de paiement d’une amende ou pour un autre motif, peut, compte tenu de l’âge et de la réputation du délinquant, de la nature de l’infraction, des circonstances dans lesquelles elle a été commise et de la disponibilité d’un établissement adéquat pour purger la peine, ordonner :a)que la peine soit purgée de façon discontinue aux moments prévus par l’ordonnance;b)au délinquant de se conformer aux conditions prévues par l’ordonnance pendant toute période où il purge sa peine hors de la prison et de s’y conformer dès sa sortie de prison.",
+      "sha256": "0717e6fbf48d6862041873112d2bfbd616395dabcb62fd84a4cc88788b08486a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may require the offender to comply with the conditions in a probation order during periods outside confinement while the intermittent sentence is being served. The English also allows compliance on release after completion if the court so orders. The French refers to the conditions in the order without repeating ‘probation’ and requires compliance on leaving prison without the express English qualification. The order terminology and disputed post-completion cases remain bilingual gaps.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 732(1)(b) (CC-732-1B). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court imposes imprisonment of at most ninety days on an offender convicted of an offence, whether for fine default or otherwise.",
+    "p2 = The court has regard to the age and character of the offender, the nature of the offence, the circumstances of its commission and the availability of appropriate accommodation. The French uses réputation for character, describes accommodation suitable for serving the sentence, and expressly describes the court as the one that convicts and sentences.",
+    "p3 = Two alternatives govern the timing. The interim limb applies when the offender is outside confinement during service. The English post-completion limb applies on release after completion if the court orders compliance. The French adds compliance on leaving prison without that express qualification; disputed post-completion cases are withheld."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The court may require the offender to comply with the conditions in a probation order during periods outside confinement while the intermittent sentence is being served. The English also allows compliance on release after completion if the court so orders. The French refers to the conditions in the order without repeating ‘probation’ and requires compliance on leaving prison without the express English qualification. The order terminology and disputed post-completion cases remain bilingual gaps."
+  ],
+  "authorities": []
+}

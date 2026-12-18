@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-770-3-gate",
+  "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate",
+  "module": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "be16c354996df253163c3c94d938d76336c2e9c2f9de4f598e14ed01daf83621",
+    "interpretation_sha256": "dbd85fea93fa8c28e0e74c147f5e9fd589a6f9d90623c7845e796ddbc33ced94",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "031bd8905b19fcc0556a319724417e783c3a50930462df68a69e54ea82d60810"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-770-3-gate",
+    "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate",
+    "theorem": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "15c173958236627fc048fd0f4dac996be9f8ab87dbc0b40425a441923293f5f4",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-770-3-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning",
+    "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:770(3)",
+        "revision": "855cdfc",
+        "sha256": "44db5f049335793a13f31ea55790b39254f09446a9c707a641fce81ba74dba08",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:770(3)",
+        "revision": "855cdfc",
+        "sha256": "0fc2807f0da0cbb0508c3ec34766e37e5e77cc985bd88b29854098916eedcaa4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-770-3-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.Findings",
+      "proposition": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.reference x",
+      "target": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_770_3.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 770(3) (CC-770-3). Declared findings for definition before overrides. Test: p1."
+  },
+  "envelope_id": "822d33f491fd699465f45c4539d2c84b6d1703b61f08512e5d199fe6e6044e7c"
+}

@@ -1,0 +1,42 @@
+{
+  "run": {
+    "block": "cc-attendance-process-b",
+    "layer": "adversarial",
+    "status": "refused-source-version-mismatch",
+    "reviewerRole": "Layer 5 adversarial bilingual EN/FR reviewer",
+    "modelFamily": "OpenAI Codex",
+    "modelVersion": "gpt-6-luna",
+    "date": "2026-12-16",
+    "targetJurisdiction": "Federal (Canada)",
+    "sourceVersionExpected": "Criminal Code (C-46), C-46.xml (EN & FR), lims:pit-date 2026-10-29 (as recorded in docs/rules-blocks.json)",
+    "sourceVersionInspected": "justicecanada/laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; EN and FR C-46.xml both report lims:pit-date 2026-07-18 and lims:current-date 2026-07-21",
+    "sourceDigests": {
+      "english": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+      "french": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"
+    },
+    "sourceCommitMatchesRepositoryPin": true,
+    "judgment": "No rule-field verdicts issued. docs/lawyer-agent.md procedure 1 requires refusing the run when the packet source version does not match the block record. Exact repository commit matches docs/source-commit.txt, but the recorded point-in-time date does not match either source XML root.",
+    "rulesJudged": [],
+    "fieldsJudged": [],
+    "gapCalls": [],
+    "escalations": [],
+    "guidanceNotes": [],
+    "notChecked": [
+      "All 25 rules and all eight fields: substantive field-by-field judgments withheld due to source-version mismatch",
+      "French version shared-meaning (R. v. Daoust) adjudication at rule level",
+      "Case law",
+      "Criminal Code Part XXVIII Forms 10.1, 17, 18, 25, 29.1, and 38",
+      "Provisions outside ss. 704-708.1",
+      "Guidance divergence",
+      "Versions after the pinned source commit"
+    ],
+    "mechanicalChecks": {
+      "ruleGeneratorLayer0": "pass: 25 rules; all quote, override-word, section, and defLink checks pass against checked-out EN source",
+      "golden": "pass: every golden expectation reproduced",
+      "counts": "pass: counts.json agrees with every recountable CSV",
+      "accounting": "pass: 25 rules, 0 unaccounted items (checked-out EN source)",
+      "comparators": "not-applicable: 0 formula rules",
+      "boundary": "not-applicable: prose-only rules; no typed formulas"
+    }
+  }
+}

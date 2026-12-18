@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-241-7-pharm-gate",
+  "declaration": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate",
+  "module": "CaLaw.Semantics.MaidSuicideOrgansMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "970ca3536339e9d7a2a1c6e0d521948dececf3ce24572fbbf64abc360706223e",
+    "interpretation_sha256": "da2fcb728cefc18d3aad9d5a989b97ba352c6ecc2e92eeaa1e9d7e4463eef083",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b0e9bbfab4c65cb063974bd1267f0f818cb9d2345260fad13276a5f6690cb5eb"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-241-7-pharm-gate",
+    "declaration": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate",
+    "theorem": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "c9b4081fcf0f15b1da0fee2e7447acdb07786794bbb07cd2f5348a2893161367",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings), (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x) ↔ (CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-241-7-pharm-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.MaidSuicideOrgansMeaning",
+    "declaration": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:241(7)",
+        "revision": "855cdfc",
+        "sha256": "5c734dcd06b682332ccc2f85714dae3d1e7ec292e76eb689ae71727450d48408",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:241(7)",
+        "revision": "855cdfc",
+        "sha256": "56dfa78c1e0c14d33b2a961d825e27e87f849ca25892426b088aa36ce615a9ce",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-241-7-pharm-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.Findings",
+      "proposition": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.reference x",
+      "target": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "section241": "x.hasSection241 = true",
+      "pharmacistWithin241_1": "x.hasPharmacistWithin241_1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.MaidSuicideOrgansMeaning.CC_241_7_PHARM.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 241(7) (CC-241-7-PHARM). Declared findings for definition before overrides. Test: section241&pharmacistWithin241_1."
+  },
+  "envelope_id": "ffd6d1c9742788c98f44cabe18e8574403b28fdebd069468a79714bebbbdde2e"
+}

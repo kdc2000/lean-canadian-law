@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-744-receipt-gate",
+  "declaration": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate",
+  "module": "CaLaw.Semantics.CustodySentenceCalculationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "496f165afd624db7edac01047ec677c3fcd253df49fcba3f4da9eb3a42d2a2b8",
+    "interpretation_sha256": "c4aa0c4c440c28f424e5a7152c069b5256f10110ebbf63e92e3dd95a620c46f4",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "5b8113937767c14a95643b35c5c5f106e53b89ff7f40a4176eba6a6afae89427"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-744-receipt-gate",
+    "declaration": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate",
+    "theorem": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "1e061fbecf33debad24ce4266e1e0b9fc757b752acc647d81098c07c15bf0b1d",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings), (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x) ↔ (CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-744-receipt-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CustodySentenceCalculationMeaning",
+    "declaration": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:744",
+        "revision": "855cdfc",
+        "sha256": "e50cc1a635ed481062f79ab98e705e24140d37f0e649519562dbbdce28b81996",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:744",
+        "revision": "855cdfc",
+        "sha256": "886c519460e8deaa6979dd3cc3f7811c199fa23a8d5855f1a78d3053e6816cdc",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-744-receipt-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.Findings",
+      "proposition": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.reference x",
+      "target": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CustodySentenceCalculationMeaning.CC_744_RECEIPT.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 744 (CC-744-RECEIPT). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "5a529f107fc562afec0ecfa2b2b599168f2d7714510155caa6b50a4247da3bc7"
+}

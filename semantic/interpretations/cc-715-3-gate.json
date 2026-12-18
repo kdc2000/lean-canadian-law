@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-715-3-gate-v1",
+  "provision": "Criminal Code 715(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715(3)",
+      "language": "en",
+      "text": "Absconding accused deemed present(3)For the purposes of this section, where evidence was taken at a previous trial or preliminary hearing or other proceeding in respect of an accused in the absence of the accused, who was absent by reason of having absconded, the accused is deemed to have been present during the taking of the evidence and to have had full opportunity to cross-examine the witness.",
+      "sha256": "ed392e5b4dcfbd51e68902db5d59af5f8563a67a765d28052ec26caed0a34f28"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715(3)",
+      "language": "fr",
+      "text": "Accusé réputé présent(3)Pour l’application du présent article, lorsque la preuve a été recueillie lors d’un procès antérieur, d’une enquête préliminaire ou de toute autre procédure à l’égard de l’accusé, en son absence parce qu’il s’est esquivé, ce dernier est réputé avoir été présent et avoir eu l’occasion voulue de contre-interroger le témoin.",
+      "sha256": "09d9250c0b51249359d59469011f63ed10f0f9a732a85a104a78a211d487c256"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For section 715, deem the absconding accused both present during the taking of the evidence and to have had a full opportunity to cross-examine the witness.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 715(3) (CC-715-3). Declared findings for definition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused absconded and was therefore absent when evidence was taken at a previous trial, preliminary hearing or other proceeding in respect of the accused."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

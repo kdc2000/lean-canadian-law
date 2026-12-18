@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-327-3-gate-v1",
+  "provision": "Criminal Code 327(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:327(3)",
+      "language": "en",
+      "text": "Limitation(3)No order for forfeiture is to be made in respect of telecommunication facilities or equipment by means of which an offence under subsection (1) is committed if they are owned by a person engaged in providing a telecommunication service to the public or form part of such a person’s telecommunication service or system and that person is not a party to the offence.",
+      "sha256": "ae4497bf4c631110eb1ab4ec862e42c364a9a22192f4f547259b6dea949a04e9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:327(3)",
+      "language": "fr",
+      "text": "Restriction(3)Aucune ordonnance de confiscation ne peut être rendue relativement à des installations ou du matériel de télécommunication qui sont la propriété d’une personne fournissant au public un service de télécommunication, ou qui font partie du service ou réseau de télécommunication d’une telle personne, et au moyen desquels une infraction prévue au paragraphe (1) a été commise, si cette personne n’était pas partie à l’infraction.",
+      "sha256": "ebf74de91e7ea032b50d960f0adeff3e0d05afdd925e07a5d11a171a4c91ce77"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court cannot order forfeiture of the facilities or equipment used to commit a subsection (1) offence if they are owned by a person providing telecommunications service to the public or form part of that provider’s service or system. In either case the provider must not be a party to the offence.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 327(3) (CC-327-3). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The subsection (1) offence was committed by means of the facilities or equipment.",
+    "p2 = A person providing a telecommunication service to the public owns them or they form part of that provider’s service or system.",
+    "p3 = That provider was not a party to the offence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

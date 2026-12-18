@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-215-4-b-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+  "module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcDnCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "3997af7655911f39380773c84d885c8190775c84be8d5a498fdea5452f2f4a54",
+    "interpretation_sha256": "4ce805e8fb756e1cc527f3891097bc0341630f6904f2bb7aa0676d49d1e672e7",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "141739d414da4b1f47d2b417552e3afd9c715fb3f311a2c98b575b240f874cc9"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-215-4-b-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+    "theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "0456ac3ced299b7b38e0d91dd50d8bef7aaa8a4a753ab9725e23db6aac462a37",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-215-4-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:215(4)",
+        "revision": "855cdfc",
+        "sha256": "f7da0b5a1b68e609c1f379ceae59a6d2b6136eef08bf9b0b33e8fdde9fd31308",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:215(4)",
+        "revision": "855cdfc",
+        "sha256": "e570b68132899036380ee54e4f421cd2c793d800a6ef06bbef28509e8ed58358",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-215-4-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcDnCase",
+      "proposition": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.reference x",
+      "target": "CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_215_4_b x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "proceedingsUnderS215": "x.facts.contains .proceedingsUnderS215 = true",
+      "evidenceRecognizedChild": "x.facts.contains .evidenceRecognizedChild = true",
+      "evidenceToTheContrary": "x.facts.contains .evidenceToTheContrary = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_215_4_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 215(4)(b) (CC-215-4-b). Typed condition before overrides. Test: proceedingsUnderS215&evidenceRecognizedChild&!evidenceToTheContrary."
+  },
+  "envelope_id": "f2eb0f1f56ec9a2d17f81ffa34693ccfe1c72c3a41c31d15c25ddf518934a9a5"
+}

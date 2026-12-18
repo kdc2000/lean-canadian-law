@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-689-1-a-gate-v1",
+  "provision": "Criminal Code 689(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:689(1)",
+      "language": "en",
+      "text": "(1)If the trial court makes an order for compensation or for the restitution of property under section 738 or 739 or an order of forfeiture of property under subsection 164.2(1) or 462.37(1) or (2.01), the operation of the order is suspended(a)until the expiration of the period prescribed by rules of court for the giving of notice of appeal or of notice of application for leave to appeal, unless the accused waives an appeal; and(b)until the appeal or application for leave to appeal has been determined, where an appeal is taken or application for leave to appeal is made.",
+      "sha256": "17929d599c816adc8a1f77b8e75b5a15c40470eeb1a7f7020a37a7904d56170c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:689(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une ordonnance d’indemnisation ou de restitution de biens est rendue par le tribunal de première instance en vertu des articles 738 ou 739 ou qu’une ordonnance de confiscation est rendue en vertu des paragraphes 164.2(1) ou 462.37(1) ou (2.01), l’application de l’ordonnance est suspendue :a)jusqu’à l’expiration de la période prescrite par les règles de cour pour donner avis d’appel ou avis de demande d’autorisation d’appel, à moins que l’accusé ne renonce à un appel;b)jusqu’à ce qu’il ait été statué sur l’appel ou sur la demande d’autorisation d’appel, si appel est interjeté ou si demande d’autorisation en est faite.",
+      "sha256": "c54542eae2dbbcf1e6f8432d1fd3ff491a2061314bc6621f225dbb9183410fad"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the trial court makes an order for compensation or for the restitution of property under s. 738 or 739 or an order of forfeiture of property under s. 164.2(1) or 462.37(1) or (2.01), the operation of the order is suspended until the expiration of the period prescribed by rules of court for giving notice of appeal or notice of application for leave to appeal, unless the accused waives an appeal.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 689(1)(a) (CC-689-1-a). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the trial court makes an order for compensation or for the restitution of property under s. 738 or 739, or an order of forfeiture of property under s. 164.2(1) or 462.37(1) or (2.01)",
+    "p2 = the accused has not waived an appeal"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

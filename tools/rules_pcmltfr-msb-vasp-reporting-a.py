@@ -69,9 +69,7 @@ D_PUBLIC = "PCMLTFR-D-PUBLIC-BODY"
 D_VC = "PCMLTFR-D-VIRTUAL-CURRENCY"
 
 PERSON_ENTITY = [D_PERSON, D_ENTITY]
-SOURCE_EXCLUSION = [
-    D_FIN_ENTITY, D_PUBLIC, D_CLIENT, D_PERSON,
-]
+SOURCE_EXCLUSION = [D_FIN_ENTITY, D_PUBLIC, D_CLIENT]
 DOMESTIC_CASH = [D_MSB, D_CENTRE, D_CASH] + PERSON_ENTITY
 DOMESTIC_VC = [D_MSB, D_CENTRE, D_VC] + PERSON_ENTITY
 FOREIGN_CASH = [D_FMSB, D_CENTRE, D_CASH] + PERSON_ENTITY
@@ -177,13 +175,13 @@ DATA = [
     ),
     R(
         D_CASH, "1(2)", "1", "definition", "the Act",
-        "Cash means Currency Act coins, Bank of Canada notes intended for circulation in Canada, or coins or bank notes of other countries. The referenced Currency Act and Bank of Canada Act provisions are not encoded.",
+        "Cash means coins referred to in section 7 of the Currency Act, notes issued by the Bank of Canada under the Bank of Canada Act that are intended for circulation in Canada, or coins or bank notes of countries other than Canada. The referenced Currency Act and Bank of Canada Act provisions are not encoded.",
         quote="cash means coins referred to in section 7 of the Currency Act , notes issued by the Bank of Canada under the Bank of Canada Act that are intended for circulation in Canada or coins or bank notes of countries other than Canada",
         defined_term=True,
     ),
     R(
         D_CENTRE, "2(1)", "2", "definition", "the Act",
-        "Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41. Section 41 is not encoded in this block.",
+        "In subsection 2(1) of the Act, Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41 of the Act. That section is not encoded in this block.",
         quote="Centre means the Financial Transactions and Reports Analysis Centre of Canada established by section 41",
         instrument="act", defined_term=True,
     ),
@@ -217,7 +215,7 @@ DATA = [
             "paragraph (f) excludes a transmission that is initiated or finally received by a person or entity referred to in paragraphs 5(a) to (h.1) of the Act for the purpose of internal treasury management, including the management of their financial assets and liabilities, if one of the parties to the transaction is a subsidiary of the other or if they are subsidiaries of the same corporation",
         ],
         quote="electronic funds transfer means the transmission",
-        def_links=[D_ACT, D_CASH] + PERSON_ENTITY, defined_term=True,
+        def_links=[D_ACT, D_CASH] + PERSON_ENTITY + [D_INIT, D_FINAL], defined_term=True,
     ),
     R(
         D_ENTITY, "2(1)", "2", "definition", "the Act",
@@ -235,7 +233,7 @@ DATA = [
     ),
     R(
         D_FIN_ENTITY, "1(2)", "1", "definition", "the Act",
-        "Financial entity means the Act entities listed in paragraph (a), financial services cooperatives, specified life insurance businesses, credit union centrals in the stated circumstances, and government departments or agents carrying out section 76 activities. The life insurance exclusions in paragraph (c) apply. Nested financial services cooperative, life insurance company, life insurance broker or agent, credit union central, and prepaid payment product definitions, Act section 5(a) to (f), and section 76 are named gaps.",
+        "Financial entity means an entity referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act; a financial services cooperative; a life insurance company, or an entity that is a life insurance broker or agent, in respect of loans or prepaid payment products that it offers to the public and accounts that it maintains with respect to those loans or prepaid payment products, other than the loans and advance payments described in subparagraphs (c)(i) to (iii); a credit union central when it offers financial services to a person, or to an entity that is not a member of that credit union central; and a department, or an entity that is an agent of His Majesty in right of Canada or an agent or mandatary of His Majesty in right of a province, when it carries out an activity referred to in section 76 of the Regulations. Nested financial services cooperative, life insurance company, life insurance broker or agent, credit union central, and prepaid payment product definitions, paragraphs 5(a), (b) and (d) to (f) of the Act, and section 76 of the Regulations are named gaps.",
         conditions=[
             "paragraph (a) includes an entity that is referred to in any of paragraphs 5(a), (b) and (d) to (f) of the Act",
             "paragraph (b) includes a financial services cooperative",
@@ -300,7 +298,7 @@ DATA = [
     ),
     R(
         D_LVC, "1(2)", "1", "definition", "the Act",
-        "Large virtual currency transaction record means a record of receipt of at least $10,000 in virtual currency in a single transaction containing the listed receipt, account, party, currency, exchange rate, reference, transaction identifier, and precious metals information. Nested dealer in precious metals and precious stones, precious metal, precious stones, and jewellery definitions are named gaps.",
+        "Large virtual currency transaction record means a record of receipt of at least $10,000 in virtual currency in a single transaction containing the listed receipt, account, party, currency, exchange rate, reference, transaction identifier, and precious metals information. The French text of paragraph (e) adds “le cas échéant” (if applicable), which the English text of paragraph (e) does not state. Nested dealer in precious metals and precious stones, precious metal, precious stones, and jewellery definitions are named gaps.",
         conditions=[
             "the record indicates receipt of at least $10,000 in virtual currency in a single transaction",
             "paragraph (a) requires the date of the receipt",
@@ -405,7 +403,7 @@ DATA = [
     ),
     R(
         "PCMLTFR-30-1D", "30(1)(d)", "30", "duty", "a money services business",
-        "Report initiation of a qualifying international electronic funds transfer with Schedule 2 information when the business also finally receives or is to finally receive it, even though paragraph (b) also states an initiation report duty. Schedule 2 is not encoded.",
+        "Report to the Centre the initiation of a qualifying international electronic funds transfer with Schedule 2 information when the business also finally receives or is to finally receive it, even though paragraph (b) also states an initiation report duty. Schedule 2 is not encoded.",
         conditions=[
             "the business initiates the transfer at the request of a person or entity",
             "the international electronic funds transfer is $10,000 or more in a single transaction",
@@ -417,7 +415,7 @@ DATA = [
     ),
     R(
         "PCMLTFR-30-1E", "30(1)(e)", "30", "duty", "a money services business",
-        "Report final receipt of a qualifying international electronic funds transfer with Schedule 3 information when the business also initiated it, even though paragraph (c) also states a final receipt report duty. Schedule 3 is not encoded.",
+        "Report to the Centre the final receipt of a qualifying international electronic funds transfer with Schedule 3 information when the business also initiated it, even though paragraph (c) also states a final receipt report duty. Schedule 3 is not encoded.",
         conditions=[
             "the business finally receives the international electronic funds transfer",
             "the transfer is $10,000 or more in a single transaction",
@@ -450,7 +448,7 @@ DATA = [
             "The exemption targets the encoded domestic cash receipt report.",
         )],
         quote="A money services business is not required to report the transaction and information under paragraph (1)(a) if the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body.",
-        def_links=[D_MSB] + SOURCE_EXCLUSION,
+        def_links=[D_MSB] + SOURCE_EXCLUSION + [D_PERSON],
     ),
     R(
         "PCMLTFR-31", "31", "31", "duty", "a money services business",
@@ -537,7 +535,7 @@ DATA = [
     ),
     R(
         "PCMLTFR-33-1D", "33(1)(d)", "33", "duty", "a foreign money services business",
-        "Report initiation of a qualifying international electronic funds transfer with Schedule 2 information when the foreign business also finally receives or is to finally receive it. Schedule 2 is not encoded.",
+        "Report to the Centre the initiation of a qualifying international electronic funds transfer with Schedule 2 information when the foreign business also finally receives or is to finally receive it. Schedule 2 is not encoded.",
         conditions=[
             "the business initiates the transfer at the request of a person or entity in Canada",
             "the international electronic funds transfer is $10,000 or more in a single transaction",
@@ -549,7 +547,7 @@ DATA = [
     ),
     R(
         "PCMLTFR-33-1E", "33(1)(e)", "33", "duty", "a foreign money services business",
-        "Report final receipt of a qualifying international electronic funds transfer with Schedule 3 information when the foreign business also initiated it and the beneficiary is in Canada. Schedule 3 is not encoded.",
+        "Report to the Centre the final receipt of a qualifying international electronic funds transfer with Schedule 3 information when the foreign business also initiated it and the beneficiary is in Canada. Schedule 3 is not encoded.",
         conditions=[
             "the business finally receives the international electronic funds transfer",
             "the transfer is $10,000 or more in a single transaction",
@@ -582,7 +580,7 @@ DATA = [
             "The exemption targets the encoded foreign cash receipt report.",
         )],
         quote="A foreign money services business is not required to report the transaction and information under paragraph (1)(a) if the amount is received from a financial entity or public body or from a person who is acting on behalf of a client that is a financial entity or public body.",
-        def_links=[D_FMSB] + SOURCE_EXCLUSION,
+        def_links=[D_FMSB] + SOURCE_EXCLUSION + [D_PERSON],
     ),
     R(
         "PCMLTFR-34", "34", "34", "duty", "a foreign money services business",

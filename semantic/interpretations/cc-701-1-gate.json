@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-701-1-gate-v1",
+  "provision": "Criminal Code 701(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:701(1)",
+      "language": "en",
+      "text": "(1)Subject to subsection (2), a subpoena shall be served in a province by a peace officer or any other person who is qualified in that province to serve civil process, in accordance with subsection 509(2), with such modifications as the circumstances require.",
+      "sha256": "8ff948c5ca88fc55e303a36f0af8e5456d7c801907fbf925eb969e89e9eaa261"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:701(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve du paragraphe (2), l’assignation est signifiée dans une province par un agent de la paix ou par toute personne habilitée par cette province à ce faire en matière civile, en conformité avec le paragraphe 509(2) et avec les adaptations nécessaires.",
+      "sha256": "99e9bc24320fa82e84ac719a7729230164a2df32194445fb2c2f34a7cdddc843"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to subsection 701(2), a subpoena must be served in a province by a peace officer or a person qualified there to serve civil process, in accordance with subsection 509(2) with necessary modifications.",
+    "formal_gate": "serviceInProvince&!exception701_2",
+    "scope": "Criminal Code 701(1) (CC-701-1). Declared findings for duty before overrides. Test: serviceInProvince&!exception701_2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

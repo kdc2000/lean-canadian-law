@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-26-gate-v1",
+  "provision": "Criminal Code 26",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:26",
+      "language": "en",
+      "text": "Excessive force26Every one who is authorized by law to use force is criminally responsible for any excess thereof according to the nature and quality of the act that constitutes the excess.R.S., c. C-34, s. 26",
+      "sha256": "b6e21b1d3f8ed33a4c6bbf1091f82c1594ca5a24bfc8a2af921fef7e496234e8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:26",
+      "language": "fr",
+      "text": "Force excessive26Quiconque est autorisé par la loi à employer la force est criminellement responsable de tout excès de force, selon la nature et la qualité de l’acte qui constitue l’excès.S.R., ch. C-34, art. 26",
+      "sha256": "44dc92da4c14088b063562e93bf2a76b94de7b46a4004c28ec7da39ce5fa5c06"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one authorized by law to use force is criminally responsible for any excess, according to the nature and quality of the act that constitutes the excess. What counts as excess is a named gap (case law). Carried as a prohibition on force beyond the authorization; a liability reading is also possible. It limits every authorization to use force, among them the justifications in ss. 25(1), 27, 27.1, 30, 31 and 32 (no override words, so no edges). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "forceAuthorised&excess",
+    "scope": "Criminal Code 26 (CC-26). Declared findings for prohibition before overrides. Test: forceAuthorised&excess."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

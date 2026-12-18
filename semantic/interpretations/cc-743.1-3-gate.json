@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.1-3-gate-v1",
+  "provision": "Criminal Code 743.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(3)",
+      "language": "en",
+      "text": "Imprisonment for term less than two years(3)A person who is sentenced to imprisonment and who is not required to be sentenced as provided in subsection (1) or (2) shall, unless a special prison is prescribed by law, be sentenced to imprisonment in a prison or other place of confinement, other than a penitentiary, within the province in which the person is convicted, in which the sentence of imprisonment may be lawfully executed.",
+      "sha256": "aaef1e174ec15fbd0dab24d960d5e703491b2b930630f38a5222350a1a11681e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(3)",
+      "language": "fr",
+      "text": "Emprisonnement de moins de deux ans(3)Lorsqu’une personne est condamnée à l’emprisonnement et qu’elle n’est pas visée par les paragraphes (1) ou (2), elle est, sauf si la loi prévoit une prison spéciale, condamnée à l’emprisonnement dans une prison ou un autre lieu de détention de la province où elle est déclarée coupable, où la peine d’emprisonnement peut être légalement exécutée, à l’exclusion d’un pénitencier.",
+      "sha256": "8b8bb8afa56abad0b45ddc6fa9fa115838ff9b2ac45b58060ab7b9e0c472b9d2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person sentenced to imprisonment who is not required to be sentenced under subsection (1) or (2) is sentenced, unless a special prison is prescribed by law, to a prison or other place of confinement other than a penitentiary, within the province of conviction and where the sentence may lawfully be executed.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 743.1(3) (CC-743.1-3). Declared findings for applicationGate before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is sentenced to imprisonment.",
+    "p2 = The person is not required to be sentenced under subsection (1) or (2).",
+    "p3 = No special prison is prescribed by law.",
+    "p4 = The provincial prison or other place is one in which the imprisonment may lawfully be executed."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

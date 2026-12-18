@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-151-2-authorized-person",
+  "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleEiBrCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2b91f27f26ee015ef9c3cb6c8f2d24aa74ce0e70aafcbad403c936c9bf7e6265",
+    "interpretation_sha256": "95dd08fcb35dee50382314579ba65230e2e325cdd7aae252479e0376442017d3",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "35440d2d1a338e085fcbbe7dddbcd739a49bd00b836450d0662fee5200bfc560"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-eia-151-2-authorized-person",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.correct",
+    "expected_statement": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "890f997ee7df89b0d1aeffeead62206f211e545777bc2aac0c59efbec837b0e6",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-151-2-authorized-person",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:151(2)",
+        "revision": "855cdfc",
+        "sha256": "cef87be53fdcf42ea4e22336ef7296799b2231d7a6aa60cf9d6e22b04aaa1072",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:151(2)",
+        "revision": "855cdfc",
+        "sha256": "4e257b0bb7b0843380b0e0cf34bdb6d79912da1ee1894e1d850a76936a6d8748",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-151-2-authorized-person-v1",
+    "reference_representation": {
+      "binder": "caseFacts : CaLaw.Rules.EiBrCase",
+      "proposition": "CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.reference caseFacts",
+      "target": "CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_151_2 caseFacts = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "information obtained under subsection 151(1)": "caseFacts.facts.contains .obtainedUnderS151_1",
+      "person authorized by the Commission": "caseFacts.facts.contains .personAuthorizedByCommission"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.EiBenefitRepayment.AuthorizedPerson.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 151(2) reaches a person on two declared findings: the information was obtained under subsection 151(1) and the Commission authorized the person. Not the Income Tax Act rules that then apply."
+  },
+  "envelope_id": "db91b04ef22e495f6ea56eac7daf7c07a5fc060a4685ccfa0cf349751022640f"
+}

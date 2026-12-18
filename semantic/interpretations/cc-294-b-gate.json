@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-294-b-gate-v1",
+  "provision": "Criminal Code 294(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:294",
+      "language": "en",
+      "text": "Pretending to solemnize marriage294Every person is guilty of an indictable offence and liable to imprisonment for a term of not more than two years or is guilty of an offence punishable on summary conviction who(a)solemnizes or pretends to solemnize a marriage without lawful authority; or(b)procures a person to solemnize a marriage knowing that he is not lawfully authorized to solemnize the marriage.R.S., 1985, c. C-46, s. 294; 2018, c. 29, s. 292019, c. 25, s. 116",
+      "sha256": "263c0ca98b586198bb540ec6fda4672451c6327adf0e5e9e66f52d521521dd43"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:294",
+      "language": "fr",
+      "text": "Célébration du mariage sans autorisation294Est coupable d’un acte criminel passible d’un emprisonnement maximal de deux ans ou d’une infraction punissable sur déclaration de culpabilité par procédure sommaire quiconque, selon le cas :a)célèbre ou prétend célébrer un mariage sans autorisation légale;b)amène une personne à célébrer un mariage, sachant que cette personne n’est pas légalement autorisée à le célébrer.L.R. (1985), ch. C-46, art. 294; 2018, ch. 29, art. 292019, ch. 25, art. 116",
+      "sha256": "6ea62962368f73c7b6b540e5e236a16819a7c1cd419f10ff3fc0f2a55832f17a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who procures a person to solemnize a marriage knowing that the person is not lawfully authorized to solemnize it is guilty of an indictable offence and liable to imprisonment for not more than two years, or of an offence punishable on summary conviction. External gap: lawful authority to solemnize marriage (provincial law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "procuresAnotherToSolemnizeMarriage&knowsOtherPersonLacksLawfulAuthorityToSolemnize",
+    "scope": "Criminal Code 294(b) (CC-294-b). Typed condition before overrides. Test: procuresAnotherToSolemnizeMarriage&knowsOtherPersonLacksLawfulAuthorityToSolemnize."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-10-gate-v1",
+  "provision": "Criminal Code 742.6(10)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(10)",
+      "language": "en",
+      "text": "Warrant or arrest — suspension of running of conditional sentence order(10)The running of a conditional sentence order imposed on an offender is suspended during the period that ends with the determination of whether a breach of condition had occurred and begins with the earliest of(a)the issuance of a warrant for the arrest of the offender for the alleged breach,(b)the arrest without warrant of the offender for the alleged breach, and(c)the compelling of the offender’s appearance in accordance with paragraph (1)(d).",
+      "sha256": "5085fdbacc9b94a0cc7e4bc826beb1b341d6a25b76e4a8cee0e142a77946e7cd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(10)",
+      "language": "fr",
+      "text": "Arrestation en cas de manquement(10)L’exécution de l’ordonnance de sursis en ce qui touche sa durée est suspendue pendant la période comprise entre la première des éventualités ci-après à se produire et la décision du tribunal sur le prétendu manquement :a)la délivrance du mandat pour l’arrestation du délinquant pour le prétendu manquement;b)l’arrestation sans mandat du délinquant pour le prétendu manquement;c)le fait d’obliger le délinquant à comparaître au titre de l’alinéa (1)d).",
+      "sha256": "02d2a39c498d7f86269ecdd489df87806b09ca88f05888195018fb0758be3d37"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The running of the conditional sentence order is suspended from the earliest of warrant issuance for the alleged breach, warrantless arrest for that alleged breach, or compelling appearance under paragraph (1)(d) until the determination whether the breach occurred. Subsection (12) provides for earlier resumption on the specified detention order.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 742.6(10) (CC-742.6-10). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A breach of a condition of a conditional sentence order is alleged.",
+    "p2 = At least one of the statutory warrant issue, warrantless arrest or paragraph (1)(d) compulsion events has occurred."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

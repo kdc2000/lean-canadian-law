@@ -1,0 +1,105 @@
+{
+  "blockId": "cc-parole-ineligibility-orders",
+  "reviewType": "blind-second-reading",
+  "date": "2026-12-18",
+  "reviewer": {
+    "agentRole": "independent blind second reader, isolated fresh subagent",
+    "modelFamily": "OpenAI Codex",
+    "modelVersion": "gpt-6-luna",
+    "sameFamilyAsDrafter": true
+  },
+  "sourceVersion": {
+    "instrument": "Criminal Code (C-46)",
+    "source": "Justice Canada laws-lois-xml",
+    "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "pointInTime": "2026-07-18",
+    "englishSha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+    "frenchSha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"
+  },
+  "blindInput": [
+    "results/cc-parole-ineligibility-orders-rules.json",
+    "full Criminal Code ss. 745\u2013745.52 EN/FR provision text",
+    "docs/rule-shape.md"
+  ],
+  "notSeen": [
+    "generator",
+    "registry",
+    "other block rules",
+    "prior verdicts",
+    "source-packet and definition-closure receipts",
+    "case law or other external sources"
+  ],
+  "initialReview": {
+    "rulesReviewed": 27,
+    "rulesWithAnyNonOkOrUnresolvedField": 24,
+    "correctionPoints": 41,
+    "fieldVerdicts": {
+      "kind": {
+        "ok": 26,
+        "wrong": 1
+      },
+      "actor": {
+        "ok": 22,
+        "wrong": 2,
+        "unresolved": 3
+      },
+      "statement": {
+        "missing": 10,
+        "ok": 12,
+        "wrong": 2,
+        "unresolved": 3
+      },
+      "conditions": {
+        "ok": 14,
+        "missing": 8,
+        "wrong": 2,
+        "unresolved": 3
+      },
+      "overrides": {
+        "ok": 23,
+        "missing": 4
+      },
+      "quote": {
+        "ok": 25,
+        "missing": 1,
+        "wrong": 1
+      },
+      "definition_links": {
+        "ok": 27
+      },
+      "bilingual_scope": {
+        "wrong": 8,
+        "ok": 17,
+        "missing": 2
+      }
+    }
+  },
+  "fixCycleAdjudication": {
+    "sustainedAndApplied": 40,
+    "notSustained": 1,
+    "reconciliation": "40 applied + 1 not sustained = 41 initial correction points",
+    "notSustainedItem": {
+      "ruleId": "CC-745-21-2",
+      "field": "overrides",
+      "reason": "No separate override edge is needed: the subsection is encoded as an applicationGate and the provision states the temporal application class without override words; the final reread found no override defect."
+    }
+  },
+  "actualChangedRules": 26,
+  "changedFieldsByRuleCount": {
+    "statement": 17,
+    "conditions": 17,
+    "quote": 3,
+    "overrides": 2,
+    "actor": 4,
+    "kind": 1
+  },
+  "finalReread": {
+    "rulesReviewed": 27,
+    "findings": 0,
+    "blockClosure": "recorded separately; the blind packet intentionally did not include the closure receipt"
+  },
+  "definitionClosureReceipt": "verifications/cc-parole-ineligibility-orders/definition-closure.md",
+  "initialVerdict": "verifications/cc-parole-ineligibility-orders/blind-second-reading-initial.json",
+  "intermediateReread": "verifications/cc-parole-ineligibility-orders/blind-second-reading-correction-pass.json",
+  "finalVerdict": "verifications/cc-parole-ineligibility-orders/blind-second-reading-final.json"
+}

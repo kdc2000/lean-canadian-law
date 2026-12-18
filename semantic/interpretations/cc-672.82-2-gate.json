@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.82-2-gate-v1",
+  "provision": "Criminal Code 672.82(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.82(2)",
+      "language": "en",
+      "text": "Review cancels appeal(2)Where a party requests a review of a disposition under this section, the party is deemed to abandon any appeal against the disposition taken under section 672.72.",
+      "sha256": "2e2a3b41dfd59c5f5d11fc8e458e2ecdfcd011902aa99579a75d3380cc03c1af"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.82(2)",
+      "language": "fr",
+      "text": "Abandon de l’appel(2)Lorsqu’une révision d’une décision visée par un appel interjeté par une partie en vertu de l’article 672.72 commence à la demande de cette partie, l’appel est réputé avoir été abandonné.",
+      "sha256": "20ed1b29fab9524374b42e068b7a4f5fc8347fae74344d3a04121fc3d80aa0aa"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Treat the requesting party’s appeal of the same disposition under section 672.72 as abandoned. English connects the effect to the request, while French connects it to the start of the review at that party’s request. Reserve cases turning on the interval between those events.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.82(2) (CC-672.82-2). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A party that took a section 672.72 appeal of the disposition requests its review under section 672.82.",
+    "p2 = The review of that disposition at the appellant’s request has begun, the point covered by both texts."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Treat the requesting party’s appeal of the same disposition under section 672.72 as abandoned. English connects the effect to the request, while French connects it to the start of the review at that party’s request. Reserve cases turning on the interval between those events."
+  ],
+  "authorities": []
+}

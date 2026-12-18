@@ -1,0 +1,8 @@
+# Corrective mechanical verification for PR #1489
+
+Contributor base `6e6361400bd8e311793f7fddc2525e63c526d490`. The same 22 rule identifiers are kept. The export is a top-level JSON array, each rule has a standard section, actor and null formula, and all five numeric amounts have the standard integer numerator and positive denominator fields. The generator verifies both source pairs' hashes, both dates, Code provision designations and operative quotes and edges, repeal inventory, regulatory section inventory and the actual Lean definition providers.
+
+- The corrected slice and its structural and relationship theorems elaborated using the matching compiled `CaLaw/Rules.lean` from `law-attendance-evidence-a-review` and a scratch overlay. The seven provider modules were rebuilt from the contributor worktree.
+- All 11 semantic Python tests passed, including the standard export loader cases blocked in the previous PR run. The semantic source checks passed against the pinned bilingual corpus. Full remote Lean build, Semantica certificates and PR-head checks remain publishing gates. [Earlier semantic run](https://github.com/richardsondx/lean-canadian-law/actions/runs/50086922351)
+- C-46 accounting checked 22 rules and reported zero unaccounted items. Comparator scan checked zero formula rules and reported zero unaccounted items. The committed-file golden check, corpus counts, Python compilation, design rules, and `git diff --check` passed. Design rules reported zero errors and 87 repository warnings.
+- Reviewed code, rule data and Lean generation are pinned in the [final Steward receipt](corrective-steward-final.md). [Original contributor verification](google-gemini-4-neon-2026-12-17.md) is preserved.

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.21-2-gate-v1",
+  "provision": "Criminal Code 672.21(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.21(2)",
+      "language": "en",
+      "text": "Protected statements not admissible against accused(2)No protected statement or reference to a protected statement made by an accused is admissible in evidence, without the consent of the accused, in any proceeding before a court, tribunal, body or person with jurisdiction to compel the production of evidence.",
+      "sha256": "6bc6dab963b5b714c3cdb29dcd08adb2811fcee2a0ad3bdcb61fb3874cd8d582"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.21(2)",
+      "language": "fr",
+      "text": "Inadmissibilité en preuve des déclarations protégées(2)Les déclarations protégées ou la mention d’une déclaration protégée faite par l’accusé ne sont pas admissibles en preuve sans le consentement de l’accusé dans toute procédure devant un tribunal, une cour, un organisme ou une personne qui a compétence pour ordonner la production d’éléments de preuve.",
+      "sha256": "9a3d8ce5a4d9ae570f0066863e7b23dec9508fd932c6242ee051c3febfee2307"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Without the accused's consent, a protected statement or a reference to it is inadmissible in a proceeding before a court, tribunal, body or person with jurisdiction to compel production of evidence, subject to subsection (3). Consent removes this subsection's bar. Other admissibility rules remain applicable.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.21(2) (CC-672.21-2). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused made the protected statement, or the offered evidence refers to that statement.",
+    "p2 = The accused has not consented.",
+    "p3 = The proceeding is before a court, tribunal, body or person with jurisdiction to compel production of evidence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

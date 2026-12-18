@@ -1,0 +1,10 @@
+# Arson and false fire alarms author response
+
+Claim #1471. The blind initial generator SHA-256 was `f2e7d6c36340cf2a806e5e63f7adf823d8dd4cec500f6ea1e2978ff00cde7d91`; the initial export SHA-256 was `0d2fd9d8889985df0d9ccb9ce34a8d717bee54e9a1e5d8dc793131b6a2485adf`. Both readers sealed source cases independently before the first draft was shared. The author’s cases were opened only after the first feedback.
+
+- A1. Section 436.1 now names all three formal statutory categories in both its statement and its conditions. The Code s. 2 explosive substance definition is a named closure dependency without a reusable landed rule in this slice. The target-classification reservation cites Interpretation Act paragraph 34(1)(a). The examples use abstract stipulated possession and statutory purpose.
+- A2. Subsection 436(1) names the whole or partial owner or controller as the actor in the shared case. The separate French wording and causation reservations remain.
+- A3. Section 437 now states that the provision covers an alarm made or circulated in any manner. The wilfulness and reasonable-cause predicates remain explicit.
+- A4. The earlier s. 429(2) conviction bar applies to these seven labels within its stated range. The separate s. 429(3) provisions address whether partial or total interest prevents guilt where an offence concerns destruction or damage, with the specified intent-to-defraud condition in the total-interest branch. They operate in their own stated setting. The slice retains the specific ownership, harm or risk and intent predicates of ss. 433–436 rather than adding s. 429(3) to each rule. [Code s. 429](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-429.html).
+
+No local terms are introduced. The rules reuse the landed person, bodily harm, property and Part XI wilfulness definitions where actually applicable. The evidentiary permissions concern the issue named in each subsection. The absence of an explicit independently overridden provision in those records is reflected in their empty override arrays. Accounting passed on both exports with zero flags.

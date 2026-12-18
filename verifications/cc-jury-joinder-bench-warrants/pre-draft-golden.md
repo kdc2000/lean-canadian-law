@@ -1,0 +1,11 @@
+# Owner source-first cases for Jury Joinder and Bench Warrants
+
+Fixed from the bilingual July 18, 2026 C-46 pin before drafting or seeing the Steward reviewer case list. Scope on #1510 is ss. 588–598. Use abstract pleadings and procedural facts only.
+
+1. A custodian has legally recognized control of property and the proceeding against another person concerns an offence on or respecting it. The §588 deeming operates for that proceeding. A merely unrelated property dispute is outside that particular deeming.
+2. An indictment joins a murder count with a separate indictable count. Check independently whether both arise from the same transaction or the accused consents. With neither condition, §589 restricts the general §591(1) joinder permission. The Form 4 count-distinction requirement remains where joinder is otherwise available.
+3. An indictment charges statutory alternatives and the accused establishes the count embarrasses the defence. The §590(1) protection bars objection on the specified ground alone, and the accused may make the distinct subsection (2) application. A judicial order under subsection (3) still turns on the ends of justice.
+4. A court grants a severance order during a joint trial. Preserve the associated jury discharge for the affected counts or persons and the separate subsequent paths for excluded counts and a separated party. A case-management ruling of a specified kind made before the order takes effect only carries under the exact timing and interests-of-justice conditions of subsection (4.2).
+5. The accessory is indicted while the alleged principal has no active prosecution. Section 592 permits that procedural status independently of the principal’s status. The joint property-charge rule in §593 has its own list of provisions and its conviction outcome still requires each person's separate commission.
+6. Facts meeting subsection 597(1) concern the court's statutory discretion, with later consequences distinct from the initial authority. For an existing jury election within s. 598, preserve the two statutory exceptions and, only when the no-jury rule applies, the separate deemed election and named exclusion of further election provisions.
+7. The grouped repeal at §§594–596 remains metadata. The displayed versions and all external form and enactment references need their own authoritative anchors.

@@ -1,0 +1,206 @@
+{
+  "block": "cc-jury-challenges-replacement",
+  "reviewerOfRecord": {
+    "agentRole": "blind second-reading agent",
+    "modelFamilyAndVersion": "OpenAI Codex (GPT-6 Luna)",
+    "date": "2026-12-17",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; paired English/French Criminal Code C-46, point in time 2026-07-18"
+  },
+  "drafter": {
+    "agentRole": "drafting agent and reviewer of record",
+    "modelFamilyAndVersion": "OpenAI Codex (GPT-6 Luna)",
+    "date": "2026-12-17",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; paired English/French Criminal Code C-46, point in time 2026-07-18"
+  },
+  "scope": "30 rules over all live provisions in ss. 638–644, including s. 642.1; grouped s. 636 and 637 repeal marker recorded as scope metadata.",
+  "firstReading": {
+    "rulesReviewed": 29,
+    "allFieldsClean": 19,
+    "findings": [
+      {
+        "id": "R1-1",
+        "rule": "CC-638-1-a-PANEL-NAME",
+        "fields": [
+          "statement"
+        ],
+        "finding": "Statement duplicated the separately encoded misnomer carve-out.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-2",
+        "rule": "CC-638-1-a-MISNOMER",
+        "fields": [
+          "overrides"
+        ],
+        "finding": "Override target and note needed correction.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-3",
+        "rule": "CC-638-1-f-LANGUAGE",
+        "fields": [
+          "statement",
+          "conditions"
+        ],
+        "finding": "Omitted the best-testimony-language alternative and both-language option.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-4",
+        "rule": "CC-638-2",
+        "fields": [
+          "overrides"
+        ],
+        "finding": "Override target was vague although subsection 638(1) is encoded.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-5",
+        "rule": "CC-640-2",
+        "fields": [
+          "quote"
+        ],
+        "finding": "Quote omitted the necessity and impartiality limit.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-6",
+        "rule": "CC-641-1",
+        "fields": [
+          "statement",
+          "conditions"
+        ],
+        "finding": "Challenge exception did not name the accused or prosecutor and conditions omitted the exception.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-7",
+        "rule": "CC-643-1.1",
+        "fields": [
+          "conditions"
+        ],
+        "finding": "Timing condition did not track the clause governing repeated return to the box.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-8",
+        "rule": "CC-643-2",
+        "fields": [
+          "statement",
+          "conditions",
+          "quote"
+        ],
+        "finding": "Permission and mandatory reconstitution procedure were combined in one rule.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-9",
+        "rule": "CC-643-3",
+        "fields": [
+          "overrides"
+        ],
+        "finding": "Saving edge needed an explanatory note.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R1-10",
+        "rule": "CC-644-1",
+        "fields": [
+          "quote"
+        ],
+        "finding": "Quote omitted the statutory trigger and reasonable-cause conditions.",
+        "verdict": "sustained",
+        "applied": true
+      }
+    ]
+  },
+  "secondReadingAfterFixCycle1": {
+    "rulesReviewed": 30,
+    "allFieldsClean": 26,
+    "findings": [
+      {
+        "id": "R2-1",
+        "rule": "CC-638-1-a-MISNOMER",
+        "fields": [
+          "overrides"
+        ],
+        "finding": "Note misstated the effect of the no-misnomer limitation.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R2-2",
+        "rule": "CC-643-1.1",
+        "fields": [
+          "conditions"
+        ],
+        "finding": "Conditions incorrectly extended the ongoing-issue limitation to the keep-apart period.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R2-3",
+        "rule": "CC-643-2",
+        "fields": [
+          "overrides"
+        ],
+        "finding": "Subsection edge on permission rule appeared to qualify permission rather than the reconstitution branch.",
+        "verdict": "sustained",
+        "applied": true
+      },
+      {
+        "id": "R2-4",
+        "rule": "CC-643-2-RECONSTITUTE",
+        "fields": [
+          "conditions"
+        ],
+        "finding": "Reconstitution duty omitted the context of trying another issue with the same jury.",
+        "verdict": "sustained",
+        "applied": true
+      }
+    ]
+  },
+  "rejudgmentAfterFixCycle2": {
+    "rulesReviewed": 4,
+    "rulesRejudged": [
+      "CC-638-1-a-MISNOMER",
+      "CC-643-1.1",
+      "CC-643-2",
+      "CC-643-2-RECONSTITUTE"
+    ],
+    "findingsResolved": 4,
+    "newFindings": 0,
+    "finalAllFieldsCleanRules": 30
+  },
+  "tally": {
+    "sustained": 14,
+    "applied": 14,
+    "notSustained": 0,
+    "unresolved": 0,
+    "fieldCorrections": {
+      "statement": 4,
+      "conditions": 6,
+      "overrides": 5,
+      "quote": 3
+    }
+  },
+  "definitions": "No definition links were required by the scoped provisions; the independent reviewer found no missing defined terms in ss. 638–644. Terms and procedures supplied by the separate jury-qualification provisions, incorporated ss. 530, 627 and 631, and general Part XX procedure remain outside this slice.",
+  "notChecked": [
+    "Whether a particular juror is impartial or meets a statutory challenge ground",
+    "Whether physical ability, support services, language ability, or a section 530 order satisfies the facts of a particular case",
+    "Judicial discretion under sections 639, 640, 642 and 644",
+    "Application of other Part XX procedures incorporated by sections 641 to 643",
+    "Individual jury selection, trial conduct, or verdict validity beyond the express rules encoded"
+  ],
+  "clearsJudgementQueue": false,
+  "goldenCaseTiming": "Six cases were formalized during drafting and used for final verification; they were not pre-sealed before drafting."
+}

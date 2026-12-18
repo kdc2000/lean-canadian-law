@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-333-1-1-gate-v1",
+  "provision": "Criminal Code 333.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:333.1(1)",
+      "language": "en",
+      "text": "(1)Everyone who commits theft is, if the property stolen is a motor vehicle, guilty of an offence and liable(a)on proceedings by way of indictment, to imprisonment for a term of not more than 10 years, and to a minimum punishment of imprisonment for a term of six months in the case of a third or subsequent offence under this subsection; or(b)on summary conviction, to imprisonment for a term of not more than two years less a day.",
+      "sha256": "9609c7dd55a208481d58f75980a5858e31ac54ccaad0ab7e65ced5027659a454"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:333.1(1)",
+      "language": "fr",
+      "text": "(1)Quiconque commet un vol est, si l’objet volé est un véhicule à moteur, coupable d’une infraction passible, sur déclaration de culpabilité :a)par mise en accusation, d’un emprisonnement maximal de dix ans, la peine minimale étant de six mois dans le cas d’une troisième infraction prévue au présent paragraphe ou de toute autre récidive subséquente;b)par procédure sommaire, d’un emprisonnement maximal de deux ans moins un jour.",
+      "sha256": "1cff555f9b2e77ab0722440ee66b20e5c7674dcc01c3ada3e82a9e31053aba86"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Everyone who commits theft is, if the property stolen is a motor vehicle, guilty of an offence and liable (a) on proceedings by way of indictment, to imprisonment for not more than 10 years, and to a minimum punishment of imprisonment for six months in the case of a third or subsequent offence under this subsection; or (b) on summary conviction, to imprisonment for not more than two years less a day. This mixed-unit duration is recorded in prose. External gap: 'motor vehicle' (s. 2, cc-foundations). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 333.1(1) (CC-333_1-1). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person commits theft",
+    "p2 = the property stolen is a motor vehicle"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

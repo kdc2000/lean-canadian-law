@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-29-2-gate-v1",
+  "provision": "Criminal Code 29(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:29(2)",
+      "language": "en",
+      "text": "Notice(2)It is the duty of every one who arrests a person, whether with or without a warrant, to give notice to that person, where it is feasible to do so, of(a)the process or warrant under which he makes the arrest; or(b)the reason for the arrest.",
+      "sha256": "421454635004242f7891d355c39f546eabb8c78b63023b06274ee6784c008e67"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:29(2)",
+      "language": "fr",
+      "text": "Avis(2)Quiconque arrête une personne avec ou sans mandat est tenu de donner à cette personne, si la chose est possible, avis :a)soit de l’acte judiciaire ou du mandat aux termes duquel il opère l’arrestation;b)soit du motif de l’arrestation.",
+      "sha256": "d352cb31b3e0aa647e1b6f5658b68447797a23ae60610b021b5974b26f382342"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who arrests a person, with or without a warrant, has a duty to give that person notice, where it is feasible to do so, of (a) the process or warrant under which the arrest is made, or (b) the reason for the arrest. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "arrest&feasibleToNotify",
+    "scope": "Criminal Code 29(2) (CC-29-2). Declared findings for duty before overrides. Test: arrest&feasibleToNotify."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

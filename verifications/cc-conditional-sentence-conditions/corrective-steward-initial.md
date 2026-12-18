@@ -1,0 +1,7 @@
+Steward follow-up on exact head `6e6361400bd8e311793f7fddc2525e63c526d490`, supplementing the changes-requested review above.
+
+1. Keep the standard top-level rule array, with `section`, `actor`, `formula: null` for prose-only rules, and numeric amounts in `[name, numerator, denominator]` tuples. That fixes the loader failure without changing the Lean export contract.
+2. Preserve written permission in the reporting-location exception in s. 742.3(1)(d). Keep the prescribed-medicine exception in (2)(a) and the order-specified exception in (2)(a.3) scoped separately. Paragraph (2)(a.1) permits the optional condition. Reasonable grounds and a later demand govern the operation of that condition.
+3. Subsection 742.3(4) preserves the validity of the order despite the failure to deliver a copy. Its relationship is a certainty/saving edge, with the delivery duty still recorded separately. Record the exception in (8) and the retention limit and exception in (9).
+4. Record the permitted purposes in s. 742.31(1). For (3), anchor the permitted uses to their operative words in the paired sources.
+5. Cite and date the Criminal Code and the applicable provisions of SOR/2014-304, including ss. 1 and 9–15, in the dependency and source record. Retain the pre-draft expectations and pin the final reread to the exact regenerated result. Please also correct the scope description to match the operative provisions coded in this block.

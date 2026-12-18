@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-726.22-proof-gate-v1",
+  "provision": "Criminal Code 726.22",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:726.22",
+      "language": "en",
+      "text": "Endorsement — offence under subsection 320.1001(1)726.22When an offender is found guilty of an offence under subsection 320.1001(1), the court shall endorse, on the information or indictment, as the case may be, the included offence that has been proved by the evidence and, in the absence of evidence to the contrary, the endorsement is proof of that fact.2026, c. 15, s. 112026, c. 19, s. 201",
+      "sha256": "181c66ff752bb78656fcfd7aa08433680cbd99e2647b7b9e2b120403ee47fcf4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:726.22",
+      "language": "fr",
+      "text": "Mention — infraction prévue au paragraphe 320.1001(1)726.22Lorsqu’il déclare un contrevenant coupable de l’infraction prévue au paragraphe 320.1001(1), le tribunal inscrit une mention sur la dénonciation ou l’acte d’accusation, selon le cas, précisant l’infraction incluse dont la commission a été établie par la preuve. Cette mention, en l’absence de preuve contraire, fait foi de son contenu.2026, ch. 15, art. 112026, ch. 19, art. 201",
+      "sha256": "46b1287064301477b5aac6c1929e9f4f21700715c9708c9fa45653a51f0cf726"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The endorsement is proof of the included offence proved by the evidence in the absence of evidence to the contrary.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 726.22 (CC-726.22-PROOF). Declared findings for definition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An offender is found guilty under s. 320.1001(1).",
+    "p2 = The coordinated s. 726.22 is in force from July 18, 2026.",
+    "p3 = An endorsement under this section exists.",
+    "p4 = There is no evidence to the contrary."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

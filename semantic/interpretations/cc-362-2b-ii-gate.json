@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-362-2b-ii-gate-v1",
+  "provision": "Criminal Code 362(2)(b)(ii)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:362(2)",
+      "language": "en",
+      "text": "Punishment(2)Every one who commits an offence under paragraph (1)(a)(a)if the property obtained is a testamentary instrument or the value of what is obtained is more than $5,000, is guilty of(i)an indictable offence and liable to imprisonment for a term of not more than 10 years, or(ii)an offence punishable on summary conviction; or(b)if the value of what is obtained is not more than $5,000, is guilty(i)of an indictable offence and is liable to imprisonment for a term not exceeding two years, or(ii)of an offence punishable on summary conviction.",
+      "sha256": "0dc62afce05054554462f8b10bb8f2778f2f80e188fcedf180fa5d67b1d40557"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:362(2)",
+      "language": "fr",
+      "text": "Peine(2)Quiconque commet une infraction visée à l’alinéa (1)a) :a)si le bien obtenu est un acte testamentaire ou si la valeur de ce qui est obtenu dépasse cinq mille dollars, est coupable :(i)soit d’un acte criminel passible d’un emprisonnement maximal de dix ans,(ii)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire;b)si la valeur de ce qui est obtenu ne dépasse pas cinq mille dollars, est coupable :(i)soit d’un acte criminel et passible d’un emprisonnement maximal de deux ans,(ii)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "a6b64894107965ec6ebbac30c0a40d4eb9234c63fe86b0838ea29e729dcf8431"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The offence may proceed by summary conviction under this branch. The general summary penalty under subsection 787(1) is outside the slice.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 362(2)(b)(ii) (CC-362-2B-II). Declared findings for penalty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused committed the offence in paragraph 362(1)(a).",
+    "p2 = The value of what was obtained is at most $5,000.",
+    "p3 = The offence proceeds by summary conviction."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

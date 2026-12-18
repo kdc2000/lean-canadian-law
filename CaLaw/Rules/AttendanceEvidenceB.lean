@@ -17,6 +17,7 @@ def rule_CC_714 : Rule :=
     actor := "the court and commissioners acting under Part XXII",
     statement := "As far as possible, use the equivalent civil practice and procedure in the superior court of the province where the proceedings are taken for appointing commissioners under Part XXII, taking evidence by commissioners, certifying and returning that evidence, and using the evidence in the proceedings.",
     conditions := ["The matter concerns a commissioner under Part XXII.", "Equivalent procedure applies as far as possible and where Part XXII or rules of court do not provide otherwise."],
+    remoteWitnessCond := some .equivalentCivilProcedure,
     overrides := [{ kind := .exception, target := "contrary provisions in Part XXII", targetEncoded := false, words := "Except where otherwise provided by this Part or by rules of court", note := "The statutory default yields to a contrary provision within Part XXII. The full set of contrary provisions is outside this slice." }, { kind := .exception, target := "contrary rules of court", targetEncoded := false, words := "Except where otherwise provided by this Part or by rules of court", note := "The relevant rules of court depend on the proceeding and are outside this slice." }],
     quote := "shall, as far as possible, be the same as those that govern like matters in civil proceedings in the superior court of the province",
     defLinks := [] }
@@ -29,6 +30,7 @@ def rule_CC_714_dot_1 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "The court may order that a witness in Canada testify by audioconference or videoconference if the court considers that appropriate having regard to all the circumstances, including the listed factors.",
     conditions := ["The witness is in Canada.", "The court considers the proposed method appropriate having regard to all the circumstances.", "Consider all the circumstances, including the location and personal circumstances of the witness.", "Consider the costs if the witness were to appear in person.", "Consider the nature of the anticipated evidence.", "Consider whether the place from which the witness would testify is suitable.", "Consider the accused’s right to a fair and public hearing.", "Consider the nature and seriousness of the offence.", "If the contemplated order is for audioconference, consider potential prejudice to the parties from their inability to see the witness."],
+    remoteWitnessCond := some .domesticOrder,
     overrides := [],
     quote := "A court may order that a witness in Canada give evidence by audioconference or videoconference",
     defLinks := [] }
@@ -41,6 +43,7 @@ def rule_CC_714_dot_2_1 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "The court must receive evidence given by a witness outside Canada by videoconference unless a party satisfies the court that receiving that testimony would be contrary to the principles of fundamental justice.",
     conditions := ["The witness is physically outside Canada.", "The witness gives evidence by videoconference.", "No party satisfies the court that receiving the testimony would be contrary to the principles of fundamental justice."],
+    remoteWitnessCond := some .receiveForeignVideo,
     overrides := [{ kind := .exception, target := "duty to receive foreign videoconference testimony", targetEncoded := false, words := "unless one of the parties satisfies the court that the reception of such testimony would be contrary to the principles of fundamental justice", note := "The exception is to the court’s duty to receive evidence. A party must satisfy the court." }],
     quote := "A court shall receive evidence given by a witness outside Canada by videoconference",
     defLinks := [] }
@@ -53,6 +56,7 @@ def rule_CC_714_dot_2_2 : Rule :=
     actor := "the party wishing to call the witness",
     statement := "The calling party must notify the receiving court and the other parties of its intention to call the witness under subsection 714.2(1), at least 10 days before the witness is scheduled to testify.",
     conditions := ["The party wishes to call a witness under subsection 714.2(1).", "Give notice at least 10 days before the witness is scheduled to testify to the court before which the evidence will be given and to the other parties."],
+    remoteWitnessCond := some .noticeDuty,
     overrides := [],
     quote := "not less than 10 days before the witness is scheduled to testify",
     defLinks := [] }
@@ -65,6 +69,7 @@ def rule_CC_714_dot_3 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "The court may receive evidence from a witness outside Canada by audioconference if the court considers that appropriate in all the circumstances, including the circumstances specified in paragraphs 714.1(a) to (g).",
     conditions := ["The witness is physically outside Canada.", "The court considers audioconference appropriate having regard to all the circumstances, including paragraphs 714.1(a) to (g).", "Consider all the circumstances, including the location and personal circumstances of the witness.", "Consider the costs if the witness were to appear in person.", "Consider the nature of the anticipated evidence.", "Consider whether the place from which the witness would testify is suitable.", "Consider the accused’s right to a fair and public hearing.", "Consider the nature and seriousness of the offence.", "If the contemplated order is for audioconference, consider potential prejudice to the parties from their inability to see the witness."],
+    remoteWitnessCond := some .receiveForeignAudio,
     overrides := [],
     quote := "The court may receive evidence given by a witness outside Canada by audioconference",
     defLinks := [] }
@@ -77,6 +82,7 @@ def rule_CC_714_dot_4 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "The court must state its reasons on the record when it decides against making an order under section 714.1 or against receiving evidence under section 714.2 or 714.3.",
     conditions := ["The court decides against making an order under section 714.1 or against receiving evidence under section 714.2 or 714.3."],
+    remoteWitnessCond := some .reasonsOnRecord,
     overrides := [],
     quote := "it shall include in the record a statement of the reasons for not doing so",
     defLinks := [] }
@@ -89,6 +95,7 @@ def rule_CC_714_dot_41 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "The court may at any time discontinue the use of the witness technology under section 714.1, 714.2 or 714.3 and take any measure it considers appropriate in the circumstances so the witness can give evidence.",
     conditions := ["A technological means referred to in section 714.1, 714.2 or 714.3 is in use for witness evidence."],
+    remoteWitnessCond := some .discontinueTechnology,
     overrides := [],
     quote := "take any measure that the court considers appropriate in the circumstances to have the witness give evidence",
     defLinks := [] }
@@ -101,6 +108,7 @@ def rule_CC_714_dot_5 : Rule :=
     actor := "the witness outside Canada",
     statement := "Give the evidence under an oath or affirmation under Canadian law, under an oath or affirmation under the law of the place where the witness is physically present, or in another manner demonstrating that the witness understands the obligation to tell the truth. The French text expressly places the two oath or affirmation routes before testimony and requires the instrument used for testimony. Situations turning on an oath or affirmation given at a different time or through a different instrument are reserved.",
     conditions := ["The witness is physically outside Canada.", "The witness gives evidence under section 714.2 or 714.3.", "Give the evidence under oath or affirmation in accordance with Canadian law, under oath or affirmation in accordance with the law of the place where the witness is physically present, or in another manner demonstrating that the witness understands the obligation to tell the truth.", "Only for the two oath or affirmation alternatives, the shared reading uses the testimony instrument before the witness gives evidence. The French text expressly contains those qualifications."],
+    remoteWitnessCond := some .testimonyAssuranceDuty,
     overrides := [],
     quote := "that is given by a witness who is outside of Canada, shall be given",
     defLinks := [] }
@@ -113,6 +121,7 @@ def rule_CC_714_dot_6 : Rule :=
     actor := "the Act",
     statement := "For the laws relating to evidence, procedure, perjury and contempt of court, treat testimony of a witness outside Canada under section 714.2 or 714.3 as given in Canada under oath or affirmation in accordance with Canadian law.",
     conditions := ["The witness is physically outside Canada.", "The witness gives evidence under section 714.2 or 714.3.", "The deemings apply only for the laws relating to evidence, procedure, perjury and contempt of court."],
+    remoteWitnessCond := some .deemedCanadianTestimony,
     overrides := [{ kind := .deeming, target := "evidence given in Canada", targetEncoded := false, words := "the evidence is deemed to be given in Canada", note := "" }, { kind := .deeming, target := "evidence given under oath or affirmation in accordance with Canadian law", targetEncoded := false, words := "given under oath or affirmation in accordance with Canadian law", note := "" }],
     quote := "the evidence is deemed to be given in Canada",
     defLinks := [] }
@@ -125,6 +134,7 @@ def rule_CC_714_dot_7 : Rule :=
     actor := "the party calling the witness",
     statement := "The party calling a witness to testify by technology referred to in section 714.1, 714.2 or 714.3 pays the costs associated with using it unless the court orders otherwise.",
     conditions := ["The party calls a witness to give evidence by the technology in section 714.1, 714.2 or 714.3.", "The court has not ordered otherwise."],
+    remoteWitnessCond := some .callingPartyCosts,
     overrides := [{ kind := .exception, target := "default duty to pay the technology costs", targetEncoded := false, words := "Unless the court orders otherwise", note := "The court’s contrary order displaces the default allocation of costs." }],
     quote := "shall pay any costs associated with the use of the technology",
     defLinks := [] }
@@ -137,6 +147,7 @@ def rule_CC_714_dot_8 : Rule :=
     actor := "the court hearing the proceeding",
     statement := "Where the parties consent, preserve the court’s ability to receive evidence by audioconference or videoconference against a construction of sections 714.1 to 714.7 that would prevent it.",
     conditions := ["The parties consent to the court receiving witness evidence by audioconference or videoconference."],
+    remoteWitnessCond := some .consentSaving,
     overrides := [{ kind := .exception, target := "court’s ability to receive consensual remote evidence", targetEncoded := false, words := "Nothing in sections 714.1 to 714.7 is to be construed as preventing", note := "Preserves the court’s discretion with party consent. The provision does not direct the court to receive the evidence or declare every duty in the range inapplicable." }],
     quote := "Nothing in sections 714.1 to 714.7 is to be construed as preventing a court from receiving evidence by audioconference or videoconference",
     defLinks := [] }
@@ -167,5 +178,83 @@ theorem golden_notice_recipients_and_minimum : "Give notice at least 10 days bef
 theorem golden_technology_in_use : "A technological means referred to in section 714.1, 714.2 or 714.3 is in use for witness evidence." ∈ rule_CC_714_dot_41.conditions := by decide
 theorem golden_deeming_scoped : "The deemings apply only for the laws relating to evidence, procedure, perjury and contempt of court." ∈ rule_CC_714_dot_6.conditions := by decide
 theorem golden_consent : "The parties consent to the court receiving witness evidence by audioconference or videoconference." ∈ rule_CC_714_dot_8.conditions := by decide
+
+private def applies (r : Rule) (c : RemoteWitnessCase) : Bool :=
+  (r.remoteWitnessCond.map (RemoteWitnessCond.eval c)).getD false
+
+private def commissioner : RemoteWitnessCase :=
+  { partXXIICommissionerMatter := true, civilPracticeCanBeFollowed := true }
+
+example : applies rule_CC_714 commissioner = true := by decide
+example : applies rule_CC_714 { commissioner with partXXIIOrCourtRulesProvideOtherwise := true } = false := by decide
+example : applies rule_CC_714 { commissioner with civilPracticeCanBeFollowed := false } = false := by decide
+
+private def assessed : RemoteWitnessCase :=
+  { route := some .domesticVideo, courtFindsMethodAppropriateInAllCircumstances := true
+    consideredFactors := [.witnessLocationAndCircumstances, .inPersonCosts, .natureOfEvidence,
+      .suitabilityOfPlace, .fairAndPublicHearing, .natureAndSeriousnessOfOffence] }
+
+example : applies rule_CC_714_dot_1 assessed = true := by decide
+example : applies rule_CC_714_dot_1 { assessed with route := some .domesticAudio } = false := by decide
+example : applies rule_CC_714_dot_1 { assessed with consideredFactors := [] } = false := by decide
+example : applies rule_CC_714_dot_1 { assessed with courtFindsMethodAppropriateInAllCircumstances := false } = false := by decide
+example : applies rule_CC_714_dot_3 { assessed with route := some .foreignAudio } = false := by decide
+example : applies rule_CC_714_dot_3
+    { assessed with
+      route := some .foreignAudio
+      consideredFactors := .prejudiceFromInabilityToSee :: assessed.consideredFactors } = true := by decide
+
+private def foreignVideo : RemoteWitnessCase :=
+  { route := some .foreignVideo, witnessRouteUnder714OneToThree := true }
+
+example : applies rule_CC_714_dot_2_1 foreignVideo = true := by decide
+example : applies rule_CC_714_dot_2_1
+    { foreignVideo with contraryToFundamentalJusticeEstablishedByParty := true } = false := by decide
+example : applies rule_CC_714_dot_2_1 { foreignVideo with route := some .foreignAudio } = false := by decide
+
+private def notice : RemoteWitnessCase :=
+  { intendsToCallUnder714TwoOne := true, noticeToReceivingCourt := true
+    noticeToAllOtherParties := true, daysFromNoticeToScheduledTestimony := 10 }
+
+example : applies rule_CC_714_dot_2_2 { intendsToCallUnder714TwoOne := true } = true := by decide
+example : applies rule_CC_714_dot_2_2 {} = false := by decide
+example : notice.noticeComplies = true := by decide
+example : ({ notice with daysFromNoticeToScheduledTestimony := 9 }).noticeComplies = false := by decide
+example : ({ notice with daysFromNoticeToScheduledTestimony := -1 }).noticeComplies = false := by decide
+example : ({ notice with noticeToReceivingCourt := false }).noticeComplies = false := by decide
+example : ({ notice with noticeToAllOtherParties := false }).noticeComplies = false := by decide
+
+example : applies rule_CC_714_dot_4 { refusal := some .refuseForeignAudio } = true := by decide
+example : applies rule_CC_714_dot_4 {} = false := by decide
+-- The court may stop technology in use before testimony starts.
+example : applies rule_CC_714_dot_41
+    { witnessRouteUnder714OneToThree := true, technologyInUse := true } = true := by decide
+example : applies rule_CC_714_dot_41 { technologyInUse := true } = false := by decide
+example : applies rule_CC_714_dot_41 foreignVideo = false := by decide
+
+private def sworn : RemoteWitnessCase :=
+  { foreignVideo with
+    assurance := some .canadianOathOrAffirmation
+    oathOrAffirmationBeforeTestimony := true
+    oathOrAffirmationThroughTestimonyInstrument := true }
+
+example : applies rule_CC_714_dot_5 foreignVideo = true := by decide
+example : applies rule_CC_714_dot_5 { foreignVideo with route := some .domesticVideo } = false := by decide
+example : sworn.assuranceComplies = true := by decide
+example : ({ sworn with assurance := some .localOathOrAffirmation }).assuranceComplies = true := by decide
+example : ({ sworn with oathOrAffirmationBeforeTestimony := false }).assuranceComplies = false := by decide
+example : ({ sworn with oathOrAffirmationThroughTestimonyInstrument := false }).assuranceComplies = false := by decide
+example : ({ foreignVideo with assurance := some .demonstratesDutyOfTruth }).assuranceComplies = true := by decide
+example : foreignVideo.assuranceComplies = false := by decide
+
+example : applies rule_CC_714_dot_6 { foreignVideo with legalPurpose := some .perjury } = true := by decide
+example : applies rule_CC_714_dot_6 foreignVideo = false := by decide
+example : applies rule_CC_714_dot_7 { foreignVideo with callingPartyUsesTechnology := true } = true := by decide
+example : applies rule_CC_714_dot_7
+    { foreignVideo with
+      callingPartyUsesTechnology := true
+      courtOrdersDifferentCostAllocation := true } = false := by decide
+example : applies rule_CC_714_dot_8 { partiesConsentToAudioOrVideoEvidence := true } = true := by decide
+example : applies rule_CC_714_dot_8 {} = false := by decide
 
 end CaLaw.Rules.AttendanceEvidenceB

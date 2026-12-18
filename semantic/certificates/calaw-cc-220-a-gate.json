@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-220-a-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+  "module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcDnCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2f6e6fc2d408dc60c3719bb8d6910e806362582db55aba568d0b388c14991543",
+    "interpretation_sha256": "95131f3e5b75552034fbaf9d3e5cd697e4fa19bc2c368015a864cebe99a58f8b",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "5cd53810e06e350396e35b1d0a61a721b0aa7e51ede7b377eb0b73eee3d51f3b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-220-a-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+    "theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "f839c46db5e82b5a457f0d8f08de90832ea1e766c2ac7b7064da55de213520c7",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcDnCase), (CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x) ↔ (CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-220-a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.DutiesNegligenceMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcDnCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:220",
+        "revision": "855cdfc",
+        "sha256": "e6f14d8ca4f2535a694b5e75a33b9731289deb4c3dcf4c55abf9867617e3733c",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:220",
+        "revision": "855cdfc",
+        "sha256": "081e121cc70c874307324036f1c3fe630c55c8d1a0c1146eff550b984af8a4f7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-220-a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcDnCase",
+      "proposition": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.reference x",
+      "target": "CaLaw.Rules.evalRuleCcDnCond CaLaw.Rules.DutiesNegligence.rule_CC_220_a x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "firearmUsedInOffence": "x.facts.contains .firearmUsedInOffence = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.DutiesNegligenceMeaning.CC_220_a.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 220(a) (CC-220-a). Typed condition before overrides. Test: firearmUsedInOffence."
+  },
+  "envelope_id": "ef4ce8f2f0ac4454f473b489aa9eba4ece5703fdc5a8fdfbf063d7d54d541ea0"
+}

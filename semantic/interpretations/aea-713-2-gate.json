@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-aea-713-2-gate-v1",
+  "provision": "Criminal Code 713(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:713(2)",
+      "language": "en",
+      "text": "Return of evidence(2)An order for the taking of evidence by commission shall indicate the officer of the court to whom the evidence that is taken under the order shall be returned.",
+      "sha256": "1f96e55897ad178650355ba69cc654b1963969c5d7f8444c166b4fa56a10f8c4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:713(2)",
+      "language": "fr",
+      "text": "Rapport des dépositions(2)Une ordonnance pour la prise d’une déposition par commission indique le fonctionnaire du tribunal à qui la déposition recueillie en vertu de l’ordonnance doit être rapportée.",
+      "sha256": "9396982a3e5603855588b49ed72abc0f546296a164ee9a6374ee20c33e85d272"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Shall indicate the officer of the court to whom the evidence taken under the order shall be returned.",
+    "formal_gate": "commissionOrder&returnOfficerSpecified",
+    "scope": "Criminal Code 713(2) (AEA-713-2). Declared findings for duty before overrides. Test: commissionOrder&returnOfficerSpecified."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

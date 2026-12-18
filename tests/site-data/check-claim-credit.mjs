@@ -29,6 +29,7 @@ let scenario = { openIssues: [], openPrs: [], closedIssues: [], closedPrs: [] };
 const ok = data => ({ ok: true, status: 200, json: async () => data });
 globalThis.fetch = async url => {
   const path = url.slice(repo.length);
+  if (path.startsWith("/commits?")) return ok(commitHistory);
   if (path.startsWith("/issues/comments?")) return ok([]);
   if (path.startsWith("/pulls?state=open")) return ok(scenario.openPrs);
   if (path.startsWith("/pulls?state=closed")) return ok(scenario.closedPrs);
@@ -41,7 +42,7 @@ globalThis.fetch = async url => {
 };
 
 const dir = mkdtempSync(join(tmpdir(), "site-claim-credit-"));
-const generator = fixture(dir);
+const { generator, commitHistory } = fixture(dir);
 const run = async name => {
   const out = join(dir, name + ".json");
   process.argv[2] = out;

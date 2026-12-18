@@ -1,0 +1,551 @@
+[
+  {
+    "id": "CC-2-OFFENDER",
+    "provision": "2",
+    "section": "2",
+    "kind": "definition",
+    "actor": "the Act",
+    "statement": "In the Criminal Code, offender means a person determined by a court to be guilty of an offence, whether by accepting a guilty plea or finding guilt.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "offender means a person who has been determined by a court to be guilty of an offence",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-2-JUSTICE",
+    "provision": "2",
+    "section": "2",
+    "kind": "definition",
+    "actor": "the Act",
+    "statement": "In the Criminal Code, justice means a justice of the peace or a provincial court judge, and includes two or more justices where law requires or authorizes them to act or have jurisdiction.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "justice means a justice of the peace or a provincial court judge",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-664",
+    "provision": "664",
+    "section": "664",
+    "kind": "prohibition",
+    "actor": "the indictment",
+    "statement": "An indictment for an offence for which previous convictions may permit a greater punishment must contain no reference to previous convictions.",
+    "conditions": [
+      "The indictment concerns an offence for which, because of previous convictions, a greater punishment may be imposed."
+    ],
+    "overrides": [],
+    "quote": "No indictment in respect of an offence for which, by reason of previous convictions, a greater punishment may be imposed shall contain any reference to previous convictions",
+    "defLinks": [
+      "CC-2-IND"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-666",
+    "provision": "666",
+    "section": "666",
+    "kind": "permission",
+    "actor": "the prosecutor",
+    "statement": "At a trial, if the accused adduces evidence of good character, the prosecutor may answer it before verdict with evidence of any previous conviction, including one that may permit greater punishment.",
+    "conditions": [
+      "The accused adduces evidence of good character at a trial.",
+      "The prosecutor acts in answer to that evidence before a verdict is returned."
+    ],
+    "overrides": [],
+    "quote": "Where, at a trial, the accused adduces evidence of his good character, the prosecutor may, in answer thereto, before a verdict is returned, adduce evidence of the previous conviction of the accused for any offences, including any previous conviction by reason of which a greater punishment may be imposed",
+    "defLinks": [
+      "CC-2-PROSECUTOR"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-1-a",
+    "provision": "667(1)(a)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "In any proceedings, a certificate setting out with reasonable particularity a conviction or discharge under s. 730, a finding of guilt under the Young Offenders Act or Youth Criminal Justice Act, or a Canadian conviction and sentence or finding of guilt and sentence of an offender is evidence of that disposition once the accused or defendant is proved to be the offender named. No proof of the signer's signature or official character is required if the certificate is signed by the person who made the conviction, discharge order or finding, the court clerk, or a fingerprint examiner.",
+    "conditions": [
+      "The proceeding is within subsection 667(1).",
+      "The certificate sets out with reasonable particularity a conviction or discharge under s. 730, a finding of guilt under the Young Offenders Act or Youth Criminal Justice Act, or a Canadian conviction and sentence or finding of guilt and sentence of an offender.",
+      "It is proved that the accused or defendant is the offender named in the certificate.",
+      "The certificate is signed by the person who made the conviction, discharge order or finding of guilt; the clerk of the court where it was made; or a fingerprint examiner.",
+      "The dispensation from proof of signature and official character applies only where the certificate is signed by one of the listed persons."
+    ],
+    "overrides": [],
+    "quote": "is, on proof that the accused or defendant is the offender referred to in the certificate, evidence that the accused or defendant was so convicted, so discharged or so convicted and sentenced or found guilty and sentenced, without proof of the signature or the official character of the person appearing to have signed the certificate, if it is signed by",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-OFFENDER",
+      "CC-716-ACCUSED",
+      "CC-667-5-FINGERPRINT-EXAMINER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-1-b",
+    "provision": "667(1)(b)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "In any proceedings, evidence that the accused's or defendant's fingerprints are the same as fingerprints reproduced in or attached to a fingerprint examiner's certificate issued under subparagraph (1)(a)(iii) is, absent evidence to the contrary, proof that the accused or defendant is the offender named in that certificate.",
+    "conditions": [
+      "The proceeding is within subsection 667(1).",
+      "The accused's or defendant's fingerprints are proved to be the same as fingerprints of the offender reproduced in or attached to a certificate issued under subparagraph (1)(a)(iii).",
+      "There is no evidence to the contrary."
+    ],
+    "overrides": [
+      {
+        "kind": "exception",
+        "target": "evidence to the contrary",
+        "words": "in the absence of evidence to the contrary",
+        "note": "The statutory identity inference applies only in the absence of contrary evidence.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "evidence that the fingerprints of the accused or defendant are the same as the fingerprints of the offender whose fingerprints are reproduced in or attached to a certificate issued under subparagraph (a)(iii) is, in the absence of evidence to the contrary, proof that the accused or defendant is the offender referred to in that certificate",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-OFFENDER",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-1-c",
+    "provision": "667(1)(c)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "A fingerprint examiner's certificate stating that the examiner compared fingerprints reproduced in or attached to that certificate with those reproduced in or attached to a certificate under subparagraph (1)(a)(iii), and that they are the same person's fingerprints, is evidence of those statements without proof of the signer's signature or official character.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "a certificate of a fingerprint examiner stating that he has compared the fingerprints reproduced in or attached to that certificate with the fingerprints reproduced in or attached to a certificate issued under subparagraph (a)(iii) and that they are those of the same person is evidence of the statements contained in the certificate without proof of the signature or the official character of the person appearing to have signed the certificate",
+    "defLinks": [
+      "CC-667-5-FINGERPRINT-EXAMINER"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-1-d",
+    "provision": "667(1)(d)",
+    "section": "667",
+    "kind": "permission",
+    "actor": "the certifier",
+    "statement": "A certificate under subparagraph (1)(a)(iii) may be in Form 44, and a certificate under paragraph (1)(c) may be in Form 45.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "a certificate under subparagraph (a)(iii) may be in Form 44, and a certificate under paragraph (c) may be in Form 45",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-2",
+    "provision": "667(2)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "In any proceedings, a copy of an offender's Canadian summary conviction or s. 730 discharge, signed by the person who made it or the court clerk, is evidence of the accused's or defendant's conviction or discharge once identity as the offender named in the copy is proved, without proof of the signer's signature or official character.",
+    "conditions": [
+      "The proceeding is within subsection 667(2).",
+      "The copy records an offender's Canadian summary conviction or s. 730 discharge.",
+      "The copy is signed by the person who made the conviction or discharge order, or by the clerk of that court.",
+      "It is proved that the accused or defendant is the offender named in the copy."
+    ],
+    "overrides": [],
+    "quote": "is, on proof that the accused or defendant is the offender referred to in the copy of the summary conviction, evidence of the conviction or discharge under section 730 of the accused or defendant, without proof of the signature or the official character of the person appearing to have signed it",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-OFFENDER",
+      "CC-2-CLERK",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-2.1",
+    "provision": "667(2.1)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the court",
+    "statement": "In summary-conviction proceedings, if a defendant's name is similar to the name of an offender in a certificate under subparagraph 667(1)(a)(i) or (ii) concerning a summary conviction, or in a copy described in subsection (2), that similarity is, absent contrary evidence, evidence that the defendant is the named offender.",
+    "conditions": [
+      "The proceeding is a summary-conviction proceeding.",
+      "The defendant's name is similar to the offender's name in a certificate under subparagraph (1)(a)(i) or (ii) concerning a summary conviction, or in a subsection (2) summary-conviction copy.",
+      "There is no evidence to the contrary."
+    ],
+    "overrides": [
+      {
+        "kind": "exception",
+        "target": "evidence to the contrary",
+        "words": "in the absence of evidence to the contrary",
+        "note": "The statutory name-similarity inference applies only in the absence of contrary evidence.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "that similarity of name is, in the absence of evidence to the contrary, evidence that the defendant is the offender referred to in the certificate or the copy of the summary conviction",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-OFFENDER",
+      "CC-716-ACCUSED",
+      "CC-785-SUMMARY-CONVICTION-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-3",
+    "provision": "667(3)",
+    "section": "667",
+    "kind": "permission",
+    "actor": "the accused",
+    "statement": "With leave of the court, an accused against whom a certificate under subparagraph 667(1)(a)(iii) or paragraph 667(1)(c) is produced may require the person who signed that certificate to attend for cross-examination.",
+    "conditions": [
+      "A certificate under subparagraph (1)(a)(iii) or paragraph (1)(c) is produced against the accused.",
+      "The court grants leave."
+    ],
+    "overrides": [],
+    "quote": "An accused against whom a certificate issued under subparagraph (1)(a)(iii) or paragraph (1)(c) is produced may, with leave of the court, require the attendance of the person who signed the certificate for the purposes of cross-examination",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-4",
+    "provision": "667(4)",
+    "section": "667",
+    "kind": "prohibition",
+    "actor": "the court receiving evidence",
+    "statement": "A certificate under subparagraph 667(1)(a)(iii) or paragraph 667(1)(c) shall not be received in evidence unless the party intending to produce it gave the accused reasonable notice of the intention and a copy of the certificate.",
+    "conditions": [
+      "The certificate is issued under subparagraph (1)(a)(iii) or paragraph (1)(c).",
+      "The party intending to produce it gave the accused reasonable notice of that intention and a copy of the certificate."
+    ],
+    "overrides": [],
+    "quote": "No certificate issued under subparagraph (1)(a)(iii) or paragraph (1)(c) shall be received in evidence unless the party intending to produce it has given to the accused reasonable notice of his intention together with a copy of the certificate",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-667-5-FINGERPRINT-EXAMINER",
+    "provision": "667(5)",
+    "section": "667",
+    "kind": "definition",
+    "actor": "the Act",
+    "statement": "In section 667, fingerprint examiner means a person designated for that section by the Minister of Public Safety and Emergency Preparedness.",
+    "conditions": [],
+    "overrides": [],
+    "quote": "fingerprint examiner means a person designated as such for the purposes of this section",
+    "defLinks": [],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.1-1",
+    "provision": "669.1(1)",
+    "section": "669.1",
+    "kind": "power",
+    "actor": "a judge, court, or provincial court judge having jurisdiction to try the accused or defendant",
+    "statement": "Where the judge, court, or provincial court judge who took the accused's or defendant's plea to an offence has not commenced hearing evidence, any judge, court, or provincial court judge having jurisdiction to try that person has jurisdiction for the hearing and adjudication.",
+    "conditions": [
+      "The accused's or defendant's plea to an offence was taken by a judge, court, or provincial court judge.",
+      "That adjudicator has not commenced to hear evidence.",
+      "The other judge, court, or provincial court judge has jurisdiction to try the accused or defendant."
+    ],
+    "overrides": [],
+    "quote": "Where any judge, court or provincial court judge by whom or which the plea of the accused or defendant to an offence was taken has not commenced to hear evidence, any judge, court or provincial court judge having jurisdiction to try the accused or defendant has jurisdiction for the purpose of the hearing and adjudication",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-716-ACCUSED",
+      "CC-2-JUSTICE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.1-2",
+    "provision": "669.1(2)",
+    "section": "669.1",
+    "kind": "permission",
+    "actor": "a court, judge, provincial court judge, clerk or proper court officer, or justice for an offence punishable on summary conviction",
+    "statement": "A court, judge, or provincial court judge having jurisdiction to try the accused or defendant, a clerk or other proper court officer, or, for an offence punishable on summary conviction, any justice, may adjourn the proceedings at any time before or after plea.",
+    "conditions": [
+      "For the court, judge, or provincial court judge, that adjudicator has jurisdiction to try the accused or defendant.",
+      "For a justice, the offence is punishable on summary conviction."
+    ],
+    "overrides": [],
+    "quote": "may, at any time before or after the plea of the accused or defendant is taken, adjourn the proceedings",
+    "defLinks": [
+      "CC-2-JUSTICE",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-2-CLERK",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.2-1",
+    "provision": "669.2(1)",
+    "section": "669.2",
+    "kind": "permission",
+    "actor": "the proceedings",
+    "statement": "Subject to section 669.2, where an accused or defendant is being tried by (a) a judge or provincial court judge, (b) a justice or other person who is or is a member of a summary conviction court, or (c) a judge-and-jury court, and that judge, provincial court judge, justice, or other person dies or is for any reason unable to continue, the proceedings may continue before another judge, provincial court judge, justice, or other person, as applicable, with jurisdiction to try the accused or defendant.",
+    "conditions": [
+      "The accused or defendant is being tried in one of the three listed modes of trial.",
+      "The judge, provincial court judge, justice, or other person conducting that trial has died or is for any reason unable to continue.",
+      "The succeeding judge, provincial court judge, justice, or other person has jurisdiction to try the accused or defendant.",
+      "Continuation is subject to the rest of section 669.2."
+    ],
+    "overrides": [
+      {
+        "kind": "subjectTo",
+        "target": "this section",
+        "words": "Subject to this section",
+        "note": "The section-wide qualification makes continuation subject to the succeeding rules in s. 669.2.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "Subject to this section, where an accused or a defendant is being tried by",
+    "defLinks": [
+      "CC-2-PERSON",
+      "CC-2-JUSTICE",
+      "CC-2-PROVINCIAL-COURT-JUDGE",
+      "CC-785-SUMMARY-CONVICTION-COURT",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.2-2",
+    "provision": "669.2(2)",
+    "section": "669.2",
+    "kind": "duty",
+    "actor": "the succeeding judge, provincial court judge, justice, or other person",
+    "statement": "Where the original judge, provincial court judge, justice, or other person before whom trial began rendered a jury verdict or made an adjudication, the succeeding adjudicator must, without a further election by the accused, impose the punishment or make the order authorized by law in the circumstances.",
+    "conditions": [
+      "A trial began before a judge, provincial court judge, justice, or other person.",
+      "That original adjudicator rendered a jury verdict or made an adjudication."
+    ],
+    "overrides": [],
+    "quote": "Where a verdict was rendered by a jury or an adjudication was made by a judge, provincial court judge, justice or other person before whom the trial was commenced, the judge, provincial court judge, justice or other person before whom the proceedings are continued shall, without further election by an accused, impose the punishment or make the order that is authorized by law in the circumstances",
+    "defLinks": [
+      "CC-716-ACCUSED",
+      "CC-2-JUSTICE",
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.2-3",
+    "provision": "669.2(3)",
+    "section": "669.2",
+    "kind": "duty",
+    "actor": "the succeeding judge, provincial court judge, justice, or other person",
+    "statement": "Subject to subsections (4) and (5), if trial began but no adjudication was made or verdict rendered, the succeeding adjudicator must, without further election by the accused, begin the trial again as if no evidence on the merits had been taken.",
+    "conditions": [
+      "A trial began, but no adjudication was made and no verdict was rendered."
+    ],
+    "overrides": [
+      {
+        "kind": "subjectTo",
+        "target": "669.2(4)",
+        "words": "Subject to subsections (4) and (5)",
+        "note": "Subsection (4) creates a jury-trial alternative to restarting.",
+        "targetEncoded": true
+      },
+      {
+        "kind": "subjectTo",
+        "target": "669.2(5)",
+        "words": "Subject to subsections (4) and (5)",
+        "note": "Subsection (5) governs evidence when subsection (4)'s continuation option is used.",
+        "targetEncoded": true
+      }
+    ],
+    "quote": "Subject to subsections (4) and (5), if the trial was commenced but no adjudication was made or verdict rendered, the judge, provincial court judge, justice or other person before whom the proceedings are continued shall, without further election by an accused, commence the trial again as if no evidence on the merits had been taken",
+    "defLinks": [
+      "CC-716-ACCUSED",
+      "CC-2-JUSTICE",
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.2-4",
+    "provision": "669.2(4)",
+    "section": "669.2",
+    "kind": "permission",
+    "actor": "the succeeding judge",
+    "statement": "If a trial before a judge-and-jury court began but no adjudication was made or verdict rendered, the succeeding judge may, without another election by the accused, continue the trial or restart it as if no evidence on the merits had been taken.",
+    "conditions": [
+      "The trial began before a court composed of a judge and a jury.",
+      "No adjudication was made and no verdict was rendered."
+    ],
+    "overrides": [],
+    "quote": "If a trial that is before a court composed of a judge and a jury was commenced but no adjudication was made or verdict rendered, the judge before whom the proceedings are continued may, without further election by an accused, continue the trial or commence the trial again as if no evidence on the merits had been taken",
+    "defLinks": [
+      "CC-716-ACCUSED",
+      "CC-2-JUSTICE",
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.2-5",
+    "provision": "669.2(5)",
+    "section": "669.2",
+    "kind": "definition",
+    "actor": "the Act",
+    "statement": "Where a trial is continued under subsection (4), evidence adduced before the judge referred to in subsection (1)(c) is deemed adduced before the succeeding judge. English permits any part of that evidence to be adduced again if the prosecutor and accused consent; French instead says it is deemed presented unless the parties consent to present it again. Outcomes depending on the broader French wording are reserved.",
+    "conditions": [
+      "A trial is continued under subsection (4).",
+      "Under the English text, the prosecutor and accused consent to have any part of the evidence adduced again.",
+      "The French wording uses 'unless the parties consent'; its reach is reserved if it could change the result."
+    ],
+    "overrides": [
+      {
+        "kind": "deeming",
+        "target": "evidence adduced before the succeeding judge",
+        "words": "is deemed to have been adduced before the judge before whom the trial is continued",
+        "note": "Statutory deeming; the target is a legal state, not an encoded provision.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "Where a trial is continued under subsection (4), any evidence that was adduced before a judge referred to in paragraph (1)(c) is deemed to have been adduced before the judge before whom the trial is continued but, if the prosecutor and the accused consent, any part of that evidence may be adduced again before the judge before whom the trial is continued",
+    "defLinks": [
+      "CC-2-PROSECUTOR",
+      "CC-716-ACCUSED"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-669.3",
+    "provision": "669.3",
+    "section": "669.3",
+    "kind": "power",
+    "actor": "a judge or provincial court judge conducting a trial",
+    "statement": "If a judge or provincial court judge conducting a trial is appointed to another court, the judge retains jurisdiction over the trial until completion. The French text expressly adds that the trial may be with or without a jury; the English does not state that phrase. Outcomes depending on that wording difference are reserved.",
+    "conditions": [
+      "A judge or provincial court judge is conducting a trial.",
+      "That judge or provincial court judge is appointed to another court.",
+      "The trial has not yet been completed."
+    ],
+    "overrides": [],
+    "quote": "Where a court composed of a judge and a jury, a judge or a provincial court judge is conducting a trial and the judge or provincial court judge is appointed to another court, he or she continues to have jurisdiction in respect of the trial until its completion",
+    "defLinks": [
+      "CC-2-PROVINCIAL-COURT-JUDGE"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-670-a-JURY-IRREGULARITY",
+    "provision": "670(a)",
+    "section": "670",
+    "kind": "prohibition",
+    "actor": "the court reviewing a judgment after verdict on an indictment",
+    "statement": "After verdict on an indictment, judgment must not be stayed or reversed by reason of an irregularity in summoning or empanelling the jury.",
+    "conditions": [
+      "A verdict has been returned on an indictment.",
+      "The asserted ground is an irregularity in summoning or empanelling the jury."
+    ],
+    "overrides": [],
+    "quote": "by reason of any irregularity in the summoning or empanelling of the jury",
+    "defLinks": [
+      "CC-2-IND"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-670-b-UNRETURNED-JUROR",
+    "provision": "670(b)",
+    "section": "670",
+    "kind": "prohibition",
+    "actor": "the court reviewing a judgment after verdict on an indictment",
+    "statement": "After verdict on an indictment, judgment must not be stayed or reversed because a person who served on the jury was not returned as a juror by a sheriff or other officer.",
+    "conditions": [
+      "A verdict has been returned on an indictment.",
+      "A person who served on the jury was not returned as a juror by a sheriff or other officer."
+    ],
+    "overrides": [],
+    "quote": "for the reason that a person who served on the jury was not returned as a juror by a sheriff or other officer",
+    "defLinks": [
+      "CC-2-IND",
+      "CC-2-PERSON"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-671",
+    "provision": "671",
+    "section": "671",
+    "kind": "prohibition",
+    "actor": "the court considering a criminal verdict",
+    "statement": "No omission to observe directions in any Act about juror qualifications, selection, balloting or distribution; preparation of the jurors' book; selecting jury lists; or drafting panels from jury lists is a ground to impeach or quash a verdict in criminal proceedings.",
+    "conditions": [
+      "A verdict was rendered in criminal proceedings.",
+      "The asserted ground is an omission to observe directions in an Act on one of the listed jury matters."
+    ],
+    "overrides": [],
+    "quote": "No omission to observe the directions contained in any Act with respect to the qualification, selection, balloting or distribution of jurors, the preparation of the jurors’ book, the selecting of jury lists or the drafting of panels from the jury lists is a ground for impeaching or quashing a verdict rendered in criminal proceedings",
+    "defLinks": [
+      "CC-2-PERSON"
+    ],
+    "amounts": [],
+    "formula": null
+  },
+  {
+    "id": "CC-672",
+    "provision": "672",
+    "section": "672",
+    "kind": "saving",
+    "actor": "a court or judge",
+    "statement": "The Act does not alter, abridge, or affect a power or authority a court or judge had immediately before April 1, 1955, or a practice or form then existing, concerning jury trials, jury process, juries, or jurors, except to the extent expressly altered by or inconsistent with the Act.",
+    "conditions": [
+      "The power or authority belonged to a court or judge, or the practice or form existed, immediately before April 1, 1955.",
+      "It concerns jury trials, jury process, juries, or jurors.",
+      "The Act has not expressly altered it and it is not inconsistent with the Act."
+    ],
+    "overrides": [
+      {
+        "kind": "exception",
+        "target": "pre-1955 powers, authorities, practices or forms altered by or inconsistent with this Act",
+        "words": "except where the power or authority, practice or form is expressly altered by or is inconsistent with this Act",
+        "note": "Only the stated express-alteration or inconsistency exception removes the protection.",
+        "targetEncoded": false
+      }
+    ],
+    "quote": "Nothing in this Act alters, abridges or affects any power or authority that a court or judge had immediately before April 1, 1955, or any practice or form that existed immediately before April 1, 1955, with respect to trials by jury, jury process, juries or jurors, except where the power or authority, practice or form is expressly altered by or is inconsistent with this Act",
+    "defLinks": [
+      "CC-716-COURT"
+    ],
+    "amounts": [],
+    "formula": null
+  }
+]

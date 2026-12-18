@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-688-1-gate-v1",
+  "provision": "Criminal Code 688(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:688(1)",
+      "language": "en",
+      "text": "(1)Subject to subsection (2), an appellant who is in custody is entitled, if he desires, to be present at the hearing of the appeal.",
+      "sha256": "1ed768dc8bb18dac4ff60df7fbad0702e118cfb69bccaea0364ea1bd389781c7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:688(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve du paragraphe (2), un appelant qui est sous garde a droit, s’il le désire, d’être présent à l’audition de l’appel.",
+      "sha256": "70349ba1a684f5167dc2938823abbee2de9a7eb2ab704783910f5f8b68d3aa20"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An appellant who is in custody is entitled, if the appellant wishes, to be present at the hearing of the appeal. Under s. 688(2)(a), an appellant who is represented by counsel is not so entitled where the appeal is on a ground involving a question of law alone, unless rules of court provide that the appellant is entitled to be present or the court of appeal or a judge of that court gives the appellant leave to be present.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 688(1) (CC-688-1). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the appellant is in custody",
+    "p2 = the appellant wishes to be present",
+    "p3 = the appellant is not represented by counsel, or the appeal is not on a ground involving a question of law alone, or rules of court provide that the appellant is entitled to be present, or the court of appeal or a judge of that court has given the appellant leave to be present"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

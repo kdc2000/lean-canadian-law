@@ -1,0 +1,62 @@
+{
+  "block": "cc-summary-appeal-transcript",
+  "reviewer": {
+    "role": "independent blind second reader",
+    "model": "OpenAI Codex (GPT-6 Luna)",
+    "date": "2026-12-17",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code (C-46) EN and FR, point-in-time 2026-07-18, current-to 2026-07-21"
+  },
+  "inputs": [
+    "results/cc-summary-appeal-transcript-rules.json",
+    "verifications/cc-summary-appeal-transcript/source-packet.md",
+    "docs/rule-shape.md"
+  ],
+  "initialFindings": [
+    {"field": "sectionLabel", "rules": 24, "verdict": "sustained", "applied": true},
+    {"field": "actor", "rules": 3, "verdict": "sustained", "applied": true},
+    {"field": "overrides[0].target", "rules": 1, "ruleId": "CC-831-EXPEDITE-CUSTODY-APPEAL", "verdict": "sustained", "applied": true},
+    {"field": "overrides[0].targetEncoded", "rules": 1, "ruleId": "CC-831-EXPEDITE-CUSTODY-APPEAL", "verdict": "sustained", "applied": true},
+    {"field": "overrides", "rules": 1, "ruleId": "CC-838-EXTEND-TIME", "verdict": "sustained", "applied": true},
+    {"field": "statement,conditions", "rules": 1, "ruleId": "CC-829-2-APPEAL-COURT-NUNAVUT", "verdict": "contested", "applied": true},
+    {"field": "statement,conditions", "rules": 1, "ruleId": "CC-830-2-AGREED-FACTS", "verdict": "contested", "applied": true},
+    {"field": "statement,conditions", "rules": 1, "ruleId": "CC-830-3-STATUTORY-FALLBACK", "verdict": "contested", "applied": true}
+  ],
+  "intermediateRejudgment": {
+    "rules": 24,
+    "fieldOccurrences": 288,
+    "applied": 286,
+    "sustained": 2,
+    "notSustained": 0,
+    "remaining": [
+      {"ruleId": "CC-830-2-AGREED-FACTS", "field": "conditions[2]", "applied": true},
+      {"ruleId": "CC-830-3-STATUTORY-FALLBACK", "field": "conditions[1]", "applied": true}
+    ]
+  },
+  "finalRejudgment": {
+    "rules": 24,
+    "fieldOccurrences": 288,
+    "applied": 288,
+    "sustained": 0,
+    "notSustained": 0,
+    "correctionFields": {
+      "sectionLabel": 24,
+      "actor": 3,
+      "overrideTarget": 1,
+      "overrideTargetEncoded": 1,
+      "overrideRemoved": 1,
+      "bilingualConditions": 2,
+      "bilingualStatementAndConditions": 1
+    },
+    "definitionLinksAddedByDrafterAfterClosureReview": 18,
+    "finalReaderConfirmedNewLinksToLocalDefinition": true,
+    "contestableIssuesReserved": [
+      "Section 829(2) English/French trigger scope",
+      "Section 830(2) appellant filing versus joint filing",
+      "Section 830(3) applicable rules versus absence of rules"
+    ]
+  },
+  "notCheckedByBlindReader": [
+    "Pre-draft definition closure and gap inventory, outside the blind packet",
+    "Source text for upstream s. 2 and s. 785 provider definitions, outside the supplied provisions"
+  ]
+}

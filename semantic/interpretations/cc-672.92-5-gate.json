@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.92-5-gate-v1",
+  "provision": "Criminal Code 672.92(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.92(5)",
+      "language": "en",
+      "text": "Justice not available(5)If a justice described in subsection (3) or (4) is not available within twenty-four hours after the arrest, the accused shall be taken before a justice as soon as practicable.",
+      "sha256": "c94213165a471571fbc743d220b88c3dafb6ca175150a4f2bb42ba27d369d564"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.92(5)",
+      "language": "fr",
+      "text": "Juge non disponible(5)Si aucun juge de paix compétent n’est disponible dans le délai de vingt-quatre heures qui suit l’arrestation, l’accusé doit être conduit devant un tel juge de paix le plus tôt possible.",
+      "sha256": "1aa9f96dc831066f136a0be40a506232c970b1cee5cf92048b9b4ad1bd21cf34"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If a justice described in subsection (3) or (4) is unavailable within 24 hours after arrest, the applicable duty to take the accused before that justice within 24 hours is subject to the fallback duty to take the accused before a justice as soon as practicable. The English text says “a justice”; the French text says “un tel juge de paix” (such a justice). The jurisdictional implication of this wording difference is reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.92(5) (CC-672.92-5). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is required to be taken before a justice under subsection 672.92(3) because the peace officer did not release the accused, or under subsection 672.92(4) because a peace officer arrested the accused under section 672.91 and the accused is subject to a disposition under paragraph 672.54(c).",
+    "p2 = The justice described in the applicable subsection (3) or (4) is unavailable within 24 hours after arrest."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: If a justice described in subsection (3) or (4) is unavailable within 24 hours after arrest, the applicable duty to take the accused before that justice within 24 hours is subject to the fallback duty to take the accused before a justice as soon as practicable. The English text says “a justice”; the French text says “un tel juge de paix” (such a justice). The jurisdictional implication of this wording difference is reserved."
+  ],
+  "authorities": []
+}

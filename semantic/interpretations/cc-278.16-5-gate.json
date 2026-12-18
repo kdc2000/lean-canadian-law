@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.16-5-gate-v1",
+  "provision": "Criminal Code 278.16(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.16(5)",
+      "language": "en",
+      "text": "Copy to prosecutor(5)If the judge orders the production of the record or therapeutic record, or part of it, to the accused, the judge shall direct that a copy of the record or therapeutic record, or the part, be provided to the prosecutor, unless the judge determines that it is not in the interests of justice to do so.",
+      "sha256": "787c2e20480feb1f13d80d15685d82c600ddbd41d4539f683b78f80c5b90ac7d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.16(5)",
+      "language": "fr",
+      "text": "Copie au poursuivant(5)Dans les cas où il ordonne la communication d’un dossier ou d’un dossier thérapeutique en tout ou en partie à l’accusé, le juge ordonne qu’une copie du dossier ou du dossier thérapeutique, ou de la partie de l’un ou l’autre, soit donnée au poursuivant, sauf s’il estime que cette mesure serait contraire aux intérêts de la justice.",
+      "sha256": "0e153a1ad2d37ecaa3466d67bfc442804d2226236ec969140bdb8aeb11dae7e6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "When ordering production to the accused, the judge shall direct that a copy be provided to the prosecutor unless the judge determines it is not in the interests of justice to do so.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 278.16(5) (CC-278.16-5). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The judge orders production of the record or therapeutic record, or part of it, to the accused",
+    "p2 = The judge does not determine that providing a copy to the prosecutor is not in the interests of justice"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-aea-710-2-gate-v1",
+  "provision": "Criminal Code 710(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:710(2)",
+      "language": "en",
+      "text": "Evidence of medical practitioner(2)An application under subparagraph 709(1)(a)(i) may be granted on the evidence of a registered medical practitioner.",
+      "sha256": "34e10079e462b2d8bf4ec13c1989cbfe8d55b480b322d9d6fbb6093d66cb7b56"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:710(2)",
+      "language": "fr",
+      "text": "Témoignage d’un médecin(2)La demande prévue par le sous-alinéa 709(1)a)(i) peut être accordée sur le témoignage d’un médecin inscrit.",
+      "sha256": "bf5b86bcfe157a251d70591584021b9406de80e948bc96ec497c7a54f097875e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "May grant an application under subpara. 709(1)(a)(i) (physical disability arising out of illness) on the evidence of a registered medical practitioner.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 710(2) (AEA-710-2). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Application is made under subparagraph 709(1)(a)(i)",
+    "p2 = Supported by the evidence of a registered medical practitioner"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

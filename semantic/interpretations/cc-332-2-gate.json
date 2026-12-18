@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-332-2-gate-v1",
+  "provision": "Criminal Code 332(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:332(2)",
+      "language": "en",
+      "text": "Effect of entry in account(2)This section does not apply where a person who receives anything mentioned in subsection (1) and the person from whom he receives it deal with each other on such terms that all money paid to the former would, in the absence of any such direction, be properly treated as an item in a debtor and creditor account between them, unless the direction is in writing.",
+      "sha256": "5fa16110c9d3903eeb0aacb0473863080250b78b84628cb5e5cf46f36612ed72"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:332(2)",
+      "language": "fr",
+      "text": "Effet d’une inscription à un compte(2)Le présent article ne s’applique pas lorsqu’une personne qui reçoit une chose mentionnée au paragraphe (1) et celle de qui elle la reçoit traitent l’une avec l’autre de telle manière que tout argent versé à la première serait, en l’absence de telles instructions, régulièrement traité comme un article d’un compte, par doit et avoir, entre elles, à moins que les instructions ne soient données par écrit.",
+      "sha256": "79d8b3f050478ca5c3fb217c98ce10c011bc870a9c7c407f47c52c0ebbd2b0d6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 332 does not apply to the qualifying debtor-creditor arrangement unless the direction is in writing.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 332(2) (CC-332-2). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The receiver and transferor deal on terms under which all money paid to the receiver would, absent the direction, be properly accounted for in a debtor-creditor account between them.",
+    "p2 = The direction is not in writing."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

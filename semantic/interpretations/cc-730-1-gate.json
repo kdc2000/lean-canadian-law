@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-730-1-gate-v1",
+  "provision": "Criminal Code 730(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:730(1)",
+      "language": "en",
+      "text": "(1)Where an accused, other than an organization, pleads guilty to or is found guilty of an offence, other than an offence for which a minimum punishment is prescribed by law or an offence punishable by imprisonment for fourteen years or for life, the court before which the accused appears may, if it considers it to be in the best interests of the accused and not contrary to the public interest, instead of convicting the accused, by order direct that the accused be discharged absolutely or on the conditions prescribed in a probation order made under subsection 731(2).",
+      "sha256": "897580966d100d4c9c53893837f6f1d60e0e67fd8882f6bea0ec21f02f0cab8f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:730(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal devant lequel comparaît l’accusé, autre qu’une organisation, qui plaide coupable ou est reconnu coupable d’une infraction pour laquelle la loi ne prescrit pas de peine minimale ou qui n’est pas punissable d’un emprisonnement de quatorze ans ou de l’emprisonnement à perpétuité peut, s’il considère qu’il y va de l’intérêt véritable de l’accusé sans nuire à l’intérêt public, au lieu de le condamner, prescrire par ordonnance qu’il soit absous inconditionnellement ou aux conditions prévues dans l’ordonnance rendue aux termes du paragraphe 731(2).",
+      "sha256": "df5cf2f4c2d19a24d9e81cd01db858c2a5f0edaf4d0e18e0b006851ce5aa2f69"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may discharge the accused by order, absolutely or subject to the conditions of a probation order under s. 731(2), instead of entering a conviction. Bilingual gap: the French describes an offence with no statutory minimum or an offence not punishable by fourteen years or life. The English requires both negative eligibility descriptions to hold. Cases where only one French eligibility limb is met remain open for shared-meaning adjudication.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 730(1) (CC-730-1). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is not an organization and pleads guilty to or is found guilty of the offence.",
+    "p2 = The common modeled case is an offence with no prescribed minimum that is not punishable by imprisonment for fourteen years or for life. Where only one of those negatives holds, the narrower English and the literal French or differ, and the rule gives no conclusion.",
+    "p3 = The court considers discharge in the accused's best interests and consistent with the public interest in the sense that it is not contrary to that interest."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The court may discharge the accused by order, absolutely or subject to the conditions of a probation order under s. 731(2), instead of entering a conviction. Bilingual gap: the French describes an offence with no statutory minimum or an offence not punishable by fourteen years or life. The English requires both negative eligibility descriptions to hold. Cases where only one French eligibility limb is met remain open for shared-meaning adjudication."
+  ],
+  "authorities": []
+}

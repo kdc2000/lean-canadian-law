@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-696.71-2-composition-gate",
+  "declaration": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate",
+  "module": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "7573cc97bdd674d3c1742c073ec098fbc88233aba3212e9f9eb8a969f437b0a7",
+    "interpretation_sha256": "6fbdd8970c5ad905f545501fe5204e4fb0101758aadc0d80b1fa20c50316b7b0",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b77aa8232d1d603954ce349b35085d83fb1b62f29eb54ae04c6ad5331b4822d0"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-696.71-2-composition-gate",
+    "declaration": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate",
+    "theorem": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "3e0711ade585eb585d400bd2bdcaacbda3898bd91bbb292418b589ab07adbdc2",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings), (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x) ↔ (CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-696.71-2-composition-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning",
+    "declaration": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:696.71(2)",
+        "revision": "855cdfc",
+        "sha256": "dd4a6d883f32eda1b29c1a671cb499c123a443ea64c17c81c4e64f3b9a4edc20",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:696.71(2)",
+        "revision": "855cdfc",
+        "sha256": "28b9a04da68f793949943fd0eeab1ddb8b0cc02ba254959503b3f591cd295bad",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-696.71-2-composition-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.Findings",
+      "proposition": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.reference x",
+      "target": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "chiefPresent": "x.hasChiefPresent = true",
+      "atLeastFourOthers": "x.hasAtLeastFourOthers = true",
+      "atMostEightOthers": "x.hasAtMostEightOthers = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAppealsCommissionEstablishmentMeaning.CC_696_71_2_COMPOSITION.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 696.71(2) (CC-696.71-2-COMPOSITION). Declared findings for definition before overrides. Test: chiefPresent&atLeastFourOthers&atMostEightOthers."
+  },
+  "envelope_id": "1129de4f3123771511daef916477aa69a24df39853fc32d9e38bfcc97380d292"
+}

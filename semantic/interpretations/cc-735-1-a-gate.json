@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-735-1-a-gate-v1",
+  "provision": "Criminal Code 735(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:735(1)",
+      "language": "en",
+      "text": "(1)An organization that is convicted of an offence is liable, in lieu of any imprisonment that is prescribed as punishment for that offence, to be fined in an amount, except where otherwise provided by law,(a)that is in the discretion of the court, where the offence is an indictable offence; or(b)not exceeding one hundred thousand dollars, where the offence is a summary conviction offence.",
+      "sha256": "ca4d269153e5a96d7e9fedf080109cbe5856696ab887e2c737efe79fffecdbf8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:735(1)",
+      "language": "fr",
+      "text": "(1)Sauf disposition contraire de la loi, l’organisation déclarée coupable d’une infraction est passible, au lieu de toute peine d’emprisonnement prévue pour cette infraction, d’une amende :a)dont le montant est fixé par le tribunal, si l’infraction est un acte criminel;b)maximale de cent mille dollars, si l’infraction est punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "16e4afaa4e9cf743327c41463f51e87321fc2f84d7cacee3636529c04899cc45"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An organization that is convicted of an indictable offence is liable, in lieu of any imprisonment that is prescribed as punishment for that offence, to be fined in an amount that is in the discretion of the court, except where otherwise provided by law.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 735(1)(a) (CC-735-1-a). Declared findings for penalty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the organization is convicted of an offence",
+    "p2 = the offence is an indictable offence",
+    "p3 = no other provision of law provides otherwise"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

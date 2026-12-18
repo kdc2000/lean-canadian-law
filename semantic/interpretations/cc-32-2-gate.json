@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-32-2-gate-v1",
+  "provision": "Criminal Code 32(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:32(2)",
+      "language": "en",
+      "text": "Person bound by military law(2)Every one who is bound by military law to obey the command of his superior officer is justified in obeying any command given by his superior officer for the suppression of a riot unless the order is manifestly unlawful.",
+      "sha256": "1e380e9562891128e217aae36782ec4149cb30a65da0181e1a42188cb58c48c2"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:32(2)",
+      "language": "fr",
+      "text": "Personnes assujetties à la loi militaire(2)Quiconque est tenu, par la loi militaire, d’obéir au commandement de son officier supérieur est fondé à obéir à tout commandement donné par ce dernier en vue de la répression d’une émeute, à moins que l’ordre ne soit manifestement illégal.",
+      "sha256": "4ab526c48af26b3adbc53b7aa1a2ce80e756f0ad1684f56781dd36239917b471"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one bound by military law to obey a superior officer's command is justified in obeying any command the superior gives for the suppression of a riot, unless the order is manifestly unlawful (a question of law, s. 32(5)). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "militaryObedienceDuty&superiorRiotOrder&!manifestlyUnlawful",
+    "scope": "Criminal Code 32(2) (CC-32-2). Declared findings for permission before overrides. Test: militaryObedienceDuty&superiorRiotOrder&!manifestlyUnlawful."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

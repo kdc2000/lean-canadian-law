@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-739.4-1-enforce-gate",
+  "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate",
+  "module": "CaLaw.Semantics.RestitutionMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "abea439b16aa884111956c90087a0a217a0735951211ac5025abb21d5f95ddb6",
+    "interpretation_sha256": "8e4db728268408196bb7b9eada069a42b076171091fd1038723085e598a7470b",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "f43b2a059f42ed13f2cce04d9d25dc71ff94922cb21097d10dd892a3f99b36c1"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-739.4-1-enforce-gate",
+    "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate",
+    "theorem": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "38b37934af734f4b090de93fa33aa2bec80c06d91468c837acb8899d2c4cc3a1",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings), (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x) ↔ (CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-739.4-1-enforce-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.RestitutionMeaning",
+    "declaration": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:739.4(1)",
+        "revision": "855cdfc",
+        "sha256": "5042065dd039b785dce879e6d1a4a8c4154624645cbf856069fd844d01817f0d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:739.4(1)",
+        "revision": "855cdfc",
+        "sha256": "2c2d7a50f6cc3b25de7c9de09cc5801d7c75760c6e3a67a2570bd522bccb1177",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-739.4-1-enforce-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.Findings",
+      "proposition": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.reference x",
+      "target": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.RestitutionMeaning.CC_739_4_1_ENFORCE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 739.4(1) (CC-739.4-1-ENFORCE). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "bc062893991e5306d960fd7010fa4d154647492bb97c1bbc6bd0330f0a6dc982"
+}

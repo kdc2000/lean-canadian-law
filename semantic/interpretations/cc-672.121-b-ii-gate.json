@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.121-b-ii-gate-v1",
+  "provision": "Criminal Code 672.121(b)(ii)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.121",
+      "language": "en",
+      "text": "Review Board may order assessment672.121The Review Board that has jurisdiction over an accused found not criminally responsible on account of mental disorder or unfit to stand trial may order an assessment of the mental condition of the accused of its own motion or on application of the prosecutor or the accused, if it has reasonable grounds to believe that such evidence is necessary to(a)make a recommendation to the court under subsection 672.851(1);(b)make a disposition under section 672.54 in one of the following circumstances:(i)no assessment report on the mental condition of the accused is available,(ii)no assessment of the mental condition of the accused has been conducted in the last twelve months, or(iii)the accused has been transferred from another province under section 672.86; or(c)determine whether to refer to the court for review under subsection 672.84(1) a finding that an accused is a high-risk accused.2005, c. 22, s. 3; 2014, c. 6, s. 4",
+      "sha256": "53e4c4587accb06c1bd122b3838cac5da5b027353622d9dbae5e894b660d8f11"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.121",
+      "language": "fr",
+      "text": "Pouvoir de la commission d’examen672.121La commission d’examen ayant compétence à l’égard d’un accusé qui a été déclaré inapte à subir son procès ou non responsable criminellement pour cause de troubles mentaux peut — de sa propre initiative ou à la demande de l’accusé ou du poursuivant — rendre une ordonnance portant évaluation de l’état mental de l’accusé si elle a des motifs raisonnables de croire qu’une preuve concernant son état mental est nécessaire :a)soit pour déterminer s’il y a lieu de faire une recommandation au tribunal en vertu du paragraphe 672.851(1);b)soit pour rendre une décision en vertu de l’article 672.54 dans les cas suivants :(i)aucun rapport d’évaluation de l’état mental de l’accusé n’est disponible,(ii)aucune évaluation de l’état mental de l’accusé n’a été faite au cours des douze derniers mois,(iii)l’accusé a fait l’objet d’un transfèrement interprovincial en vertu de l’article 672.86;c)soit pour déterminer s’il y a lieu de renvoyer l’affaire à la cour pour révision d’une déclaration portant que l’accusé est un accusé à haut risque en application du paragraphe 672.84(1).2005, ch. 22, art. 3; 2014, ch. 6, art. 4",
+      "sha256": "0effb4b75b937963c45487d8ba7e24a15c528aa8e027194e54df7e259f0cc780"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No mental-condition assessment in the last twelve months is one qualifying circumstance for a disposition-purpose Board assessment.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.121(b)(ii) (CC-672.121-b-ii). Declared findings for applicationGate before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Review Board has reasonable grounds to believe that evidence about the accused’s mental condition is necessary for this purpose.",
+    "p2 = The purpose is to make a disposition under section 672.54.",
+    "p3 = No assessment of the accused’s mental condition was conducted in the last twelve months."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

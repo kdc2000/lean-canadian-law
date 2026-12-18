@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-315-gate-v1",
+  "provision": "Criminal Code 315",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:315",
+      "language": "en",
+      "text": "Publication in good faith for redress of wrong315No person shall be deemed to publish a defamatory libel by reason only that he publishes defamatory matter in good faith for the purpose of seeking remedy or redress for a private or public wrong or grievance from a person who has, or who on reasonable grounds he believes has, the right or is under an obligation to remedy or redress the wrong or grievance, if(a)he believes that the defamatory matter is true;(b)the defamatory matter is relevant to the remedy or redress that is sought; and(c)the defamatory matter does not in any respect exceed what is reasonably sufficient in the circumstances.R.S., c. C-34, s. 279",
+      "sha256": "0aff2c867e110684efe7da349b2ecb587ab07ce7e0198541c787c2b8026f601a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:315",
+      "language": "fr",
+      "text": "Publication de bonne foi en vue de redresser un tort315Nul n’est réputé publier un libelle diffamatoire du seul fait qu’il publie une matière diffamatoire de bonne foi dans le dessein de chercher une réparation ou un redressement pour un tort ou grief, privé ou public, auprès d’une personne qui a, ou qu’il croit, pour des motifs raisonnables, avoir le droit ou l’obligation de réparer le tort ou grief ou d’en opérer le redressement, si, à la fois :a)il croit que la matière diffamatoire est vraie;b)la matière diffamatoire se rattache à la réparation ou au redressement recherché;c)la matière diffamatoire n’excède, sous aucun rapport, ce qui est raisonnablement suffisant dans les circonstances.S.R., ch. C-34, art. 279",
+      "sha256": "36b393799bd8c4e7143e090bfb9b5928aaeb589b7c1ce209f4a29679de41b7a5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish defamatory matter in good faith to seek remedy or redress for a private or public wrong or grievance from a person who has, or who on reasonable grounds they believe has, the right or obligation to remedy or redress it, if (a) they believe the matter is true, (b) it is relevant to the remedy or redress sought, and (c) it does not in any respect exceed what is reasonably sufficient in the circumstances. Gaps: good faith and reasonable grounds (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesInGoodFaith&forPurposeOfSeekingRedressForWrongOrGrievance&(recipientHasRightOrObligationToRedress|publisherBelievesOnReasonableGroundsRecipientHasRightOrObligation)&believesMatterIsTrue&relevantToRedressSought&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel",
+    "scope": "Criminal Code 315 (CC-315). Typed condition before overrides. Test: publishesInGoodFaith&forPurposeOfSeekingRedressForWrongOrGrievance&(recipientHasRightOrObligationToRedress|publisherBelievesOnReasonableGroundsRecipientHasRightOrObligation)&believesMatterIsTrue&relevantToRedressSought&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-305-b-gate-v1",
+  "provision": "Criminal Code 305(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:305",
+      "language": "en",
+      "text": "Publishing proceedings of courts of justice305No person shall be deemed to publish a defamatory libel by reason only that he publishes defamatory matter(a)in a proceeding held before or under the authority of a court exercising judicial authority; or(b)in an inquiry made under the authority of an Act or by order of Her Majesty, or under the authority of a public department or a department of the government of a province.R.S., c. C-34, s. 269",
+      "sha256": "55428e7262f38155590def1d03b35da868a3521ff9c4ff036c117bf5bc7775d9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:305",
+      "language": "fr",
+      "text": "Publication de comptes rendus judiciaires305Nul n’est réputé publier un libelle diffamatoire du seul fait qu’il rend publique une matière diffamatoire :a)soit dans une procédure engagée devant un tribunal exerçant un pouvoir judiciaire ou sous l’autorité d’un tel tribunal;b)soit dans une enquête faite sous l’autorité d’une loi ou sur l’ordre de Sa Majesté, ou sous l’autorité d’un ministère public ou d’un ministère du gouvernement d’une province.S.R., ch. C-34, art. 269",
+      "sha256": "4e83a408d53ec990959777d7d338f098615e1bcdec94cb22d1e8f1c7bff9647b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish defamatory matter in an inquiry made under the authority of an Act or by order of Her Majesty, or under the authority of a public department or a department of the government of a province. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesInInquiry&(inquiryUnderAuthorityOfAct|inquiryByOrderOfHerMajesty|inquiryUnderPublicOrProvincialDepartment)&noOtherGroundForLibel",
+    "scope": "Criminal Code 305(b) (CC-305-b). Typed condition before overrides. Test: publishesInInquiry&(inquiryUnderAuthorityOfAct|inquiryByOrderOfHerMajesty|inquiryUnderPublicOrProvincialDepartment)&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-247-3-gate-v1",
+  "provision": "Criminal Code 247(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:247(3)",
+      "language": "en",
+      "text": "Offence-related place(3)Every person who commits an offence under subsection (1), in a place kept or used for the purpose of committing another indictable offence, is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than 10 years; or(b)an offence punishable on summary conviction.",
+      "sha256": "19440df22d07fd2121e869b2af9f3a5ff9692e6988103430ed60a7d9970be338"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:247(3)",
+      "language": "fr",
+      "text": "Lieu infractionnel(3)Quiconque commet l’infraction prévue au paragraphe (1) dans un lieu tenu ou utilisé en vue de la perpétration d’un autre acte criminel est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "e1748474486ed1f7c3fbeacd219350bcd9880509d04f6f8f376714053add9bcd"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who commits an offence under s. 247(1) in a place kept or used for the purpose of committing another indictable offence is guilty of an indictable offence and liable to imprisonment for not more than 10 years, or of an offence punishable on summary conviction. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "intendsToCauseDeathOrBodilyHarmByTrap&(setsOrPlacesLikelyHarmfulTrap|occupiesOrPossessesPlace&knowinglyPermitsLikelyHarmfulTrapToRemain)&placeKeptForAnotherIndictableOffence",
+    "scope": "Criminal Code 247(3) (CC-247-3). Typed condition before overrides. Test: intendsToCauseDeathOrBodilyHarmByTrap&(setsOrPlacesLikelyHarmfulTrap|occupiesOrPossessesPlace&knowinglyPermitsLikelyHarmfulTrapToRemain)&placeKeptForAnotherIndictableOffence."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

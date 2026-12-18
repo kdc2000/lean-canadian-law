@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-31-1-gate-v1",
+  "provision": "Criminal Code 31(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:31(1)",
+      "language": "en",
+      "text": "(1)Every peace officer who witnesses a breach of the peace and every one who lawfully assists the peace officer is justified in arresting any person whom he finds committing the breach of the peace or who, on reasonable grounds, he believes is about to join in or renew the breach of the peace.",
+      "sha256": "768dd8515f55ff73b96b6818ed53ebe23fbe10addaf1e9fe862a981bc4204e69"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:31(1)",
+      "language": "fr",
+      "text": "(1)Un agent de la paix qui est témoin d’une violation de la paix, comme toute personne qui lui prête légalement main-forte, est fondé à arrêter un individu qu’il trouve en train de commettre la violation de la paix ou qu’il croit, pour des motifs raisonnables, être sur le point d’y prendre part ou de la renouveler.",
+      "sha256": "a7233eaa2f9daa6f9e47d47060327540d74cb6eca8061587636afaa8146c6fde"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every peace officer who witnesses a breach of the peace, and every one lawfully assisting the officer, is justified in arresting any person found committing it or who they believe on reasonable grounds is about to join in or renew it. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(witnessingOfficer|lawfulAssistant)&(foundCommitting|reasonableBeliefJoiningOrRenewing)",
+    "scope": "Criminal Code 31(1) (CC-31-1). Declared findings for permission before overrides. Test: (witnessingOfficer|lawfulAssistant)&(foundCommitting|reasonableBeliefJoiningOrRenewing)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

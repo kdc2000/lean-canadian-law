@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-298-1-gate-v1",
+  "provision": "Criminal Code 298(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:298(1)",
+      "language": "en",
+      "text": "(1)A defamatory libel is matter published, without lawful justification or excuse, that is likely to injure the reputation of any person by exposing him to hatred, contempt or ridicule, or that is designed to insult the person of or concerning whom it is published.",
+      "sha256": "84f89e47c9b7cbbb7e372206170a9cd48b05d7699ef8a628044459b840decfce"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:298(1)",
+      "language": "fr",
+      "text": "(1)Un libelle diffamatoire consiste en une matière publiée sans justification ni excuse légitime et de nature à nuire à la réputation de quelqu’un en l’exposant à la haine, au mépris ou au ridicule, ou destinée à outrager la personne contre qui elle est publiée.",
+      "sha256": "eb48dd017e4f51f21bcc56dedd9b5b4ac2e166b01c9bb0f381d917670a2f2b8e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A defamatory libel is matter published, without lawful justification or excuse, that is likely to injure the reputation of any person by exposing them to hatred, contempt or ridicule, or that is designed to insult the person of or concerning whom it is published. Gaps: lawful justification or excuse, reputation, hatred, contempt or ridicule, and insult (no statutory definition; case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "matterPublished&!hasLawfulJustificationOrExcuse&(likelyToInjureReputationByHatredContemptOrRidicule|designedToInsultSubject)",
+    "scope": "Criminal Code 298(1) (CC-298-1). Typed condition before overrides. Test: matterPublished&!hasLawfulJustificationOrExcuse&(likelyToInjureReputationByHatredContemptOrRidicule|designedToInsultSubject)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

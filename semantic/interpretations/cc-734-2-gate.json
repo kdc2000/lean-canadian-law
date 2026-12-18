@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-734-2-gate-v1",
+  "provision": "Criminal Code 734(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:734(2)",
+      "language": "en",
+      "text": "Offender’s ability to pay(2)Except when the punishment for an offence includes a minimum fine or a fine is imposed in lieu of a forfeiture order, a court may fine an offender under this section only if the court is satisfied that the offender is able to pay the fine or discharge it under section 736.",
+      "sha256": "56685e56b2e611d831101eed4f5e2f9a14f901166e8eb1139fc22a10c907cc44"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:734(2)",
+      "language": "fr",
+      "text": "Capacité de payer(2)Sauf dans le cas d’une amende minimale ou de celle pouvant être infligée au lieu d’une ordonnance de confiscation, le tribunal ne peut infliger l’amende prévue au présent article que s’il est convaincu que le délinquant a la capacité de la payer ou de s’en acquitter en application de l’article 736.",
+      "sha256": "75042a76b047e42305cf7e666557cdab8eb73d4b5f410a9d88ebd963016608b0"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A court may fine an offender under s. 734 only if it is satisfied that the offender is able to pay the fine or discharge it under s. 736, except when the punishment for the offence includes a minimum fine or the fine is imposed in lieu of a forfeiture order.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 734(2) (CC-734-2). Declared findings for prohibition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the court proposes to fine an offender under s. 734",
+    "p2 = the punishment for the offence does not include a minimum fine",
+    "p3 = the fine is not imposed in lieu of a forfeiture order",
+    "p4 = the court is not satisfied that the offender is able to pay the fine or discharge it under s. 736"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

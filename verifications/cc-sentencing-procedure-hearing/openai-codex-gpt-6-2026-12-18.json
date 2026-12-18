@@ -1,0 +1,667 @@
+{
+  "metadata": {
+    "role": "independent lawyer agent, second reading",
+    "modelFamilyAndVersion": "OpenAI Codex GPT-6 (gpt-6-luna runner)",
+    "date": "2026-12-18",
+    "statementHash": "stmt-ecbed150",
+    "claimIssue": 1300,
+    "layer": "second-reading",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46 English eng/acts/C-46.xml SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518 and French fra/lois/C-46.xml SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679; point-in-time 2026-07-18, current-to 2026-07-21",
+    "applicablePeriod": "Baseline ss. 723-726.2 as in the pinned consolidation; s. 726.3 in force from 2023-10-26; s. 726.11 in force from 2026-07-17, with its s. 263.1(1)/s. 3.01 interpretive addition from 2026-07-18; ss. 726.21 and coordinated 726.22 in force from 2026-07-18, including the s. 726.21 ongoing-matter transition.",
+    "packet": "results/cc-sentencing-procedure-hearing-rules.json; official bilingual C-46 XML sections 723-726.3; docs/rule-shape.md; docs/error-patterns.md; verifications/cc-sentencing-procedure-hearing/golden.md",
+    "mechanical": {
+      "checker": "tools/rules_cc-sentencing-procedure-hearing.py: 36 rules; 1 edge (1 resolved, 0 unencoded); 34 definition links; 94 prose conditions; 1 combination; 9 golden-kind theorems; quote, edge-word and section checks pass.",
+      "golden": "python3 tools/check_golden.py --committed-only: PASS",
+      "counts": "python3 tools/check_counts.py: PASS",
+      "accountingEnglish": "36 rules, 7 unaccounted trigger flags: CC-725-1B.1 subject-to qualification and shared endorsement proof phrases in ss. 726.11, 726.21 and 726.22. These are already adjudicated in the block notes as conditions/proof effects, not unencoded override edges.",
+      "accountingFrench": "The English-anchored rules produce quote lookup flags against French XML; the block notes record the French-quote rerun as 0 unaccounted items.",
+      "comparators": "0 formula rules; 0 unaccounted items; not applicable to this block."
+    },
+    "adjudication": "A fresh same-runner adjudicator, isolated to the specified draft records, bilingual statutory text and rule-shape, reviewed the difficult bilingual and commencement calls. Its findings are recorded per affected rule below."
+  },
+  "rules": [
+    {
+      "rule": "CC-723-1",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The mandatory verb 'shall give' supports duty; the court gives both parties an opportunity before sentence, on relevant facts. French counsel wording is captured in the statement. No amount or computation; no override; linked court definition is relevant."
+    },
+    {
+      "rule": "CC-723-2",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'The court shall hear any relevant evidence' supports a court duty; the evidence is limited to relevant material presented by either named party. No amount/formula or override; court link is appropriate."
+    },
+    {
+      "rule": "CC-723-3",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'The court may, on its own motion, after hearing argument' is a discretionary production power with both procedural gates retained; the assistance-to-sentence limit is in the text. No amount/formula or override; court link is relevant."
+    },
+    {
+      "rule": "CC-723-4",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Where it is necessary in the interests of justice' and 'after consulting the parties' qualify the power to compel a compellable witness to appear to assist sentencing. Kind, actor, scope and conditions match; no amount/formula/edge; court link fits."
+    },
+    {
+      "rule": "CC-723-5-HEARSAY",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Hearsay evidence is admissible at sentencing proceedings' creates an admissibility permission. Actor and proceeding scope match the sentence; no amount, formula, override or additional definition link is indicated."
+    },
+    {
+      "rule": "CC-723-5-COMPEL",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "contestable",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The separate 'may ... compel a person to testify' clause is a court power, gated by interests of justice, personal knowledge, availability and compellability; no computation, edge or extra definition. Shared meaning of availability is unresolved: EN says 'the person is reasonably available to appear'; FR says 'la personne est normalement disponible pour comparaître'. The French may state ordinary availability while English states a reasonableness threshold, which can change eligibility. The condition accurately flags the wording difference but does not settle the test; record as contestable pending Layer 6."
+    },
+    {
+      "rule": "CC-724-1",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'May accept as proved' is discretionary. The two evidence routes (disclosed at trial/sentencing, or facts agreed by both parties) and sentence-determination context are retained. No amount/formula/edge; court definition linked."
+    },
+    {
+      "rule": "CC-724-2A",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Shall accept as proven all facts, express or implied, that are essential' is mandatory and confined to the judge-and-jury court and essential facts. No amount/formula/edge; court link appropriate."
+    },
+    {
+      "rule": "CC-724-2B",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'May find any other relevant fact ... proven, or hear evidence' is discretionary; relevance and trial disclosure plus jury composition are preserved. No amount/formula/edge; court link appropriate."
+    },
+    {
+      "rule": "CC-724-3A",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Shall request that evidence be adduced ... unless ... sufficient evidence was adduced at trial' is encoded with the dispute and sufficiency exception intact. No amount/formula/edge; court link appropriate."
+    },
+    {
+      "rule": "CC-724-3B",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'The party wishing to rely ... has the burden of proving it' supports a duty on that party, including presentence-report facts. No computation, override, or linked defined term needed."
+    },
+    {
+      "rule": "CC-724-3C",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Either party may cross-examine any witness called by the other party' is permission, limited to a disputed relevant fact and other-party witness. No amount/formula/edge/definition link."
+    },
+    {
+      "rule": "CC-724-3D",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The balance-of-probabilities requirement applies before reliance on a disputed fact and is expressly 'subject to paragraph (e)'; the subjectTo edge points from (d) to encoded (e). Amounts/formula absent; court link fits."
+    },
+    {
+      "rule": "CC-724-3E",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'The prosecutor must establish, by proof beyond a reasonable doubt' applies to disputed aggravating facts or previous convictions. Kind, actor and conditions match; no amount/formula/edge/definition link."
+    },
+    {
+      "rule": "CC-725-1A",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The first 'shall consider' duty is conditional on possibility and appropriateness and applies to other offences found by the same court. No computation or edge; court link appropriate."
+    },
+    {
+      "rule": "CC-725-1A-SENTENCE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The distinct 'shall determine the sentence ... for each' duty shares the same court, offence and possible/appropriate scope. No amount/formula/edge; court link appropriate."
+    },
+    {
+      "rule": "CC-725-1B",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Shall consider' covers outstanding charges with AG/offender consent, offender consent and actual guilty plea, jurisdiction and the per-charge public-interest exception. No numeric computation or override edge; court and AG definition links support the actor/condition terms."
+    },
+    {
+      "rule": "CC-725-1B-SENTENCE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Shall determine the sentence ... for each charge' carries the same plea, consent, jurisdiction and public-interest conditions as the consideration duty. No formula/amount/edge; court and AG links apply."
+    },
+    {
+      "rule": "CC-725-1B.1",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "contestable",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The duty applies to outstanding charges subject to the public-interest exception and all five numbered prerequisites; actor, kind and closure links fit, with no amount/formula/edge. Conditions (iii) and (iv) preserve a bilingual ambiguity: EN says 'each charge has been described in open court' and 'the offender has agreed with the facts asserted in the description'; FR says 'la procédure s'est déroulée dans le cadre d'une audience publique' and 'le délinquant reconnaît la véracité des faits en cause'. The public-proceeding scope and agreement-versus-acknowledgment could differ, affecting eligibility. Both readings are represented but shared meaning remains unresolved; record as contestable pending Layer 6."
+    },
+    {
+      "rule": "CC-725-1C",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'May consider' is discretionary and the statement/conditions preserve facts forming part of the offence circumstances that could be the basis of a separate charge. No amount/formula/edge; court link appropriate."
+    },
+    {
+      "rule": "CC-725-1.1",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The AG 'shall take the public interest into account before consenting' to either (b) or (b.1), matching duty, actor and conditions. No amount/formula/edge; AG link appropriate."
+    },
+    {
+      "rule": "CC-725-2A",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The court must note outstanding charges considered under (1)(b.1); the condition limits the record duty to those charges. No computation or edge; court link fits."
+    },
+    {
+      "rule": "CC-725-2B",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The court must note facts considered under (1)(c); the condition tracks that trigger. No amount/formula/edge; court link fits."
+    },
+    {
+      "rule": "CC-725-2-BAR",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'No further proceedings may be taken ... unless the conviction ... is set aside or quashed on appeal' is a prohibition with the express appeal exception and both noted-charge/fact streams. No numeric field/edge; no additional definition link."
+    },
+    {
+      "rule": "CC-726-ALLOCUTION",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The EN 'shall ask whether the offender, if present, has anything to say' and FR opportunity to make submissions are aligned in context. Duty, timing/presence conditions and court link fit; no amount/formula/edge."
+    },
+    {
+      "rule": "CC-726.1-CONSIDER",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "'Shall consider any relevant information placed before it' includes the named parties' representations and submissions; conditions retain sentencing and placement before court. No amount/formula/edge; court link fits."
+    },
+    {
+      "rule": "CC-726.11-ENDORSE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The bilingual operative text requires the court to enter the included offence proved by evidence on the information/indictment after guilt under s. 263.1(1); the July 17 onset and July 18 interpretive reference are applicability limits, not extra words attributed to s. 726.11. No computation, edge or missing court link."
+    },
+    {
+      "rule": "CC-726.11-PROOF",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The provision says 'in the absence of evidence to the contrary, the endorsement is proof of that fact' / 'en l’absence de preuve contraire, l’inscription fait preuve de ce fait'; definition-kind captures this rebuttable proof effect, with the endorsement/fact and temporal scope retained. No amount/formula/edge or needed defLink."
+    },
+    {
+      "rule": "CC-726.2-STATE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The court shall state sentence terms and reasons on imposition, matching duty and condition. The parallel record duty is separate; no amount/formula/edge; court link applies."
+    },
+    {
+      "rule": "CC-726.2-RECORD",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The EN record command and FR passive 'sont consignés au dossier' express the same record outcome alongside stating reasons/terms; the rule keeps it separate from the statement duty. No numeric/edge field; court link applies."
+    },
+    {
+      "rule": "CC-726.21-ENDORSE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The bilingual 'shall endorse that fact' / 'inscrit ... ce fait' tracks guilt for an offence involving violence against the offender's intimate partner; conditions include transition and s. 3.01 scope. No amount/formula/edge; court link fits."
+    },
+    {
+      "rule": "CC-726.21-PROOF",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The text makes the endorsement rebuttable proof of 'that fact' / 'ce fait', the violence fact identified by the sibling duty and s. 3.01 scope. Definition kind and contrary-evidence condition fit; no amount/formula/edge/extra link."
+    },
+    {
+      "rule": "CC-726.22-ENDORSE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The bilingual provision endorses the included offence proved by evidence following guilt under s. 320.1001(1); the July 18 coordination date is retained. Duty/court actor and scope fit; no amount/formula/edge."
+    },
+    {
+      "rule": "CC-726.22-PROOF",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The endorsement is proof of the included offence proved by evidence absent contrary evidence, matching the bilingual proof clause. Definition effect and conditions fit; no numeric/formula/edge/definition link."
+    },
+    {
+      "rule": "CC-726.3-INQUIRE",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The court must inquire of the prosecutor about reasonable steps to ascertain the victim's information wishes; the s. 726.3 onset and sentencing context are retained. No amount/formula/edge; court and victim links fit."
+    },
+    {
+      "rule": "CC-726.3-RECORD",
+      "fields": {
+        "kind": "ok",
+        "actor": "ok",
+        "statement": "ok",
+        "conditions": "ok",
+        "amounts": "ok",
+        "formula": "ok",
+        "overrides": "ok",
+        "defLinks": "ok"
+      },
+      "review": "The separate record duty applies to known wishes; EN imperative and French passive record formulation align. Onset and sentencing conditions, plus court/victim links, fit. No amount/formula/edge."
+    }
+  ],
+  "aggregate": {
+    "rulesJudged": 36,
+    "fieldsJudged": 288,
+    "fieldCounts": {
+      "kind": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "conditions": {
+        "ok": 34,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 2
+      },
+      "amounts": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "defLinks": {
+        "ok": 36,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      }
+    },
+    "overall": {
+      "ok": 286,
+      "wrong": 0,
+      "missing": 0,
+      "contestable": 2
+    },
+    "adjudicationCalls": 4,
+    "disagreementsWithPriorRun": [
+      {
+        "rule": "CC-723-5-COMPEL",
+        "field": "conditions",
+        "prior": "ok",
+        "thisRun": "contestable",
+        "reason": "EN 'reasonably available' and FR 'normalement disponible' may impose materially different availability tests."
+      },
+      {
+        "rule": "CC-725-1B.1",
+        "field": "conditions",
+        "prior": "ok",
+        "thisRun": "contestable",
+        "reason": "EN/FR formulations for open court/public hearing and agreement/acknowledgment of truth may change the two eligibility conditions."
+      }
+    ]
+  },
+  "notCheckedMenu": [
+    {
+      "item": "French version",
+      "status": "checked",
+      "note": "All 10 source sections read against the pinned French XML."
+    },
+    {
+      "item": "case law",
+      "status": "not checked"
+    },
+    {
+      "item": "guidance divergence",
+      "status": "not checked"
+    },
+    {
+      "item": "provisions outside the closure",
+      "status": "not checked",
+      "note": "Dependencies and commencement evidence were inspected as summarized in the golden packet; no exhaustive review of external provisions or direct July 17 snapshot."
+    },
+    {
+      "item": "versions after the pinned date",
+      "status": "not checked"
+    }
+  ],
+  "gapCalls": [
+    {
+      "what": "Judicial interpretation of the contested bilingual qualifiers in s. 723(5) and s. 725(1)(b.1).",
+      "where": "Case law / authoritative bilingual interpretation outside the packet.",
+      "fields": "conditions"
+    }
+  ],
+  "guidanceNotes": [],
+  "escalations": [
+    {
+      "question": "Do EN 'reasonably available to appear' and FR 'normalement disponible pour comparaître' in s. 723(5)(b) state the same availability threshold?",
+      "readingA": "Reasonably available imposes a reasonableness test; anchor: EN 'reasonably available to appear'.",
+      "readingB": "Normally available describes ordinary availability; anchor: FR 'normalement disponible pour comparaître'.",
+      "turnsOn": "Whether the court may compel testimony under s. 723(5).",
+      "adjudication": "Fresh isolated same-runner review found a real possible difference and left shared meaning unresolved; condition marked contestable."
+    },
+    {
+      "question": "Do EN/FR conditions (iii)-(iv) in s. 725(1)(b.1) have the same scope?",
+      "readingA": "EN requires charge description in open court and offender agreement with asserted facts; anchors: 'described in open court', 'has agreed with the facts asserted'.",
+      "readingB": "FR can require the proceeding to occur in a public hearing and recognition of the truth of facts; anchors: 'la procédure s'est déroulée dans le cadre d'une audience publique', 'reconnaît la véracité des faits en cause'.",
+      "turnsOn": "Eligibility to have an outstanding charge considered under para. (b.1).",
+      "adjudication": "Fresh isolated same-runner review found the wording differences real but their legal effect unsettled; conditions marked contestable."
+    },
+    {
+      "question": "Do the July 17 / July 18 commencement conditions and interpretive cross-reference in CC-726.11-ENDORSE / PROOF alter the encoded endorsement fact?",
+      "readingA": "The s. 726.11 duty applies from July 17, while the s. 3.01 interpretive addition to s. 263.1(1) applies from July 18; anchors: s. 726.11 says guilt is under s. 263.1(1), and the proof clause makes the endorsement proof of that fact.",
+      "readingB": "One could treat the July 18 reference as broadening the endorsement fact itself, but it does not remove the statutory guilt-under-s. 263.1(1) trigger.",
+      "turnsOn": "Whether the temporal conditions overstate the statutory endorsement scope.",
+      "adjudication": "Independent review found no defect: conditions state commencement/applicability context, while statement and proof object remain the included offence referred to in s. 263.1(1) and proved by evidence. EN and FR proof clauses align."
+    },
+    {
+      "question": "Does CC-726.21-ENDORSE / PROOF correctly state the violence fact, intimate-partner scope and July 18 transition?",
+      "readingA": "The endorsement is for “that fact” (EN) / “ce fait” (FR), namely violence used, threatened or attempted against the offender’s intimate partner; s. 3.01 supplies the included offences and s. 113 applies to ongoing matters.",
+      "readingB": "A narrower reading could limit the endorsement to only the literal offence examples in s. 726.21 and not the interpretive s. 3.01 additions, but the statute’s cross-reference reads with s. 3.01 from July 18.",
+      "turnsOn": "Which offences and proceedings qualify for endorsement and rebuttable proof.",
+      "adjudication": "Independent review found no defect: the rule preserves the violence fact, intimate-partner nexus, s. 3.01 scope and ongoing-matter applicability; EN and FR “that fact” wording aligns."
+    }
+  ]
+}

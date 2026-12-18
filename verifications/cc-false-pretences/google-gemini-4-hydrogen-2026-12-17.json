@@ -1,0 +1,1617 @@
+{
+  "block": "cc-false-pretences",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-7c0cda15",
+  "layer": "cross-family-judge",
+  "layerNote": "Independent cross-family blind bilingual verification: docs/rules-blocks.json on main records the block's drafter and second reader as OpenAI Codex GPT-6 family ('same family as drafter'); this run uses Google Gemini (Gemini 4 Hydrogen (High) runner with an isolated Gemini Pro bilingual review pass) judging all 23 rules blind against official English and French C-46.xml.",
+  "who": "independent cross-family blind bilingual judge (all 23 rules, EN and FR): Google Gemini (Gemini 4 Hydrogen (High) runner with isolated Gemini Pro review) judging an OpenAI Codex GPT-6 family encoding",
+  "model": "Google Gemini (Gemini 4 Hydrogen (High); isolated Gemini Pro bilingual review)",
+  "date": "2026-12-17",
+  "sourceVersion": "Justice Canada XML commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code (C-46) EN (sha256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and FR (sha256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679), lims:pit-date 2026-07-18, lims:current-date 2026-07-21; Bills of Exchange Act (B-4) EN (sha256 85fcc24d10d264e7d566e8fdbdf624e8daca357f3990c76ba10aa06c291c11a9) and FR (sha256 374f2033c7b60d78cc4d158c95660049c44441975cebd6ca8dd0e4f3303e73b3), lims:pit-date 2021-08-03, lims:current-date 2026-10-19; applicable release window [2026-07-18, 2026-07-22)",
+  "scope": "23 of 23 rules (184 of 184 fields: kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French, ss. 361-365 (4 live sections; s. 365 verified repealed in both languages), every wrong and contestable verdict anchored to a verbatim substring of the official EN or FR XML packet",
+  "mechanical": {
+    "blockChecker": "python3 tools/rules_cc-false-pretences.py: C-46 cc-false-pretences: 23 rules {'applicationGate': 1, 'definition': 6, 'penalty': 9, 'prohibition': 7}; 5 edges (3 resolved, 2 marked unencoded); 20 definition links; 49 prose conditions; 5 combinations; 6 golden kind theorems; all quote, override-words and section checks pass",
+    "goldenCheck": "python3 tools/check_golden.py --committed-only: GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "countsCheck": "python3 tools/check_counts.py: COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)",
+    "accounting": "python3 tools/accounting.py --rules results/cc-false-pretences-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml: accounting: 23 rules, 0 unaccounted items",
+    "comparators": "python3 tools/comparators.py --rules results/cc-false-pretences-rules.json --xml-en src-data/laws-lois-xml/eng/acts/C-46.xml --xml-fr src-data/laws-lois-xml/fra/lois/C-46.xml: comparator accounting: 0 formula rules, 0 unaccounted items",
+    "boundary": "not-applicable (0 typed formula rules)",
+    "leanChecks": "\"$LEANLAWBAR_LAKE_SHIM\" env lean CaLaw/Rules/FalsePretences.lean passed cleanly (exit 0); 0 sorry/native_decide in CaLaw/ or Rules/"
+  },
+  "summary": {
+    "rulesTotal": 23,
+    "rulesAllOk": 10,
+    "fieldsTotal": 184,
+    "countsByVerdict": {
+      "ok": 164,
+      "wrong": 4,
+      "missing": 3,
+      "contestable": 13
+    },
+    "countsByField": {
+      "kind": { "ok": 23, "wrong": 0, "missing": 0, "contestable": 0 },
+      "actor": { "ok": 22, "wrong": 1, "missing": 0, "contestable": 0 },
+      "statement": { "ok": 19, "wrong": 2, "missing": 0, "contestable": 2 },
+      "conditions": { "ok": 11, "wrong": 1, "missing": 3, "contestable": 8 },
+      "amounts": { "ok": 23, "wrong": 0, "missing": 0, "contestable": 0 },
+      "formula": { "ok": 23, "wrong": 0, "missing": 0, "contestable": 0 },
+      "overrides": { "ok": 21, "wrong": 0, "missing": 0, "contestable": 2 },
+      "defLinks": { "ok": 22, "wrong": 0, "missing": 0, "contestable": 1 }
+    },
+    "anchorFailures": 0,
+    "bilingualSummary": {
+      "agree": 15,
+      "diverge-shared-meaning": 3,
+      "diverge-escalate": 5
+    },
+    "escalationsTotal": 6
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "verdicts": [
+    {
+      "rule": "CC-361-1",
+      "provision": "361(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN defines 'false pretence' while FR defines 'faux semblant ou faux prétexte'; subsequent FR subsections (361(2), 362(1)(a)-(b), 362(4), 363) refer only to 'faux semblant'. Operative definition elements align identically across both languages."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' accurately classifies s. 361(1), which defines 'false pretence' ('faux semblant ou faux prétexte').",
+          "anchor": "A false pretence is a representation of a matter of fact either present or past, made by words or otherwise, that is known by the person who makes it to be false and that is made with a fraudulent intent to induce the person to whom it is made to act on it."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement faithfully captures the definition of false pretence (present/past fact, words or otherwise, knowledge of falsity, fraudulent intent to induce action), using 'the recipient' as plain-English shorthand for 'the person to whom it is made' ('la personne à qui on l’adresse').",
+          "anchor": "known by the person who makes it to be false and that is made with a fraudulent intent to induce the person to whom it is made to act on it."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Empty conditions list is appropriate for an unconditional statutory definition whose definitional elements live in statement.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 361(1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 361(1); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 361(1); empty list is accurate.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Uses only external unencoded s. 2 term 'person' (gap-called); no encoded block definitions are consumed.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 definition of 'every one, person and owner' ('quiconque, individu, personne et propriétaire') and case-law meaning of 'fraudulent intent' ('intention frauduleuse'); s. 4(8) telecommunication communication rule (CC-4-8 in cc-foundations-general)",
+          "where": "Criminal Code s. 2 (unencoded) and case law / cc-foundations-general",
+          "limits": "statement, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-361-2",
+      "provision": "361(2)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'false pretence' corresponds to FR 'faux semblant' (omitting 'ou faux prétexte' from s. 361(1)); EN 'a fraudulent misrepresentation of fact' corresponds to FR 'une dénaturation frauduleuse des faits'. Substantive meaning agrees."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'applicationGate' matches the block golden expectation (verifications/cc-false-pretences/golden.md) and docs/rule-shape.md because s. 361(2) gates when s. 361(1) applies to exaggerated commendation or depreciation of quality.",
+          "anchor": "Exaggerated commendation or depreciation of the quality of anything is not a false pretence unless it is carried to such an extent that it amounts to a fraudulent misrepresentation of fact."
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encoded actor 'the court deciding whether there was a false pretence' is not in s. 361(2)'s EN or FR text, which states a general substantive exclusion rather than addressing a court, and conflicts with s. 361(3) ('question of fact', decided by the jury in jury trials). Under docs/rule-shape.md, the actor should be 'the Act'.",
+          "anchor": "Exaggerated commendation or depreciation of the quality of anything is not a false pretence unless it is carried to such an extent that it amounts to a fraudulent misrepresentation of fact."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Statement inverts the statutory negative exclusion ('is not a false pretence unless') into a positive rule ('qualifies as a false pretence only if'), directly contradicting conditions[1] ('The exaggeration does not amount to fraudulent misrepresentation of fact') and overrides[0] ('is not a false pretence unless'); it also replaces 'commendation' with 'praise' and drops 'carried to such an extent that'.",
+          "anchor": "Exaggerated commendation or depreciation of the quality of anything is not a false pretence unless it is carried to such an extent that it amounts to a fraudulent misrepresentation of fact."
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] matches the negative statutory exclusion ('is not a false pretence unless'), which clashes with statement's positive framing; additionally, conditions[0] inserts 'The representation', uses 'praise' for 'commendation' ('louange'), and omits 'of anything' ('d’une chose').",
+          "anchor": "Exaggerated commendation or depreciation of the quality of anything is not a false pretence unless it is carried to such an extent that it amounts to a fraudulent misrepresentation of fact."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 361(2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 361(2); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Exception edge to '361(1)' quoting 'is not a false pretence unless' accurately captures the statutory gate on s. 361(1) and matches docs/rule-shape.md.",
+          "anchor": "is not a false pretence unless"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence'), the only encoded definition used in s. 361(2).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law threshold for when exaggerated commendation or depreciation amounts to a 'fraudulent misrepresentation of fact' ('dénaturation frauduleuse des faits')",
+          "where": "Criminal law jurisprudence (outside C-46 XML)",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-361-3",
+      "provision": "361(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'amounts to a fraudulent misrepresentation of fact' and FR 'équivaut à dénaturer frauduleusement les faits' agree in meaning."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' follows docs/rule-shape.md ('principle statements, and scope provisions') and matches CC-24-2 ('question of law') in cc-parties-defences.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement faithfully summarizes s. 361(3), paraphrasing 'commendation' ('louange') as 'praise'.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions records 'Subsection (2) is engaged.' as a precondition, whereas 'For the purposes of subsection (2)' ('Pour l’application du paragraphe (2)') is a scope anchor governing how s. 361(2) itself is applied (comparable characterization rules such as CC-24-2 carry empty conditions).",
+          "anchor": "For the purposes of subsection (2), it is a question of fact whether commendation or depreciation amounts to a fraudulent misrepresentation of fact."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 361(3).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 361(3); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 361(3).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Empty defLinks is required because CC-361-2 is kind applicationGate (not definition) and s. 361(3) does not directly use 'false pretence'.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law standard for 'fraudulent misrepresentation of fact'",
+          "where": "Criminal law jurisprudence (outside C-46 XML)",
+          "limits": "statement"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-1A",
+      "provision": "362(1)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(1)(a) align completely."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence-creating provision ('Every one commits an offence who').",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' is accurate plain-English shorthand for 'Every one' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states both modes (obtaining or causing delivery to another person) and both causal paths (directly or through a contract obtained by a false pretence).",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions omits the core actus reus and causal link — that the actor 'obtains' the thing or 'causes it to be delivered to another person' by the false pretence (or through a contract obtained by a false pretence) — leaving only that the thing is stealable and a false pretence operates.",
+          "anchor": "by a false pretence, whether directly or through the medium of a contract obtained by a false pretence, obtains anything in respect of which the offence of theft may be committed or causes it to be delivered to another person"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(1)(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(1)(a); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 362(1)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence'); s. 322 (theft) and s. 2 ('every one, person and owner') are external/non-definition provisions noted in gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Criminal Code s. 2 'every one, person and owner' (unencoded), s. 322 theft scope (CC-322-1 prohibition and CC-322-5 wild living creature deeming in cc-theft-robbery), and s. 4(1) postal card/stamp deeming (CC-4-1 in cc-foundations-general)",
+          "where": "Criminal Code s. 2 (unencoded) and external encoded blocks (cc-theft-robbery, cc-foundations-general)",
+          "limits": "actor, statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-1B",
+      "provision": "362(1)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'obtains credit by a false pretence or by fraud' and FR 'obtient du crédit par un faux semblant ou par fraude' agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 362(1)(b).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every one' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement faithfully reflects obtaining credit by false pretence or by fraud.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Condition accurately states the statutory trigger ('The actor obtains credit by false pretence or fraud.').",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(1)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(1)(b); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 362(1)(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence'); 'credit' and 'fraud' are undefined in C-46 s. 2/s. 321 (gap-called).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' and undefined statutory/case-law concepts 'credit' ('crédit') and 'fraud' ('fraude')",
+          "where": "Criminal Code s. 2 (unencoded) and case law (outside C-46 XML)",
+          "limits": "actor, statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-1C",
+      "provision": "362(1)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(1)(c)(i)-(vi) agree in substance (EN 'grant or extension of credit' aligns with FR 'l’ouverture ou l’extension d’un crédit')."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 362(1)(c).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every one' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement faithfully summarizes knowingly making or causing to be made a false written financial statement with intent for reliance for any of the six listed procurement purposes, with full details in conditions.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[2] narrows 'whether for his or her benefit or the benefit of that person or organization' ('à son avantage ou pour le bénéfice de cette personne ou organisation') to 'for themself or the person or organization whose finances the statement concerns' (direct receipt rather than 'for the benefit of'), and drops 'whatever' ('in any form whatever'); conditions[0]-[1] also compress 'false statement in writing' to 'The writing is false' / 'false writing'.",
+          "anchor": "for the purpose of procuring, in any form whatever, whether for his or her benefit or the benefit of that person or organization"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(1)(c) (subparagraph numbering (i)-(vi) is not a statutory quantity).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(1)(c); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 362(1)(c).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-2-ORG' ('organization'), 'CC-362-5' ('cheque'), and 'CC-2-PROP' ('personal property'); s. 2 'writing' and 'person' are unencoded in the repository closure and recorded as gaps.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 definitions of 'writing' ('écrit') and 'every one, person and owner' (unencoded in repo); Bills of Exchange Act ss. 16(1) and 176(1) definitions of 'bill of exchange' and 'promissory note' (via C-46 s. 4(4), CC-4-4); undefined 'credit', 'draft', and 'account receivable'",
+          "where": "Criminal Code s. 2 (unencoded), Bills of Exchange Act (B-4), and commercial/case law",
+          "limits": "statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-1D",
+      "provision": "362(1)(d)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(1)(d) agree in substance."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 362(1)(d).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every one' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement faithfully summarizes procuring any of the six listed items on the faith of a false written financial statement knowing it has been made and is false.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] narrows 'whether for his or her benefit or for the benefit of that person or organization' ('à son avantage ou pour le bénéfice de cette personne ou organisation') to 'for themself or the person or organization concerned'; conditions[0] uses 'The writing is false' and 'a person or organization' where s. 362(1)(d) says 'a false statement in writing' and 'another person or organization' ('d’une autre personne ou organisation').",
+          "anchor": "knowing that a false statement in writing has been made with respect to the financial condition or means or ability to pay of himself or herself or another person or organization that he or she is interested in or that he or she acts for, procures on the faith of that statement, whether for his or her benefit or for the benefit of that person or organization, anything mentioned in subparagraphs (c)(i) to (vi)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(1)(d).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(1)(d); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 362(1)(d).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-2-ORG', 'CC-362-5', and 'CC-2-PROP' via incorporation of subparagraphs (c)(i) to (vi); s. 2 'writing' and 'person' are unencoded external gaps.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 definitions of 'writing' ('écrit') and 'every one, person and owner' (unencoded in repo); Bills of Exchange Act definitions of 'bill of exchange' and 'promissory note'; undefined 'credit', 'draft', and 'account receivable'",
+          "where": "Criminal Code s. 2 (unencoded), Bills of Exchange Act (B-4), and commercial/case law",
+          "limits": "statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-2A-I",
+      "provision": "362(2)(a)(i)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(2)(a)(i) agree ('testamentary instrument' / 'acte testamentaire', 'more than $5,000' / 'dépasse cinq mille dollars', 'not more than 10 years' / 'maximal de dix ans')."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies the sentencing branch in s. 362(2)(a)(i).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment ('Every one who commits an offence under paragraph (1)(a)').",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately captures the 10-year maximum imprisonment on indictment.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture committing s. 362(1)(a), the testamentary-instrument or >$5,000 branch trigger, and proceeding by indictment.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amounts (5,000 CAD threshold and 10 years maximum imprisonment) match the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(2)(a)(i); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(2)(a)(i).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-2-PROP' ('property'); s. 2 'testamentary instrument' is unencoded in the closure and recorded in gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 definitions of 'testamentary instrument' ('acte testamentaire') and 'every one, person and owner' (unencoded); s. 4(2) valuable security valuation rule (CC-4-2 in cc-foundations-general)",
+          "where": "Criminal Code s. 2 (unencoded) and cc-foundations-general",
+          "limits": "conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-2A-II",
+      "provision": "362(2)(a)(ii)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(2)(a)(ii) agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies the summary conviction penalty branch in s. 362(2)(a)(ii).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states summary conviction availability and properly marks the general summary penalty in s. 787(1) as outside the slice.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately capture the s. 362(1)(a) offence, the s. 362(2)(a) branch threshold, and proceeding by summary conviction.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amount (5,000 CAD threshold) matches the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(2)(a)(ii); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(2)(a)(ii).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-2-PROP' ('property'); s. 2 'testamentary instrument' is unencoded and recorded in gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "General summary conviction penalty (Criminal Code s. 787(1), properly marked in statement); s. 2 'testamentary instrument' and 'every one'; s. 4(2) valuable security valuation rule",
+          "where": "Criminal Code ss. 2, 4(2), 787(1)",
+          "limits": "statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-2B-I",
+      "provision": "362(2)(b)(i)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(2)(b)(i) agree; both languages omit an express carve-out in para. (b) for testamentary instruments worth <= $5,000."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies s. 362(2)(b)(i).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the 2-year maximum imprisonment on indictment and explicitly flags the facial statutory overlap with s. 362(2)(a) when a testamentary instrument is valued at most $5,000.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately state committing s. 362(1)(a), value of what was obtained <= $5,000, and proceeding by indictment.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amounts (5,000 CAD threshold and 2 years maximum imprisonment) match the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(2)(b)(i); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(2)(b)(i).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Section 362(2)(b) does not directly use 'property' or 'false pretence'; empty defLinks is consistent.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' and s. 4(2) valuable security valuation rule (CC-4-2)",
+          "where": "Criminal Code s. 2 (unencoded) and cc-foundations-general",
+          "limits": "actor, conditions"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-2B-II",
+      "provision": "362(2)(b)(ii)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(2)(b)(ii) agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies s. 362(2)(b)(ii).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states summary conviction availability and properly marks s. 787(1) as outside the slice.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately state committing s. 362(1)(a), value of what was obtained <= $5,000, and proceeding by summary conviction.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amount (5,000 CAD threshold) matches the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(2)(b)(ii); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(2)(b)(ii).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Empty defLinks is consistent with s. 362(2)(b) text.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "General summary conviction penalty (Criminal Code s. 787(1), properly marked in statement); s. 2 'every one'; s. 4(2) valuable security valuation rule",
+          "where": "Criminal Code ss. 2, 4(2), 787(1)",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-3A",
+      "provision": "362(3)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(3)(a) agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies s. 362(3)(a).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment ('Every person who commits an offence under paragraph (1)(b), (c) or (d)').",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the 10-year maximum imprisonment on indictment.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately state committing an offence under s. 362(1)(b), (c), or (d) and proceeding by indictment.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amount (10 years maximum imprisonment) matches the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(3)(a); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(3)(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Empty defLinks is accurate for s. 362(3)(a) (defined terms live in paragraphs (1)(b)-(d)).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' ('Every person' / 'Quiconque')",
+          "where": "Criminal Code s. 2 (unencoded)",
+          "limits": "actor"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-3B",
+      "provision": "362(3)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions of s. 362(3)(b) agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies s. 362(3)(b).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states summary conviction availability and properly marks s. 787(1) as outside the slice.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately state committing an offence under s. 362(1)(b), (c), or (d) and proceeding by summary conviction.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(3)(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(3)(b); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 362(3)(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Empty defLinks is accurate for s. 362(3)(b).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "General summary conviction penalty (Criminal Code s. 787(1), properly marked in statement); s. 2 'every one, person and owner'",
+          "where": "Criminal Code ss. 2, 787(1)",
+          "limits": "statement, actor"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-4",
+      "provision": "362(4)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'if presented for payment within a reasonable time after it was issued' and FR 'lors de la présentation au paiement dans un délai raisonnable après son émission' align in context; FR uses 'faux semblant' per s. 361(1)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' follows docs/rule-shape.md, golden.md ('cheque_presumption'), and Criminal Code precedent (CC-16-2, CC-348-2, CC-349-2, CC-354-2) for statutory evidentiary presumptions (though the convention strain is not noted in statement).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition/presumption rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Statement uses imperative phrasing ('Presume the accused obtained...') instead of stating the statutory rule, omits 'In proceedings under paragraph (1)(a)' and the limit that s. 362(4) applies only where 'anything was obtained by the accused' (not causing delivery to another), and omits noting the 'definition' convention strain under docs/rule-shape.md.",
+          "anchor": "Where, in proceedings under paragraph (1)(a), it is shown that anything was obtained by the accused by means of a cheque"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[3] compresses 'believed on reasonable grounds' ('avait des motifs raisonnables de croire') to 'reasonably believed' and omits 'for payment' ('au paiement'); conditions[1] inserts anticipatory label 'the qualifying cheque'; and conditions[3] already encodes the negated rebuttal clause also carried as a self-targeting exception edge in overrides[1].",
+          "anchor": "unless the court is satisfied by evidence that when the accused issued the cheque he believed on reasonable grounds that it would be honoured if presented for payment within a reasonable time after it was issued."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(4).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(4); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "overrides[1] carries a self-targeting exception edge ('target: 362(4)', 'words: unless the court is satisfied by evidence') duplicating conditions[3]; while expected by golden.md, self-targeting internal provisos conflict with docs/rule-shape.md and comparable C-46 presumption rules (CC-16-2, CC-348-2, CC-349-2, CC-354-2, which carry overrides: [] — though 'shall be presumed' in s. 362(4) makes the deeming edge overrides[0] defensible).",
+          "anchor": "it shall be presumed to have been obtained by a false pretence, unless the court is satisfied by evidence"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence') and 'CC-362-5' ('cheque'), the two encoded definitions used in s. 362(4).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Generic 'court' (unencoded s. 2 gap noted in CC-3.1-1); case-law and constitutional/evidentiary limits on 'reasonable time', 'believed on reasonable grounds', 'satisfied by evidence', and 'honoured'",
+          "where": "Criminal Code s. 2 / case law / Charter s. 11(d) jurisprudence",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should s. 362(4)'s rebuttable evidentiary presumption carry a deeming edge and a self-targeting exception edge for its internal 'unless' proviso?",
+          "readingA": "Carry deeming edge ('obtaining by false pretence') and self-targeting exception edge ('362(4)'), per verifications/cc-false-pretences/golden.md and CaLaw/Rules/FalsePretences.lean combo_2 and combo_3 ('it shall be presumed to have been obtained by a false pretence, unless the court is satisfied by evidence').",
+          "readingB": "Omit the self-targeting exception edge (internal provisos live in conditions under docs/rule-shape.md) and omit deeming edges on evidentiary presumptions (per CC-16-2, CC-348-2, CC-349-2, and CC-354-2, which all have overrides: []).",
+          "whatTurnsOnIt": "Whether s. 362(4)'s internal rebuttal and evidentiary presumption are represented in overrides or solely in conditions and kind."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-362-5",
+      "provision": "362(5)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN covers bills drawn on an institution that makes it a business practice to honour 'bills of exchange or any particular kind thereof drawn on it by depositors', whereas FR reads 'les lettres de change de tout genre, tirées sur elle par ses déposants' ('of every/all kinds' vs 'of any kind'). Also EN 'includes, in addition to its ordinary meaning' vs FR 'est assimilée à un chèque', and EN 'by depositors' vs FR 'par ses déposants'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' accurately classifies s. 362(5).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the ordinary meaning and institution-practice extension and explicitly records and reserves the EN 'particular kinds of bills' vs FR 'de tout genre' bilingual divergence (though minor unmarked differences remain on 'includes' vs 'est assimilée à' and 'by depositors' vs 'par ses déposants').",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] states only the narrower shared reading ('honouring bills of exchange drawn on it by its depositors') without mirroring statement's reservation of EN 'or any particular kind thereof' / FR 'de tout genre', omits 'of exchange' in 'the bill', and adopts FR 'its depositors' ('ses déposants') where EN says 'depositors'; additionally conditions[0] puts section scope in conditions unlike s. 361(1).",
+          "anchor": "a bill of exchange drawn on any institution that makes it a business practice to honour bills of exchange or any particular kind thereof drawn on it by depositors."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 362(5).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 362(5); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in EN s. 362(5); FR 'est assimilée à' is standard bilingual drafting for statutory 'includes' rather than a factual deeming.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded block definitions are used in s. 362(5); external Bills of Exchange Act terms are recorded in gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Ordinary meaning of 'cheque' and definition of 'bill of exchange' (Bills of Exchange Act ss. 165(1), 16(1), incorporated via C-46 s. 4(4) / CC-4-4); scope of 'institution' and 'business practice'",
+          "where": "Bills of Exchange Act (B-4) and commercial/case law",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 362(5) extend 'cheque' to a bill of exchange drawn on an institution whose business practice is to honour only one particular kind of bill of exchange drawn by depositors?",
+          "readingA": "Narrower shared meaning (excluding particular-kind-only institutions): FR 'les lettres de change de tout genre' requires a practice of honouring bills of exchange of all/every kind, narrowing EN 'bills of exchange or any particular kind thereof'; this is the shared meaning provisionally reflected in conditions[1] with reservation in statement.",
+          "readingB": "Convergent / broader reading (including particular-kind-only institutions): if FR 'de tout genre' is read idiomatically as 'of any kind', both texts cover institutions that honour at least one kind of bill drawn by depositors (matching EN 'or any particular kind thereof').",
+          "whatTurnsOnIt": "Whether bills drawn on institutions honouring only a particular class of bills count as 'cheque' for s. 362(1)(c)(vi) and the s. 362(4) dishonoured-cheque presumption."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-363-A",
+      "provision": "363(a)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN 'to execute, make, accept, endorse or destroy' is broader than FR 'soit à signer, faire, accepter, endosser ou détruire' (and FR marginal note 'signature d’une valeur'), because 'execute' includes non-signature formalities (e.g. sealing/delivering) whereas 'signer' means sign. Also FR uses 'une valeur' for s. 2 'valuable security' ('valeur ou effet appréciable') and 'faux semblant' per s. 361(1)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 363(a).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every person' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "Error Pattern 24: statement silently encodes EN 'execute' without noting the R. v. Daoust divergence with FR 'signer' ('à signer, faire, accepter, endosser ou détruire'), which may narrow the shared meaning to signing; it also paraphrases 'any person' ('une personne') as 'someone'.",
+          "anchor": "soit à signer, faire, accepter, endosser ou détruire la totalité ou toute partie d’une valeur"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions omits all five statutory operative verbs ('execute, make, accept, endorse or destroy' / 'signer, faire, accepter, endosser ou détruire'), stating only 'The act concerns the whole or part of a valuable security' without specifying what the induced person was caused or induced to do.",
+          "anchor": "to execute, make, accept, endorse or destroy the whole or any part of a valuable security"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 363(a).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 363(a); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 363(a).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence') and 'CC-2-VS' ('valuable security'), all encoded definitions used in s. 363(a).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' (unencoded) and case-law meaning of 'intent to defraud or injure'",
+          "where": "Criminal Code s. 2 (unencoded) and case law",
+          "limits": "actor, statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 363(a) reach non-signature execution of a valuable security (e.g., sealing or delivering without signing)?",
+          "readingA": "Narrower shared meaning (FR 'signer'): s. 363(a) covers signing, making, accepting, endorsing, or destroying a valuable security, excluding non-signature execution.",
+          "readingB": "Broader EN reading ('execute'): s. 363(a) covers all legal modes of executing a valuable security, reading 'signer' in context with 'valeur' as older French drafting for execution.",
+          "whatTurnsOnIt": "Whether fraudulently inducing non-signature execution (e.g., corporate sealing or delivery without signature) of a valuable security falls within s. 363(a)."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-363-B",
+      "provision": "363(b)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'in order that it may afterwards be made or converted into' corresponds to FR 'afin qu’il puisse ensuite devenir une valeur ou être converti en valeur'; EN 'impress' corresponds to FR 'imprimer'; FR uses 'une valeur' for s. 2 'valuable security'. Substantive meaning agrees."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 363(b).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every person' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the offence, including 'write, impress or affix', 'paper or parchment', and 'made or converted into, used as, or dealt with as valuable security'.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions drops the three statutory verbs ('write, impress or affix' / 'écrire, imprimer ou apposer'), replacing them with passive 'is put on'; severs the causal link between conditions[0] ('caused or induced someone') and the induced person writing/impressing/affixing the name or seal; leaves 'for the purpose of' floating passively instead of linking to the actor's inducement; and omits EN 'made ... into'.",
+          "anchor": "to write, impress or affix a name or seal on any paper or parchment in order that it may afterwards be made or converted into or used or dealt with as a valuable security."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 363(b).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 363(b); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 363(b).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence') and 'CC-2-VS' ('valuable security').",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' (unencoded) and case-law meaning of 'intent to defraud or injure'",
+          "where": "Criminal Code s. 2 (unencoded) and case law",
+          "limits": "actor, statement, conditions, defLinks"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-363-I",
+      "provision": "363",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR penalty clauses for indictment in s. 363 agree ('not more than five years' / 'emprisonnement maximal de cinq ans'); paragraph (a) bilingual 'execute'/'signer' divergence is on CC-363-A."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies the indictable punishment branch of s. 363.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the 5-year maximum imprisonment on indictment.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately reference the s. 363 chapeau elements and paragraph (a) or (b) act and proceeding by indictment.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Amount (5 years maximum imprisonment) matches the statutory text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 363; null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 363.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links 'CC-361-1' ('false pretence' from the chapeau) while omitting 'CC-2-VS' ('valuable security' from paragraphs (a)-(b)), even though conditions[0] incorporates 'to do an act in paragraph (a) or (b)' and the rule shares section 363's text.",
+          "anchor": "to execute, make, accept, endorse or destroy the whole or any part of a valuable security"
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' (unencoded)",
+          "where": "Criminal Code s. 2 (unencoded)",
+          "limits": "actor"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-363-S",
+      "provision": "363",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR summary conviction penalty clauses in s. 363 agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies the summary conviction punishment branch of s. 363.",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states summary conviction availability and properly marks s. 787(1) as outside the slice.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions accurately reference the s. 363 chapeau and paragraph (a) or (b) act and proceeding by summary conviction.",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the summary conviction clause of s. 363.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 363; null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 363.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-361-1' ('false pretence'); 'CC-2-VS' lives on paragraph rules CC-363-A and CC-363-B (see CC-363-I contestable note).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "General summary conviction penalty (Criminal Code s. 787(1), properly marked in statement); s. 2 'every one, person and owner'",
+          "where": "Criminal Code ss. 2, 787(1)",
+          "limits": "statement, actor"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-364-1-OFF",
+      "provision": "364(1)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN specifies 'food, a beverage or accommodation', whereas FR specifies 'des aliments, des boissons ou d’autres commodités' (broader than 'accommodation', though the FR marginal note says 'aliments et de logement'). Statement explicitly records and reserves amenities beyond accommodation."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'prohibition' accurately classifies the offence in s. 364(1).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'a person' accurately reflects 'Every one' ('quiconque'), subject to the unencoded s. 2 gap.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states fraudulently obtaining food, a beverage, or accommodation at a place in the business of providing them, and explicitly records and reserves the EN 'accommodation' vs FR 'd’autres commodités' R. v. Daoust divergence.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions completely omits the essential statutory mental/conduct element 'fraudulently' ('frauduleusement') and the actor ('the actor obtains'), leaving only passive receipt ('was obtained at a place in the business of providing the relevant item') which describes ordinary lawful dining or lodging.",
+          "anchor": "Every one who fraudulently obtains food, a beverage or accommodation at any place that is in the business of providing those things"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 364(1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 364(1); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 364(1).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definitions are used in s. 364(1); s. 2 'every one' and 'fraudulently' are external gaps.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Section 2 'every one, person and owner' (unencoded) and case-law meaning of 'fraudulently' ('frauduleusement') outside the s. 364(2) presumption",
+          "where": "Criminal Code s. 2 (unencoded) and case law",
+          "limits": "actor, statement, conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 364(1) (and s. 364(2)) cover commercial amenities beyond lodging/accommodation?",
+          "readingA": "Narrower shared meaning ('accommodation', currently encoded with reservation): EN 'accommodation' limits the third category to lodging/accommodation (reinforced by FR marginal note 'aliments et de logement' and penal strict construction).",
+          "readingB": "Broader FR reading ('d’autres commodités'): covers non-lodging commercial conveniences/amenities provided by an establishment.",
+          "whatTurnsOnIt": "Whether fraudulently obtaining non-lodging commercial amenities (other than food or beverages) is an offence under s. 364(1) and triggers the s. 364(2) presumption."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-364-1-S",
+      "provision": "364(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR summary conviction penalty clauses in s. 364(1) agree."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'penalty' accurately classifies the punishment limb of s. 364(1).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the accused' accurately identifies the offender liable to punishment.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states summary conviction liability and properly marks s. 787(1) as outside the slice.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Condition accurately links liability to committing the offence under s. 364(1).",
+          "anchor": ""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the penalty clause of s. 364(1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 364(1); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 364(1).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definitions are used in the penalty clause of s. 364(1).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "General summary conviction penalty (Criminal Code s. 787(1), properly marked in statement); s. 2 'every one, person and owner'",
+          "where": "Criminal Code ss. 2, 787(1)",
+          "limits": "statement, actor"
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-364-2",
+      "provision": "364(2)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "EN 'accommodation' vs FR 'd’autres commodités' (recorded and reserved in statement; escalated under CC-364-1-OFF). Also EN 'evidence that ... is ... proof of fraud' vs FR 'la preuve que ... constitue une preuve de fraude' (FR uses 'preuve' for both predicate evidence and resulting proof), and (c) EN 'material part' vs FR 'partie importante'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' follows docs/rule-shape.md, golden.md ('commercial_presumption'), and Criminal Code precedent (CC-348-2, CC-349-2, CC-354-2) for statutory evidentiary proof presumptions (though the convention strain is not noted in statement).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition/presumption rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The operative first sentence ('Proof of nonpayment and at least one listed circumstance is proof of fraud in the absence of any contrary evidence.') omits both the 'In proceedings under this section' scope limit and the essential statutory predicate that 'the accused obtained food, a beverage or accommodation at a place that is in the business of providing those things' (the second sentence merely states what categories are covered).",
+          "anchor": "In proceedings under this section, evidence that the accused obtained food, a beverage or accommodation at a place that is in the business of providing those things and did not pay for it"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[0] leaves 'this section' unresolved and compresses 'at a place that is in the business of providing those things' to 'at a business providing it'; conditions[1] drops 'the accused' as actor of paragraphs (a)-(f) and compresses para. (a) ('made a false or fictitious show or pretence of having baggage') to 'feigned possession of baggage'; conditions[2] writes 'No contrary evidence exists' for 'in the absence of any evidence to the contrary'.",
+          "anchor": "made a false or fictitious show or pretence of having baggage"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 364(2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 364(2); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Carries a deeming edge ('proof of fraud') and a self-targeting exception edge ('target: 364(2)', duplicating conditions[2]); while requested by golden.md, identically structured C-46 evidentiary presumptions ('evidence that ... is, in the absence of any evidence to the contrary, proof...', CC-348-2, CC-349-2, CC-354-2) carry overrides: [] under docs/rule-shape.md.",
+          "anchor": "is, in the absence of any evidence to the contrary, proof of fraud"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links 'CC-364-3' ('cheque', used in para. (2)(f)); para. (2)(f) 'security' ('titre') is not s. 2 'valuable security' ('valeur ou effet appréciable').",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law meaning of 'fraud', 'credit', 'worthless', 'draft', 'security' (distinct from s. 2 'valuable security'), and 'in the absence of any evidence to the contrary'",
+          "where": "Criminal and commercial law jurisprudence (outside C-46 XML)",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should s. 364(2)'s evidentiary proof presumption carry a deeming edge and a self-targeting exception edge?",
+          "readingA": "Carry deeming edge ('proof of fraud') and self-targeting exception edge ('364(2)'), per verifications/cc-false-pretences/golden.md and CaLaw/Rules/FalsePretences.lean combo_4 and combo_5 ('is, in the absence of any evidence to the contrary, proof of fraud').",
+          "readingB": "Use overrides: [] and place the absence-of-contrary-evidence condition solely in conditions[2], matching identical C-46 proof-presumption rules (CC-348-2, CC-349-2, CC-354-2) and docs/rule-shape.md.",
+          "whatTurnsOnIt": "Consistency of override-edge representation across Criminal Code evidentiary presumption rules."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-364-3",
+      "provision": "364(3)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "Identical to s. 362(5): EN 'bills of exchange or any particular kind thereof drawn on it by depositors' vs FR 'les lettres de change de tout genre, tirées sur elle par ses déposants'; also EN 'includes, in addition to its ordinary meaning' vs FR 'est assimilée à un chèque', and EN 'by depositors' vs FR 'par ses déposants'."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Kind 'definition' accurately classifies s. 364(3).",
+          "anchor": ""
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor 'the Act' follows the docs/rule-shape.md convention for definition rules.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement accurately states the ordinary meaning and extension and explicitly records and reserves the EN 'particular kinds of bills' vs FR 'de tout genre' divergence.",
+          "anchor": ""
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] states only the narrower shared reading ('honouring bills of exchange drawn on it by its depositors') without mirroring statement's reservation of EN 'or any particular kind thereof' / FR 'de tout genre', omits 'of exchange' in 'the bill', and adopts FR 'its depositors' ('ses déposants') where EN says 'depositors'; conditions[0] also puts section scope in conditions unlike s. 361(1).",
+          "anchor": "a bill of exchange drawn on any institution that makes it a business practice to honour bills of exchange or any particular kind thereof drawn on it by depositors."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 364(3).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation formula appears in s. 364(3); null is accurate.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in EN s. 364(3); FR 'est assimilée à' is standard bilingual drafting for statutory 'includes'.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded block definitions are used in s. 364(3); external Bills of Exchange Act terms are recorded in gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Ordinary meaning of 'cheque' and definition of 'bill of exchange' (Bills of Exchange Act ss. 165(1), 16(1), incorporated via C-46 s. 4(4) / CC-4-4); scope of 'institution' and 'business practice'",
+          "where": "Bills of Exchange Act (B-4) and commercial/case law",
+          "limits": "statement, conditions"
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, does s. 364(3) extend 'cheque' to a bill of exchange drawn on an institution whose business practice is to honour only one particular kind of bill of exchange drawn by depositors?",
+          "readingA": "Narrower shared meaning (excluding particular-kind-only institutions): FR 'les lettres de change de tout genre' requires a practice of honouring bills of exchange of all/every kind, narrowing EN 'bills of exchange or any particular kind thereof'; this is the shared meaning provisionally reflected in conditions[1] with reservation in statement.",
+          "readingB": "Convergent / broader reading (including particular-kind-only institutions): if FR 'de tout genre' is read idiomatically as 'of any kind', both texts cover institutions that honour at least one kind of bill drawn by depositors.",
+          "whatTurnsOnIt": "Whether a bill drawn on an institution honouring only a particular kind of bill qualifies as a 'cheque' under s. 364(2)(f)."
+        }
+      ],
+      "guidanceNotes": [],
+      "layer1Flags": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    }
+  ]
+}

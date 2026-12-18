@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-aea-709-1-gate-v1",
+  "provision": "Criminal Code 709(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:709(1)",
+      "language": "en",
+      "text": "(1)A party to proceedings by way of indictment or summary conviction may apply for an order appointing a commissioner to take the evidence of a witness who(a)is, by reason of(i)physical disability arising out of illness, or(ii)any other good and sufficient cause,not likely to be able to attend at the time the trial is held; or(b)is out of Canada.",
+      "sha256": "1ac1ec002bae6e76f2c52a554d340368f2ab731f8d64c52b314e1ab610e78f51"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:709(1)",
+      "language": "fr",
+      "text": "(1)Une partie à des procédures par voie de mise en accusation ou par procédure sommaire peut demander une ordonnance nommant un commissaire pour recueillir la déposition d’un témoin qui, selon le cas :a)en raison :(i)soit d’une incapacité physique résultant d’une maladie,(ii)soit de toute autre cause valable et suffisante,se trouvera vraisemblablement dans l’impossibilité d’être présent au moment du procès;b)est à l’étranger.",
+      "sha256": "d56ec5afc1bc7ba1ae85ea1883cadaf54eaf0f5c3f19fdc84a34ce44c0748e68"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "May apply for an order appointing a commissioner to take the evidence of a witness who (a) is not likely to be able to attend at the time the trial is held by reason of (i) physical disability arising out of illness or (ii) any other good and sufficient cause, or (b) is out of Canada.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 709(1) (AEA-709-1). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Proceedings are by way of indictment or summary conviction",
+    "p2 = Witness either (a) is not likely to be able to attend trial due to physical disability arising out of illness or other good and sufficient cause, OR (b) is out of Canada"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

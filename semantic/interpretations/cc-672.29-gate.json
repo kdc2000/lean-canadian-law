@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.29-gate-v1",
+  "provision": "Criminal Code 672.29",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.29",
+      "language": "en",
+      "text": "Where continued detention in custody672.29Where an accused is detained in custody on delivery of a verdict that the accused is fit to stand trial, the court may order the accused to be detained in a hospital until the completion of the trial, if the court has reasonable grounds to believe that the accused would become unfit to stand trial if released.1991, c. 43, s. 4",
+      "sha256": "e14a02c1966d98e109c3aca0171829ad61d62a0078aa737060433ae53c317d91"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.29",
+      "language": "fr",
+      "text": "Maintien en détention672.29Lorsque l’accusé est détenu au moment où est rendu le verdict d’aptitude à subir son procès, le tribunal peut ordonner que l’accusé soit détenu dans un hôpital jusqu’à la fin du procès s’il a des motifs raisonnables de croire qu’il deviendra inapte à subir son procès s’il est mis en liberté.1991, ch. 43, art. 4",
+      "sha256": "3e0382062aec27a28b162129e760b742f14ee58967a3fd8ceba918e2379fa2c4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may detain an accused in a hospital until trial is complete if the accused is in custody after a fit verdict and release would likely make the accused unfit.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.29 (CC-672.29). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is detained in custody when a verdict of fitness is delivered.",
+    "p2 = The court has reasonable grounds to believe the accused would become unfit if released."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

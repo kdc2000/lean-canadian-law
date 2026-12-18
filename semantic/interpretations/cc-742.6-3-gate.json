@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-3-gate-v1",
+  "provision": "Criminal Code 742.6(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(3)",
+      "language": "en",
+      "text": "Hearing(3)The hearing of an allegation of a breach of condition shall be commenced within thirty days, or as soon thereafter as is practicable, after(a)the offender’s arrest; or(b)the compelling of the offender’s appearance in accordance with paragraph (1)(d).",
+      "sha256": "ffa695e84dce6c4a9e3029890259436417e88d5a9d37ba9b8599c68f4160f0a4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(3)",
+      "language": "fr",
+      "text": "Audience(3)L’audience sur le prétendu manquement commence dans les trente jours suivant soit l’arrestation du délinquant, soit le fait de l’obliger à comparaître au titre de l’alinéa (1)d), ou dans les plus brefs délais par la suite.",
+      "sha256": "b82d3c80dfd66923501e192acea77e7e4477691a80676336d82470f7fcbc9a3b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Begin the hearing within 30 days after the offender's arrest or being compelled to appear under paragraph (1)(d), as applicable, or as soon as practicable after that period. Warrant issuance alone is not one of these hearing triggers. French includes both trigger alternatives in the subsection text without separate paragraph labels.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 742.6(3) (CC-742.6-3). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A breach of a condition of a conditional sentence order is alleged.",
+    "p2 = The offender was arrested or their appearance was compelled under paragraph (1)(d)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Begin the hearing within 30 days after the offender's arrest or being compelled to appear under paragraph (1)(d), as applicable, or as soon as practicable after that period. Warrant issuance alone is not one of these hearing triggers. French includes both trigger alternatives in the subsection text without separate paragraph labels."
+  ],
+  "authorities": []
+}

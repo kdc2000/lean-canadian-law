@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-apb-704-1-gate-v1",
+  "provision": "Criminal Code 704(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:704(1)",
+      "language": "en",
+      "text": "(1)Where a person is bound by recognizance to give evidence in any proceedings, a justice who is satisfied on information being made before him in writing and under oath that the person is about to abscond or has absconded may issue his warrant in Form 18 directing a peace officer to arrest that person and to bring him before the court, judge, justice or provincial court judge before whom he is bound to appear.",
+      "sha256": "da7ecedb74f49886b07f0d066d96a73f8f037a68af6194a605192130f7a52274"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:704(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une personne est tenue, par engagement, de témoigner dans des procédures, un juge de paix, convaincu sur dénonciation faite devant lui par écrit et sous serment que cette personne est sur le point de s’esquiver ou s’est esquivée, peut émettre un mandat rédigé selon la formule 18 ordonnant à un agent de la paix d’arrêter cette personne et de l’amener devant le tribunal, le juge, le juge de paix ou le juge de la cour provinciale en présence de qui elle est tenue de comparaître.",
+      "sha256": "52a0c353405d1671853997ee38465811e99e7f6123820b17b503e774a315665b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where a person is bound by recognizance to give evidence in any proceedings and the justice is satisfied on written information under oath that the person is about to abscond or has absconded, may issue a warrant in Form 18 directing a peace officer to arrest that person and bring them before the court, judge, justice, or provincial court judge before whom they are bound to appear.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 704(1) (APB-704-1). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Person is bound by recognizance to give evidence in any proceedings",
+    "p2 = Justice is satisfied on information in writing and under oath that the person is about to abscond or has absconded"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-739.2-full-gate-v1",
+  "provision": "Criminal Code 739.2",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:739.2",
+      "language": "en",
+      "text": "Payment under order739.2In making an order under section 738 or 739, the court shall require the offender to pay the full amount specified in the order by the day specified in the order, unless the court is of the opinion that the amount should be paid in instalments, in which case the court shall set out a periodic payment scheme in the order.2015, c. 13, s. 30",
+      "sha256": "65076fc6065e1186a985e713d1906ff8bfdc25e8c726496d037b198ac882e0ce"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:739.2",
+      "language": "fr",
+      "text": "Paiement au titre de l’ordonnance739.2Lorsqu’il rend une ordonnance en vertu des articles 738 ou 739, le tribunal enjoint au délinquant de payer la totalité de la somme indiquée dans l’ordonnance au plus tard à la date qu’il précise ou, s’il l’estime indiqué, de la payer en versements échelonnés, selon le calendrier qu’il précise.2015, ch. 13, art. 30",
+      "sha256": "42790d68524a73afcf6834d928883d997feacbd4f5f05e15e568db3208e7a9d9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Specify the day by which the offender must pay the full amount in the restitution order unless the court considers that instalments should be used.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 739.2 (CC-739.2-FULL). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is making an order under s. 738 or 739.",
+    "p2 = The court does not consider instalments appropriate.",
+    "p3 = The conduct was engaged in on or after July 23, 2015 under S.C. 2015, c. 13, ss. 44 and 60(1)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -21,7 +21,12 @@ export function fixture(dir) {
   write("docs/rules-blocks.json", { blocks: ids.map(id => ({
     id, title: id, act: "Test", status: done.includes(id) ? "done" : "unclaimed"
   })) });
-  const dest = join(dir,"tools/make-site-data.mjs");
-  copyFileSync(new URL("../../tools/make-site-data.mjs", import.meta.url), dest);
-  return pathToFileURL(dest).href;
+  for (const name of ["make-site-data.mjs", "finding-status.mjs"]) {
+    copyFileSync(new URL(`../../tools/${name}`, import.meta.url), join(dir, "tools", name));
+  }
+  const sha = execFileSync("git", ["-C", dir, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+  return {
+    generator: pathToFileURL(join(dir, "tools", "make-site-data.mjs")).href,
+    commitHistory: [{ sha, parents: [] }],
+  };
 }

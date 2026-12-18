@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-279-1-gate-v1",
+  "provision": "Criminal Code 279(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:279(1)",
+      "language": "en",
+      "text": "(1)Every person commits an offence who kidnaps a person with intent(a)to cause the person to be confined or imprisoned against the person’s will;(b)to cause the person to be unlawfully sent or transported out of Canada against the person’s will; or(c)to hold the person for ransom or to service against the person’s will.",
+      "sha256": "50fc4f785e576ec34c3c7d2b7910039173165030de3ad6472def6e71b79a65b3"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:279(1)",
+      "language": "fr",
+      "text": "(1)Commet une infraction quiconque enlève une personne dans l’intention :a)soit de la faire séquestrer ou emprisonner contre son gré;b)soit de la faire illégalement envoyer ou transporter à l’étranger, contre son gré;c)soit de la détenir en vue de rançon ou de service, contre son gré.",
+      "sha256": "2d803c5907df3ee8ce6c7ad18c3265938eda931e1f902c793ffbba60919c04e9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person commits an offence who kidnaps a person with intent (a) to cause the person to be confined or imprisoned against their will, (b) to cause the person to be unlawfully sent or transported out of Canada against their will, or (c) to hold the person for ransom or to service against their will; the punishment tiers are in s. 279(1.1), encoded separately. Gaps: kidnaps (no statutory definition; case law), and the intent element lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "kidnapsPerson&(intentToConfineOrImprisonAgainstWill|intentToUnlawfullySendOrTransportOutOfCanadaAgainstWill|intentToHoldForRansomOrServiceAgainstWill)",
+    "scope": "Criminal Code 279(1) (CC-279-1). Typed condition before overrides. Test: kidnapsPerson&(intentToConfineOrImprisonAgainstWill|intentToUnlawfullySendOrTransportOutOfCanadaAgainstWill|intentToHoldForRansomOrServiceAgainstWill)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

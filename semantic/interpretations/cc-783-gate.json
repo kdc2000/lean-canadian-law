@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-783-gate-v1",
+  "provision": "Criminal Code 783",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:783",
+      "language": "en",
+      "text": "No action against official when conviction, etc., quashed783Where an application is made to quash a conviction, order or other proceeding made or held by a provincial court judge acting under Part XIX or a justice on the ground that he exceeded his jurisdiction, the court to which or the judge to whom the application is made may, in quashing the conviction, order or other proceeding, order that no civil proceedings shall be taken against the justice or provincial court judge or against any officer who acted under the conviction, order or other proceeding or under any warrant issued to enforce it.R.S., 1985, c. C-46, s. 783; R.S., 1985, c. 27 (1st Supp.), s. 203",
+      "sha256": "34db7ca2abc61ce96b23be63e6623b858b5f5a33bddc13f4649bbf8b26ed4218"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:783",
+      "language": "fr",
+      "text": "Aucune action contre le fonctionnaire lorsqu’une condamnation, etc. est annulée783Lorsqu’une demande est présentée en vue de l’annulation d’une condamnation, ordonnance ou autre procédure faite ou maintenue par un juge de la cour provinciale agissant en vertu de la partie XIX ou un juge de paix pour le motif qu’il a outrepassé sa juridiction, le tribunal ou le juge à qui la demande est présentée peut, en annulant la condamnation, ordonnance ou autre procédure, ordonner qu’aucune procédure civile ne sera prise contre le juge de paix ou le juge de la cour provinciale ou contre un fonctionnaire qui a agi en vertu de la condamnation, ordonnance ou autre procédure, ou aux termes de tout mandat décerné pour son application.L.R. (1985), ch. C-46, art. 783; L.R. (1985), ch. 27 (1er suppl.), art. 203",
+      "sha256": "3739c9f1d6db8580b912f4cbe354d00cdd09113b284d2353f1a274f249fd18d4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On quashing the item, the court or judge may order that no civil proceedings be taken against the justice or provincial court judge, or an officer who acted under the item or under a warrant issued to enforce it.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 783 (CC-783). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The application seeks to quash a conviction, order or other proceeding of a provincial court judge acting under Part XIX or a justice, on the ground that the judicial officer exceeded jurisdiction.",
+    "p2 = The court or judge quashes that conviction, order or proceeding."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

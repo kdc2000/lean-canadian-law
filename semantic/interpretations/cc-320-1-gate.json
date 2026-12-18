@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-320-1-gate-v1",
+  "provision": "Criminal Code 320(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:320(1)",
+      "language": "en",
+      "text": "(1)A judge who is satisfied by information on oath that there are reasonable grounds for believing that any publication, copies of which are kept for sale or distribution in premises within the jurisdiction of the court, is hate propaganda shall issue a warrant under his hand authorizing seizure of the copies.",
+      "sha256": "41e9b63422d8a3825f29ba7ab9428192353d91fb2baa7428148a1b7eb08d5a20"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:320(1)",
+      "language": "fr",
+      "text": "(1)Un juge convaincu, par une dénonciation sous serment, qu’il existe des motifs raisonnables de croire qu’une publication, dont des exemplaires sont gardés aux fins de vente ou de distribution dans un local du ressort du tribunal, est de la propagande haineuse, émet, sous son seing, un mandat autorisant la saisie des exemplaires.",
+      "sha256": "14be45554f3fad6b4f9385dc495a375b7927c16f04a4b83017b294ca91d18290"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A judge satisfied by information on oath that there are reasonable grounds to believe that a publication kept for sale or distribution in premises within the court's jurisdiction is hate propaganda shall issue a warrant under hand authorizing seizure of the copies. Reasonable grounds is a named gap. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 320(1) (CC-320-1). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the judge is satisfied by information on oath",
+    "p2 = there are reasonable grounds for believing that a publication is hate propaganda",
+    "p3 = copies of the publication are kept for sale or distribution in premises within the jurisdiction of the court"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

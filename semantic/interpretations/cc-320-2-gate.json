@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-320-2-gate-v1",
+  "provision": "Criminal Code 320(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:320(2)",
+      "language": "en",
+      "text": "Summons to occupier(2)Within seven days of the issue of a warrant under subsection (1), the judge shall issue a summons to the occupier of the premises requiring him to appear before the court and show cause why the matter seized should not be forfeited to Her Majesty.",
+      "sha256": "8f9aa7c17fc519ec2046690b47bb35d880cd348b66982bc4a82ed27ab9981dba"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:320(2)",
+      "language": "fr",
+      "text": "Sommation à l’occupant(2)Dans un délai de sept jours après l’émission du mandat, le juge adresse à l’occupant du local une sommation lui ordonnant de comparaître devant le tribunal et d’exposer les raisons pour lesquelles il estime que ce qui a été saisi ne devrait pas être confisqué au profit de Sa Majesté.",
+      "sha256": "206dd22dbd2c2f2ada425c4ba1154a0fa99beb78dd28ecf42327ccbf4befdca4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Within seven days of issuing a warrant under subsection 320(1), the judge shall issue a summons to the occupier of the premises requiring appearance before the court to show cause why the seized matter should not be forfeited to Her Majesty. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 320(2) (CC-320-2). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = a warrant has been issued under subsection 320(1)",
+    "p2 = within seven days of the issue of the warrant"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-335-1.1-gate-v1",
+  "provision": "Criminal Code 335(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:335(1.1)",
+      "language": "en",
+      "text": "Exception(1.1)Subsection (1) does not apply to an occupant of a motor vehicle or vessel who, on becoming aware that it was taken without the consent of the owner, attempted to leave the motor vehicle or vessel, to the extent that it was feasible to do so, or actually left the motor vehicle or vessel.",
+      "sha256": "f57c1ad4a363a05d6c7119686e589ad43c70b3f4ce5db678e769099c3874134c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:335(1.1)",
+      "language": "fr",
+      "text": "Exception(1.1)Le paragraphe (1) ne s’applique pas à l’occupant du véhicule à moteur ou du bateau qui, se rendant compte que celui-ci a été pris sans le consentement du propriétaire, quitte le véhicule ou le bateau ou tente de le faire dès que les circonstances le permettent.",
+      "sha256": "e4d5f636ee947f33269289f0cde57977b4fc590b8fd2cfc2b0de4fd721546b01"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 335(1) does not apply to an occupant of a motor vehicle or vessel who, on becoming aware that it was taken without the consent of the owner, attempted to leave it, to the extent that it was feasible to do so, or actually left it.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 335(1.1) (CC-335-1.1). Declared findings for exemption before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person is an occupant of a motor vehicle or vessel taken without the consent of the owner",
+    "p2 = on becoming aware of that, the person attempted to leave it, to the extent that it was feasible to do so, or actually left it"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

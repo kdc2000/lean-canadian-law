@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-740.1-duration-gate-v1",
+  "provision": "Criminal Code 740.1",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:740.1",
+      "language": "en",
+      "text": "Deemed restitution order740.1If an order referred to in section 732.1 or 742.3 contains a requirement for payment and the order terminates before all required payments are made, the portion of the order that relates to that requirement is deemed to continue as a restitution order made under section 738 or 739, as the case may be. The restitution order remains in force until all the required payments are made.2026, c. 19, s. 71",
+      "sha256": "1a6a5dbedf0f8f911e891496ebcf167534a9e690c19791eb2160f785267015c2"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:740.1",
+      "language": "fr",
+      "text": "Ordonnance de dédommagement réputée740.1Dans le cas où l’ordonnance visée aux articles 732.1 ou 742.3 exigeant le versement d’une somme ou de faire des versements prend fin avant que la somme ait été versée en entier, la partie de l’ordonnance qui porte sur cette exigence est réputée subsister à titre d’ordonnance de dédommagement rendue en vertu des articles 738 ou 739, selon le cas. Celle-ci demeure en vigueur jusqu’au versement en entier de la somme en cause.2026, ch. 19, art. 71",
+      "sha256": "e6f9989f546304cf41cdad58ea0b846f65f83661fb6c8a038b6e0e8439dbf46d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The resulting restitution order remains in force until all required payments are made.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 740.1 (CC-740.1-DURATION). Declared findings for definition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An order referred to in s. 732.1 or 742.3, as that section read on July 18, 2026, contains a payment requirement and terminates before all payments required under that requirement are made.",
+    "p2 = The order concerns an offence committed on or after July 18, 2026, as required by S.C. 2026, c. 19, s. 115.",
+    "p3 = The payment portion has continued as the deemed restitution order."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

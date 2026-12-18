@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-787-2-gate-v1",
+  "provision": "Criminal Code 787(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:787(2)",
+      "language": "en",
+      "text": "Imprisonment in default if not otherwise specified(2)If the imposition of a fine or the making of an order for the payment of money is authorized by law, but the law does not provide that imprisonment may be imposed in default of payment of the fine or compliance with the order, the court may order that in default of payment of the fine or compliance with the order, as the case may be, the defendant shall be imprisoned for a term of not more than two years less a day.",
+      "sha256": "909db4324567b99098fda5626bfe6d2fdf7e645c8f3d007a48eaba533c6acd1f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:787(2)",
+      "language": "fr",
+      "text": "Emprisonnement à défaut de paiement, etc. en l’absence d’une autre disposition(2)Lorsque la loi autorise l’imposition d’une amende ou la prise d’une ordonnance pour le versement d’une somme d’argent, mais ne déclare pas qu’un emprisonnement peut être imposé à défaut du paiement de l’amende ou de l’observation de l’ordonnance, le tribunal peut ordonner que, à défaut du paiement de l’amende ou de l’observation de l’ordonnance, selon le cas, le défendeur soit emprisonné pour une période maximale de deux ans moins un jour.",
+      "sha256": "0e57be8adeaa59c63da590a8be8b0b3142eac55baa2e8457512188872ccfc501"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where a fine or payment order is authorized by law and the law does not provide for imprisonment upon default in payment of the fine or compliance with the order, as applicable, the court may order that the defendant be imprisoned in the event of the corresponding default. The term must not exceed two years less one day under the pinned text. Historical default imprisonment and case-specific restrictions remain reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 787(2) (CC-787-2). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The law authorizes imposing the fine or making the order for payment.",
+    "p2 = The law does not provide for imprisonment upon the corresponding default."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

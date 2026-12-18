@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-745.6-2.4-gate-v1",
+  "provision": "Criminal Code 745.6(2.4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.6(2.4)",
+      "language": "en",
+      "text": "Further five-year period if no application made(2.4)If the person does not make an application in accordance with subsection (2.1), (2.2) or (2.3), as the case may be, they may make an application within 90 days after the day on which they have served a further five years of their sentence following the 90-day period referred to in that subsection, as the case may be.",
+      "sha256": "e72cb6e6f7396b06679345678be11e91dab8aab93d9d7f95bc6c8808555af16d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.6(2.4)",
+      "language": "fr",
+      "text": "Nouveau délai de cinq ans(2.4)Si elle n’a pas présenté de demande au titre des paragraphes (2.1), (2.2) ou (2.3), la personne peut en présenter une dans les quatre-vingt-dix jours suivant la date à laquelle elle a purgé une autre période de cinq ans commençant le lendemain de l’expiration du délai de quatre-vingt-dix jours prévu à l’un ou l’autre de ces paragraphes, selon le cas.",
+      "sha256": "b4b9a81ec97e5c379b5c049bac812f0c2650a6b2aaf97283eac4bc5982d6147d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person who did not apply according to the applicable subsection (2.1), (2.2) or (2.3) may apply within 90 days after serving five further years of the sentence following the 90-day period in that subsection. The five years are part of sentence service. French expressly starts those years the day after the listed period ends. The rule identifies those particular missed windows, with no statutory universal renewal cycle stated here.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 745.6(2.4) (CC-745.6-2.4). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person did not apply in accordance with the applicable subsection (2.1), (2.2) or (2.3).",
+    "p2 = The person served five further years following the 90-day period identified there.",
+    "p3 = The filing is within 90 days after the end of those five further years, subject to any applicable extension."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: A person who did not apply according to the applicable subsection (2.1), (2.2) or (2.3) may apply within 90 days after serving five further years of the sentence following the 90-day period in that subsection. The five years are part of sentence service. French expressly starts those years the day after the listed period ends. The rule identifies those particular missed windows, with no statutory universal renewal cycle stated here."
+  ],
+  "authorities": []
+}

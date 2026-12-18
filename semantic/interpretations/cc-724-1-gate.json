@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-724-1-gate-v1",
+  "provision": "Criminal Code 724(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:724(1)",
+      "language": "en",
+      "text": "(1)In determining a sentence, a court may accept as proved any information disclosed at the trial or at the sentencing proceedings and any facts agreed on by the prosecutor and the offender.",
+      "sha256": "94d556d24205d96688de13802c21785b874ca97828990da2169df13683638916"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:724(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal peut, pour déterminer la peine, considérer comme prouvés les renseignements qui sont portés à sa connaissance lors du procès ou dans le cadre des procédures de détermination de la peine et les faits sur lesquels le poursuivant et le délinquant s’entendent.",
+      "sha256": "408d57e02563f2e3328bf3df885e6188a9c089ebfbe94b5fe27eaf3314ea76a4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may accept as proved information disclosed at trial or at sentencing and facts agreed on by the prosecutor and the offender.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 724(1) (CC-724-1). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is determining the sentence.",
+    "p2 = The information was disclosed during trial or sentencing, or both the prosecutor and the offender agreed on the fact."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

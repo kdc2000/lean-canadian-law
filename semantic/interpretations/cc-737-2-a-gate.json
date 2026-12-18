@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-737-2-a-gate-v1",
+  "provision": "Criminal Code 737(2)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:737(2)",
+      "language": "en",
+      "text": "Amount of surcharge(2)Subject to subsections (2.1) and (3), the amount of the victim surcharge in respect of an offence is(a)30% of any fine that is imposed on the offender for the offence; or(b)if no fine is imposed on the offender for the offence,(i)$100 in the case of an offence punishable by summary conviction, and(ii)$200 in the case of an offence punishable by indictment.",
+      "sha256": "6f641c516070e8986589cd1be954042290831a35f2f4fd3ec358e585a5795d56"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:737(2)",
+      "language": "fr",
+      "text": "Montant de la suramende(2)Sous réserve des paragraphes (2.1) et (3), le montant de la suramende compensatoire représente :(a)trente pour cent de l’amende infligée pour l’infraction;(b)si aucune amende n’est infligée :(i)100 $ pour une infraction punissable sur déclaration de culpabilité par procédure sommaire,(ii)200 $ pour une infraction punissable sur déclaration de culpabilité par mise en accusation.",
+      "sha256": "e8234084b615281b972761931d5b3477899bbfc588c01e27cf71addc61883684"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The amount of the victim surcharge in respect of an offence for which a fine is imposed on the offender is 30% of that fine (variable fineImposed: the fine imposed on the offender for the offence).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 737(2)(a) (CC-737-2-a). Declared findings for definition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = a fine is imposed on the offender for the offence"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

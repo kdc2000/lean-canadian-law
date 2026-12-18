@@ -1747,3 +1747,56 @@ entité »), so the two wordings are distinct in the same section.
 Check: partly mechanical. Flag any rule whose source uses "such a" or
 "such an" (« un tel », « une telle ») where the rule uses "that" for
 the same noun, then read both official texts.
+
+### 103. A negative deeming rule classified as a saving because it contains an exception
+
+A rule that deems an amount not to have been paid is classified as
+`kind="saving"` because it contains an internal exception, even though
+the provision preserves no right, power, status, or liability. Instance:
+Income Tax Act s. 122.72(3)(b) (`CWB-122.72-3b` in `ita-cwb`, Finding
+#623, fixed in PR #624), which deems subsequent-month advance amounts
+not to have been paid to the extent they are included in the amount
+consolidated for the particular month. The phrase "except for the
+purpose of this subsection" limits that deeming rule; it does not turn
+the rule into a saving. Check: no complete mechanical form. Compare the
+operative effect of each rule with its `kind` in both official texts;
+for a provision containing an exception and a deeming, check separately
+whether the exception preserves a right, power, status, or liability or
+merely limits the scope of the deeming.
+
+### 104. A comma-dropped statutory list collapses independent exclusions
+
+A rule paraphrase omits punctuation and a repeated prepositional phrase
+that mark separate statutory exclusion heads, making later heads read
+as modifiers of the first. Instance: Income Tax Act `s. 122.7(1)`,
+definition of "adjusted net income" (`CWB-D-ANI`, Finding `#619`, fix
+`fix-cwb-d-ani`, PR `#620`), where the source says `"under paragraph
+56(1)(q.1) or subsection 56(6), in respect of any gain ... or in respect
+of a gain ..."` but the prior `statement` and `conditions` dropped the
+comma and second `"in respect of"`. The related definition of "adjusted
+income" in s. 122.6 confirms the three separate grounds by enumerating
+amounts included (i) under the named s. 56 provisions, (ii) in respect
+of s. 79 disposition gains, and (iii) in respect of s. 40(3.21) gains.
+Check: no complete mechanical form. In definitions with coordinated
+exclusion or inclusion heads, compare the paraphrase's punctuation and
+repeated phrases against both official language texts and related
+statutory formulations; verify each statutory head remains independently
+scoped.
+
+### 105. A cumulative threshold encoded from one language without recording a single-period counterpart
+
+A rule copies a cumulative threshold from one official-language version
+when the other version states only a period longer than the same threshold,
+without recording that the temporal tests differ. The difference matters
+when multiple shorter periods add up to the cumulative threshold but no
+single period exceeds the other version's threshold. Instance: Income Tax
+Act s. 122.7(1), definition `"ineligible individual"` para. (b)
+(`CWB-D-IIND` in `ita-cwb`, Finding #621, fix `fix-cwb-d-iind`, PR #622).
+English says `"for a total of more than 13 weeks in the taxation year"`,
+while French says `"pendant une période de plus de treize semaines comprise
+dans l’année"`; the original rule encoded the English cumulative test and
+did not record the French single-period wording. Check: no complete
+mechanical form. During the bilingual reading, compare cumulative terms
+such as `"total"` / `"au total"` with single-period wording such as `"a
+period"` / `"une période"` in the same provision, and record any material
+difference and the provisional encoding basis in the rule's statement.

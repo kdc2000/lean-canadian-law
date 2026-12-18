@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-372-1-gate-v1",
+  "provision": "Criminal Code 372(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:372(1)",
+      "language": "en",
+      "text": "(1)Everyone commits an offence who, with intent to injure or alarm a person, conveys information that they know is false, or causes such information to be conveyed by letter or any means of telecommunication.",
+      "sha256": "303fe195dbc8bbd013c8ac6ec59a44cbf7935cf5dfaeccdc6a6c2a6c0e3476c4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:372(1)",
+      "language": "fr",
+      "text": "(1)Commet une infraction quiconque, avec l’intention de nuire à quelqu’un ou de l’alarmer, transmet ou fait en sorte que soient transmis par lettre ou tout moyen de télécommunication des renseignements qu’il sait être faux.",
+      "sha256": "e43026af83c58a00cdccf9898ff5cdd79e761090887340a642fd2872fe415496"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person commits an offence by conveying information they know is false, or causing such information to be conveyed by letter or any means of telecommunication, with intent to injure or alarm a person. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 372(1) (CC-372-1). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person knows the information is false",
+    "p2 = the person intends to injure or alarm a person",
+    "p3 = if causing another to convey information, it is conveyed by letter or any means of telecommunication"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

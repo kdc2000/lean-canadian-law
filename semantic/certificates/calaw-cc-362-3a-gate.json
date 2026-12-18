@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-362-3a-gate",
+  "declaration": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate",
+  "module": "CaLaw.Semantics.FalsePretencesMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "fb946bd938a43ffbd95d862103cc597ff6dff0393a616873265002daf6b24048",
+    "interpretation_sha256": "ff0dd658bad449b0adc389fe777b1325aa520818ee1b437a3e64315bc196b858",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "a43ac27864f26bf7dbf96abc277ccf30c69dfb911f99ba73bfdef15da3606a10"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-362-3a-gate",
+    "declaration": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate",
+    "theorem": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "0090bec51f20cd41761c8adad7c530b750160416f4d822f1299f3c7c64855795",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings), (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x) ↔ (CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-362-3a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.FalsePretencesMeaning",
+    "declaration": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:362(3)",
+        "revision": "855cdfc",
+        "sha256": "3e9595d1149057a294adabd30eff1d3af2492b17e90312c900293bd12fb7f2a4",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:362(3)",
+        "revision": "855cdfc",
+        "sha256": "bcd844f504c12c08bb8096767a67b7e4ae9e1e116f84acb69b70149787a23d17",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-362-3a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.Findings",
+      "proposition": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.reference x",
+      "target": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.FalsePretencesMeaning.CC_362_3A.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 362(3)(a) (CC-362-3A). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "3ede99c5de3760f61b17c74c8ef97ce1899b4b631b8e6cc747786411557e1df4"
+}

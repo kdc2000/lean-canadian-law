@@ -1,0 +1,58 @@
+{
+  "reviewerOfRecord": {
+    "agentRole": "blind independent second reader",
+    "modelFamilyAndVersion": "OpenAI Codex, GPT-6 Luna",
+    "date": "2026-12-18",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46 EN/FR; point-in-time 2026-07-18; XML current-date 2026-07-21",
+    "relationship": "same model family as drafter; fresh isolated subagent, blind to drafting rationale"
+  },
+  "scope": {
+    "allowedMaterials": [
+      "docs/rule-shape.md",
+      "results/cc-case-management-judge-rules.json",
+      "src-data/laws-lois-xml/eng/acts/C-46.xml, ss. 551.1–551.7 only",
+      "src-data/laws-lois-xml/fra/lois/C-46.xml, ss. 551.1–551.7 only"
+    ],
+    "rules": 25,
+    "fieldsPerRule": 7,
+    "statusValues": ["ok", "wrong", "missing", "contestable", "not-applicable"]
+  },
+  "rules": [
+    {"id":"CC-551.1-1","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.1(1): application or own motion; necessary for proper administration; different timing for jury and non-jury/provincial-court trials."},
+    {"id":"CC-551.1-2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.1(2): chief or designate may order conference or hearing to decide whether appointment is necessary."},
+    {"id":"CC-551.1-4","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.1(4): appointment does not prevent appointee from hearing merits evidence."},
+    {"id":"CC-551.2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.2: judge assists fair and efficient trial and, to extent possible, uninterrupted merits evidence; French uses favorise."},
+    {"id":"CC-551.3-1","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.3(1): pre-merits duties, trial-judge powers, fair and efficient trial purpose, listed examples; (g) is subject to 551.7."},
+    {"id":"CC-551.3-2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.3(2): hearing required to exercise the (1)(g) power."},
+    {"id":"CC-551.3-3","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.3(3): exercise of (1)(g) power is at trial."},
+    {"id":"CC-551.3-4","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.3(4): decision binds remainder of trial unless court is satisfied contrary result is in interests of justice; fresh evidence is one factor."},
+    {"id":"CC-551.4-1","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.4(1): after pre-merits measures are taken, judge ensures relevant information is in the record; English says any orders and decisions, French specifies those made by judge."},
+    {"id":"CC-551.4-2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.4(2): section does not apply if the same judge hears merits evidence."},
+    {"id":"CC-551.5","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.5: trial proceeds continuously despite a different merits judge, subject to court adjournment."},
+    {"id":"CC-551.6-1","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.6(1): during merits evidence, judge adjudicates an issue referred by the hearing judge."},
+    {"id":"CC-551.6-2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.6(2): judge may exercise trial-judge powers; French says all powers while English says the powers."},
+    {"id":"CC-551.7-1","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(1): for specified (1)(g) issues in related same-province, same-jurisdiction trials, chief or designate may decide whether joint hearing serves interests of justice."},
+    {"id":"CC-551.7-2","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(2)(a): similarity of evidence is a mandatory consideration."},
+    {"id":"CC-551.7-2B","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.7(2)(b): decision-maker may order a conference or hearing for purposes of the 551.7(1) determination."},
+    {"id":"CC-551.7-3","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(3): if interests of justice favour joint hearing, order specifies hearing, trials, parties, judge, and territorial division when needed."},
+    {"id":"CC-551.7-4","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.7(4): indictment-preferral limit for indictable trials except those before provincial court judges."},
+    {"id":"CC-551.7-5","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(5): order is placed in each specified trial record and provided to named parties."},
+    {"id":"CC-551.7-6","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.7(6): on receipt of the order, officer in a different territorial division transmits the record without delay; French says immediately."},
+    {"id":"CC-551.7-7","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(7): appointed judge requires named parties to appear."},
+    {"id":"CC-551.7-8","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"contestable"},"evidence":"551.7(8): order authorizes removal, disposal and reception according to its terms; sheriff may authorize conveyance to prison in hearing division. French formulation differs."},
+    {"id":"CC-551.7-9","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(9): appointed judge may exercise trial-judge powers to adjudicate the issue at joint hearing."},
+    {"id":"CC-551.7-10","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(10): issue is adjudicated at trial."},
+    {"id":"CC-551.7-11","fields":{"kind":"ok","actor":"ok","statement":"ok","conditions":"ok","overrides":"ok","quote":"ok","defLinks":"not-applicable"},"evidence":"551.7(11): after adjudication, judge records decision and reasons and returns transmitted documents."}
+  ],
+  "defLinksLimitation":"The 18 link occurrences across eight rules point to s. 2 definition IDs, but s. 2 was outside the reader's permitted source scope; target and completeness could not be verified. These eight defLinks fields are contestable for scope limitation, not because a particular link was found wrong or missing. The drafter separately traces seven used definitions to earlier slices and names four unencoded definitions as gaps.",
+  "missingRulesOrSubsections":{"status":"ok","finding":"No operative subsection omitted. There is no operative 551.1(3) text or label in either source language. Coverage includes 551.1(1), (2), (4), 551.2, 551.3(1)–(4), 551.4(1)–(2), 551.5, 551.6(1)–(2), and 551.7(1)–(11)."},
+  "bilingualDifferences":[
+    {"provision":"551.2","difference":"English 'shall assist'; French favorise (promotes), less explicitly mandatory."},
+    {"provision":"551.4(1)","difference":"English any orders and decisions; French specifies decisions and orders made by the judge."},
+    {"provision":"551.6(2)","difference":"French tous les pouvoirs (all powers); English the powers of a trial judge."},
+    {"provision":"551.7(6)","difference":"English without delay; French immédiatement (immediately)."},
+    {"provision":"551.7(8)","difference":"English removal, disposal and reception; French transfer, reception and measures concerning the accused according to the order."}
+  ],
+  "tallies":{"rules":25,"fieldsPerRule":7,"verdictFields":175,"ok":150,"wrong":0,"missing":0,"contestable":8,"notApplicable":17},
+  "notChecked":["case law","guidance divergence (no counterpart considered)","provisions outside the closure: s. 599(1), Charter, general trial-judge powers and related procedural provisions","versions after pinned date 2026-07-18"]
+}

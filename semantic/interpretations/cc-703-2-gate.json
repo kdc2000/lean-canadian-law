@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-703-2-gate-v1",
+  "provision": "Criminal Code 703(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:703(2)",
+      "language": "en",
+      "text": "Warrant effective in a province(2)Despite any other provision of this Act but subject to subsections 487.0551(2), 490.03121(3) and 705(3), a warrant of arrest or committal that is issued by a justice or provincial court judge may be executed anywhere in the province in which it is issued.",
+      "sha256": "a82c713fd1dd798aba0e1db32d63b05e56044d964924f7ad63f9054ddbc4da39"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:703(2)",
+      "language": "fr",
+      "text": "Mandat valable partout dans la province(2)Malgré toute autre disposition de la présente loi, mais sous réserve des paragraphes 487.0551(2), 490.03121(3) et 705(3), un mandat d’arrestation ou de dépôt décerné par un juge de paix ou un juge de la cour provinciale peut être exécuté en tout lieu dans la province où il est décerné.",
+      "sha256": "deb41a45ba12740bb8ad237ea32c719cc6f031055adfa14935d3bcacacfff66b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to the specified provisions, a warrant of arrest or committal issued by a justice or provincial court judge may be executed anywhere in the issuing province.",
+    "formal_gate": "justiceWarrant&!specifiedException",
+    "scope": "Criminal Code 703(2) (CC-703-2). Declared findings for permission before overrides. Test: justiceWarrant&!specifiedException."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

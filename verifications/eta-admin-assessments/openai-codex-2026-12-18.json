@@ -1,0 +1,2463 @@
+{
+  "header": {
+    "agentRole": "lawyer agent (independent verification run)",
+    "modelFamilyVersion": "OpenAI Codex (GPT-6)",
+    "date": "2026-12-18",
+    "jurisdiction": "Federal (Canada)",
+    "sourceVersion": "Justice Canada laws-lois-xml snapshot 37bd482b1bbcff2da542853f6b14c7cf5b6f836f (2026-12-11); Excise Tax Act E-15, English and French, lims:pit-date 2026-10-29",
+    "layer": "second-reading",
+    "statementHash": "stmt-d6370077",
+    "packetPath": "verifications/eta-admin-assessments/packets/batch-a.json; verifications/eta-admin-assessments/packets/batch-b.json; verifications/eta-admin-assessments/packets/batch-c.json"
+  },
+  "scope": {
+    "block": "eta-admin-assessments",
+    "rules": 49,
+    "fieldsPerRule": [
+      "kind",
+      "actor",
+      "statement",
+      "conditions",
+      "amounts",
+      "formula",
+      "overrides",
+      "defLinks"
+    ],
+    "totalFields": 392
+  },
+  "mechanical": {
+    "golden": "GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "counts": "COUNTS CHECK PASSED: counts.json agrees with every recountable CSV",
+    "accounting": "accounting: 49 rules, 0 unaccounted items",
+    "comparators": "comparator accounting: 1 formula rules, 0 unaccounted items",
+    "boundaryGeneration": "boundary suite: 2 theorems over 1 formula rules",
+    "boundaryLean": "Generated boundary file evaluated as part of successful lake build CaLaw (239 jobs).",
+    "lakeBuild": "Build completed successfully (239 jobs), including CaLaw.Rules.EtaAdminAssessments"
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "priorRunComparison": "The registry on upstream/main has one aggregate cross-family finding summary but no per-rule raw verdict file. No rule-level disagreement can be established from that aggregate summary; current review independently covers the bilingual text and confirms the s. 300.1 collection endpoint.",
+  "rules": [
+    {
+      "id": "ETA-296-1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection authorizes assessment."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "“The Minister may assess”."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Covers the listed liabilities and reassessment powers."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "No express conditions attach to this power."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation is encoded here."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings authorize the Minister to assess and reassess the listed amounts; French “Le ministre peut établir une nouvelle cotisation” shares that meaning.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-2",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a mandatory assessment step."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister makes the specified determinations and must take the credit into account."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Summarizes the unclaimed or disallowed credit conditions and required treatment."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records determinations and prior claim status."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "“as if the person had claimed the allowable credit” is represented as a deeming edge."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings require the allowable credit to be taken into account if the listed tests are met; French “comme si la personne avait demandé le crédit de taxe sur les intrants” conveys the same hypothetical claim.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-2.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a mandatory application of the qualifying rebate."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister applies the rebate."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the assessment contexts, qualification tests, and deemed payment date."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the statutory findings and unclaimed status."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The stated “as if” payment treatment is represented as a deeming edge."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings require application of an allowable unclaimed rebate; French “comme si la personne avait payé ou versé” reflects the same deemed-payment treatment.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-3",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes mandatory application and refund duties."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister applies the overpayment and refunds any remainder."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the ordering, interest periods, and payment limits."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the overpayment trigger and late-assessment carve-out."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "The 30-day interest-start offset is expressly stated."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "The interest timing remains in prose, consistent with the rule-shape contract."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The exception quotes the late-assessment carve-out."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "The provision uses the overpayment term defined at 296(8)."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings require ordered application and refund with prescribed interest, subject to the stated exception; French “le ministre doit” and the corresponding “30 jours” timing share that meaning.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-3.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes mandatory application and refund duties."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister applies the rebate and refunds any remainder."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the sequence, relevant dates, interest, and limits."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the unapplied-rebate trigger and late-assessment carve-out."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "The 30-day interest-start offset is stated."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "The interest timing is expressed in prose."
+        },
+        "overrides": {
+          "verdict": "wrong",
+          "reason": "Target overbroad: “298(4)” although the exception specifies “paragraph 298(4)(a) or (b)”."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [
+        "Exception edge targets the broader subsection instead of the quoted paragraphs."
+      ],
+      "escalations": [
+        {
+          "question": "Does an edge targeting 298(4) accurately identify the exception limited to paragraphs 298(4)(a) and (b)?",
+          "readingA": {
+            "reading": "No. The edge target resolves to the entire encoded subsection, which also includes paragraph (c), although the exception is limited to paragraphs (a) and (b).",
+            "basis": "“298(4)” and “paragraph 298(4)(a) or (b)”"
+          },
+          "readingB": {
+            "reading": "Yes. The target identifies the containing subsection, while the quoted edge words themselves narrow the incorporated circumstances to paragraphs (a) and (b).",
+            "basis": "“except where the assessment is made in the circumstances described in paragraph 298(4)(a) or (b)”"
+          },
+          "whatTurnsOnIt": "Whether the encoded override graph overstates the target despite the edge words narrowing its operative scope.",
+          "adjudication": "The statutory exception is expressly limited to 298(4)(a) and (b), in both languages. Because the encoded subsection rule also includes (c), the broader subsection target is at least contestable as an override target. The legal exception itself is not ambiguous."
+        }
+      ],
+      "bilingualNote": "Agreement on rebate application and interest sequence. Edge target diverges from both readings’ narrower exception: French “l’alinéa 298(4)a) ou b)” names paragraphs (a) and (b).",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-4",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection prohibits specified applications and refunds unless tests are met."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The restriction governs the Minister’s disposition of the overpayment."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the separate set-off and refund qualification tests."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "The restriction is conditioned on the specified application or refund."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override edge is required."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Uses the overpayment term defined at 296(8)."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-4.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection prohibits specified rebate applications and refunds unless tests are met."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The restriction governs the Minister’s disposition of the rebate."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the set-off test, four-year assumption, and refund test."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions are the specified application or refund and associated tests."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "The four-year assumption is recorded."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override edge is required."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-5",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection supplies statutory deeming rules."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Act supplies the deeming treatment."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures deemed claim, Minister payment/refund, and taxpayer payment/remittance."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "The assessment and specified allowance/application/refund trigger is recorded."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "All three deeming clauses are represented."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-6",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a refund duty."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister must refund the excess."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the excess and interest period."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records payment exceeding the reassessed amount."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-6.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a refund duty."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister refunds the cancelled paid amount."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures cancellation, request timing, and interest period."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records payment and cancellation under section 281.1."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "The 30-day period is stated."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Interest timing is expressed in prose."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The notwithstanding edge quotes the exception to subsection (6)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-7",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection prohibits refund unless the filing condition is satisfied."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "It restricts refunds under section 296."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Lists the Acts and filing condition."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "All known returns required by the relevant time must have been filed."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override edge is required."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement on refund restriction and list of statutes. Draft wording “already due” summarizes returns required by the relevant time; French “au plus tard à ce moment” confirms the temporal limit.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-296-8",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection defines overpayment of net tax."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Definitions carry actor “the Act” under the rule-shape convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the positive excess and the four component amounts."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Sign conditions for net tax and refund components are stated."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No fixed numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "The excess expression matches the statutory total of (a) and (b) over (c) and (d)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "The definition cross-references are stated in the rule’s text."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297-1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a duty to process and assess."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister receives and considers the application."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures prompt consideration and assessment of any payable rebate."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Receipt of the specified application is the trigger."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement on processing the specified rebate application. English says “with all due dispatch”; French “avec diligence” conveys due diligence, with no material divergence in the duty.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297-2",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The Minister has reassessment power."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "“The Minister may reassess”."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures reassessment despite a previous rebate assessment."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "No further condition is stated."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The notwithstanding edge quotes the prior-assessment language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297-2.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection grants assessment power."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister may assess the amount."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures assessment, reassessment, additional assessment, and section 264 amount."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "No further condition is stated."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The edge captures the prior-assessment notwithstanding clause."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297-3",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection imposes a payment duty."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister must pay the rebate."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures payment when a rebate is determined payable on assessment."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Assessment determining the rebate payable is the trigger."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amount."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No computation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override language."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition link asserted."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both readings share the rule’s operative meaning; the French wording corresponds to the English statutory effect.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297-4",
+      "provision": "297(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Duty: ‘shall pay interest’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister is the named payer."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures interest on eligible rebates."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "States payment under subsection (3)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "30-day start offset is captured."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula; rate is prescribed."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override stated."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both require interest on the specified rebate; French ‘trentième jour suivant la production’ shares the 30-day start meaning. EN: “If a rebate … is paid to a person under subsection (3).” FR: “Le ministre paie au bénéficiaire d’un remboursement … des intérêts.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297.1-1",
+      "provision": "297.1(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Definition fits the deeming rule."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister determines; the Act carries the definition."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures amounts owing under this Part deemed nil."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Includes the Minister’s determination and Part IX total."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Threshold is two dollars."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Deeming edge quotes ‘those amounts are deemed to be nil’."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both expressions mean at most $2; both deem the amounts nil. EN: “does not exceed two dollars, those amounts are deemed to be nil.” FR: “est égal ou inférieur à 2 $, les montants … sont réputés nuls.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-297.1-2",
+      "provision": "297.1(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Power fits ‘may apply’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister is named as actor."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures set-off and the no-debt nil deeming."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "Omits the separate no-debt trigger: ‘if the person, at that time, does not owe any amount’."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "The $2 cap is stated."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Deeming edge captures ‘those amounts payable are deemed to be nil’."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [
+        "Condition needs the no-amount-owing trigger for the nil deeming."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both allow set-off up to $2 and deem payable amounts nil when no debt exists. EN: “if the person, at that time, does not owe any amount … those amounts payable are deemed to be nil.” FR: “si la personne n’est alors redevable d’aucun montant … les montants à payer … sont réputés nuls.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-A",
+      "provision": "298(1)(a)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches ‘shall not be made’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures paragraph (a)’s net-tax and section 230.1 amounts and four-year clock."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "States the paragraph (a) amount categories."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years from the later due date or filing date."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge quotes ‘Subject to subsections (3) to (6.1)’."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both make the assessment limit subject to the listed subsections and use the later return date. EN: “Subject to subsections (3) to (6.1).” FR: “Sous réserve des paragraphes (3) à (6.1).”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-A01",
+      "provision": "298(1)(a.01)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the assessment bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the special net-tax assessment and seven-year period."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Identifies the sole-purpose section 218.01 tax assessment."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Seven years is stated."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Both ‘Subject to’ and ‘despite paragraph (a)’ are encoded."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: same sole-purpose assessment and seven years; French ‘malgré l’alinéa a)’ matches the override. EN: “made solely to take into account an amount of tax payable under section 218.01.” FR: “établie afin de tenir compte uniquement d’un montant de taxe payable en vertu de l’article 218.01.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-A1",
+      "provision": "298(1)(a.1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the assessment bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the cited payable amounts and four-year deadline."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Lists the statutory amounts."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years after the required payment day."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge captures the introductory qualification."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both start the four-year period after the required payment deadline. EN: “more than four years after that day.” FR: “quatre ans après l’expiration de ce délai.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-B",
+      "provision": "298(1)(b)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches ‘shall not be made’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Identifies Division II tax on specified supplies and the limit."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures subsections 221(2) and (2.1)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years from the later return due/filed date."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both use four years from the later filing deadline or actual filing. EN: “more than four years after the later of the day … required to file … and the day the return was filed.” FR: “quatre ans après le jour où elle était tenue de produire … ou, s’il est postérieur, le jour de la production.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-C",
+      "provision": "298(1)(c)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "‘Other Division II tax’ preserves paragraph (b)’s exclusion."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the residual Division II class."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years after tax became payable."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both exclude paragraph (b) tax and use the date tax became payable. EN: “other than tax referred to in paragraph (b).” FR: “sauf la taxe visée à l’alinéa b).”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-DI",
+      "provision": "298(1)(d)(i)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Identifies Division IV tax under the two cited provisions and seven years."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures sections 218.01 and 218.1(1.2)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Seven years from the later return due/filed date."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both specify seven years from the later relevant return date. EN: “more than seven years after the later of the day … required to file … and the day the return was filed.” FR: “sept ans après le jour … tenue de produire … ou, s’il est postérieur, le jour de la production.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-DII",
+      "provision": "298(1)(d)(ii)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures other Division IV tax cases and four-year period."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Describes the residual cases after subparagraph (i)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years from the later return due/filed date."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both cover the residual cases and the four-year clock. EN: “in any other case, more than four years after the later.” FR: “dans les autres cas, quatre ans après le jour … ou, s’il est postérieur, le jour de la production.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-D1",
+      "provision": "298(1)(d.1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures return-reported and non-return payment-date branches."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Identifies Division IV.1 tax."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years applies in both branches."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both distinguish return-reportable tax from other tax and set the corresponding start dates. EN: “where the person is required to report the tax in a return … in any other case.” FR: “dans le cas où la personne est tenue d’indiquer la taxe dans une déclaration … dans les autres cas.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-E",
+      "provision": "298(1)(e)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the penalty exclusions and four-year limit."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Preserves the listed excluded penalties."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years from when liability arose."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: same penalty exclusions and four-year liability-based limit. EN: “other than a penalty under section 280.1, 285, 285.01, 285.02, 285.03 or 285.1.” FR: “sauf la pénalité prévue aux articles 280.1, 285, 285.01, 285.02, 285.03 ou 285.1.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-F",
+      "provision": "298(1)(f)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures listed liabilities and four-year limit."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Lists the cited provisions and subdivision."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four years after liability arose."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge is present."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both measure four years from when the person becomes liable. EN: “more than four years after the person became liable.” FR: “quatre ans après que la personne devient ainsi redevable.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-1-G",
+      "provision": "298(1)(g)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Prohibition matches the time bar."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The assessment bar constrains the Minister."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures trustee liability and earlier-of deadline."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Identifies trustee liability under Subdivision A of Division VII."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Earlier of the 90-day date and applicable (a)–(e) period."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "The subsection says ‘Subject to subsections (3) to (6.1)’; this rule has no corresponding edge."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [
+        "Add the paragraph (1) subject-to edge to subsections (3) to (6.1)."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both specify the earlier of the 90-day date and applicable limitation period. EN: “after the earlier of … ninety days … and … the expiration of the period.” FR: “le premier en date des jours suivants … le quatre-vingt-dixième jour … le jour de l’expiration du délai.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-2",
+      "provision": "298(2)",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "ApplicationGate is debatable: the subsection sets assessment time limits rather than expressly gating another rule; its text says ‘an assessment … may be made at any time, but a reassessment … shall not be made more than four years’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister is the assessment actor."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures initial assessment at any time and four-year bar on specified later assessments."
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "Conditions are empty although the text distinguishes ‘may be made at any time, but a reassessment … shall not be made more than four years’."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Four-year reassessment period recorded; initial assessment is unlimited."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subject-to edge captures the opening qualification."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [
+        "Conditions could state the initial-assessment versus reassessment distinction."
+      ],
+      "escalations": [
+        {
+          "question": "Does subsection (2) function as an application gate or as a time-limit prohibition?",
+          "readingA": {
+            "reading": "applicationGate: it sets when initial and later rebate assessments may be made.",
+            "basis": "“an assessment … may be made at any time, but a reassessment … shall not be made more than four years”"
+          },
+          "readingB": {
+            "reading": "prohibition: it bars specified reassessments after four years while leaving initial assessments unrestricted.",
+            "basis": "“a reassessment or additional assessment … shall not be made more than four years”"
+          },
+          "whatTurnsOnIt": "Whether rule kind describes a gate on assessment timing or the prohibition on late reassessment; the chosen kind affects downstream rule classification.",
+          "adjudication": "Keep applicationGate: the provision sets timing for initial and subsequent assessments. Conditions may remain empty because both branches are stated in the operative statement; the distinction is preserved."
+        },
+        {
+          "question": "Should conditions explicitly distinguish initial assessments from reassessments?",
+          "readingA": {
+            "reading": "Empty conditions are acceptable because both cases are stated in the operative statement.",
+            "basis": "“an assessment … may be made at any time, but a reassessment … shall not be made more than four years”"
+          },
+          "readingB": {
+            "reading": "Conditions should record the different assessment classes and their timing triggers.",
+            "basis": "“an assessment … may be made at any time, but a reassessment … shall not be made more than four years”"
+          },
+          "whatTurnsOnIt": "Whether conditions must separately encode the branches already expressed in the statement.",
+          "adjudication": "Keep applicationGate: the provision sets timing for initial and subsequent assessments. Conditions may remain empty because both branches are stated in the operative statement; the distinction is preserved."
+        }
+      ],
+      "bilingualNote": "Agreement: both distinguish an initial assessment available at any time from specified assessments barred after four years. EN: “an assessment … may be made at any time, but a reassessment … shall not be made more than four years.” FR: “une cotisation … peut être établie … à tout moment; cependant, une nouvelle cotisation … ne peut être établie après … quatre ans.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-3",
+      "provision": "298(3)",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Exemption is contestable: the text ‘Subsections (1) and (2) do not apply’ can also be classified as an application gate."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister is the reassessment actor."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures all three bases for removing the limitation."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Identifies paragraphs (a), (b) or (c)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No amount or period introduced."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "The quoted exception expressly names both provisions: “Subsections (1) and (2) do not apply in respect of a reassessment”; the recorded edge targets only 298(2), leaving subsection (1) unrepresented."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [
+        "Clarify override target coverage for both subsections (1) and (2)."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both remove the limits for listed reassessments and explicitly name subsections (1) and (2). EN: “Subsections (1) and (2) do not apply in respect of a reassessment.” FR: “Les paragraphes (1) et (2) ne s’appliquent pas aux nouvelles cotisations.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-4",
+      "provision": "298(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Power matches ‘may be made at any time’."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The Minister makes the assessment."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures misrepresentation, fraud, and an effective waiver."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Ties the grounds to the matter assessed."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No amount or period quantity."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No typed formula."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override stated."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No definition links needed."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: both permit assessment at any time when listed conditions apply. EN: “An assessment in respect of any matter may be made at any time where.” FR: “Une cotisation peut être établie à tout moment si.”",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-5",
+      "provision": "298(5)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "The condition omits the assessment context: “in making an assessment”."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both texts require payment attributed to another period; French says the Minister finds this while assessing.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-6",
+      "provision": "298(6)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "The statement captures a reassessment on objection or a decision on appeal that reduces tax and the consequential credit or rebate reduction."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "The condition omits the operative trigger: “the result of a reassessment on an objection to, or a decision on an appeal from, an assessment”."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: English “the result of a reassessment on an objection to, or a decision on an appeal from, an assessment” and French “le résultat d’une nouvelle cotisation par suite d’une opposition à une cotisation ou d’une décision d’appel concernant une cotisation” identify the same events.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-6.1",
+      "provision": "298(6.1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both allow an alternative basis or argument after the ordinary period, subject to the same two-part appeal evidence exception.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-6.2",
+      "provision": "298(6.2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both cap the reassessment at the total of the particular assessment.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-6.3",
+      "provision": "298(6.3)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "The subsection expressly removes the subsection (6.2) cap for portions independently reassessable; exemption accurately describes that carve-out."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both exclude portions independently reassessable beyond the ordinary period absent subsection (6.1).",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-7",
+      "provision": "298(7)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "The source says “Any person may”; the draft narrows this to “the assessed person.”"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both allow any person to waive within the otherwise limited period in the prescribed form specifying the matter.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-298-8",
+      "provision": "298(8)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "The statement includes revocation on six months’ notice to the Minister and filing prescribed notice, matching “may revoke the waiver on six months notice … by filing with the Minister a notice of revocation … in the prescribed form”."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "The versions agree on revocation by six months’ notice to the Minister in the required form; English expressly says to file the notice, and French says “à six mois d’avis au ministre en la forme déterminée par celui-ci”.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-1",
+      "provision": "299(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: Minister is not bound by supplied material and may assess whether or not it was supplied.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-2",
+      "provision": "299(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: incorrect, incomplete, or absent assessment does not change Part IX liability.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-3",
+      "provision": "299(3)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: assessment deemed valid and binding subject to reassessment or vacation on objection or appeal.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-3.1",
+      "provision": "299(3.1)",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "The provision says “the assessment is binding on each representative of the body”; definition or applicationGate may fit, but it does not clearly fix when another rule applies."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The rule combines three distinct statutory effects—“the assessment is not invalid only because” a representative did not receive notice, “the assessment is binding on each representative,” and a separate same-matter representative-assessment rule—into one statement, contrary to the one-operative-statement contract."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "The conditions omit the clause (a) trigger “did not receive a notice of the assessment” and clause (c)’s trigger “in respect of the same matter as the assessment of the body”."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Clause (c) separately makes the representative assessment binding subject to the representative’s own reassessment and limited challenge rights: “subject only to a reassessment of the representative and the right of the representative to object to the assessment, or appeal the assessment”."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "The no-notice validity rule and clause (c) grounds need explicit representation in statement/conditions or edges."
+      ],
+      "escalations": [
+        {
+          "question": "Does the subsection’s binding-effect rule classify as an applicationGate or a definition?",
+          "readingA": {
+            "reading": "applicationGate: it conditions when the representative assessment has binding effect.",
+            "basis": "“the assessment is binding on each representative of the body”"
+          },
+          "readingB": {
+            "reading": "definition: it fixes the legal status and binding effect of an assessment, paralleling subsection (3).",
+            "basis": "“the assessment is binding on each representative of the body”"
+          },
+          "whatTurnsOnIt": "The rule-kind classification of this multi-clause legal-effect provision.",
+          "adjudication": "The binding-effect clause does not gate when another provision applies and is not a definition in the ordinary sense. applicationGate is a weak fit; retain contestable, noting that the available rule-kind taxonomy does not cleanly represent procedural legal-effect clauses."
+        }
+      ],
+      "bilingualNote": "Agreement: both bind representatives despite lack of notice, subject to body and representative reassessment and specified objection/appeal rights.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-4",
+      "provision": "299(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: errors, defects, or omissions in assessment or related proceeding do not defeat validity, subject to reassessment or vacation.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-299-5",
+      "provision": "299(5)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The passive prohibition “An appeal from an assessment shall not be allowed” addresses the appeal decision-maker; “the appeal court” is a reasonable actor description, not a different legal subject."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: appeal cannot be allowed solely for listed irregularity in observing a directory provision.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-300-1",
+      "provision": "300(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: after assessment, Minister sends the assessed person a notice.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-300-2",
+      "provision": "300(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Statement captures the operative rule."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Conditions capture the stated prerequisites."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Override edges match the stated text."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "bilingualNote": "Agreement: notice may combine any number or combination of the listed assessment categories.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    },
+    {
+      "id": "ETA-300.1-COLLECTED",
+      "provision": "300.1",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative effect matches the provision."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Actor matches the provision or definition convention."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The source trigger is “an amount in respect of which particular information relevant to its assessment was provided”; the draft reduces this to “relevant information” and loses its assessment-specific nexus."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "The condition omits “particular information relevant to its assessment” and the requirement that it be provided under a contract “entered into by a person” as part of the specified program."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No omitted amount or threshold."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula is stated."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The edge captures the operative deeming phrase “deemed for the purpose of any agreement”; its target states the assessed amount’s deemed payment status under the s. 8.3 agreement, and the collection endpoint is separately preserved in the statement."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No missing definition link identified."
+        }
+      },
+      "gapCalls": [
+        "Prose timing, condition, cap, or prescribed-form detail is carried in statement/conditions; no typed representation is used."
+      ],
+      "escalations": [],
+      "bilingualNote": "Agreement: both cover information relevant to assessment supplied to CRA under a CRA-administered tax-non-compliance program contract; amount is deemed not payable or remittable as a result of assessment for a federal-provincial agreement until collected by the Minister.",
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ],
+      "guidanceNotes": []
+    }
+  ],
+  "handoffNote": "The relay checkpoint referred to six borderline questions; the persisted packet and escalation records contained four questions across three rules. Those four saved questions were independently reread and adjudication notes are recorded above."
+}

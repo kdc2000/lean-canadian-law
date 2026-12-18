@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-269-p-gate-v1",
+  "provision": "Criminal Code 269",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:269",
+      "language": "en",
+      "text": "Unlawfully causing bodily harm269Every one who unlawfully causes bodily harm to any person is guilty of(a)an indictable offence and liable to imprisonment for a term not exceeding ten years; or(b)an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 269; 1994, c. 44, s. 182019, c. 25, s. 94",
+      "sha256": "3195e9af174596522dcc8236d27312f3c6547fa68dc2d7a467122090cbf08d75"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:269",
+      "language": "fr",
+      "text": "Lésions corporelles269Quiconque cause illégalement des lésions corporelles à une personne est coupable :a)soit d’un acte criminel et passible d’un emprisonnement maximal de dix ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 269; 1994, ch. 44, art. 182019, ch. 25, art. 94",
+      "sha256": "2bfd88cd03147fcd57f175df70f200a5b4aa5ed35ec4dd821284da44b23fa840"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who unlawfully causes bodily harm to any person is guilty of an indictable offence and liable to imprisonment for a term not exceeding ten years, or is guilty of an offence punishable on summary conviction.",
+    "formal_gate": "unlawfulBodilyHarm&(indictment|summary)",
+    "scope": "Criminal Code 269 (CC-269-P). Declared findings for penalty before overrides. Test: unlawfulBodilyHarm&(indictment|summary)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

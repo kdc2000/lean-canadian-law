@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-apb-705.1-5-gate-v1",
+  "provision": "Criminal Code 705.1(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:705.1(5)",
+      "language": "en",
+      "text": "Signature — witness(5)The person referred to in subsection 705(1) or (2) shall be requested to sign in duplicate their undertaking and, whether or not they comply with that request, one of the duplicates shall be given to them.",
+      "sha256": "c7f3d6a11e5db3f6ae5ebc9d0061c635a3feba7173f5eb82361a967a9f8f28ac"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:705.1(5)",
+      "language": "fr",
+      "text": "Signature du témoin(5)Il faut demander à la personne visée aux paragraphes 705(1) ou (2) de signer en double exemplaire sa promesse et, qu’elle le fasse ou non, un exemplaire lui est remis.",
+      "sha256": "8784de60c5e0daf90814268b0f3f7df4a97d413be0da85a051d67491c328dcdf"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The person referred to in s. 705(1) or (2) shall be requested to sign their undertaking in duplicate, and whether or not they comply with that request, one of the duplicates shall be given to them.",
+    "formal_gate": "(personUnder705_1|personUnder705_2)&undertakingGiven",
+    "scope": "Criminal Code 705.1(5) (APB-705.1-5). Declared findings for duty before overrides. Test: (personUnder705_1|personUnder705_2)&undertakingGiven."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

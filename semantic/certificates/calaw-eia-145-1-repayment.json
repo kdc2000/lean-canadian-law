@@ -1,0 +1,169 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.Repayment.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)",
+    "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-145-1-repayment",
+  "declaration": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "77f5586db975411ad9eb1a9a5a99c18313c7a7d94bee3b636d649f03e6eaf7f7",
+    "interpretation_sha256": "48b856b73c28b20a4532f495e041a305d969ba887b9ae1b0ea5d4147fb7fa19c",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c9806acee95ffd73b972996e828fb402e0f7bef1a3854d8da35e6b16fd31a75b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "B",
+    "binding_id": "calaw-eia-145-1-repayment",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.Repayment.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "78fceb103511ab8d363536c79ae1cfb3901e1fc84f667848380e65fe907dbe26",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.Repayment.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input), (CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x)",
+      "only the preserved property in the Lean statement was proved. Prose descriptions, restrictions and omitted fields are not certified."
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-145-1-repayment",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:145(1)",
+        "revision": "855cdfc",
+        "sha256": "5ffcf11d62f59e1343bf92a293395a83e24592f01a60f472a34e668bc93446a4",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:145(1)",
+        "revision": "855cdfc",
+        "sha256": "a12404b3ee68eaca38b20a2145bc3d093f018737decada41604b9aaa56f6fa06",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-145-1-repayment-v1",
+    "reference_representation": "(30% of min(benefits, max(0, income - 1.25 * myie)), income > 1.25 * myie)",
+    "variable_mapping": {
+      "total benefits in paragraph (a)": "benefits",
+      "claimant's income for the taxation year": "income",
+      "maximum yearly insurable earnings": "myie"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": "calaw-amount-expr-adapter",
+    "adapter": {
+      "adapter_id": "calaw-amount-expr-adapter",
+      "target_declaration": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate",
+      "encode_declaration": "CaLaw.Semantics.EiBenefitRepayment.Repayment.reference",
+      "preserves": [
+        "Thirty per cent of the lesser of the supplied benefits and the amount by which income exceeds 1.25 times the maximum yearly insurable earnings, equal field by field to the generated formula's output, paired with whether income exceeds that threshold."
+      ],
+      "omits": [
+        "Which benefits count under paragraph (a), including the exclusion of special benefits and Part VII.1 benefits",
+        "Determination of income under section 144 and of the maximum yearly insurable earnings under section 4",
+        "The subsection 145(2) exception",
+        "Rounding of the repayment to cents"
+      ],
+      "restriction": "benefits supplied with a positive denominator. income and myie supplied in whole dollars.",
+      "binder": "x : CaLaw.Semantics.EiBenefitRepayment.Repayment.Input",
+      "preserved_proposition": "CaLaw.Semantics.EiBenefitRepayment.Repayment.evaluate x = CaLaw.Semantics.EiBenefitRepayment.Repayment.reference x",
+      "proof_theorem": "CaLaw.Semantics.EiBenefitRepayment.Repayment.correct"
+    },
+    "native_theorem": null,
+    "route": "B",
+    "dependencies": [],
+    "expected_scope": "Section 145(1): the repayment amount and its income threshold, on supplied benefits, income and maximum yearly insurable earnings. Not the subsection 145(2) exception, and not which benefits or income count."
+  },
+  "envelope_id": "f1f7ad19390e454e35d23c5a1671dc6854ae25a592816732b1617208e4d08df1"
+}

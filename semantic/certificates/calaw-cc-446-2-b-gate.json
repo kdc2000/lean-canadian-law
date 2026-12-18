@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-446-2-b-gate",
+  "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate",
+  "module": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "d12d4a78cb670aaf1724f4f520a89fa180c05dcd89dcbffa2e383a9bd507ddb6",
+    "interpretation_sha256": "68463487d423a1082ae6d395ab984c870fa3bdf8d7253eca4a4511418ec4d526",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "29ed28bb2e916ad42287def618ecc2ae508082fdbbbd406f10ec4f1d2d427f2e"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-446-2-b-gate",
+    "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate",
+    "theorem": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "8e0f5033d4f22b314a1a4d96698e3308fa05303427389e5154e0d8eeb5865d69",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-446-2-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning",
+    "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:446(2)",
+        "revision": "855cdfc",
+        "sha256": "060fca784f11132aa466967363188ec0c4300ef1366edc5ec50e2f2eeb1afd66",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:446(2)",
+        "revision": "855cdfc",
+        "sha256": "d126bb0fb2c1a49c1e8d42fa5adc8decd50155f51c00ffe47ba717fede46cebf",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-446-2-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.Findings",
+      "proposition": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.reference x",
+      "target": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_446_2_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 446(2)(b) (CC-446-2-b). Declared findings for penalty before overrides. Test: p1."
+  },
+  "envelope_id": "0bc65dcc25d037023e028f5e8370a838da844c4406ee779059f797a34b0dfc58"
+}

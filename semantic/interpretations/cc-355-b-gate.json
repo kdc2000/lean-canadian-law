@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-355-b-gate-v1",
+  "provision": "Criminal Code 355",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:355",
+      "language": "en",
+      "text": "Punishment355Every one who commits an offence under section 354(a)if the subject matter of the offence is a testamentary instrument or the value of the subject matter of the offence is more than $5,000, is guilty of(i)an indictable offence and liable to imprisonment for a term of not more than 10 years, or(ii)an offence punishable on summary conviction; or(b)if the value of the subject matter of the offence is not more than $5,000, is guilty(i)of an indictable offence and is liable to imprisonment for a term not exceeding two years, or(ii)of an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 355; R.S., 1985, c. 27 (1st Supp.), s. 49; 1994, c. 44, s. 212019, c. 25, s. 131",
+      "sha256": "394eab53569d90e567ffb0e4aaaea59b69539d028c062368042eeb5e9b6185bb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:355",
+      "language": "fr",
+      "text": "Peine355Quiconque commet une infraction visée à l’article 354 :a)si l’objet de l’infraction est un acte testamentaire ou si la valeur de l’objet de l’infraction dépasse cinq mille dollars, est coupable :(i)soit d’un acte criminel passible d’un emprisonnement maximal de dix ans,(ii)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire;b)si la valeur de l’objet de l’infraction ne dépasse pas cinq mille dollars, est coupable :(i)soit d’un acte criminel et passible d’un emprisonnement maximal de deux ans,(ii)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 355; L.R. (1985), ch. 27 (1er suppl.), art. 49; 1994, ch. 44, art. 212019, ch. 25, art. 131",
+      "sha256": "630212b0ca0f61f7ae61a4b3c3248c2682cf9fb2f31f2044f1b9fc65b16c8ec7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who commits an offence under s. 354, if the value of the subject matter of the offence is not more than $5,000, is guilty (i) of an indictable offence and liable to imprisonment for a term not exceeding two years, or (ii) of an offence punishable on summary conviction. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 355 (CC-355-B). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person commits an offence under s. 354",
+    "p2 = the value of the subject matter of the offence is not more than $5,000"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

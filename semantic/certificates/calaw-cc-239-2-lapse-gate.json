@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-239-2-lapse-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcMurderCond",
+  "module": "CaLaw.Semantics.MurderManslaughterMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcMurderCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "966e6ddb1f681ce807933cb8e3e667447e1f701e48b8d5d4cf9b78dcca7d5f3a",
+    "interpretation_sha256": "197643b4ecfacf488ee51ce1d95109c03ccb5f56b9027be06bfaf6b63a963ea4",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d4a3158eecc9a6a51b351854b87a7261d9cfaaa0b3739d6ca4e1ba83ede097a7"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-239-2-lapse-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcMurderCond",
+    "theorem": "CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "3d7cca744b054b67e435f5c001d06dbc84a337e27b98bcdbc9f5bf45d2bdf772",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcMurderCase), (CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x) ↔ (CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-239-2-lapse-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.MurderManslaughterMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcMurderCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:239(2)",
+        "revision": "855cdfc",
+        "sha256": "ab2f42fd42b0dd7293f4e94aa7edfd4cabc39d47351de2d1432104e056abcfe2",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:239(2)",
+        "revision": "855cdfc",
+        "sha256": "d47fe0aa411d60c00144f99948ec5739ce3101c8c5dad86001c0ac92a98da396",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-239-2-lapse-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcMurderCase",
+      "proposition": "CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.reference x",
+      "target": "CaLaw.Rules.evalRuleCcMurderCond CaLaw.Rules.MurderManslaughter.rule_CC_239_2_LAPSE x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "yearsElapsedNonCustodyAtLeast_10": "(x.yearsElapsedNonCustody ≥ 10)"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.MurderManslaughterMeaning.CC_239_2_LAPSE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 239(2) (CC-239-2-LAPSE). Typed condition before overrides. Test: yearsElapsedNonCustodyAtLeast_10."
+  },
+  "envelope_id": "d3c6df1ef769249779a71180aa472f3dfbede8c7cd0573508fac5b364948592a"
+}

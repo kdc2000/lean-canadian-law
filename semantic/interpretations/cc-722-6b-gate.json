@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-722-6b-gate-v1",
+  "provision": "Criminal Code 722(6)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:722(6)",
+      "language": "en",
+      "text": "Photograph(6)During the presentation(a)the victim may have with them a photograph of themselves taken before the commission of the offence if it would not, in the opinion of the court, disrupt the proceedings; or(b)if the statement is presented by someone acting on the victim’s behalf, that individual may have with them a photograph of the victim taken before the commission of the offence if it would not, in the opinion of the court, disrupt the proceedings.",
+      "sha256": "5f43e5b50466bfb3757c2fe9124863485f82400baae1c4b5857a8e0802ddc5cf"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:722(6)",
+      "language": "fr",
+      "text": "Photographie(6)Pendant la présentation :a)la victime peut avoir avec elle une photographie d’elle-même prise avant la perpétration de l’infraction, si cela, de l’avis du tribunal, ne perturbe pas la procédure;b)si la déclaration est présentée par la personne qui agit pour le compte de la victime, cette personne peut avoir avec elle une photographie de la victime prise avant la perpétration de l’infraction, si cela, de l’avis du tribunal, ne perturbe pas la procédure.",
+      "sha256": "4500c5c51ccd4531eead294504d65f7de9161eeca75c153d0e82a7081ef1f2aa"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "During presentation on the victim's behalf, the presenter may have a photograph of the victim from before the offence if the court considers it non-disruptive. Representative eligibility remains governed by s. 2.2.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 722(6)(b) (CC-722-6B). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The individual is presenting for the victim and has a photograph of the victim taken before the offence.",
+    "p2 = In the court's opinion, the photograph would not disrupt the proceedings."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

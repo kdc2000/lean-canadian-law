@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-245-1-a-gate-v1",
+  "provision": "Criminal Code 245(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:245(1)",
+      "language": "en",
+      "text": "(1)Every person who administers or causes to be administered to any other person or causes any other person to take poison or any other destructive or noxious thing is guilty(a)of an indictable offence and liable to imprisonment for a term of not more than 14 years, if they did so with intent to endanger the life of or to cause bodily harm to that person; or(b)of an indictable offence and liable to imprisonment for a term of not more than two years or of an offence punishable on summary conviction, if they did so with intent to aggrieve or annoy that person.",
+      "sha256": "e7c77dee3fd3e2c86218db80d0e9e70ac02688c7d4df59e0a04883638b525862"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:245(1)",
+      "language": "fr",
+      "text": "(1)Quiconque administre ou fait administrer à une personne, ou fait en sorte qu’une personne prenne, un poison ou une autre substance destructive ou délétère, est coupable :a)d’un acte criminel passible d’un emprisonnement maximal de quatorze ans, s’il a l’intention, par là, de mettre la vie de cette personne en danger ou de lui causer des lésions corporelles;b)d’un acte criminel passible d’un emprisonnement maximal de deux ans ou d’une infraction punissable sur déclaration de culpabilité par procédure sommaire, s’il a l’intention, par là, d’affliger ou de tourmenter cette personne.",
+      "sha256": "52667f4f0f60327da02d9ab66aaa8546e5395c48fb7565cd4a97c67622ddb312"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who administers or causes to be administered to any other person, or causes any other person to take, poison or any other destructive or noxious thing, with intent to endanger the life of or to cause bodily harm to that person, is guilty of an indictable offence and liable to imprisonment for not more than 14 years. Bodily harm (s. 2) is relied on by reference. Gaps: poison and destructive or noxious thing (no statutory definition) and the intent element (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "administersOrCausesTakenPoisonOrNoxiousThing&intendsToEndangerLifeOrCauseBodilyHarm&!(isMedicalOrNursePractitioner&providesMaidInAccordanceWithS241_2)&!(aidsPractitionerToProvideMaid&maidProvidedInAccordanceWithS241_2)",
+    "scope": "Criminal Code 245(1)(a) (CC-245-1-a). Typed condition before overrides. Test: administersOrCausesTakenPoisonOrNoxiousThing&intendsToEndangerLifeOrCauseBodilyHarm&!(isMedicalOrNursePractitioner&providesMaidInAccordanceWithS241_2)&!(aidsPractitionerToProvideMaid&maidProvidedInAccordanceWithS241_2)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

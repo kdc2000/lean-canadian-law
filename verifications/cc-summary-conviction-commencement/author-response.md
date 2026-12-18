@@ -1,0 +1,9 @@
+# Author response to the first independent reading for #1512
+
+The initial blind record reviewed 25 rule records and passed 171 of 175 ordinary fields. All seven exact amount components passed. The complete first-reading record and the separate source-first packet are retained. The author's seven source cases were disclosed only after the first independent judgment was fixed.
+
+- **S1, CC-786-2 and CC-786-2-LEGACY conditions.** The 12-month record explicitly excludes the saved offence class in S.C. 2019, c. 25, s. 360. The six-month record now explicitly requires a Part XXVII proceeding. The Code §786(2) designation groups the legacy record with the current limitation in the registry. Its operative quote and both override anchors are taken exclusively from the external annual Act's bilingual §360 nodes. The generator checks those exact nodes independently and certifies no claim that the historic words appear in today's §786(2).
+- **S2, CC-790-1 override target.** The target now identifies the purported requirement that the justice who starts proceedings or issues process also act at the trial. The saving clause rejects that particular inferred requirement without disturbing the joint trial duty in §790(2).
+- **S3, CC-785-SUMMARY-CONVICTION-COURT statement.** The direct express-grant route is read with the specific route for an enactment giving jurisdiction to two or more justices. The no-express-conferral route specifies jurisdiction rather than naming and retains both statutory role alternatives. All three preserve the common territorial predicate.
+
+The original draft's five numeric golden theorem strings had a generator quotation error. It was corrected without changing the associated rule fields or statutory amounts. An interim wording correction in S3 replaced shorthand about naming with express conferral of jurisdiction. The exact final export has four modified fields across four records relative to the initially reviewed rule data.

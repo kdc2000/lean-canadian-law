@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-430-4-b-gate",
+  "declaration": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate",
+  "module": "CaLaw.Semantics.CcMischiefGeneralMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "df869b37c7adb332e3930e56aebf6415aef502d2d5f3da6c87218c36a671ad95",
+    "interpretation_sha256": "18e424e47d62259ad1321b23cea09fd653573ee8876f944b0a7fcdf89de4141e",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "a4b270ec4e4e19f4f4d1dc16d343ee37d9a41b1b03837126da905030139e7e19"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-430-4-b-gate",
+    "declaration": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate",
+    "theorem": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "64fa9d2baa4016c97bf66d4855cfebcb724f462ea7246c1bb066539f1b4583e0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings), (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x) ↔ (CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-430-4-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMischiefGeneralMeaning",
+    "declaration": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:430(4)",
+        "revision": "855cdfc",
+        "sha256": "1550290203d01cb47a02f74de3445623a0ae787eefc2718d99d42ff40e3bf4d8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:430(4)",
+        "revision": "855cdfc",
+        "sha256": "5a11b80a55bb0cdfe0809c52f1cb3e8689423f08a9b755f05dc96797a9bbfe9f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-430-4-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.Findings",
+      "proposition": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.reference x",
+      "target": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMischiefGeneralMeaning.CC_430_4_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 430(4)(b) (CC-430-4-b). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "609dbf5b2c3b638ec8b0adceb61ecba442108dff4c18921fad842702af07d859"
+}

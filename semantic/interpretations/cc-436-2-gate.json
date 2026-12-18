@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-436-2-gate-v1",
+  "provision": "Criminal Code 436(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:436(2)",
+      "language": "en",
+      "text": "Non-compliance with prevention laws(2)Where a person is charged with an offence under subsection (1), the fact that the person has failed to comply with any law respecting the prevention or control of fires or explosions in the property is a fact from which a marked departure from the standard of care referred to in that subsection may be inferred by the court.",
+      "sha256": "c3d70748d975ff9cc1c784b96c81ea607c8cf605642577e748007e5796f8df88"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:436(2)",
+      "language": "fr",
+      "text": "Inobservation des lois et règlements(2)Le fait qu’une personne accusée de l’infraction visée au paragraphe (1) n’a pas observé une règle de droit concernant la prévention ou la maîtrise des incendies et des explosions ainsi que la limitation des conséquences de ces dernières à l’égard du bien en question est un fait dont le tribunal peut conclure à l’écart de comportement visé à ce paragraphe.",
+      "sha256": "949af303fed0402cb00ac209a54f3d20d070a6356f51a28b88e3d06ec6beb68e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On a subsection (1) charge, the court may infer the statutory marked departure from a failure to comply with a law respecting prevention or control of fires or explosions in that property. French expressly also names limiting consequences. A case turning on a mitigation-only law is reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 436(2) (CC-436-2). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is charged under subsection 436(1).",
+    "p2 = The person did not comply with a law governing prevention or control of fires or explosions in the property in the shared case."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: On a subsection (1) charge, the court may infer the statutory marked departure from a failure to comply with a law respecting prevention or control of fires or explosions in that property. French expressly also names limiting consequences. A case turning on a mitigation-only law is reserved."
+  ],
+  "authorities": []
+}

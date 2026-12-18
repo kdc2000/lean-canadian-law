@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.3-1-gate-v1",
+  "provision": "Criminal Code 278.3(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.3(1)",
+      "language": "en",
+      "text": "(1)Application may be made to the judge, provincial court judge or justice by or on behalf of the accused for a hearing under section 278.31 to determine whether the record or therapeutic record, or part of it, is admissible under subsection 278.29(2).",
+      "sha256": "28b69877433cf681bdb3cbbab282274a33778203fa7f3f90439586edde5cbf25"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.3(1)",
+      "language": "fr",
+      "text": "(1)L’accusé ou son représentant peut demander au juge, au juge de la cour provinciale ou au juge de paix de tenir une audience conformément à l’article 278.31 en vue de décider si le dossier ou le dossier thérapeutique, ou une partie de l’un ou l’autre, est admissible au titre du paragraphe 278.29(2).",
+      "sha256": "4c41d2bf6a4b006b7eca481e7b8184e0268c3a810fecd3848fbb4dba8c13a102"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Application may be made by or on behalf of the accused to the judge, provincial court judge, or justice for a hearing under s. 278.31 to determine whether a record or therapeutic record (or part) is admissible under s. 278.29(2).",
+    "formal_gate": "(accused|onBehalf)&admissibilityApplication",
+    "scope": "Criminal Code 278.3(1) (CC-278.3-1). Declared findings for permission before overrides. Test: (accused|onBehalf)&admissibilityApplication."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

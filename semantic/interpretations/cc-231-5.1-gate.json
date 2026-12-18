@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-5.1-gate-v1",
+  "provision": "Criminal Code 231(5.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(5.1)",
+      "language": "en",
+      "text": "Femicide, including of intimate partner, and other aggravated circumstances(5.1)Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the death is caused by that person(a)while engaging in, or after having engaged in, a pattern of coercive or controlling conduct with intent to cause the victim to believe that the victim’s physical or psychological safety is threatened, in the case where the victim is that person’s intimate partner;(b)while exercising control, direction or influence over the movements of the victim with intent to exploit the victim, within the meaning of section 279.04;(c)while committing or attempting to commit an offence of a sexual nature or an offence for a sexual purpose; or(d)while motivated by hate based on colour, race, religion, national or ethnic origin, age, sex, sexual orientation, gender identity or expression, or mental or physical disability.",
+      "sha256": "3ce0c03500951e06e4420e418ae9c12a2196af8606b5d9c37076ee11e8f0ce58"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(5.1)",
+      "language": "fr",
+      "text": "Féminicide, notamment d’une partenaire intime, et autres circonstances graves(5.1)Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque celle-ci cause la mort :a)si la victime est son partenaire intime, en adoptant ou après avoir adopté un schéma de comportement contrôlant ou coercitif avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique est en danger;b)en exerçant un contrôle, une direction ou une influence sur les mouvements de la victime avec l’intention de l’exploiter au sens de l’article 279.04;c)en commettant ou en tentant de commettre une infraction de nature sexuelle ou dans un but sexuel;d)en étant motivée par de la haine fondée sur la couleur, la race, la religion, l’origine nationale ou ethnique, l’âge, le sexe, l’orientation sexuelle, l’identité ou l’expression de genre ou la déficience mentale ou physique.",
+      "sha256": "c2a8d7d0828f36b8c567191e3305db6d051beef21de6bc8c5adb3386634c3d8d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Whether or not the murder is planned and deliberate, murder is first degree murder when the person causes the death (a) while engaging in, or after having engaged in, a pattern of coercive or controlling conduct with intent to cause the victim to believe their physical or psychological safety is threatened, where the victim is the person's intimate partner; (b) while exercising control, direction or influence over the victim's movements with intent to exploit the victim within the meaning of s. 279.04; (c) while committing or attempting to commit an offence of a sexual nature or for a sexual purpose; or (d) while motivated by hate based on colour, race, religion, national or ethnic origin, age, sex, sexual orientation, gender identity or expression, or mental or physical disability. External gaps: intimate partner (s. 2), exploitation (s. 279.04). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isMurder&(victimIsIntimatePartner&coerciveOrControllingConductPatternWithSafetyThreatIntent|controlsDirectsOrInfluencesMovementsWithIntentToExploitS279_04|whileCommittingOrAttemptingSexualOffenceOrForSexualPurpose|motivatedByHateOnListedGround)",
+    "scope": "Criminal Code 231(5.1) (CC-231-5.1). Typed condition before overrides. Test: isMurder&(victimIsIntimatePartner&coerciveOrControllingConductPatternWithSafetyThreatIntent|controlsDirectsOrInfluencesMovementsWithIntentToExploitS279_04|whileCommittingOrAttemptingSexualOffenceOrForSexualPurpose|motivatedByHateOnListedGround)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-737-4-gate-v1",
+  "provision": "Criminal Code 737(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:737(4)",
+      "language": "en",
+      "text": "Time for payment(4)The victim surcharge imposed in respect of an offence is payable within the time established by the lieutenant governor in council of the province in which the surcharge is imposed. If no time has been so established, the surcharge is payable within a reasonable time after its imposition.",
+      "sha256": "b2e54532638cf171b1216e68f9bb96fba3496067d6db1867254339a661015993"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:737(4)",
+      "language": "fr",
+      "text": "Échéance de paiement(4)La suramende compensatoire est à payer à la date prévue par le lieutenant-gouverneur en conseil de la province où la suramende est imposée ou, à défaut, dans un délai raisonnable après l’imposition de la suramende.",
+      "sha256": "fc8fc8ccd0b097b5c9fbd62ee4127f34adf3d05216b224c9afc09b668ccfcb4e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The victim surcharge imposed in respect of an offence is payable within the time established by the lieutenant governor in council of the province in which it is imposed or, if no time has been so established, within a reasonable time after its imposition.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 737(4) (CC-737-4). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = a victim surcharge is imposed in respect of an offence",
+    "p2 = the reasonable-time rule applies only if the lieutenant governor in council of the province has established no time"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

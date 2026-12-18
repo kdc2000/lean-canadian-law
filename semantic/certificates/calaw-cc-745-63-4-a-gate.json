@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-745-63-4-a-gate",
+  "declaration": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate",
+  "module": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "6d2e8a0ff94420c85175883d3b5e987d1698f9f6691e9f2600a121fc2a169fbc",
+    "interpretation_sha256": "3ce428e2ab55273013827d23b0b91092199e4853d3345c1b1aee8b3f0ccd4a78",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "84507ebf8e3a12784d20251c37df1ed933d6438c929f577851f296e9c7c1ef7c"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-745-63-4-a-gate",
+    "declaration": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate",
+    "theorem": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "db6567fdc804b88a7e2a1bdedac22c5436f9e2dd75435aa90b24cd5e99a58291",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings), (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x) ↔ (CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-745-63-4-a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning",
+    "declaration": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:745.63(4)",
+        "revision": "855cdfc",
+        "sha256": "fad0d5802c523509679c116e63840975e3dfbb7367e1f382026e1fed1d2605c3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:745.63(4)",
+        "revision": "855cdfc",
+        "sha256": "18cd2315a179a8ad610990fc1695299e0e706e96c5884e112304daebd1680ca3",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-745-63-4-a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.Findings",
+      "proposition": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.reference x",
+      "target": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ParoleIneligibilityReviewHearingMeaning.CC_745_63_4_a.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 745.63(4)(a) (CC-745-63-4-a). Declared findings for prohibition before overrides. Test: p1."
+  },
+  "envelope_id": "fcc7b470f553ccda3a55ec1a054369110c67b0fe3aabe29ae23085127cc741b2"
+}

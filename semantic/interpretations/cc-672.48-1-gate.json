@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.48-1-gate-v1",
+  "provision": "Criminal Code 672.48(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.48(1)",
+      "language": "en",
+      "text": "(1)Where a Review Board holds a hearing to make or review a disposition in respect of an accused who has been found unfit to stand trial, it shall determine whether in its opinion the accused is fit to stand trial at the time of the hearing.",
+      "sha256": "63acff5cd5068c852922f5174c8952ea7519b9713ed97bb239fc0e79c53d6c33"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.48(1)",
+      "language": "fr",
+      "text": "(1)Lors de l’audience tenue en vue de rendre ou de réviser une décision à l’égard d’un accusé qui a fait l’objet d’un verdict d’inaptitude à subir son procès, la commission d’examen détermine si, à son avis, celui-ci est, au moment de l’audience, devenu apte à le subir.",
+      "sha256": "dcd0a660daee815b7c439cb6520f04051172566276dc2fff7be6bc5af4b75c2b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "At a hearing to make or review a disposition for an accused previously found unfit, the Review Board must determine whether, in its opinion, the accused is fit at the time of that hearing.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.48(1) (CC-672.48-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused has been found unfit to stand trial.",
+    "p2 = The Review Board holds a hearing to make or review a disposition for the accused."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

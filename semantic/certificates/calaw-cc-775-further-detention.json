@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ExtraordinaryRemedies.Detention.correct proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-775-further-detention",
+  "declaration": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention",
+  "module": "CaLaw.Semantics.ExtraordinaryRemedies",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "b7203858a00d8860387df4dd2d7b16aebe6166203233e30f5d4fa6851bf81f71",
+    "interpretation_sha256": "c651c81121561c03cf3d42eb61646413e767bc82ba8c66062390d421205a3844",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "0c4cfa34b077457487c195cfd9bb2253778bc47ccd0dd27c7446a12b697fff9d"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-775-further-detention",
+    "declaration": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention",
+    "theorem": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.correct",
+    "expected_statement": "∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)",
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "77bba3a290ab7ffaa4e761cc9970f463e7d77cb9408643a94cfc4aba784b58e2",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ExtraordinaryRemedies.Detention.correct proves the declared expected statement in the consumer workspace; axioms ['Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings), (CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings) ↔ (CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-775-further-detention",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ExtraordinaryRemedies",
+    "declaration": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:775",
+        "revision": "855cdfc",
+        "sha256": "98eedc74f7467a06765511c6e494bf897c2ee352e316df1cdea849cbc39ead24",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:775",
+        "revision": "855cdfc",
+        "sha256": "c65eaffae4bf22b9c5dc097b8d3ae6f4c39438e7445f5ecd38bf544288bf77d2",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-775-interim-detention-v1",
+    "reference_representation": {
+      "binder": "findings : CaLaw.Semantics.ExtraordinaryRemedies.Detention.Findings",
+      "proposition": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.reference findings",
+      "target": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.mayOrderFurtherDetention findings = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "proceedings to which this Part applies": "findings.partApplies",
+      "judge or court having jurisdiction": "findings.competentForum",
+      "cause of custody": "findings.custody",
+      "to have the legality of the imprisonment determined": "findings.legalityQuestion"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ExtraordinaryRemedies.Detention.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Availability of section 775's power to order further detention without determining legality, on declared findings about the proceeding, the forum and the cause of custody. Not whether the power should be exercised."
+  },
+  "envelope_id": "ebcd6b9f3643387a06b03e571a191a0ebaa7469d91501aa1defdc56f176bd1ce"
+}

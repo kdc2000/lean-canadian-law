@@ -1,0 +1,54 @@
+[
+  {
+    "id": "appeal-release-order-and-compliance",
+    "facts": [
+      "The appellant was the defendant in a summary conviction proceeding.",
+      "The appellant appeals under section 813 and is in custody.",
+      "The appeal court makes a section 515 release order.",
+      "The appellant complies with the order."
+    ],
+    "expectedRules": [
+      "CC-816-1",
+      "CC-816-1-SURRENDER",
+      "CC-816-1.1"
+    ],
+    "expectedResult": "The custody exception requires an order with a surrender condition; on compliance the custodian releases the appellant immediately."
+  },
+  {
+    "id": "prosecutor-appeal-recognizance",
+    "facts": [
+      "A prosecutor in summary conviction court proceedings appeals under section 813.",
+      "The prosecutor files notice and proof of service under section 815.",
+      "The appeal is not taken by an Attorney General or counsel acting on that Attorney General's behalf."
+    ],
+    "expectedRules": [
+      "CC-817-1",
+      "CC-817-1-RECOGNIZANCE",
+      "CC-817-2"
+    ],
+    "expectedResult": "The prosecutor appears before a justice; the justice orders recognizance, which requires appearance at the appeal sitting."
+  },
+  {
+    "id": "custody-delay-over-thirty-days",
+    "facts": [
+      "The appellant was convicted by a summary conviction court and is in custody pending appeal.",
+      "The appeal hearing has not commenced within 30 days after notice under the court rules."
+    ],
+    "expectedRules": [
+      "CC-819-1",
+      "CC-819-2"
+    ],
+    "expectedResult": "The custodian applies for a hearing date; after an opportunity for the prosecutor to be heard, the appeal court fixes a date and gives directions to expedite the hearing."
+  },
+  {
+    "id": "fine-payment-alone-preserves-appeal-right",
+    "facts": [
+      "A person entitled to appeal pays the fine imposed on conviction.",
+      "The person gives no indication of an intention to appeal and does not reserve the right."
+    ],
+    "expectedRules": [
+      "CC-820-1"
+    ],
+    "expectedResult": "Payment alone in these circumstances does not waive the section 813 appeal right."
+  }
+]

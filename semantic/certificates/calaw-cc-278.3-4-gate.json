@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-278.3-4-gate",
+  "declaration": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate",
+  "module": "CaLaw.Semantics.RecordsAdmissibilityMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "6ca660d2a56d3f95122c6f3e92e965ab4c77f638c2f94d6456bc92fd1ad4fd15",
+    "interpretation_sha256": "f8261cd15b7755f647f69c586f9cc9918f18be17bb624578787d41410da508c3",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "a473b40482b8e5ef71d0805d7a2cffeac8702bdcdfbd2e14e6e978b04cbf7146"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-278.3-4-gate",
+    "declaration": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate",
+    "theorem": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "66715647b387d51d4246befc624820b5d8e12e8c675eb03a07d4a4978f44512b",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings), (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x) ↔ (CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-278.3-4-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.RecordsAdmissibilityMeaning",
+    "declaration": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:278.3(4)",
+        "revision": "855cdfc",
+        "sha256": "d5a71c721c99e70ee021eb236be7b1581f40cb5d9a89435fac768c47fb280428",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:278.3(4)",
+        "revision": "855cdfc",
+        "sha256": "8239404783f97a0da3fb38ad8a4ae0c925e943361f6b6cc83cd7de79c9c03d43",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-278.3-4-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.Findings",
+      "proposition": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.reference x",
+      "target": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "applicationConsideration": "x.hasApplicationConsideration = true",
+      "juryExcluded": "x.hasJuryExcluded = true",
+      "publicExcluded": "x.hasPublicExcluded = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.RecordsAdmissibilityMeaning.r_CC_278_3_4.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 278.3(4) (CC-278.3-4). Declared findings for duty before overrides. Test: applicationConsideration&juryExcluded&publicExcluded."
+  },
+  "envelope_id": "dec634d6fb58940ea2d562ba135b44c1563b4edd15914f6b96da9ae3ccf71817"
+}

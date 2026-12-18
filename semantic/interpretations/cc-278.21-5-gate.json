@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.21-5-gate-v1",
+  "provision": "Criminal Code 278.21(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.21(5)",
+      "language": "en",
+      "text": "Service of application(5)The accused shall serve the application on the prosecutor, on the complainant or witness, as the case may be, and on any other person to whom, to the knowledge of the accused, the record or therapeutic record relates, at least 60 days before the hearing referred to in subsection 278.22(1) or within any shorter interval that the judge may allow in the interests of justice.",
+      "sha256": "da280afe4cc2114a2dbecae6ff750ccb1eb594b8e042ea6040052e5d005b7dd6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.21(5)",
+      "language": "fr",
+      "text": "Signification de la demande(5)L’accusé signifie la demande au poursuivant, au plaignant ou au témoin, selon le cas, et à toute autre personne à laquelle, à sa connaissance, le dossier ou le dossier thérapeutique se rapporte, au moins soixante jours avant l’audience prévue au paragraphe 278.22(1) ou dans le délai inférieur autorisé par le juge dans l’intérêt de la justice.",
+      "sha256": "8826591c8fa99574c35b0a263670ba986063abc7bd194071f1de298fef8a0469"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The accused shall serve the application on the prosecutor, complainant or witness, and any other known person to whom the record relates at least 60 days before the s. 278.22(1) hearing or within any shorter interval the judge allows in the interests of justice.",
+    "formal_gate": "prosecutorRecordApplication&requiredServiceRecipient",
+    "scope": "Criminal Code 278.21(5) (CC-278.21-5). Declared findings for duty before overrides. Test: prosecutorRecordApplication&requiredServiceRecipient."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

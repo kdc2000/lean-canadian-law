@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.75-gate-v1",
+  "provision": "Criminal Code 672.75",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.75",
+      "language": "en",
+      "text": "Automatic suspension of certain dispositions672.75The filing of a notice of appeal against a disposition made under section 672.58 suspends the application of the disposition pending the determination of the appeal.1991, c. 43, s. 4; 2014, c. 6, s. 13",
+      "sha256": "f85b176a1628dd3579bbf1999d5e0eb9161c7d6cb5db66d4836a4f575d656a37"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.75",
+      "language": "fr",
+      "text": "Suspension d’application672.75Le dépôt d’un avis d’appel interjeté à l’égard d’une décision rendue en vertu de l’article 672.58 suspend l’application de la décision jusqu’à la décision sur l’appel.1991, ch. 43, art. 4; 2014, ch. 6, art. 13",
+      "sha256": "cca59d21c78ae998b05d18bf6c90f1a8d633d620f48aa796e03a2387d1800e8d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Filing notice of an appeal against a disposition under section 672.58 suspends the application of that disposition until the appeal is determined.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.75 (CC-672.75). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A notice of appeal against a disposition made under section 672.58 is filed.",
+    "p2 = The appeal remains pending."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

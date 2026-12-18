@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-234-gate-v1",
+  "provision": "Criminal Code 234",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:234",
+      "language": "en",
+      "text": "Manslaughter234Culpable homicide that is not murder or infanticide is manslaughter.R.S., c. C-34, s. 217",
+      "sha256": "8a3c1575bb8b776e8899e0358f73bb4be22eb48b8e65895edb754e03a2fd0ffb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:234",
+      "language": "fr",
+      "text": "Homicide involontaire coupable234L’homicide coupable qui n’est pas un meurtre ni un infanticide constitue un homicide involontaire coupable.S.R., ch. C-34, art. 217",
+      "sha256": "53fdf313739c9538c3a2678c047c37c5b598c4edc9d5f41ed8b701268ab5d505"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Culpable homicide that is not murder or infanticide is manslaughter. Relied on from cc-homicide-causation: culpable homicide (s. 222(5)).",
+    "formal_gate": "isCulpableHomicide&!isMurder&!isInfanticide",
+    "scope": "Criminal Code 234 (CC-234). Typed condition before overrides. Test: isCulpableHomicide&!isMurder&!isInfanticide."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

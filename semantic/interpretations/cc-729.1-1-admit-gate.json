@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-729.1-1-admit-gate-v1",
+  "provision": "Criminal Code 729.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:729.1(1)",
+      "language": "en",
+      "text": "(1)In a prosecution for failure to comply with a condition in a probation order that the accused not consume drugs, alcohol or any other intoxicating substance, or in a hearing to determine whether the offender breached such a condition of a conditional sentence order, a certificate purporting to be signed by an analyst that states that the analyst has analyzed a sample of a bodily substance and that states the result of the analysis is admissible in evidence and, in the absence of evidence to the contrary, is proof of the statements contained in the certificate without proof of the signature or official character of the person who appears to have signed the certificate.",
+      "sha256": "531f93489185e3240e5826b053386147fd96b5b3bd63730336ab0ef322a9481a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:729.1(1)",
+      "language": "fr",
+      "text": "(1)Dans toute poursuite pour manquement à une condition d’une ordonnance de probation intimant au délinquant de s’abstenir de consommer des drogues, de l’alcool ou d’autres substances intoxicantes, ou à toute audience tenue pour statuer sur le manquement à une telle condition d’une ordonnance de sursis, le certificat, paraissant signé par l’analyste, déclarant qu’il a analysé un échantillon d’une substance corporelle et donnant ses résultats est admissible en preuve et, sauf preuve contraire, fait foi de son contenu sans qu’il soit nécessaire de prouver l’authenticité de la signature ou la qualité officielle du signataire.",
+      "sha256": "1df9799c93635ee3f92a15fd7a128a58e67fdef51184bf0d0ff7a33a1d3e0d20"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to subsection (3), a certificate apparently signed by an analyst is admissible if it states that the analyst analyzed a sample of a bodily substance and states the result. English refers to the accused in the probation branch and the offender in the conditional-sentence branch. French uses délinquant.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 729.1(1) (CC-729.1-1-ADMIT). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is a prosecution for the accused’s breach of a probation abstinence condition or a hearing on the offender’s breach of a conditional sentence abstinence condition. The condition concerns consumption of drugs, alcohol or another intoxicating substance.",
+    "p2 = The certificate apparently bears the analyst's signature and states that the analyst analyzed a sample of a bodily substance and gives the result.",
+    "p3 = The notice and copy requirements in subsection (3) have been met."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Subject to subsection (3), a certificate apparently signed by an analyst is admissible if it states that the analyst analyzed a sample of a bodily substance and states the result. English refers to the accused in the probation branch and the offender in the conditional-sentence branch. French uses délinquant."
+  ],
+  "authorities": []
+}

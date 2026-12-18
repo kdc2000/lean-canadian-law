@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-715-52-2-gate-v1",
+  "provision": "Criminal Code 715.52(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.52(1)",
+      "language": "en",
+      "text": "(1)The use of alternative measures in respect of a person alleged to have committed an offence is not a bar to proceedings against the person under this Act, but, in the case where a charge is laid against that person in respect of that offence,(a)if the court is satisfied on a balance of probabilities that the person has totally complied with the terms and conditions of the alternative measures, the court must dismiss the charge; and(b)if the court is satisfied on a balance of probabilities that the person has partially complied with the terms and conditions of the alternative measures, the court may dismiss the charge if, in the opinion of the court, the prosecution of the charge would be unfair, having regard to the circumstances and that person’s compliance with respect to the alternative measures.",
+      "sha256": "0638210202c18d085f6377c49f69d043fb629f6072b86a487564bc04ab241ae0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.52(1)",
+      "language": "fr",
+      "text": "(1)Le recours aux mesures de rechange à l’endroit d’une personne à qui une infraction a été imputée n’empêche pas la mise en oeuvre de poursuites dans le cadre de la présente loi; toutefois, dans le cas où une accusation est portée contre elle pour cette infraction et lorsque le tribunal est convaincu, selon la prépondérance des probabilités, que cette personne :a)a entièrement accompli les modalités de ces mesures, il rejette l’accusation;b)a partiellement accompli les modalités de ces mesures, il peut, s’il estime que la poursuite est injuste eu égard aux circonstances, rejeter l’accusation; le tribunal peut, avant de rendre une décision, tenir compte du fait que cette personne s’est conformée à ces mesures.",
+      "sha256": "bb6fa190134f7f68e01715506e0109ba7ffd568c53c2881738a24d91972ecde8"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If a charge is laid against the person in respect of the offence and the court is satisfied on a balance of probabilities that the person totally complied with alternative-measure terms and conditions, the court must dismiss the charge.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 715.52(1)(a) (CC-715-52-2). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A charge is laid against the person alleged to have committed the offence in respect of that offence",
+    "p2 = The court is satisfied on a balance of probabilities of total compliance"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

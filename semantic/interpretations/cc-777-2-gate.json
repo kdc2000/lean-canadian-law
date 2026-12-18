@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-777-2-gate-v1",
+  "provision": "Criminal Code 777(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:777(2)",
+      "language": "en",
+      "text": "Correcting punishment(2)Where, in proceedings to which subsection (1) applies, the court or judge is satisfied that a person was properly convicted of an offence but the punishment that was imposed is greater than the punishment that might lawfully have been imposed, the court or judge(a)shall correct the sentence,(i)where the punishment is a fine, by imposing a fine that does not exceed the maximum fine that might lawfully have been imposed,(ii)where the punishment is imprisonment, and the person has not served a term of imprisonment under the sentence that is equal to or greater than the term of imprisonment that might lawfully have been imposed, by imposing a term of imprisonment that does not exceed the maximum term of imprisonment that might lawfully have been imposed, or(iii)where the punishment is a fine and imprisonment, by imposing a punishment in accordance with subparagraph (i) or (ii), as the case requires; or(b)shall remit the matter to the convicting judge, justice or provincial court judge and direct him to impose a punishment that is not greater than the punishment that may be lawfully imposed.",
+      "sha256": "768b83da620de384ea8b429056aa75addba1df313bf048b8b912efb2ce408c07"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:777(2)",
+      "language": "fr",
+      "text": "Correction de la peine(2)Lorsque, dans des procédures auxquelles le paragraphe (1) s’applique, le tribunal ou le juge est convaincu qu’une personne a été régulièrement déclarée coupable d’une infraction, mais que la peine imposée excède celle qui aurait pu légalement être imposée, le tribunal ou le juge :a)ou bien corrige la sentence :(i)si la peine est une amende, en imposant une amende non supérieure à l’amende maximale qui aurait pu légalement être imposée,(ii)si la peine est l’emprisonnement et que la personne n’a pas purgé un emprisonnement aux termes de la sentence qui est égal ou supérieur à l’emprisonnement qui aurait pu légalement être imposé, en imposant un emprisonnement qui n’excède pas l’emprisonnement maximal qui aurait pu être légalement imposé,(iii)si la peine consiste en une amende et un emprisonnement, en imposant une peine conforme au sous-alinéa (i) ou (ii), selon les exigences de l’espèce;b)ou bien défère la question au juge, juge de paix ou juge de la cour provinciale qui a déclaré la personne coupable et lui ordonne d’imposer une peine non supérieure à celle qui peut être légalement imposée.",
+      "sha256": "f56773735d232c9b97d22bd6912d69fe64d877e4433e9a1c5c7e46301eb59f13"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Correct the sentence under paragraph (a) or remit the matter with the statutory direction under paragraph (b).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 777(2) (CC-777-2). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceedings are ones to which subsection 777(1) applies.",
+    "p2 = The court or judge is satisfied that the person was properly convicted of an offence.",
+    "p3 = The court or judge is satisfied that the punishment imposed exceeds the punishment that might lawfully have been imposed."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

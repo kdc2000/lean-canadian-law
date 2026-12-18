@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.4-1-gate-v1",
+  "provision": "Criminal Code 742.4(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.4(1)",
+      "language": "en",
+      "text": "(1)Where an offender’s supervisor is of the opinion that a change in circumstances makes a change to the optional conditions desirable, the supervisor shall give written notification of the proposed change, and the reasons for it, to the offender, to the prosecutor and to the court.",
+      "sha256": "7c94c28baa454393d5a79afcf623ea1025b9aa147788bde18779d65fdf47ffa4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.4(1)",
+      "language": "fr",
+      "text": "(1)L’agent de surveillance qui estime que l’évolution des circonstances justifie la modification des conditions facultatives notifie par écrit les modifications proposées et les motifs à leur appui au délinquant, au poursuivant et au tribunal.",
+      "sha256": "7a1eff0fca8bb49529665ab988c9b44fa088b54488dbdf2c2d709860fd73054d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Give the offender, prosecutor and court written notice of the proposed change to optional conditions and the reasons for it.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 742.4(1) (CC-742.4-1). Declared findings for duty before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The supervisor considers that a change in circumstances makes a change to optional conditions desirable. French describes a change that the supervisor considers justified by changed circumstances. Reserve cases turning on that wording difference."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

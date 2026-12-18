@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-675-2.2-gate-v1",
+  "provision": "Criminal Code 675(2.2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:675(2.2)",
+      "language": "en",
+      "text": "Persons under 18(2.2)A person who was under the age of 18 at the time of the commission of the offence for which the person was convicted of first degree murder, second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d) and was sentenced to imprisonment for life without eligibility for parole until the person has served the period specified by the judge presiding at the trial may appeal to the court of appeal against the number of years in excess of the minimum number of years of imprisonment without eligibility for parole that are required to be served in respect of that person’s case.",
+      "sha256": "1e786d24ff534e60781826e3892f92a1f6df19e01acf9809a4dfaa8baf51f00b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:675(2.2)",
+      "language": "fr",
+      "text": "Personnes âgées de moins de dix-huit ans(2.2)La personne âgée de moins de dix-huit ans au moment de la perpétration de l’infraction et condamnée à l’emprisonnement à perpétuité pour meurtre au premier degré ou au deuxième degré ou pour homicide involontaire coupable, dans l’un des cas prévus aux alinéas 236(2)a) à d), peut interjeter appel, devant la cour d’appel, de tout délai préalable à sa libération conditionnelle — fixé par le juge qui préside le procès — qui est supérieur au nombre d’années minimal applicable en pareil cas.",
+      "sha256": "c8e9d1a58a2658e99b8e4cbf6d3dd14229afbd03f6ddd822589a34e7db81612a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person who was under 18 when committing the specified offence, was convicted of first or second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d), and was sentenced to life imprisonment without parole eligibility until serving the period specified by the trial judge may appeal the number of years above the minimum period required in that person's case. Prose conditions are marked debt under Design Plan v2.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 675(2.2) (CC-675-2.2). Declared findings for permission before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person was under 18 at the time of the offence; the conviction is for first or second degree murder or manslaughter in the circumstances set out in any of paragraphs 236(2)(a) to (d); and the life sentence makes parole ineligibility last until the trial judge's specified period has been served."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

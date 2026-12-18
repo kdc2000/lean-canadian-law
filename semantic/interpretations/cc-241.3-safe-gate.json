@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.3-safe-gate-v1",
+  "provision": "Criminal Code 241.3",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.3",
+      "language": "en",
+      "text": "Failure to comply with safeguards241.3A medical practitioner or nurse practitioner who, in providing medical assistance in dying, knowingly fails to comply, subject to subsection 241.2(3.2), with all of the requirements set out in paragraphs 241.2(3)(b) to (h) or paragraphs 241.2(3.1)(b) to (k), as the case may be, and with subsection 241.2(8) is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than five years; or(b)an offence punishable on summary conviction.2016, c. 3, s. 32019, c. 25, s. 802021, c. 2, s. 2",
+      "sha256": "2ea7d8af8fbeb7609cca5b632c30b6516f4f6cb9bc9782a96f7663e4616b59d3"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.3",
+      "language": "fr",
+      "text": "Non-respect des mesures de sauvegarde241.3Le médecin ou l’infirmier praticien qui, dans le cadre de la prestation de l’aide médicale à mourir, omet sciemment de respecter, sous réserve du paragraphe 241.2(3.2), toutes les exigences prévues aux alinéas 241.2(3)b) à h) ou aux alinéas 241.2(3.1)b) à k), selon le cas, et au paragraphe 241.2(8) est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.2016, ch. 3, art. 32019, ch. 25, art. 802021, ch. 2, art. 2",
+      "sha256": "4b49ece54185dafb76f082cc37e80924a8eabb280e37db3cacad3cdd836fded3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A medical practitioner or nurse practitioner who, in providing medical assistance in dying, knowingly fails to comply, subject to s. 241.2(3.2), with all of the requirements in s. 241.2(3)(b) to (h) or s. 241.2(3.1)(b) to (k), as the case may be, and with s. 241.2(8), is (a) guilty of an indictable offence and liable to imprisonment for a term of not more than five years, or (b) guilty of an offence punishable on summary conviction. The opinion requirements in s. 241.2(3)(a) and (3.1)(a) are outside the offence. Read here as met by a knowing failure to comply with any one listed requirement ('fails to comply ... with all of the requirements'); gap: that reading (case law). External gap: the general summary conviction penalty (s. 787(1)). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "practitionerProvidesMaidToPerson&(knowinglyFailsNonWaivableSafeguardOrS241_2_8|knowinglyFailsS241_2_3_h&!finalConsentWaiverS241_2_3_2Applies)",
+    "scope": "Criminal Code 241.3 (CC-241.3-SAFE). Typed condition before overrides. Test: practitionerProvidesMaidToPerson&(knowinglyFailsNonWaivableSafeguardOrS241_2_8|knowinglyFailsS241_2_3_h&!finalConsentWaiverS241_2_3_2Applies)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

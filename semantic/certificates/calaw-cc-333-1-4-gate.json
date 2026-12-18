@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-333-1-4-gate",
+  "declaration": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate",
+  "module": "CaLaw.Semantics.TheftRobberyMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "6c34664eaeaf4a742faaca4078d9b03f6b7e5d203ceceb96b9483b0fd82a1a56",
+    "interpretation_sha256": "703b8dee52650945c7a2548e27eccb449b945a098249e31c3907fce30b14c7a3",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "0ffdc9930804b8a94d9d3eb3e2f95cf5f8d863f08c7aea305d06015d0a95231a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-333-1-4-gate",
+    "declaration": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate",
+    "theorem": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "b09e39b022514dbba8410ecdbbe5d9ec979f52d06d2cc7bc11acad25b69e300d",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings), (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x) ↔ (CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-333-1-4-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.TheftRobberyMeaning",
+    "declaration": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:333.1(4)",
+        "revision": "855cdfc",
+        "sha256": "0384ad15900b415dcc6b7314344980a646187895661b43a0c064ac337f2c20ac",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:333.1(4)",
+        "revision": "855cdfc",
+        "sha256": "f5403373a34df02ad9dce62f4622fc6176f4907593f37f856e7a62bac0642b6c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-333-1-4-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.Findings",
+      "proposition": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.reference x",
+      "target": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.TheftRobberyMeaning.CC_333_1_4.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 333.1(4) (CC-333_1-4). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "348e1e886683576f5e8c1cd9001d144069b987b8067641d899b2e6cd60fd05b8"
+}

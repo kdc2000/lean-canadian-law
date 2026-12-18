@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-579-2-late-notice-gate-v1",
+  "provision": "Criminal Code 579(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:579(2)",
+      "language": "en",
+      "text": "Recommencement of proceedings(2)Proceedings stayed in accordance with subsection (1) may be recommenced, without laying a new information or preferring a new indictment, as the case may be, by the Attorney General or counsel instructed by him for that purpose giving notice of the recommencement to the clerk of the court in which the stay of the proceedings was entered, but where no such notice is given within one year after the entry of the stay of proceedings, or before the expiration of the time within which the proceedings could have been commenced, whichever is the earlier, the proceedings shall be deemed never to have been commenced.",
+      "sha256": "0445c6dadd7fcdc16cb81a94172c346fbedc19f0c57ff91b2a083456fb52515c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:579(2)",
+      "language": "fr",
+      "text": "Reprise des procédures(2)Les procédures arrêtées conformément au paragraphe (1) peuvent être reprises sans nouvelle dénonciation ou sans nouvel acte d’accusation, selon le cas, par le procureur général ou le procureur mandaté par lui à cette fin en donnant avis de la reprise au greffier du tribunal où les procédures ont été arrêtées; cependant lorsqu’un tel avis n’est pas donné dans l’année qui suit l’arrêt des procédures ou avant l’expiration du délai dans lequel les procédures auraient pu être engagées, si ce délai expire le premier, les procédures sont réputées n’avoir jamais été engagées.",
+      "sha256": "d4c04fbfe6f0f1ffcb30997981c419a87a5e331971954f94c17dcdf41668e97e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Proceedings stayed under subsection (1) are deemed never to have commenced if no subsection (2) notice is given within one year after entry or before expiry of the time in which they could have commenced, whichever occurs earlier. This is the general stay deadline.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 579(2) (CC-579-2-LATE-NOTICE). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceedings were stayed under subsection (1).",
+    "p2 = The earlier applicable notice limit passes with no notice under subsection (2)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

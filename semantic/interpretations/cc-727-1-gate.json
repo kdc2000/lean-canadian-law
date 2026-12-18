@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-727-1-gate-v1",
+  "provision": "Criminal Code 727(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:727(1)",
+      "language": "en",
+      "text": "(1)Subject to subsections (3) and (4), where an offender is convicted of an offence for which a greater punishment may be imposed by reason of previous convictions, no greater punishment shall be imposed on the offender by reason thereof unless the prosecutor satisfies the court that the offender, before making a plea, was notified that a greater punishment would be sought by reason thereof.",
+      "sha256": "d9dabb5ee08bc5697177463fb410e0834a452ceb31eecd0db931af36a9048c0b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:727(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve des paragraphes (3) et (4), lorsque le délinquant est déclaré coupable d’une infraction pour laquelle une peine plus sévère peut être infligée du fait de condamnations antérieures, aucune peine plus sévère ne peut lui être infligée de ce fait à moins que le poursuivant ne convainque le tribunal que le délinquant, avant d’enregistrer son plaidoyer, a reçu avis qu’une peine plus sévère serait demandée de ce fait.",
+      "sha256": "45d803b52f4ebcd029f045ead52ffafc6d8717013617064b845748d77650f7e1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to subsections (3) and (4), do not impose greater punishment due to previous convictions unless the prosecutor satisfies the court that the offender was notified before pleading that a greater punishment would be sought on that ground.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 727(1) (CC-727-1). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is convicted of an offence eligible for greater punishment by reason of previous convictions.",
+    "p2 = Neither subsection (3) nor subsection (4) displaces the notice requirement.",
+    "p3 = The prosecutor has not satisfied the court that the offender received the specified notice before pleading."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.93-1-gate-v1",
+  "provision": "Criminal Code 672.93(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.93(1)",
+      "language": "en",
+      "text": "(1)A justice shall release an accused who is brought before the justice under section 672.92 unless the justice is satisfied that there are reasonable grounds to believe that the accused has contravened or failed to comply with a disposition or an assessment order.",
+      "sha256": "fd177735204dfc011f3693bc20e398c98eb2e7616dbb4f420cc75aa5a9a228c7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.93(1)",
+      "language": "fr",
+      "text": "(1)Le juge de paix devant qui est conduit l’accusé en conformité avec l’article 672.92 est tenu de le remettre en liberté s’il n’est pas convaincu qu’il existe des motifs raisonnables de croire qu’il a contrevenu ou a omis de se conformer à une décision ou à une ordonnance d’évaluation.",
+      "sha256": "1ac456897352b72245e5e9f5b7c5c9f9bbdab26f6a45518a961c8999b679b0b2"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A justice must release an accused brought before the justice under section 672.92 unless the justice is satisfied that reasonable grounds exist to believe the accused contravened or failed to comply with a disposition or assessment order. The French text uses décision for disposition; cases turning on that terminology are reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.93(1) (CC-672.93-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused was brought before the justice under section 672.92.",
+    "p2 = The justice is not satisfied that reasonable grounds exist to believe the accused contravened or failed to comply with a disposition or assessment order."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: A justice must release an accused brought before the justice under section 672.92 unless the justice is satisfied that reasonable grounds exist to believe the accused contravened or failed to comply with a disposition or assessment order. The French text uses décision for disposition; cases turning on that terminology are reserved."
+  ],
+  "authorities": []
+}

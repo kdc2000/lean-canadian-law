@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-699-5-gate-v1",
+  "provision": "Criminal Code 699(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:699(5)",
+      "language": "en",
+      "text": "Signature(5)A subpoena or warrant that is issued by a justice or provincial court judge under this Part must be signed by the justice, provincial court judge or the clerk of the court.",
+      "sha256": "3da42febf30c1c20d9752c754251d9cba9fed27c7787599b482d52b86ca2be16"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:699(5)",
+      "language": "fr",
+      "text": "Signature(5)Une assignation ou un mandat décerné par un juge de paix ou un juge de la cour provinciale en vertu de la présente partie porte la signature du juge de paix, du juge de la cour provinciale ou du greffier du tribunal.",
+      "sha256": "0012032ac7f8d1e3aab8119da16aafa6989a4982ece7288cd924ca435c105bbb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A subpoena or warrant issued by a justice or provincial court judge must be signed by that official or the court clerk.",
+    "formal_gate": "justiceOrProvincialJudge&(subpoena|warrant)",
+    "scope": "Criminal Code 699(5) (CC-699-5). Declared findings for duty before overrides. Test: justiceOrProvincialJudge&(subpoena|warrant)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

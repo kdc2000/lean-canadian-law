@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.4-2-gate-v1",
+  "provision": "Criminal Code 241.4(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.4(2)",
+      "language": "en",
+      "text": "Destruction of documents(2)Everyone commits an offence who destroys a document that relates to a request for medical assistance in dying with intent to interfere with(a)another person’s access to medical assistance in dying;(b)the lawful assessment of a request for medical assistance in dying;(c)another person invoking an exemption under any of subsections 227(1) or (2), 241(2) to (5) or 245(2); or(d)the provision by a person of information under section 241.31.",
+      "sha256": "24b27bc581d2d8c87b015d5f240aae5898a9e3c7de583312f843b528194b162d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.4(2)",
+      "language": "fr",
+      "text": "Destruction d’un document(2)Commet une infraction quiconque détruit un document relatif à une demande d’aide médicale à mourir avec l’intention d’entraver, selon le cas :a)l’accès d’une personne à l’aide médicale à mourir;b)l’évaluation légitime d’une demande d’aide médicale à mourir;c)l’invocation par une personne de l’exemption prévue à l’un des paragraphes 227(1) ou (2), 241(2) à (5) ou 245(2);d)la fourniture de renseignements par une personne en application de l’article 241.31.",
+      "sha256": "67f017e585a6c7398bf4b4fbb499260883979b47abd948cfff6dcf75f787b445"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Everyone who destroys a document relating to a request for medical assistance in dying, with intent to interfere with (a) another person's access to it, (b) the lawful assessment of a request for it, (c) another person invoking an exemption under s. 227(1) or (2), 241(2) to (5) or 245(2), or (d) a person's provision of information under s. 241.31, commits an offence; the punishment is in s. 241.4(3). The s. 241 exemptions are encoded here; ss. 227(1) and (2) are relied on from cc-homicide-causation (CC-227-1, CC-227-2) and s. 245(2) by reference (cc-bodily-harm-threats). Gap: the intent to interfere (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "destroysDocumentRelatingToMaidRequest&(intendsInterfereWithAccessToMaid|intendsInterfereWithLawfulAssessment|intendsInterfereWithInvokingMaidExemption|intendsInterfereWithS241_31InfoProvision)",
+    "scope": "Criminal Code 241.4(2) (CC-241.4-2). Typed condition before overrides. Test: destroysDocumentRelatingToMaidRequest&(intendsInterfereWithAccessToMaid|intendsInterfereWithLawfulAssessment|intendsInterfereWithInvokingMaidExemption|intendsInterfereWithS241_31InfoProvision)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

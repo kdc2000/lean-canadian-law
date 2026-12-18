@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-311-gate-v1",
+  "provision": "Criminal Code 311",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:311",
+      "language": "en",
+      "text": "When truth a defence311No person shall be deemed to publish a defamatory libel where he proves that the publication of the defamatory matter in the manner in which it was published was for the public benefit at the time when it was published and that the matter itself was true.R.S., c. C-34, s. 275",
+      "sha256": "99a0912fc5225376d70f907523f539b9c5aba065640c66f793a3e63cd9810681"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:311",
+      "language": "fr",
+      "text": "Quand la vérité est un moyen de défense311Nul n’est réputé publier un libelle diffamatoire lorsqu’il prouve que la publication de la matière diffamatoire, de la façon qu’elle a été publiée, a été faite pour le bien public au moment où elle a été publiée et que la matière même était vraie.S.R., ch. C-34, art. 275",
+      "sha256": "6211e3483278c3dd43f947b064d48d0dfc8f9161c8c9cf64b60c20287880173f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel where they prove that the publication of the defamatory matter, in the manner in which it was published, was for the public benefit at the time it was published, and that the matter itself was true. The accused bears the burden (\"where he proves\"). Gap: public benefit (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "provesPublicationMannerForPublicBenefitAtTime&provesMatterItselfWasTrue",
+    "scope": "Criminal Code 311 (CC-311). Typed condition before overrides. Test: provesPublicationMannerForPublicBenefitAtTime&provesMatterItselfWasTrue."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

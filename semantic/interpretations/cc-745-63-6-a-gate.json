@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-745-63-6-a-gate-v1",
+  "provision": "Criminal Code 745.63(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(6)",
+      "language": "en",
+      "text": "Decision re new application(6)If the applicant’s number of years of imprisonment without eligibility for parole is not reduced, the jury may(a)set a time, no earlier than five years after the date of the determination or conclusion under subsection (4), at or after which the applicant may make another application under subsection 745.6(1); or(b)decide that the applicant may not make another application under that subsection.",
+      "sha256": "40ac2273570d2b35bea11b1bca4bef387c5a9dc8d40a6b4512c115906d7778c5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.63(6)",
+      "language": "fr",
+      "text": "Nouvelle demande(6)Si le délai préalable à la libération conditionnelle du requérant n’est pas réduit, le jury peut soit fixer un délai d’au moins cinq ans — suivant la date de la décision ou de la conclusion visées au paragraphe (4) — à l’expiration duquel il sera loisible au requérant de présenter une nouvelle demande en vertu du paragraphe 745.6(1), soit décider que celui-ci ne pourra pas présenter une telle demande.",
+      "sha256": "78d4a7e5eeadf6b52f425b599452a8f0ce1a6fc6ff3c0d6260a630cb4fadbfa1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the period is not reduced, the jury may set a time at or after which a new subsection 745.6(1) application may be made, no earlier than five years after the subsection (4) determination or conclusion.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 745.63(6) (CC-745-63-6-a). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The parole-ineligibility period was not reduced.",
+    "p2 = The time set is no earlier than five years after the subsection (4) determination or conclusion."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

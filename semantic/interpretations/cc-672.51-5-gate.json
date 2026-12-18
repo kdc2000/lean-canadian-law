@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.51-5-gate-v1",
+  "provision": "Criminal Code 672.51(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.51(5)",
+      "language": "en",
+      "text": "Exception where disclosure unnecessary or prejudicial(5)The court or Review Board shall withhold disposition information from a party other than the accused or an Attorney General, where disclosure to that party, in the opinion of the court or Review Board, is not necessary to the proceeding and may be prejudicial to the accused.",
+      "sha256": "0840f24a44b65846157c2e5444b5ff0f41ea401a233e3b9a861f3afcbf985ecd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.51(5)",
+      "language": "fr",
+      "text": "Idem(5)Le tribunal ou la commission d’examen est tenu de retenir les renseignements décisionnels et de ne pas les communiquer à une partie autre que l’accusé ou le procureur général, dans le cas où il est d’avis que la communication n’est pas nécessaire dans le cadre des procédures et pourrait causer un préjudice à l’accusé.",
+      "sha256": "ab01243ea1e2b19ea9a2f56d460ab36021e859d126079db6fb18cae3548785cb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court or Review Board must withhold disposition information from a party other than the accused or an Attorney General if it considers disclosure to that party unnecessary to the proceeding and potentially prejudicial to the accused.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.51(5) (CC-672.51-5). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The recipient is a party other than the accused or an Attorney General.",
+    "p2 = In the court or Review Board's opinion, disclosure to that party is unnecessary to the proceeding and may prejudice the accused."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

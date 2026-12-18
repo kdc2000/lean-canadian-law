@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-445.01-2-a-minimum-gate",
+  "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate",
+  "module": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "bdd6ff8ec0729741876ba47a02b49304193c2739a459ed575ae0247f836ec59e",
+    "interpretation_sha256": "f9a09f486e4295769b27d5069534502b570593da48c1b27932d0b9d7ff75e2d1",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "6d8286c9bba0173b050903eec7598d64ab0f83fb4575559870b8b05df75e59b9"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-445.01-2-a-minimum-gate",
+    "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate",
+    "theorem": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "6b7c7781b33d30ce517d6d5f341972435bbc4a02055d4a78cc00e87ffff6fe99",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings), (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x) ↔ (CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-445.01-2-a-minimum-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning",
+    "declaration": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:445.01(2)",
+        "revision": "855cdfc",
+        "sha256": "5ac1132a33bb4da2711347ff869858cf3ee12d2eff866c16d6483ce4b8342de9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:445.01(2)",
+        "revision": "855cdfc",
+        "sha256": "4dfcf5ae368f055b19d10b97d381db76eb9b7363fe83b2630b09d6d3387c78a9",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-445.01-2-a-minimum-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.Findings",
+      "proposition": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.reference x",
+      "target": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAnimalOffencesOrdersMeaning.CC_445_dot_01_2_a_MINIMUM.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 445.01(2)(a) (CC-445.01-2-a-MINIMUM). Declared findings for penalty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "a483262f5b8dbaef217b4aaf07374a6eb847e0bf67507228ccc6a1f67e86a515"
+}

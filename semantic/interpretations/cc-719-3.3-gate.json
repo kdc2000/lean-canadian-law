@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-719-3.3-gate-v1",
+  "provision": "Criminal Code 719(3.3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:719(3.3)",
+      "language": "en",
+      "text": "Record of proceedings(3.3)The court shall cause to be stated in the record and on the warrant of committal the offence, the amount of time spent in custody, the term of imprisonment that would have been imposed before any credit was granted, the amount of time credited, if any, and the sentence imposed.",
+      "sha256": "686b66b0de0a2c457db203b9a481f2ce98031eae2db34776ed05f2154c791136"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:719(3.3)",
+      "language": "fr",
+      "text": "Inscription obligatoire(3.3)Il fait inscrire au dossier de l’instance et sur le mandat de dépôt l’infraction en cause, le temps passé sous garde, la période d’emprisonnement qui aurait été infligée n’eût été tout temps alloué, le temps alloué, le cas échéant, et la peine infligée.",
+      "sha256": "69db0eb723208c2e555d14aee1da399f59b4eec9e96edf3a01077c950e795ff5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court must have the offence, custody time, term before credit, time credited if any, and sentence imposed entered both in the record and on the warrant of committal.",
+    "formal_gate": "sentence&creditForPreSentenceCustody",
+    "scope": "Criminal Code 719(3.3) (CC-719-3.3). Declared findings for duty before overrides. Test: sentence&creditForPreSentenceCustody."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

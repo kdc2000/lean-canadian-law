@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-731-1a-gate-v1",
+  "provision": "Criminal Code 731(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:731(1)",
+      "language": "en",
+      "text": "(1)Where a person is convicted of an offence, a court may, having regard to the age and character of the offender, the nature of the offence and the circumstances surrounding its commission,(a)if no minimum punishment is prescribed by law, suspend the passing of sentence and direct that the offender be released on the conditions prescribed in a probation order; or(b)in addition to fining or sentencing the offender to imprisonment for a term not exceeding two years, direct that the offender comply with the conditions prescribed in a probation order.",
+      "sha256": "79888756dbeafd19cf07da2b426274262bf07ed0efdd839596339a84107a8351"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:731(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une personne est déclarée coupable d’une infraction, le tribunal peut, vu l’âge et la réputation du délinquant, la nature de l’infraction et les circonstances dans lesquelles elle a été commise :a)dans le cas d’une infraction autre qu’une infraction pour laquelle une peine minimale est prévue par la loi, surseoir au prononcé de la peine et ordonner que le délinquant soit libéré selon les conditions prévues dans une ordonnance de probation;b)en plus d’infliger une amende au délinquant ou de le condamner à un emprisonnement maximal de deux ans, ordonner que le délinquant se conforme aux conditions prévues dans une ordonnance de probation.",
+      "sha256": "b24782962e51ae3187729b5014923509abc23da8cf1b6943f696d95dc6a69122"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may suspend the passing of sentence and direct release on the conditions set in a probation order.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 731(1)(a) (CC-731-1A). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is convicted of an offence with no minimum punishment prescribed by law.",
+    "p2 = The court has regard to the age and character of the offender, the nature of the offence and the circumstances of its commission. The French uses réputation where the English uses character."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

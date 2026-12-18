@@ -1,0 +1,611 @@
+{
+  "block": "cc-appeals-supreme-court",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-e0f39e28",
+  "layer": "cross-family-judge",
+  "layerNote": "Layer 4 cross-family judge: Google Gemini (Gemini 4 Hydrogen High, with isolated Gemini Pro subagent review of borderline calls) judging the OpenAI Codex (GPT-6 Luna) encoding recorded in docs/rules-blocks.json on main, blind to prior runs' raw verdicts.",
+  "who": "independent cross-family lawyer agent, Google Gemini (Gemini 4 Hydrogen High; escalated borderline calls to Gemini Pro subagent)",
+  "date": "2026-12-17",
+  "sourceVersion": "Criminal Code (C-46), Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; point-in-time 2026-07-18 / current-to 2026-07-21 (consolidation 2026-07-22); EN SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+  "packetPath": "results/cc-appeals-supreme-court-rules.json + src-data/laws-lois-xml/{eng/acts,fra/lois}/C-46.xml",
+  "scope": "25 of 25 rules; all eight fields per rule (200 field verdicts); bilingual EN/FR pass on all 25 rules; scope completeness check of Part XXI ss. 691-696.",
+  "mechanical": {
+    "leanSlice": {
+      "command": "lake env lean CaLaw/Rules/CcAppealsSupremeCourt.lean",
+      "exit": 0
+    },
+    "golden": {
+      "command": "python3 tools/check_golden.py --committed-only",
+      "exit": 0,
+      "output": "GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)"
+    },
+    "counts": {
+      "command": "python3 tools/check_counts.py",
+      "exit": 0,
+      "output": "COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)"
+    },
+    "accounting": {
+      "command": "python3 tools/accounting.py --rules results/cc-appeals-supreme-court-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml",
+      "exit": 0,
+      "output": "accounting: 25 rules, 0 unaccounted items"
+    },
+    "comparators": {
+      "command": "python3 tools/comparators.py --rules results/cc-appeals-supreme-court-rules.json --xml-en src-data/laws-lois-xml/eng/acts/C-46.xml --xml-fr src-data/laws-lois-xml/fra/lois/C-46.xml",
+      "exit": 0,
+      "output": "comparator accounting: 0 formula rules, 0 unaccounted items"
+    },
+    "boundary": "not-applicable (no typed formulas)",
+    "properties": "not-applicable (no typed formulas)"
+  },
+  "summary": {
+    "rulesJudged": 25,
+    "rulesAllOk": 12,
+    "rulesWithFindings": 13,
+    "fieldsJudged": 200,
+    "tally": {
+      "ok": 183,
+      "wrong": 8,
+      "missing": 6,
+      "contestable": 3
+    },
+    "byField": {
+      "kind": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "actor": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "statement": { "ok": 21, "wrong": 3, "missing": 0, "contestable": 1 },
+      "conditions": { "ok": 18, "wrong": 0, "missing": 6, "contestable": 1 },
+      "amounts": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "formula": { "ok": 25, "wrong": 0, "missing": 0, "contestable": 0 },
+      "overrides": { "ok": 24, "wrong": 0, "missing": 0, "contestable": 1 },
+      "defLinks": { "ok": 20, "wrong": 5, "missing": 0, "contestable": 0 }
+    },
+    "bilingual": {
+      "agree": 22,
+      "divergeSharedMeaning": 3,
+      "divergeEscalate": 0
+    },
+    "scopeOmissions": [
+      "Criminal Code s. 694.1 (Legal assistance for accused, subsections (1)-(3))",
+      "Criminal Code s. 694.2 (Right of appellant to attend, subsections (1)-(2))"
+    ],
+    "anchorFailures": 0
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "scopeFindings": [
+    {
+      "kind": "omitted-provisions-in-scope",
+      "scope": "Part XXI, ss. 691 to 696 (appeals to the Supreme Court of Canada)",
+      "missingSections": ["694.1", "694.2"],
+      "detail": "In C-46.xml Part XXI under the heading 'Appeals to the Supreme Court of Canada', enacted in-force sections 694.1 (Legal assistance for accused, subsections (1)-(3)) and 694.2 (Right of appellant to attend, subsections (1)-(2)) sit between s. 694 and s. 695 within the registry scope 'ss. 691 to 696', but have 0 rules in results/cc-appeals-supreme-court-rules.json or anywhere else in results/.",
+      "anchor": "The Supreme Court of Canada or a judge thereof may, at any time, assign counsel to act on behalf of an accused who is a party to an appeal to the Court",
+      "anchorLang": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "rule": "CC-2-COURT-OF-APPEAL",
+      "provision": "2",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'in all provinces, the Court of Appeal' and FR 'Dans chaque province, la Cour d’appel' agree.",
+        "frenchAnchor": "cour d’appel Dans chaque province, la Cour d’appel."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'court of appeal' in s. 2.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions under docs/rule-shape.md.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the s. 2 definition verbatim in substance.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the definition.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "No other encoded defined term in the slice is used ('province' is governed by Interpretation Act s. 35(1) outside the closure).", "anchor": "court of appeal means, in all provinces, the Court of Appeal.", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-PERSON",
+      "provision": "2",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR lists four defined terms ('quiconque, individu, personne et propriétaire') whereas EN lists three ('every one, person and owner'); both include 'and similar expressions' / 'et autres expressions semblables', yielding the same inclusive scope covering Her Majesty and an organization.",
+        "frenchAnchor": "Sont notamment visées par ces expressions et autres expressions semblables Sa Majesté et les organisations."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition rule for the shared person-cluster node in s. 2.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions under docs/rule-shape.md.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states that 'every one, person, owner and similar expressions' include Her Majesty and an organization.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional inclusive definition.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the provision.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the provision.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming words in the definition.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-ORGANIZATION for 'organization'.", "anchor": "include Her Majesty and an organization", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-ORGANIZATION",
+      "provision": "2",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR define the exact same two branches: (a) eight listed entity types ('public body, body corporate, society, company, firm, partnership, trade union or municipality' / 'corps constitué, personne morale, société, compagnie, société de personnes, entreprise, syndicat professionnel ou municipalité') and (b) an association of persons meeting all three cumulative criteria.",
+        "frenchAnchor": "a) corps constitué, personne morale, société, compagnie, société de personnes, entreprise, syndicat professionnel ou municipalité; b) association de personnes qui, à la fois : (i) est formée en vue d’atteindre un but commun, (ii) est dotée d’une structure organisationnelle, (iii) se présente au public comme une association de personnes."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'organization' in s. 2.", "anchor": "organization means (a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "organization means (a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "statement": { "verdict": "wrong", "reason": "Compressing paragraph (a) into 'a listed public body or legal organization' misstates the statute: there is no separate list of public bodies, 'legal organization' is circular and mischaracterizes unincorporated entities in paragraph (a) (such as a firm, partnership, trade union, or unincorporated society), and seven of the eight enacted categories are silently dropped (Error Patterns 49, 89).", "anchor": "(a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional disjunctive/conjunctive statutory definition carried in statement and quote.", "anchor": "or (b) an association of persons that (i) is created for a common purpose, (ii) has an operational structure, and (iii) holds itself out to the public as an association of persons", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the definition.", "anchor": "organization means (a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "organization means (a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "organization means (a) a public body, body corporate, society, company, firm, partnership, trade union or municipality", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-PERSON for 'persons' in 'association of persons' ('municipality' is defined in s. 2 outside the slice closure).", "anchor": "an association of persons", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-PROSECUTOR",
+      "provision": "2",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN ('proceedings to which this Act applies') and FR ('des poursuites en vertu de la présente loi') match on the scope of proceedings and inclusion of counsel acting for either.",
+        "frenchAnchor": "poursuivant Le procureur général ou, lorsque celui-ci n’intervient pas, la personne qui intente des poursuites en vertu de la présente loi. Est visé par la présente définition tout avocat agissant pour le compte de l’un ou de l’autre."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'prosecutor' in s. 2.", "anchor": "prosecutor means the Attorney General or, where the Attorney General does not intervene, means the person who institutes proceedings to which this Act applies, and includes counsel acting on behalf of either of them", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "prosecutor means the Attorney General", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states both branches (Attorney General, or person instituting proceedings where the Attorney General does not intervene) and the inclusion of counsel acting for either.", "anchor": "prosecutor means the Attorney General or, where the Attorney General does not intervene, means the person who institutes proceedings to which this Act applies, and includes counsel acting on behalf of either of them", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional definition with fallback branch.", "anchor": "where the Attorney General does not intervene, means the person who institutes proceedings to which this Act applies", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the provision.", "anchor": "prosecutor means the Attorney General", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the provision.", "anchor": "prosecutor means the Attorney General", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "prosecutor means the Attorney General", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-AG (reused from FoundationsGeneral) and CC-2-PERSON ('counsel' and 'Act' are outside the closure).", "anchor": "means the Attorney General or, where the Attorney General does not intervene, means the person", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-PROVINCIAL-COURT-JUDGE",
+      "provision": "2",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN ('appointed or authorized to act by or pursuant to an Act of the legislature of a province') and FR ('qu’une loi de la législature d’une province nomme juge ou autorise à agir comme juge') express the same provincial statutory judicial appointment/authorization.",
+        "frenchAnchor": "Toute personne qu’une loi de la législature d’une province nomme juge ou autorise à agir comme juge, quel que soit son titre, et qui a les pouvoirs d’au moins deux juges de paix. La présente définition vise aussi les substituts légitimes de ces personnes."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'provincial court judge' in s. 2.", "anchor": "provincial court judge means a person appointed or authorized to act by or pursuant to an Act of the legislature of a province", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "provincial court judge means a person appointed or authorized to act", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures provincial statutory appointment/authorization, any title, powers of two or more justices of the peace, and inclusion of a lawful deputy.", "anchor": "by whatever title that person may be designated, who has the power and authority of two or more justices of the peace and includes the lawful deputy of that person", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "provincial court judge means a person appointed or authorized to act", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "The count 'two or more justices of the peace' is part of the statutory power qualification carried in statement and quote rather than a numeric computation amount.", "anchor": "who has the power and authority of two or more justices of the peace", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "who has the power and authority of two or more justices of the peace", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "provincial court judge means a person appointed or authorized to act", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-PERSON ('justice'/'justices of the peace' is outside the slice closure).", "anchor": "means a person appointed or authorized to act", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-MENTAL-DISORDER",
+      "provision": "2",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'mental disorder means a disease of the mind' and FR 'troubles mentaux Toute maladie mentale' align.",
+        "frenchAnchor": "troubles mentaux Toute maladie mentale."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'mental disorder' in s. 2.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Exact restatement of the s. 2 definition.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the definition.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Uses no other encoded defined terms ('disease of the mind' is a case-law gap).", "anchor": "mental disorder means a disease of the mind", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-2-UNFIT-TO-STAND-TRIAL",
+      "provision": "2",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR explicitly specifies 'Incapacité de l’accusé' (the accused) whereas EN writes 'unable'; FR also omits repeating 'en raison de troubles mentaux' before clauses (a)-(c) whereas EN repeats 'unable on account of mental disorder to'. Under R. v. Daoust, the shared meaning is the accused's mental-disorder-based inability at any stage before verdict.",
+        "frenchAnchor": "Incapacité de l’accusé en raison de troubles mentaux d’assumer sa défense, ou de donner des instructions à un avocat à cet effet, à toute étape des procédures, avant que le verdict ne soit rendu, et plus particulièrement incapacité de :"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Statutory definition of 'unfit to stand trial' in s. 2.", "anchor": "unfit to stand trial means unable on account of mental disorder to conduct a defence at any stage of the proceedings before a verdict is rendered or to instruct counsel to do so", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "unfit to stand trial means unable on account of mental disorder", "anchorLang": "en" },
+        "statement": { "verdict": "contestable", "reason": "Compressing 'at any stage of the proceedings before a verdict is rendered' ('à toute étape des procédures, avant que le verdict ne soit rendu') to 'before verdict' drops a shared bilingual scope phrase confirming applicability at every pre-verdict procedural stage, and also omits FR's explicit 'de l’accusé' and EN's repeated 'on account of mental disorder' before (a)-(c) (Error Patterns 76, 89).", "anchor": "to conduct a defence at any stage of the proceedings before a verdict is rendered or to instruct counsel to do so", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional statutory definition.", "anchor": "and, in particular, unable on account of mental disorder to (a) understand the nature or object of the proceedings, (b) understand the possible consequences of the proceedings, or (c) communicate with counsel", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the definition.", "anchor": "unfit to stand trial means unable on account of mental disorder", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "unfit to stand trial means unable on account of mental disorder", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "unfit to stand trial means unable on account of mental disorder", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-MENTAL-DISORDER ('counsel' is defined in s. 2 outside the closure).", "anchor": "unable on account of mental disorder", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-673-1-A",
+      "provision": "673",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN ('in which the trial of a person by indictment is held') and FR ('où se tient le procès d’une personne sur acte d’accusation') agree.",
+        "frenchAnchor": "cour d’appel La cour d’appel, définie à l’article 2, pour la province ou le territoire où se tient le procès d’une personne sur acte d’accusation."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Part XXI statutory definition of 'court of appeal' in s. 673.", "anchor": "court of appeal means the court of appeal, as defined by the definition court of appeal in section 2, for the province or territory in which the trial of a person by indictment is held", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Standard 'the Act' actor for definitions.", "anchor": "court of appeal means the court of appeal", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures Part XXI scope, incorporation of s. 2, and province/territory of trial by indictment (minor tense shift from 'is held' to 'was tried').", "anchor": "for the province or territory in which the trial of a person by indictment is held", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Unconditional Part-scoped definition.", "anchor": "In this Part,", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in the definition.", "anchor": "court of appeal means the court of appeal", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in the definition.", "anchor": "court of appeal means the court of appeal", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in the definition.", "anchor": "as defined by the definition court of appeal in section 2", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-COURT-OF-APPEAL and CC-2-PERSON ('indictment' in ss. 2 and 673 is outside the slice closure).", "anchor": "court of appeal in section 2, for the province or territory in which the trial of a person by indictment is held", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-691-1-A",
+      "provision": "691(1)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 691(1)(a) both confer a right of appeal to the SCC on any question of law on which a court of appeal judge dissents.",
+        "frenchAnchor": "La personne déclarée coupable d’un acte criminel et dont la condamnation est confirmée par la cour d’appel peut interjeter appel à la Cour suprême du Canada : a) sur toute question de droit au sujet de laquelle un juge de la cour d’appel est dissident;"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive appeal right ('may appeal' / 'peut interjeter appel').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches the chapeau subject convicted of an indictable offence whose conviction is affirmed by the court of appeal.", "anchor": "A person who is convicted of an indictable offence and whose conviction is affirmed by the court of appeal", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the right of appeal to the SCC on a question of law on which a court of appeal judge dissents.", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Records only the chapeau prerequisites ('convicted of an indictable offence and the conviction was affirmed by the court of appeal') while omitting the paragraph (a) prerequisites that the ground raises a question of law and a judge of the court of appeal dissents on it, unlike sibling CC-691-1-B (Error Pattern 32).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 691(1)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 691(1)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 691(1)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A ('court of appeal') and CC-2-PERSON ('person').", "anchor": "A person who is convicted of an indictable offence and whose conviction is affirmed by the court of appeal", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-691-1-B",
+      "provision": "691(1)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 691(1)(b) agree on appeal with leave of the SCC on any question of law.",
+        "frenchAnchor": "b) sur toute question de droit, si l’autorisation d’appel est accordée par la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Permissive appeal route ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches the s. 691(1) chapeau subject.", "anchor": "A person who is convicted of an indictable offence and whose conviction is affirmed by the court of appeal", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states appeal on a question of law if the Supreme Court of Canada grants leave.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Captures conviction of an indictable offence, affirmation by the court of appeal, question of law, and grant of leave by the SCC.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 691(1)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 691(1)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 691(1)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A and CC-2-PERSON.", "anchor": "A person who is convicted of an indictable offence and whose conviction is affirmed by the court of appeal", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-691-2-A",
+      "provision": "691(2)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 691(2)(a) agree on all elements including the NCRMD acquittal carve-out and dissent on a question of law.",
+        "frenchAnchor": "La personne qui est acquittée de l’accusation d’un acte criminel — sauf dans le cas d’un verdict de non-responsabilité criminelle pour cause de troubles mentaux — et dont l’acquittement est annulé par la cour d’appel peut interjeter appel devant la Cour Suprême du Canada : a) sur toute question de droit au sujet de laquelle un juge de la cour d’appel est dissident;"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive right of appeal ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Identifies the acquitted person whose acquittal is set aside (with the NCRMD carve-out and court of appeal qualifier in conditions).", "anchor": "A person who is acquitted of an indictable offence other than by reason of a verdict of not criminally responsible on account of mental disorder and whose acquittal is set aside by the court of appeal", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the s. 691(2)(a) dissent appeal route for the actor.", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Records the NCRMD carve-out and court-of-appeal set-aside, but omits both paragraph (a) conditions ('question of law' and 'a judge of the court of appeal dissents') as well as 'acquitted of an indictable offence' from conditions, unlike CC-691-1-B and CC-691-2-C (Error Pattern 32).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 691(2)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 691(2)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "The NCRMD carve-out is an internal class exclusion carried in conditions rather than an override edge targeting another provision.", "anchor": "other than by reason of a verdict of not criminally responsible on account of mental disorder", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A, CC-2-PERSON, and CC-2-MENTAL-DISORDER.", "anchor": "A person who is acquitted of an indictable offence other than by reason of a verdict of not criminally responsible on account of mental disorder and whose acquittal is set aside by the court of appeal", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-691-2-B",
+      "provision": "691(2)(b)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN specifies 'enters a verdict of guilty against the person' whereas FR writes 'a consigné un verdict de culpabilité' without repeating 'contre la personne'; shared meaning is a guilty verdict entered against the acquitted person.",
+        "frenchAnchor": "b) sur toute question de droit, si la cour d’appel a consigné un verdict de culpabilité;"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive appeal right ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Identifies the person acquitted of an indictable offence whose acquittal is set aside.", "anchor": "A person who is acquitted of an indictable offence", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states appeal on a question of law if the Court of Appeal enters a verdict of guilty against the person.", "anchor": "on any question of law, if the Court of Appeal enters a verdict of guilty against the person", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Includes the NCRMD carve-out, set-aside, and guilty-verdict entry, but omits the limiting prerequisite 'on any question of law' ('sur toute question de droit') and 'acquitted of an indictable offence' from conditions (unlike CC-691-2-C), and fuses the two conjunctive events into 'set it aside by entering a verdict of guilty' (Error Pattern 32).", "anchor": "on any question of law, if the Court of Appeal enters a verdict of guilty against the person", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 691(2)(b).", "anchor": "on any question of law, if the Court of Appeal enters a verdict of guilty against the person", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 691(2)(b).", "anchor": "on any question of law, if the Court of Appeal enters a verdict of guilty against the person", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override edge required for the internal NCRMD carve-out.", "anchor": "other than by reason of a verdict of not criminally responsible on account of mental disorder", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A, CC-2-PERSON, and CC-2-MENTAL-DISORDER.", "anchor": "by the court of appeal", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-691-2-C",
+      "provision": "691(2)(c)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 691(2)(c) agree on leave to appeal on any question of law.",
+        "frenchAnchor": "c) sur toute question de droit, si l’autorisation d’appel est accordée par la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive appeal route ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Identifies the person acquitted of an indictable offence whose acquittal is set aside.", "anchor": "A person who is acquitted of an indictable offence", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states appeal on a question of law if the SCC grants leave.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "conditions": { "verdict": "contestable", "reason": "Captures the NCRMD carve-out, court of appeal set-aside, question of law, and SCC leave, but omits 'the person was acquitted of an indictable offence' from conditions (leaving 'The acquittal' unanchored in conditions, unlike CC-691-1-B which repeats 'The person was convicted of an indictable offence' in conditions).", "anchor": "A person who is acquitted of an indictable offence other than by reason of a verdict of not criminally responsible on account of mental disorder and whose acquittal is set aside by the court of appeal", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 691(2)(c).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 691(2)(c).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override edge required.", "anchor": "other than by reason of a verdict of not criminally responsible on account of mental disorder", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A, CC-2-PERSON, and CC-2-MENTAL-DISORDER.", "anchor": "other than by reason of a verdict of not criminally responsible on account of mental disorder", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-692-1",
+      "provision": "692(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 692(1)(a)-(b) match in all conditions and references to subparagraph 686(4)(b)(ii).",
+        "frenchAnchor": "Une personne qui a été déclarée non responsable criminellement pour cause de troubles mentaux, et selon le cas : a) dont le verdict est confirmé par la cour d’appel pour ce motif, b) contre laquelle un verdict de culpabilité est consigné par la cour d’appel en vertu du sous-alinéa 686(4)b)(ii), peut interjeter appel devant la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive appeal right ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'A person who has been found not criminally responsible on account of mental disorder'.", "anchor": "A person who has been found not criminally responsible on account of mental disorder", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states both alternative conditions (affirmation on that ground, or guilty verdict entered under s. 686(4)(b)(ii)).", "anchor": "whose verdict is affirmed on that ground by the court of appeal, or (b) against whom a verdict of guilty is entered by the court of appeal under subparagraph 686(4)(b)(ii)", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Accurately records the NCRMD verdict and the disjunctive court of appeal dispositions.", "anchor": "whose verdict is affirmed on that ground by the court of appeal", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 692(1).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 692(1).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 692(1) (grounds are specified separately in s. 692(3)).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A, CC-2-PERSON, and CC-2-MENTAL-DISORDER.", "anchor": "A person who has been found not criminally responsible on account of mental disorder", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-692-2",
+      "provision": "692(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 692(2) agree on every element.",
+        "frenchAnchor": "Une personne qui est trouvée inapte à subir son procès et à l’égard de laquelle ce verdict est confirmé par la cour d’appel peut interjeter appel devant la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers a permissive appeal right ('may appeal').", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'A person who is found unfit to stand trial'.", "anchor": "A person who is found unfit to stand trial", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states appeal where the court of appeal affirms the unfit-to-stand-trial verdict.", "anchor": "and against whom that verdict is affirmed by the court of appeal may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Accurately records the unfit-to-stand-trial finding and affirmation by the court of appeal.", "anchor": "A person who is found unfit to stand trial and against whom that verdict is affirmed by the court of appeal", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 692(2).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 692(2).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 692(2).", "anchor": "may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A, CC-2-PERSON, and CC-2-UNFIT-TO-STAND-TRIAL.", "anchor": "A person who is found unfit to stand trial and against whom that verdict is affirmed by the court of appeal", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-692-3-A",
+      "provision": "692(3)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 692(3)(a) agree on restricting appeals under (1) or (2) to questions of law with court of appeal dissent.",
+        "frenchAnchor": "Un appel interjeté en vertu du paragraphe (1) ou (2) peut porter : a) sur toute question de droit au sujet de laquelle un juge de la cour d’appel est dissident;"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Permissive grounds rule ('may be').", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Properly identifies 'a person appealing under subsection 692(1) or (2)'.", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the s. 692(3)(a) ground.", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Records only 'The appeal is under subsection 692(1) or (2)' while omitting 'question of law' and 'a judge of the court of appeal dissents', unlike sibling CC-692-3-B (Error Pattern 32).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 692(3)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 692(3)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "Specifies permitted grounds for s. 692(1)/(2) appeals rather than an override.", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-673-1-A ('court of appeal') and CC-2-PERSON (matching 'person appealing' from s. 692(1)/(2) in actor).", "anchor": "judge of the court of appeal dissents", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-692-3-B",
+      "provision": "692(3)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 692(3)(b) agree.",
+        "frenchAnchor": "b) sur toute question de droit, si l’autorisation d’appel est accordée par la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Permissive grounds rule ('may be').", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Identifies the person appealing under s. 692(1) or (2).", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states appeal on a question of law if the SCC grants leave.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records appeal under s. 692(1) or (2), question of law, and SCC leave.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 692(3)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 692(3)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 692(3)(b).", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Links CC-673-1-A (via s. 692(3) scope) and CC-2-PERSON (matching 'person' in actor).", "anchor": "An appeal under subsection (1) or (2) may be", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-693-1-A",
+      "provision": "693(1)(a)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 693(1)(a) agree on Attorney General appeal triggers (setting aside conviction under s. 675 or dismissing a Crown appeal under s. 676(1)(a)-(c) or s. 676(3)) and dissent on a question of law.",
+        "frenchAnchor": "Lorsqu’un jugement d’une cour d’appel annule une déclaration de culpabilité par suite d’un appel interjeté aux termes de l’article 675 ou rejette un appel interjeté aux termes de l’alinéa 676(1)a), b) ou c) ou du paragraphe 676(3), le procureur général peut interjeter appel devant la Cour suprême du Canada : a) sur toute question de droit au sujet de laquelle un juge de la cour d’appel est dissident;"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers permissive appeal right on the Attorney General ('may appeal').", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'the Attorney General' / 'le procureur général'.", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "statement": { "verdict": "wrong", "reason": "Misstates the second statutory limb as 'or dismisses a qualifying appeal by the accused': s. 693(1) contains no 'by the accused' modifier, and in C-46.xml s. 676(1)(a)-(c) and s. 676(3) are exclusively appeals by the Attorney General (Crown), not by the accused.", "anchor": "or dismisses an appeal taken pursuant to paragraph 676(1)(a), (b) or (c) or subsection 676(3)", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Omits 'question of law' and 'a judge of the court of appeal dissents' from conditions, unlike sibling CC-693-1-B (Error Pattern 32).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 693(1)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 693(1)(a).", "anchor": "on any question of law on which a judge of the court of appeal dissents", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 693(1)(a).", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "defLinks": { "verdict": "wrong", "reason": "Carries surplus defLink CC-2-PERSON ('every one, person, owner'): none of 'every one', 'person', 'owner' (or FR 'quiconque', 'individu', 'personne', 'propriétaire') appears anywhere in s. 693(1) (Error Pattern 19). CC-2-AG and CC-673-1-A are valid.", "anchor": "Where a judgment of a court of appeal sets aside a conviction pursuant to an appeal taken under section 675 or dismisses an appeal taken pursuant to paragraph 676(1)(a), (b) or (c) or subsection 676(3), the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-693-1-B",
+      "provision": "693(1)(b)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 693(1)(b) agree on all elements.",
+        "frenchAnchor": "b) sur toute question de droit, si l’autorisation d’appel est accordée par la Cour suprême du Canada."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers permissive appeal right on the Attorney General ('may appeal').", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'the Attorney General'.", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "statement": { "verdict": "wrong", "reason": "Same party inversion as CC-693-1-A: states 'or dismisses a qualifying appeal by the accused', whereas appeals under paragraph 676(1)(a), (b) or (c) or subsection 676(3) are appeals by the Attorney General, not by the accused.", "anchor": "or dismisses an appeal taken pursuant to paragraph 676(1)(a), (b) or (c) or subsection 676(3)", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records the s. 675 / s. 676(1)(a)-(c) / s. 676(3) prerequisites, question of law, and grant of SCC leave.", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 693(1)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 693(1)(b).", "anchor": "on any question of law, if leave to appeal is granted by the Supreme Court of Canada", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 693(1)(b).", "anchor": "the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" },
+        "defLinks": { "verdict": "wrong", "reason": "Carries surplus defLink CC-2-PERSON ('every one, person, owner'): none of those terms or their French equivalents appear in s. 693(1) (Error Pattern 19). CC-2-AG and CC-673-1-A are valid.", "anchor": "Where a judgment of a court of appeal sets aside a conviction pursuant to an appeal taken under section 675 or dismisses an appeal taken pursuant to paragraph 676(1)(a), (b) or (c) or subsection 676(3), the Attorney General may appeal to the Supreme Court of Canada", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-693-2",
+      "provision": "693(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN ('impose such terms as it sees fit') and FR ('imposer les conditions qu’elle estime appropriées') align.",
+        "frenchAnchor": "Lorsque l’autorisation d’appel est accordée aux termes de l’alinéa (1)b), la Cour suprême du Canada peut imposer les conditions qu’elle estime appropriées."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Discretionary judicial power ('may impose such terms as it sees fit').", "anchor": "the Supreme Court of Canada may impose such terms as it sees fit", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'the Supreme Court of Canada'.", "anchor": "the Supreme Court of Canada may impose such terms as it sees fit", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the discretionary power to impose appropriate terms when leave is granted under s. 693(1)(b).", "anchor": "Where leave to appeal is granted under paragraph (1)(b), the Supreme Court of Canada may impose such terms as it sees fit.", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records the prerequisite that leave to appeal was granted under paragraph 693(1)(b).", "anchor": "Where leave to appeal is granted under paragraph (1)(b)", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 693(2).", "anchor": "the Supreme Court of Canada may impose such terms as it sees fit", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 693(2).", "anchor": "the Supreme Court of Canada may impose such terms as it sees fit", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 693(2).", "anchor": "Where leave to appeal is granted under paragraph (1)(b)", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Uses no encoded definitions from the slice.", "anchor": "the Supreme Court of Canada may impose such terms as it sees fit", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-694",
+      "provision": "694",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 694 agree on written notice of appeal served by the appellant on the respondent in accordance with the Supreme Court Act.",
+        "frenchAnchor": "Il n’est ouvert aucun appel à la Cour suprême du Canada à moins que l’appelant ne signifie à l’intimé un avis d’appel par écrit, conformément à la Loi sur la Cour suprême"
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Classified as applicationGate because 'No appeal lies ... unless' gates whether any SCC appeal under ss. 691-693 lies (though see overrides for edge tension with prohibition).", "anchor": "No appeal lies to the Supreme Court of Canada unless notice of appeal in writing is served by the appellant on the respondent in accordance with the Supreme Court Act", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'by the appellant' ('l’appelant').", "anchor": "served by the appellant on the respondent", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the written notice requirement and marks the incorporated Supreme Court Act procedure as outside the slice per docs/rule-shape.md.", "anchor": "No appeal lies to the Supreme Court of Canada unless notice of appeal in writing is served by the appellant on the respondent in accordance with the Supreme Court Act", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records written notice served by appellant on respondent in accordance with the Supreme Court Act.", "anchor": "unless notice of appeal in writing is served by the appellant on the respondent in accordance with the Supreme Court Act", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 694.", "anchor": "No appeal lies to the Supreme Court of Canada unless notice of appeal in writing is served by the appellant on the respondent in accordance with the Supreme Court Act", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 694.", "anchor": "No appeal lies to the Supreme Court of Canada unless notice of appeal in writing is served by the appellant on the respondent in accordance with the Supreme Court Act", "anchorLang": "en" },
+        "overrides": { "verdict": "contestable", "reason": "Encoded as applicationGate with overrides = [], leaving the gate disconnected from the encoded SCC appeal rules ss. 691-693; however, s. 694 names no specific section numbers ('No appeal lies ... unless'), making overrides = [] (or kind = prohibition) defensible against Error Patterns 36 and 101.", "anchor": "No appeal lies to the Supreme Court of Canada unless", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "No encoded definition from the slice is used ('appellant' and 'respondent' are unencoded procedural terms).", "anchor": "served by the appellant on the respondent", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-695-1",
+      "provision": "695(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 695(1) agree on both judicial powers on an appeal under Part XXI.",
+        "frenchAnchor": "La Cour suprême du Canada peut, sur un appel aux termes de la présente partie, rendre toute ordonnance que la cour d’appel aurait pu rendre et peut établir toute règle ou rendre toute ordonnance nécessaire pour donner effet à son jugement."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Discretionary judicial powers ('may ... make any order ... and may make any rule or order').", "anchor": "The Supreme Court of Canada may, on an appeal under this Part, make any order that the court of appeal might have made and may make any rule or order that is necessary to give effect to its judgment.", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'The Supreme Court of Canada'.", "anchor": "The Supreme Court of Canada may, on an appeal under this Part", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states both order-making powers on a Part XXI appeal.", "anchor": "make any order that the court of appeal might have made and may make any rule or order that is necessary to give effect to its judgment", "anchorLang": "en" },
+        "conditions": { "verdict": "missing", "reason": "Leaves conditions = [], omitting the statutory trigger 'on an appeal under this Part' ('sur un appel aux termes de la présente partie') as well as the extent/necessity limits ('that the court of appeal might have made', 'necessary to give effect to its judgment') (Error Patterns 30, 32).", "anchor": "on an appeal under this Part", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 695(1).", "anchor": "The Supreme Court of Canada may, on an appeal under this Part", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 695(1).", "anchor": "The Supreme Court of Canada may, on an appeal under this Part", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 695(1).", "anchor": "The Supreme Court of Canada may, on an appeal under this Part", "anchorLang": "en" },
+        "defLinks": { "verdict": "wrong", "reason": "Carries surplus defLink CC-2-PERSON ('every one, person, owner'): none of those terms or their French equivalents appear in s. 695(1) (Error Pattern 19). CC-673-1-A ('court of appeal') is valid.", "anchor": "The Supreme Court of Canada may, on an appeal under this Part, make any order that the court of appeal might have made and may make any rule or order that is necessary to give effect to its judgment.", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-695-2",
+      "provision": "695(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 695(2) agree on the subject-to-695(3) qualifier, prosecutor's consent, judge/provincial-court-judge election, deeming as a s. 561(5) re-election, and mutatis mutandis application of ss. 561(5)-(7).",
+        "frenchAnchor": "Sous réserve du paragraphe (3), si la Cour suprême du Canada ordonne qu’un nouveau procès soit tenu devant juge et jury, l’accusé peut néanmoins, avec le consentement du poursuivant, choisir d’être jugé par un juge sans jury ou un juge de la cour provinciale. Son choix est réputé être un nouveau choix au sens du paragraphe 561(5), les paragraphes 561(5) à (7) s’appliquant avec les adaptations nécessaires."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Operative norm is the accused's permissive election ('may ... elect'), with the statutory deeming edge recorded in overrides.", "anchor": "the accused may, with the consent of the prosecutor, elect to have the trial heard before a judge without a jury or a provincial court judge", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'the accused' where a new trial is ordered by the SCC.", "anchor": "if a new trial ordered by the Supreme Court of Canada is to be held before a court composed of a judge and jury, the accused may", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately captures the subjectTo qualifier, election options, prosecutor consent, s. 561(5) re-election deeming, and application of ss. 561(5)-(7) with required modifications.", "anchor": "The election is deemed to be a re-election within the meaning of subsection 561(5) and subsections 561(5) to (7) apply to it with any modifications that the circumstances require.", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records SCC-ordered new trial before judge and jury, non-application of s. 695(3) (Nunavut), and prosecutor consent.", "anchor": "Subject to subsection (3), if a new trial ordered by the Supreme Court of Canada is to be held before a court composed of a judge and jury, the accused may, with the consent of the prosecutor", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 695(2).", "anchor": "Subject to subsection (3)", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 695(2).", "anchor": "Subject to subsection (3)", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "Accurately encodes both 'Subject to subsection (3)' (targetEncoded: true -> 695(3)) and the s. 561(5) deeming edge (targetEncoded: false).", "anchor": "Subject to subsection (3)", "anchorLang": "en" },
+        "defLinks": { "verdict": "wrong", "reason": "Carries surplus defLink CC-673-1-A ('court of appeal'): 'court of appeal' ('cour d’appel') does not appear anywhere in s. 695(2) EN or FR (subsection bleed from s. 695(1); Error Pattern 19). CC-2-PROSECUTOR and CC-2-PROVINCIAL-COURT-JUDGE are valid.", "anchor": "if a new trial ordered by the Supreme Court of Canada is to be held before a court composed of a judge and jury, the accused may, with the consent of the prosecutor, elect to have the trial heard before a judge without a jury or a provincial court judge", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-695-3",
+      "provision": "695(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR s. 695(3) agree on Nunavut new-trial election without a provincial-court-judge option, s. 561.1(6) re-election deeming, and application of ss. 561.1(6)-(9).",
+        "frenchAnchor": "Si la Cour suprême du Canada ordonne qu’un nouveau procès soit tenu devant juge et jury au Nunavut, l’accusé peut néanmoins, avec le consentement du poursuivant, choisir d’être jugé par un juge sans jury. Son choix est réputé être un nouveau choix au sens du paragraphe 561.1(6), les paragraphes 561.1(6) à (9) s’appliquant avec les adaptations nécessaires."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Operative norm is the accused's permissive election ('may ... elect') in Nunavut, with the deeming edge recorded in overrides.", "anchor": "the accused may, with the consent of the prosecutor, elect to have the trial heard before a judge without a jury", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches the accused facing a new trial in Nunavut ordered by the SCC.", "anchor": "If a new trial ordered by the Supreme Court of Canada is to be held before a court composed of a judge and jury in Nunavut, the accused may", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states the Nunavut election (judge without a jury only), prosecutor consent, s. 561.1(6) deeming, and application of ss. 561.1(6)-(9) with required modifications.", "anchor": "The election is deemed to be a re-election within the meaning of subsection 561.1(6) and subsections 561.1(6) to (9) apply to it with any modifications that the circumstances require.", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records SCC-ordered new trial in Nunavut before judge and jury and prosecutor consent.", "anchor": "If a new trial ordered by the Supreme Court of Canada is to be held before a court composed of a judge and jury in Nunavut, the accused may, with the consent of the prosecutor", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 695(3).", "anchor": "in Nunavut", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 695(3).", "anchor": "in Nunavut", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "Accurately records the s. 561.1(6) deeming edge (targetEncoded: false).", "anchor": "The election is deemed to be a re-election within the meaning of subsection 561.1(6)", "anchorLang": "en" },
+        "defLinks": { "verdict": "ok", "reason": "Properly links CC-2-PROSECUTOR only.", "anchor": "with the consent of the prosecutor", "anchorLang": "en" }
+      }
+    },
+    {
+      "rule": "CC-696",
+      "provision": "696",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN ('instituted at the instance of the Government of Canada and conducted by or on behalf of that Government') and FR ('intentées sur l’instance du gouvernement du Canada et dirigées par ou pour ce gouvernement') agree.",
+        "frenchAnchor": "Le procureur général du Canada a les mêmes droits d’appel dans les procédures intentées sur l’instance du gouvernement du Canada et dirigées par ou pour ce gouvernement, que ceux que possède le procureur général d’une province aux termes de la présente partie."
+      },
+      "fields": {
+        "kind": { "verdict": "ok", "reason": "Confers permissive/statutory rights of appeal ('has the same rights of appeal').", "anchor": "The Attorney General of Canada has the same rights of appeal", "anchorLang": "en" },
+        "actor": { "verdict": "ok", "reason": "Matches 'The Attorney General of Canada'.", "anchor": "The Attorney General of Canada has the same rights of appeal", "anchorLang": "en" },
+        "statement": { "verdict": "ok", "reason": "Accurately states equal Part XXI appeal rights for the Attorney General of Canada in federal-instance/federal-conducted proceedings.", "anchor": "in proceedings instituted at the instance of the Government of Canada and conducted by or on behalf of that Government as the Attorney General of a province has under this Part", "anchorLang": "en" },
+        "conditions": { "verdict": "ok", "reason": "Records both conjunctive conditions (instituted at the instance of and conducted by or on behalf of the Government of Canada).", "anchor": "in proceedings instituted at the instance of the Government of Canada and conducted by or on behalf of that Government", "anchorLang": "en" },
+        "amounts": { "verdict": "ok", "reason": "No numeric amounts in s. 696.", "anchor": "The Attorney General of Canada has the same rights of appeal", "anchorLang": "en" },
+        "formula": { "verdict": "ok", "reason": "No computation formula in s. 696.", "anchor": "The Attorney General of Canada has the same rights of appeal", "anchorLang": "en" },
+        "overrides": { "verdict": "ok", "reason": "No override or deeming clause in s. 696.", "anchor": "as the Attorney General of a province has under this Part", "anchorLang": "en" },
+        "defLinks": { "verdict": "wrong", "reason": "Carries surplus defLink CC-673-1-A ('court of appeal'): 'court of appeal' ('cour d’appel') does not appear anywhere in s. 696 EN or FR (Error Pattern 19). CC-2-AG is valid.", "anchor": "The Attorney General of Canada has the same rights of appeal in proceedings instituted at the instance of the Government of Canada and conducted by or on behalf of that Government as the Attorney General of a province has under this Part.", "anchorLang": "en" }
+      }
+    }
+  ],
+  "gapCalls": [
+    {
+      "whatIsMissing": "Criminal Code ss. 694.1 (Legal assistance for accused) and 694.2 (Right of appellant to attend)",
+      "whereItLives": "Criminal Code (C-46), Part XXI, under heading 'Appeals to the Supreme Court of Canada', between s. 694 and s. 695",
+      "whichRuleFieldsItLimits": "Block scope completeness for 'Part XXI, ss. 691 to 696 (appeals to the Supreme Court of Canada)'"
+    },
+    {
+      "whatIsMissing": "Supreme Court Act procedure governing written notice of appeal and leave applications",
+      "whereItLives": "Supreme Court Act (R.S.C., 1985, c. S-26)",
+      "whichRuleFieldsItLimits": "CC-694 (statement, conditions), and leave-to-appeal conditions in CC-691-1-B, CC-691-2-C, CC-692-3-B, CC-693-1-B"
+    },
+    {
+      "whatIsMissing": "Cross-referenced Criminal Code provisions outside this slice: ss. 561(5)-(7), 561.1(6)-(9) (note s. 561.1(7) is repealed [2002, c. 13, s. 38]), 675, 676(1)(a)-(c), 676(3), and 686(4)(b)(ii)",
+      "whereItLives": "Criminal Code (C-46), Parts XIX and XXI (other blocks/slices)",
+      "whichRuleFieldsItLimits": "CC-692-1 (statement, conditions), CC-693-1-A/B (statement, conditions), CC-695-2 (statement, overrides), CC-695-3 (statement, overrides)"
+    },
+    {
+      "whatIsMissing": "Unencoded s. 2 / s. 673 defined terms referenced in text ('counsel', 'indictment', 'justice'/'justices of the peace', 'municipality', 'Act') and Interpretation Act s. 35(1) territorial inclusion for 'province'",
+      "whereItLives": "Criminal Code (C-46) ss. 2, 673; Interpretation Act (I-21) s. 35(1)",
+      "whichRuleFieldsItLimits": "CC-2-COURT-OF-APPEAL, CC-2-ORGANIZATION, CC-2-PROSECUTOR, CC-2-PROVINCIAL-COURT-JUDGE, CC-2-UNFIT-TO-STAND-TRIAL, CC-673-1-A (defLinks)"
+    },
+    {
+      "whatIsMissing": "Case-law meaning of 'disease of the mind', 'question of law', 'dissents', and application standards for leave, unfitness, and NCRMD",
+      "whereItLives": "Canadian criminal appellate jurisprudence (outside statutory XML)",
+      "whichRuleFieldsItLimits": "CC-2-MENTAL-DISORDER, CC-2-UNFIT-TO-STAND-TRIAL, and question-of-law / dissent / leave rules in ss. 691-693"
+    }
+  ],
+  "escalations": [
+    {
+      "rule": "CC-2-UNFIT-TO-STAND-TRIAL",
+      "field": "statement",
+      "question": "Does compressing 'at any stage of the proceedings before a verdict is rendered' ('à toute étape des procédures, avant que le verdict ne soit rendu') to 'before verdict' in statement materially narrow or obscure the statutory timing scope?",
+      "readingA": "Material omission (contestable/wrong under Pattern 89): both EN and FR expressly state 'at any stage of the proceedings' / 'à toute étape des procédures' before 'before a verdict is rendered', confirming that fitness is evaluated at any pre-verdict stage (preliminary inquiry, pre-trial motions, or trial), and FR also explicitly names 'de l’accusé'.",
+      "readingB": "Benign prose compression (ok): 'before verdict' covers the pre-verdict period, the actor context ('conduct a defence ... or instruct counsel to do so') implies the accused, and the full verbatim quote in quote preserves the exact words.",
+      "whatTurnsOnIt": "Whether CC-2-UNFIT-TO-STAND-TRIAL statement must be revised to restore 'at any stage of the proceedings' and 'of the accused'."
+    },
+    {
+      "rule": "CC-694",
+      "field": "overrides",
+      "question": "Must CC-694 (encoded as kind 'applicationGate') carry explicit override edges targeting the gated SCC appeal rules (691(1)(a) through 693(1)(b)), or is overrides = [] acceptable because s. 694 names no specific section numbers?",
+      "readingA": "Missing gate edges (under docs/rule-shape.md): an applicationGate fixes when another rule applies and normally connects to the gated provisions in the slice; here s. 694 bars all appeals under ss. 691-693 unless written notice is served.",
+      "readingB": "Acceptable overrides = [] (or kind 'prohibition'): Error Patterns 36 and 101 target gates that expressly cite another provision by number, whereas s. 694 states a general statutory bar ('No appeal lies to the Supreme Court of Canada unless...') without citing ss. 691-693.",
+      "whatTurnsOnIt": "Whether CC-694 requires adding exception/subjectTo edges to ss. 691-693 or reclassifying kind from applicationGate to prohibition."
+    }
+  ],
+  "guidanceNotes": []
+}

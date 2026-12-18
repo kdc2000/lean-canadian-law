@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-750-1-gate-v1",
+  "provision": "Criminal Code 750(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:750(1)",
+      "language": "en",
+      "text": "(1)Where a person is convicted of an indictable offence for which the person is sentenced to imprisonment for two years or more and holds, at the time that person is convicted, an office under the Crown or other public employment, the office or employment forthwith becomes vacant.",
+      "sha256": "e3e9625ad467d5ffc7466c1238c936cc4dabe904bfa3306a0e7d4d7019a72fa4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:750(1)",
+      "language": "fr",
+      "text": "(1)Tout emploi public, notamment une fonction relevant de la Couronne, devient vacant dès que son titulaire a été déclaré coupable d’un acte criminel et condamné en conséquence à un emprisonnement de deux ans ou plus.",
+      "sha256": "ff99889817fcabd60a9445960e7d308413bfc2f592d44fe34340953bb8f49d3e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Crown office or other public employment held at conviction becomes vacant immediately if its holder is convicted of an indictable offence and sentenced for it to imprisonment for two years or longer.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 750(1) (CC-750-1). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person holds a Crown office or other public employment at conviction.",
+    "p2 = The person is convicted of an indictable offence and sentenced for it to imprisonment for at least two years."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

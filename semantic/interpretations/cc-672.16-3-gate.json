@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.16-3-gate-v1",
+  "provision": "Criminal Code 672.16(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(3)",
+      "language": "en",
+      "text": "Presumption of custody in certain circumstances(3)An assessment order made in respect of an accused who is detained under subsection 515(6) or 522(2) shall order that the accused be detained in custody under the same circumstances referred to in that subsection, unless the accused shows that custody is not justified under the terms of that subsection.",
+      "sha256": "3c18b137167e59e4dc077e9b65b9f644b8d71049e2b37ae066866927ca29fe3d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(3)",
+      "language": "fr",
+      "text": "Détention obligatoire(3)L’accusé doit être détenu en conformité avec une ordonnance d’évaluation dans les cas et sous réserve des conditions énumérés aux paragraphes 515(6) ou 522(2), sauf s’il démontre que sa détention n’est pas justifiée aux termes de celui de ces paragraphes qui s’applique.",
+      "sha256": "971a90444fdbf2077bbcc8722060ed139ddcbb4145df5d9f7600bfe4f8f9ab71"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For an accused already detained under subsection 515(6) or 522(2), require custody under the same applicable circumstances unless the accused shows that custody is unjustified under that subsection. English expressly identifies the accused as already detained under the cited subsection. French describes detention under the circumstances and conditions of the applicable subsection. Cases in which the French words could apply without existing detention are reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.16(3) (CC-672.16-3). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is already detained under subsection 515(6) or 522(2) in the shared covered case.",
+    "p2 = The accused has not shown custody to be unjustified under the applicable subsection."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: For an accused already detained under subsection 515(6) or 522(2), require custody under the same applicable circumstances unless the accused shows that custody is unjustified under that subsection. English expressly identifies the accused as already detained under the cited subsection. French describes detention under the circumstances and conditions of the applicable subsection. Cases in which the French words could apply without existing detention are reserved."
+  ],
+  "authorities": []
+}

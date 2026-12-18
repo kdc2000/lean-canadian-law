@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-789-2-gate-v1",
+  "provision": "Criminal Code 789(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:789(2)",
+      "language": "en",
+      "text": "No reference to previous convictions(2)No information in respect of an offence for which, by reason of previous convictions, a greater punishment may be imposed shall contain any reference to previous convictions.",
+      "sha256": "e2c38a5f4c77096c57196e75c658d7e19cd21e23e06c74c0948206a5b1a127f0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:789(2)",
+      "language": "fr",
+      "text": "Aucune mention des condamnations antérieures(2)Aucune dénonciation à l’égard d’une infraction pour laquelle, en raison de condamnations antérieures, il peut être imposé une plus forte peine, ne peut contenir une mention de condamnations antérieures.",
+      "sha256": "eb99ba6dc71f603fc21b9cff344af209dc2cf68a9d30b44315a19a5ea1255ba6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An information for an offence for which a greater punishment may be imposed by reason of previous convictions must not refer to previous convictions.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 789(2) (CC-789-2). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is governed by Part XXVII.",
+    "p2 = A greater punishment for the offence may be imposed by reason of previous convictions."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

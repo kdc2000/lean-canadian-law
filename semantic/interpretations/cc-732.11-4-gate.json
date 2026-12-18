@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-732.11-4-gate-v1",
+  "provision": "Criminal Code 732.11(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732.11(4)",
+      "language": "en",
+      "text": "Offence(4)Every person who contravenes subsection (1) or (2) is guilty of an offence punishable on summary conviction.",
+      "sha256": "b5c709a5a4e525d00f50a6fa3e2d4471dd382a9fe2d64ea6d6e51daff71972d1"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732.11(4)",
+      "language": "fr",
+      "text": "Infraction(4)Quiconque contrevient aux paragraphes (1) ou (2) est coupable d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "f198b98f903b2937cc355b66f712491fa728edaba96b6ca8d02b65786b4ff28f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Contravention of either subsection (1) or subsection (2) is an offence punishable on summary conviction, with the general summary penalty rule in s. 787(1) as an external dependency.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 732.11(4) (CC-732.11-4). Declared findings for penalty before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person contravenes s. 732.11(1) or (2)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

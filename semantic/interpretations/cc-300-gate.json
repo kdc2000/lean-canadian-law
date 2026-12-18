@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-300-gate-v1",
+  "provision": "Criminal Code 300",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:300",
+      "language": "en",
+      "text": "Punishment of libel known to be false300Every person who publishes a defamatory libel that they know is false is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than five years; or(b)an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 3002019, c. 25, s. 118",
+      "sha256": "059b26b5d335391a790648ce27a64b0583fabb89c5823e52820a9380a43f6572"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:300",
+      "language": "fr",
+      "text": "Libelle délibérément faux300Quiconque publie un libelle diffamatoire qu’il sait être faux est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 3002019, ch. 25, art. 118",
+      "sha256": "b2962f7e87383b94bb8f1b0102ea38288664c0223fd33b60ccef4e7db1571b33"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who publishes a defamatory libel that they know is false is guilty of an indictable offence and liable to imprisonment for not more than five years, or of an offence punishable on summary conviction. Gap: the knowledge element lives in case law. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesDefamatoryLibel&knowsLibelIsFalse",
+    "scope": "Criminal Code 300 (CC-300). Typed condition before overrides. Test: publishesDefamatoryLibel&knowsLibelIsFalse."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

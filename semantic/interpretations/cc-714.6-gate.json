@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-714.6-gate-v1",
+  "provision": "Criminal Code 714.6",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:714.6",
+      "language": "en",
+      "text": "Other laws about witnesses to apply714.6When a witness who is outside Canada gives evidence under section 714.2 or 714.3, the evidence is deemed to be given in Canada, and given under oath or affirmation in accordance with Canadian law, for the purposes of the laws relating to evidence, procedure, perjury and contempt of court.1999, c. 18, s. 952019, c. 25, s. 290",
+      "sha256": "6e16a41e251284063cd82be75e390732d5effc7bdcd9027f10ea040b192fca1d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:714.6",
+      "language": "fr",
+      "text": "Présomption714.6Le témoin qui dépose conformément aux articles 714.2 ou 714.3 à partir de l’étranger est réputé le faire au Canada — sous serment ou après avoir fait une affirmation solennelle conformément au droit canadien — pour l’application du droit relatif à la preuve, à la procédure, au parjure ou à l’outrage au tribunal.1999, ch. 18, art. 952019, ch. 25, art. 290",
+      "sha256": "cc04785fe9f88911bc77768765232774c08ac4abe3e5e1879f0d8792758965f8"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the laws relating to evidence, procedure, perjury and contempt of court, treat testimony of a witness outside Canada under section 714.2 or 714.3 as given in Canada under oath or affirmation in accordance with Canadian law.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 714.6 (CC-714.6). Declared findings for definition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The witness is physically outside Canada.",
+    "p2 = The witness gives evidence under section 714.2 or 714.3.",
+    "p3 = The deemings apply only for the laws relating to evidence, procedure, perjury and contempt of court."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

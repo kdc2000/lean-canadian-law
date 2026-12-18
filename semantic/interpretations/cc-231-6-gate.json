@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-6-gate-v1",
+  "provision": "Criminal Code 231(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(6)",
+      "language": "en",
+      "text": "Criminal harassment(6)Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the death is caused by that person while committing or attempting to commit an offence under section 264 (criminal harassment) with intent to cause the victim to believe that the victim’s physical or psychological safety, or the physical or psychological safety of anyone known to the victim, is threatened.",
+      "sha256": "db1b902f2f858b6c6b35407940ec737028f34322e4a1bec1969fdb753c743f5d"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(6)",
+      "language": "fr",
+      "text": "Harcèlement criminel(6)Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque celle-ci cause la mort en commettant ou en tentant de commettre une infraction prévue à l’article 264 (harcèlement criminel) avec l’intention de faire croire à la victime que sa sécurité physique ou psychologique ou celle d’une de ses connaissances est en danger.",
+      "sha256": "960a3a284c4cdcb7ae3ce37f150f89cff5ec3ec5a4339fc0785ee761f30663c6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Whether or not the murder is planned and deliberate, murder is first degree murder when the person causes the death while committing or attempting to commit criminal harassment under s. 264 with intent to cause the victim to believe that the victim's physical or psychological safety, or that of anyone known to the victim, is threatened. Relied on from pilot-cc: criminal harassment (CC-264-1). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isMurder&whileCommittingOrAttemptingS264CriminalHarassment&intentToCauseFearForVictimOrKnownPersonsSafety",
+    "scope": "Criminal Code 231(6) (CC-231-6). Typed condition before overrides. Test: isMurder&whileCommittingOrAttemptingS264CriminalHarassment&intentToCauseFearForVictimOrKnownPersonsSafety."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

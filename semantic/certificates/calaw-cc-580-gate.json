@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-580-gate",
+  "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate",
+  "module": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "4e30110fb174a429431a6993a5b7671d3a3b83c26d2363f0663851e408b22dfa",
+    "interpretation_sha256": "1a83137c47bb253e42c349d02489ba4edb9ef51e82ba85417fd5d557d1524bf7",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "464639ba2608743cd7128fb04a83c0c3e916ef2bd00ed058b71bc59842c2fbe8"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-580-gate",
+    "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate",
+    "theorem": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "fa80c88d525fea4a058e65e518fd5fdc4cbf7f807009d43cc4ca996ad7259dff",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings), (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x) ↔ (CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-580-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning",
+    "declaration": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:580",
+        "revision": "855cdfc",
+        "sha256": "97f32117bab176dbb076a29ba8625c43e70fbb4926de3ab289c644f35369d43e",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:580",
+        "revision": "855cdfc",
+        "sha256": "7296c63684ca9cd75ce374daa02548669110e517f31d23f0b528b204415e3ac3",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-580-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.Findings",
+      "proposition": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.reference x",
+      "target": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcJuryIndictmentPreferralMeaning.CC_580.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 580 (CC-580). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "envelope_id": "4bc48f53d2371ee031302b71c1d3f40a81275f6d8174c88cc1359ed2256f7052"
+}

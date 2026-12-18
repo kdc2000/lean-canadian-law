@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-715.22-gate",
+  "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate",
+  "module": "CaLaw.Semantics.CcRemoteAttendanceAMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "609e6667bc26f07f71f57e7cf244c0113c64cbd431891444eb4fc586031513ae",
+    "interpretation_sha256": "c2aafb4f32b67c6257cb2a71362713370dec60acda628a70e7b1a8d013d8510b",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c5718aae873fe6466774bfb307a26cdbd905ad9a7a29e8733d7e7f8dab3e8b59"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-715.22-gate",
+    "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate",
+    "theorem": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "576b06eecb5d91792f24ad56e95d125d895380e1219a9bfde9c427d1e4cd6a6c",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings), (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x) ↔ (CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-715.22-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcRemoteAttendanceAMeaning",
+    "declaration": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:715.22",
+        "revision": "855cdfc",
+        "sha256": "71ac2957a5fd46888780e5207dfcb2a4eff50ddc5dbb6d072c10a302db5c99a2",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:715.22",
+        "revision": "855cdfc",
+        "sha256": "19a8457741fabfe675d394e64a222ea5948ee2b68b8424672b7f7c2b01646197",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-715.22-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.Findings",
+      "proposition": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.reference x",
+      "target": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "appearanceProvision": "x.hasAppearanceProvision = true",
+      "remoteParticipation": "x.hasRemoteParticipation = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcRemoteAttendanceAMeaning.CC_715_22.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 715.22 (CC-715.22). Declared findings for definition before overrides. Test: appearanceProvision&remoteParticipation."
+  },
+  "envelope_id": "c224b26c8f08c88dc5d92631aa75c6b81c88824d27be0887de58580dd2fc6377"
+}

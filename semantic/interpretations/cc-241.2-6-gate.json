@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.2-6-gate-v1",
+  "provision": "Criminal Code 241.2(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(6)",
+      "language": "en",
+      "text": "Independence — medical practitioners and nurse practitioners(6)The medical practitioner or nurse practitioner providing medical assistance in dying and the medical practitioner or nurse practitioner who provides the opinion referred to in paragraph (3)(e) or (3.1)(e) are independent if they(a)are not a mentor to the other practitioner or responsible for supervising their work;(b)do not know or believe that they are a beneficiary under the will of the person making the request, or a recipient, in any other way, of a financial or other material benefit resulting from that person’s death, other than standard compensation for their services relating to the request; and(c)do not know or believe that they are connected to the other practitioner or to the person making the request in any other way that would affect their objectivity.",
+      "sha256": "0aceb4671a7e67b5f47ac18a397ef1668be3a8878108db6c5060f6b335e49a91"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(6)",
+      "language": "fr",
+      "text": "Indépendance des médecins et infirmiers praticiens(6)Pour être indépendant, ni le médecin ou l’infirmier praticien qui fournit l’aide médicale à mourir ni celui qui donne l’avis visé aux alinéas (3)e) ou (3.1)e) ne peut :a)conseiller l’autre dans le cadre d’une relation de mentorat ou être chargé de superviser son travail;b)savoir ou croire qu’il est bénéficiaire de la succession testamentaire de la personne qui fait la demande ou qu’il recevra autrement un avantage matériel, notamment pécuniaire, de la mort de celle-ci, autre que la compensation normale pour les services liés à la demande;c)savoir ou croire qu’il est lié à l’autre ou à la personne qui fait la demande de toute autre façon qui porterait atteinte à son objectivité.",
+      "sha256": "f5180de8ebf10c23931b4f967286ff72e2e1ca0e56ea78d3dd098e3813447678"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The practitioner providing medical assistance in dying and the practitioner giving the opinion under s. 241.2(3)(e) or (3.1)(e) are independent if they (a) are not a mentor to the other practitioner or responsible for supervising their work; (b) do not know or believe that they are a beneficiary under the requester's will, or a recipient in any other way of a financial or other material benefit resulting from the requester's death, other than standard compensation for their services relating to the request; and (c) do not know or believe that they are connected to the other practitioner or to the requester in any other way that would affect their objectivity. Gap: standard compensation and objectivity (no statutory definition). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "!practitionerIsMentorOrSupervisorOfOther&!practitionerKnowsOrBelievesNonStandardBenefitFromDeath&!practitionerConnectedAffectingObjectivity",
+    "scope": "Criminal Code 241.2(6) (CC-241.2-6). Typed condition before overrides. Test: !practitionerIsMentorOrSupervisorOfOther&!practitionerKnowsOrBelievesNonStandardBenefitFromDeath&!practitionerConnectedAffectingObjectivity."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

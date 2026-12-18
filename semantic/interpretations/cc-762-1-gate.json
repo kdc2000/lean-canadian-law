@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-762-1-gate-v1",
+  "provision": "Criminal Code 762(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:762(1)",
+      "language": "en",
+      "text": "(1)Applications for the forfeiture of an amount set out in an undertaking, release order or recognizance must be made to the courts designated in column II of the schedule of the respective provinces designated in column I of the schedule.",
+      "sha256": "6204a1a39afd360b355b4c103722bbd15ac6a4a74837a5f27a79ebdf7f899e41"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:762(1)",
+      "language": "fr",
+      "text": "(1)Les demandes portant confiscation de sommes prévues dans des promesses, ordonnances de mise en liberté ou engagements sont adressées aux tribunaux, désignés dans la colonne II de l’annexe, des provinces respectives indiquées à la colonne I de l’annexe.",
+      "sha256": "f27828f27e3b0377414e0d94088b24fa09e3d3a0b7ad06173aacaaee9796106d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Apply in the court designated in column II of the Part XXV schedule for the corresponding jurisdiction in column I, according to the applicable row.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 762(1) (CC-762-1). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The application seeks forfeiture of an amount set out in an undertaking, release order or recognizance."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

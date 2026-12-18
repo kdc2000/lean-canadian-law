@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-146-c-return-on-notice",
+  "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleEiBrCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2356d00e918f6c0fde0b67ff89490f7821636fbad389ea654a28d708c9bdd41a",
+    "interpretation_sha256": "a0fc19f9950c4ef845765881b93872fed4aa61417f5c32eb361737039d938034",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "7394c7c8b5a8963d4f686d8eafb31c5962b17d355904ee1e7875078ef0c5cb27"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-eia-146-c-return-on-notice",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.correct",
+    "expected_statement": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "878c720054854df525c31e4eb74c84673ab722479b0b00877536b514539e9333",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (caseFacts : CaLaw.Rules.EiBrCase), (CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts) ↔ (CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-146-c-return-on-notice",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Rules.evalRuleEiBrCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:146",
+        "revision": "855cdfc",
+        "sha256": "c8904ce24022bcd42bf61bfcfdf90fd110e18051075c09db7bc18630a6035bf1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:146",
+        "revision": "855cdfc",
+        "sha256": "0f8ae7bb234c45dce8ce257b1ae526bcd3f8b0d0f7370d6ec8d6b146e8b7ee67",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-146-returns-v1",
+    "reference_representation": {
+      "binder": "caseFacts : CaLaw.Rules.EiBrCase",
+      "proposition": "CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.reference caseFacts",
+      "target": "CaLaw.Rules.evalRuleEiBrCond CaLaw.Rules.EiBenefitRepayment.rule_EIA_146_C caseFacts = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "claimant required to make a benefit repayment": "caseFacts.facts.contains .requiredToMakeBenefitRepayment",
+      "claimant or their legal representative filed the return": "caseFacts.facts.contains .claimantOrRepFiledReturn",
+      "Minister required the person by notice in writing to file": "caseFacts.facts.contains .ministerRequiredByWrittenNotice"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.EiBenefitRepayment.ReturnOnNotice.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 146(c) on declared findings: a repayment is required, neither the claimant nor their legal representative has filed, and the Minister required the person by written notice to file. The time the notice specifies is not computed."
+  },
+  "envelope_id": "1057aef8495cce6ecbc2813564c115cf4599f23f7973752c30c39b29b6c50701"
+}

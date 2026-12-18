@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.4-1-gate-v1",
+  "provision": "Criminal Code 672.4(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.4(1)",
+      "language": "en",
+      "text": "(1)Subject to subsection (2), the chairperson of a Review Board shall be a judge of the Federal Court or of a superior, district or county court of a province, or a person who is qualified for appointment to, or has retired from, such a judicial office.",
+      "sha256": "8312ed9fde7798f4ae37e813df5b543dd96cbd53418ff9805d3d6ec79d85117a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.4(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve du paragraphe (2), le président de la commission d’examen d’une province est un juge — ou un juge à la retraite — de la cour fédérale, d’une cour supérieure d’une province ou d’une cour de district ou de comté ou une personne qui remplit les conditions de nomination à un tel poste.",
+      "sha256": "35cd9cb26e2c7323dd64e54fd91a58faa177d8986e8c9c4555252973dfa37b2f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The chairperson must be a serving judge of the Federal Court or a superior, district or county court of a province, a person qualified for appointment to such an office, or a judge retired from such an office.",
+    "formal_gate": "(servingListedJudge|qualifiedForAppointment|retiredListedJudge)",
+    "scope": "Criminal Code 672.4(1) (CC-672.4-1). Declared findings for duty before overrides. Test: (servingListedJudge|qualifiedForAppointment|retiredListedJudge)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

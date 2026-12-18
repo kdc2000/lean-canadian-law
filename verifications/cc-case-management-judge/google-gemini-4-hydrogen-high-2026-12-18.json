@@ -1,0 +1,1558 @@
+{
+  "header": {
+    "block": "cc-case-management-judge",
+    "title": "Case management judge",
+    "act": "Criminal Code (C-46)",
+    "statementHash": "stmt-a847547d",
+    "layer": "cross-family-judge",
+    "role": "independent lawyer agent (blind bilingual cross-family verification run)",
+    "modelFamilyAndVersion": "Google Gemini (Google Gemini 4 Hydrogen (High) runner; isolated Pro adjudicator subagent on escalated statutory calls)",
+    "sameFamilyAsDrafter": "no (drafter recorded on main in docs/rules-blocks.json notes as OpenAI Codex GPT-6 Luna, 2026-12-18)",
+    "date": "2026-12-18",
+    "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46 English and French; lims:pit-date 2026-07-18, lims:current-date 2026-07-21; EN SHA-256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518; FR SHA-256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+    "packetPath": "src-data/laws-lois-xml/eng/acts/C-46.xml, src-data/laws-lois-xml/fra/lois/C-46.xml, results/cc-case-management-judge-rules.json, results/cc-case-management-judge-golden.json, results/cc-appeals-supreme-court-rules.json, results/cc-jury-qualifications-empanelling-rules.json, docs/error-patterns.md",
+    "scope": "25 of 25 rules, 200 of 200 fields (kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French bilingual pass (R. v. Daoust) on all 25 rules"
+  },
+  "mechanicalLayers": {
+    "check_golden": "GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "check_counts": "COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)",
+    "rules_checker": "cc-case-management-judge: 25 rules ({'applicationGate': 2, 'definition': 2, 'duty': 12, 'permission': 1, 'power': 8}); 3 override edges (1 resolved inside the block, 2 marked unencoded); 18 definition links; 0 formulas; 3 combinations; 5 golden cases (3 pre-draft fact patterns, 2 applicability-boundary cases) | all quote, override-words and section checks pass",
+    "accounting": "accounting: 25 rules, 0 unaccounted items (note: tools/accounting.py checks definitions defined inside the block's JSON only and does not scan imported s. 2 definitions)",
+    "comparators": "comparator accounting: 0 formula rules, 0 unaccounted items",
+    "boundary": "not-applicable (0 typed formulas)",
+    "properties": "not-applicable (0 typed formulas)",
+    "design_rules": "python3 tools/check_design_rules.py --base upstream/main: 100 warning(s), 0 error(s)",
+    "lean_slice": "lake env lean CaLaw/Rules/CcCaseManagementJudge.lean exited with code 0",
+    "lean_build": "lake build CaLaw: Build completed successfully (243 jobs)",
+    "sorry_native_decide_grep": "rg -n \"\\bsorry\\b|\\bnative_decide\\b\" CaLaw/ Rules/: No sorry or native_decide found"
+  },
+  "summary": {
+    "rulesTotal": 25,
+    "rulesAllEightFieldsOk": 10,
+    "fieldsTotal": 200,
+    "totals": {
+      "ok": 174,
+      "wrong": 8,
+      "missing": 11,
+      "contestable": 7
+    },
+    "byField": {
+      "kind": {
+        "ok": 24,
+        "wrong": 1,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 24,
+        "wrong": 1,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 22,
+        "wrong": 3,
+        "missing": 0,
+        "contestable": 0
+      },
+      "conditions": {
+        "ok": 16,
+        "wrong": 0,
+        "missing": 8,
+        "contestable": 1
+      },
+      "amounts": {
+        "ok": 25,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 25,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 21,
+        "wrong": 1,
+        "missing": 1,
+        "contestable": 2
+      },
+      "defLinks": {
+        "ok": 17,
+        "wrong": 2,
+        "missing": 2,
+        "contestable": 4
+      }
+    },
+    "bilingual": {
+      "agree": 13,
+      "divergeSharedMeaning": 12,
+      "divergeEscalate": 0
+    },
+    "gapCallsTotal": 15,
+    "escalationsTotal": 3,
+    "anchorFailures": 0
+  },
+  "notChecked": [
+    "case law: outside the packet by design; needed for judicial standards ('necessary for the proper administration of justice', 'fair and efficient trial', 'interests of justice'), Charter applications under s. 551.3(1)(g)(iii), and appeal/certiorari consequences of s. 551.3(3) and s. 551.7(10) ('at trial')",
+    "guidance divergence: none consulted (Criminal Code has no administrative guidance counterpart comparable to CRA folios)",
+    "provisions outside the closure: s. 599(1), Canadian Charter of Rights and Freedoms, court adjournment and general trial-judge powers outside Part XVIII.1, Interpretation Act s. 43 savings for proceedings spanning the 2019-09-19 repeal of s. 551.1(3), S.C. 2011 c. 16 / SI/2011-62 and S.C. 2019 c. 25 s. 406 (not in C-46.xml), and unencoded s. 2 definitions ('territorial division', 'writing', 'peace officer', 'prison')",
+    "versions after the pinned date: not checked (pinned to lims:pit-date 2026-07-18, lims:current-date 2026-07-21, commit 855cdfc65207a6906c414e09a77d7f93267c5356)"
+  ],
+  "disagreementsWithPriorRuns": [
+    {
+      "priorRun": "blind second reading by OpenAI Codex GPT-6 Luna (2026-12-18, summarized in docs/rules-blocks.json notes; no raw JSON file in verifications/)",
+      "disagreements": "Prior final reread recorded 'no remaining wrong or missing fields' across 175 fields (having left 8 defLinks contestable because the reader could not inspect s. 2). This cross-family run inspected the s. 2 definitions and full EN/FR packets and found 8 wrong, 11 missing, and 7 contestable fields across 15 rules: surplus CC-2-PROVINCIAL-COURT-JUDGE on CC-551.3-1 (wrong), surplus CC-2-PERSON on CC-551.7-8 (wrong), missing CC-2-PROSECUTOR on CC-551.7-1 (missing), missing CC-2-IND on CC-551.7-11 (missing), contestable CC-2-PERSON via 'similar expressions' on CC-551.1-1/CC-551.1-2/CC-551.3-4/CC-551.7-2B, bundled dual-actor norms on CC-551.7-8 (kind/actor/statement wrong), unencoded '551.7' override target on CC-551.3-1 (wrong) plus omitted 'in the same province' (statement wrong) and omitted prerequisites (conditions missing), missing applicationGate edge to 551.7(3) on CC-551.7-4 (overrides missing), omitted 'as a trial judge' and FR 'tous les pouvoirs' on CC-551.7-9 (statement wrong), omitted conditions across CC-551.3-2, CC-551.3-3, CC-551.7-1, CC-551.7-3, CC-551.7-9, CC-551.7-10, CC-551.7-11 (missing) and CC-551.5 (contestable), and contestable deeming-edge status on CC-551.3-3 and CC-551.7-10."
+    }
+  ],
+  "verdicts": [
+    {
+      "rule": "CC-551.1-1",
+      "provision": "551.1(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative verbs \"may, if he or she is of the opinion that it is necessary for the proper administration of justice, appoint a judge\" / \"peut ... nommer\" confer discretionary appointment authority (`power`)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designated judge\" matches \"the Chief Justice or the Chief Judge of the court before which a trial is to be or is being held or the judge that the Chief Justice or the Chief Judge designates\" (with the court qualifier carried in `statement`)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures application/own-motion initiation, necessity opinion, and both timing cutoffs (\"before the jury selection\" and \"before the stage at which the evidence on the merits is presented\"); prose conditions debt is marked under Design Plan v2. Bilingual pass: EN \"is necessary\" is narrower than FR \"servirait\" ('would serve'), and the rule encodes the narrower EN shared meaning."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Carries all three statutory prerequisites: application/own motion, necessity for proper administration of justice, and jury-selection vs. merits-evidence timing cutoffs."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No dollar amounts, percentages, or numeric thresholds appear in subsection 551.1(1)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Subsection 551.1(1) confers a judicial appointment power, not an arithmetic calculation."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override, exception, saving, or deeming phrase appears in subsection 551.1(1)."
+        },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links `CC-2-PROSECUTOR` (\"by the prosecutor\") and `CC-2-PROVINCIAL-COURT-JUDGE` (\"or a provincial court judge\"), both used in the text, plus `CC-2-PERSON` even though neither \"every one\", \"person\", nor \"owner\" appears in \"On application by the prosecutor or the accused or on his or her own motion, the Chief Justice or the Chief Judge of the court before which a trial is to be or is being held or the judge that the Chief Justice or the Chief Judge designates may, if he or she is of the opinion that it is necessary for the proper administration of justice, appoint a judge as the case management judge for that trial at any time before the jury selection, if the trial is before a judge and jury, or before the stage at which the evidence on the merits is presented, if the trial is being heard by a judge without a jury or a provincial court judge\". Whether \"accused\" triggers s. 2 \"and similar expressions\" for `CC-2-PERSON` is escalated."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN requires that the decision-maker be of the opinion that appointment \"is necessary for the proper administration of justice\", whereas FR uses the broader \"servirait la bonne administration de la justice\" ('would serve'). Under R. v. Daoust, the narrower EN necessity threshold supplies the shared meaning, which the rule encodes.",
+        "frenchAnchor": "s’il est d’avis que cela servirait la bonne administration de la justice"
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Case-law standard for 'necessary for the proper administration of justice' and pre-2019-09-19 former s. 551.1(3) transitional/savings status (Interpretation Act s. 43; S.C. 2011 c. 16 / SI/2011-62; S.C. 2019 c. 25 ss. 250, 406)",
+          "whereItLives": "Criminal Code s. 551.1(3) [repealed], S.C. 2011 c. 16, S.C. 2019 c. 25, Interpretation Act s. 43, and case law",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does CC-2-PERSON ('every one, person and owner, and similar expressions, include Her Majesty and an organization') apply to rules mentioning 'accused' or 'parties' (CC-551.1-1, CC-551.1-2, CC-551.3-4, CC-551.7-2B) when none of 'every one', 'person', or 'owner' appears in Part XVIII.1?",
+          "readingA": "Yes: under s. 2, 'accused' and 'parties' are 'similar expressions' because an organization can be an accused and Her Majesty or an organization can be a party; under this reading CC-551.1-1/1-2/3-4/7-2B validly link CC-2-PERSON, while CC-551.4-1, CC-551.5, CC-551.7-1, CC-551.7-3, CC-551.7-5, and CC-551.7-7 inconsistently omit it (basis: \"every one, person and owner, and similar expressions, include Her Majesty and an organization\").",
+          "readingB": "No: defLinks tracks literal/functional occurrences of the defined headwords ('every one', 'person', 'owner') rather than 'accused'/'parties', and CC-2-PROSECUTOR already carries CC-2-PERSON transitively, making the standalone CC-2-PERSON links surplus under Pattern #19 (basis: \"On application by the prosecutor or the accused\").",
+          "whatTurnsOnIt": "Whether CC-2-PERSON should be removed from CC-551.1-1, CC-551.1-2, CC-551.3-1, CC-551.3-4, and CC-551.7-2B (Pattern #19) or added consistently to CC-551.4-1, CC-551.5, CC-551.7-1, CC-551.7-3, CC-551.7-5, and CC-551.7-7 (Pattern #17); CC-551.7-8 remains surplus either way because physical conveyance to a prison applies only to natural persons."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.1-2",
+      "provision": "551.1(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative words \"may order that a conference ... or a hearing be held\" / \"peut ordonner la tenue d'une conférence ... ou la tenue d'une audience\" state a discretionary `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches \"The Chief Justice or the Chief Judge or his or her designate\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Faithfully states the conference-or-hearing order power and purpose. Bilingual pass: EN \"between the prosecutor and the accused or counsel for the accused\" and FR \"entre les parties ou leurs avocats\" converge via s. 2 `prosecutor` (which includes counsel acting for the prosecutor); EN \"is necessary\" is narrower than FR \"servirait\" ('would serve') and supplies the shared meaning."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the purpose constraint \"for the purpose of deciding if it is necessary for the proper administration of justice to proceed with the appointment\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.1(2)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No numeric formula is present in subsection 551.1(2)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.1(2)."
+        },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links `CC-2-PROSECUTOR` (\"prosecutor\") and `CC-2-COUNSEL` (\"counsel\"), both matched in EN (and `avocats` / `poursuivant` via s. 2 in FR), plus `CC-2-PERSON` even though neither \"every one\", \"person\", nor \"owner\" appears in \"a conference between the prosecutor and the accused or counsel for the accused or a hearing\" (see CC-551.1-1 escalation)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN specifies \"a conference between the prosecutor and the accused or counsel for the accused\", whereas FR says \"une conférence entre les parties ou leurs avocats\" ('the parties or their counsel'); via s. 2 `prosecutor` (which includes counsel acting for either the AG or private prosecutor), both cover prosecutor/counsel and accused/counsel. EN \"is necessary\" is narrower than FR \"servirait\" ('would serve') and supplies the shared meaning.",
+        "frenchAnchor": "une conférence entre les parties ou leurs avocats ou la tenue d’une audience en vue de décider si cela servirait la bonne administration de la justice"
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.1-4",
+      "provision": "551.1(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"does not prevent him or her from becoming the judge who hears the evidence on the merits\" / \"n'empêchera pas celui-ci d'entendre la preuve sur le fond\" removes a bar and states a `permission`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"a case management judge\" matches \"The appointment of a judge as the case management judge does not prevent him or her...\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that appointment as case management judge does not prevent that judge from hearing the merits evidence. EN present \"does not prevent\" and FR future \"n'empêchera pas\" agree in legal effect."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Subsection 551.1(4) is unconditional (`[]`)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.1(4)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.1(4)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.1(4)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.1(4)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "Both EN and FR state identically that appointment as case management judge does not prevent that judge from becoming the judge who hears the evidence on the merits (EN present tense, FR future tense).",
+        "frenchAnchor": "La nomination d’un juge à titre de juge responsable de la gestion de l’instance n’empêchera pas celui-ci d’entendre la preuve sur le fond."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.2",
+      "provision": "551.2",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall assist in promoting a fair and efficient trial\" and FR indicative mandatory \"favorise la tenue d'un procès équitable et efficace\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge\" matches \"The case management judge\" / \"Le juge responsable de la gestion de l'instance\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures the duty to assist in promoting a fair and efficient trial, including ensuring to the extent possible uninterrupted merits evidence, and explicitly records FR \"favorise\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "The section imposes a general role duty without applicability preconditions; \"to the extent possible\" / \"dans la mesure du possible\" qualifies the standard of effort for uninterrupted presentation inside the \"including by\" clause."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric thresholds appear in section 551.2."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in section 551.2."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in section 551.2."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in section 551.2."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN states \"shall assist in promoting a fair and efficient trial\", whereas FR uses indicative \"favorise la tenue d'un procès équitable et efficace\" ('promotes' without 'assist'). Under R. v. Daoust, both impose a mandatory statutory duty to promote a fair and efficient trial; the rule records the FR wording explicitly.",
+        "frenchAnchor": "Le juge responsable de la gestion de l’instance favorise la tenue d’un procès équitable et efficace, notamment en veillant, dans la mesure du possible, à ce que la preuve sur le fond soit présentée sans interruption."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Case-law meaning of 'fair and efficient trial' and 'to the extent possible'",
+          "whereItLives": "Criminal law jurisprudence outside the statutory text",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.3-1",
+      "provision": "551.3(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative text \"exercises the powers that a trial judge has before that stage\" / \"exerce ... les pouvoirs dévolus à un tel juge\" confers `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge acting as trial judge\" matches \"the case management judge, as a trial judge\" / \"le juge responsable de la gestion de l'instance exerce, à titre de juge qui préside le procès\"."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "In summarizing paragraph (h), `statement` compresses \"ordering, in each case set out in subsection 599(1), that the trial be held in a territorial division in the same province other than that in which the offence would otherwise be tried\" / \"dans une circonscription territoriale de la même province autre que celle où l'infraction serait autrement jugée\" to \"ordering a territorial-division change in cases under subsection 599(1)\", omitting the express statutory geographic restriction \"in the same province\" (Error Pattern #23/#38) and implying an interprovincial transfer power the text does not grant."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` records only pre-merits timing and \"Adjudication of listed issues is subject to section 551.7\", omitting: (1) the chapeau purpose limit \"in order to assist in promoting a fair and efficient trial\" / \"de manière à favoriser la tenue d'un procès équitable et efficace\"; (2) paragraph (g)'s non-exhaustive scope and threshold \"adjudicating any issues that can be decided before that stage\" (wrongly narrowed to \"listed issues\"); (3) paragraph (g)(vi)'s multi-accused condition \"when there is more than one accused\"; and (4) paragraph (h)'s conditions \"in each case set out in subsection 599(1)\" and \"in the same province\" (Error Patterns #32, #50, #23)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No dollar amounts, percentages, or numeric computation thresholds appear in subsection 551.3(1)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.3(1)."
+        },
+        "overrides": {
+          "verdict": "wrong",
+          "reason": "Carries a single `subjectTo` edge with `target: \"551.7\"` and `targetEncoded: false` for \"subject to section 551.7\" / \"sous réserve de l'article 551.7\", even though all of section 551.7 (`551.7(1)` through `551.7(11)`) is encoded inside this block. Under `docs/rule-shape.md` and Error Pattern #52, `targetEncoded: false` is reserved for targets outside the slice; leaving `target: \"551.7\"` unlinked disconnects `CC-551.3-1` from the encoded `551.7` rules in `overridesResolve` and `edgeExists`."
+        },
+        "defLinks": {
+          "verdict": "wrong",
+          "reason": "Links `CC-2-PROVINCIAL-COURT-JUDGE` even though neither \"provincial court judge\" nor \"juge de la cour provinciale\" appears anywhere in subsection 551.3(1) (which speaks only of \"the case management judge, as a trial judge, exercises the powers that a trial judge has before that stage\") — a surplus definition link under Error Pattern #19. Also carries `CC-2-PERSON` without \"every one\", \"person\", or \"owner\" in the text; `CC-2-COUNT` properly links \"counts\"."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree across the chapeau and paragraphs (a) through (h), including \"subject to section 551.7\" / \"sous réserve de l'article 551.7\" and \"in the same province\" / \"de la même province\". Note FR introduces paragraphs (a)–(h) with \"Il peut à cette fin notamment :\" ('To that end he may in particular:'), matching EN \"including by\".",
+        "frenchAnchor": "trancher toute question qui peut l’être avant ce stade, y compris les questions concernant"
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "s. 2 definition of 'territorial division' ('circonscription territoriale') used in s. 551.3(1)(h)",
+          "whereItLives": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        },
+        {
+          "whatIsMissing": "External provisions and powers: subsection 599(1) grounds for change of venue, pre-merits powers of a trial judge, and Canadian Charter of Rights and Freedoms applications",
+          "whereItLives": "Criminal Code s. 599(1), general Criminal Code trial powers, and Constitution Act, 1982 (Part I)",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.3-2",
+      "provision": "551.3(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall order that a hearing be held\" and FR mandatory indicative \"ordonne la tenue d'une audience\" establish a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge\" matches \"The case management judge\" / \"Il\" (referring to the case management judge)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that the case management judge must order a hearing to exercise the paragraph 551.3(1)(g) power."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` is `[]`, omitting the express statutory purpose trigger \"for the purpose of exercising the power referred to in paragraph (1)(g)\" / \"en vue d'exercer le pouvoir prévu à l'alinéa (1)g)\" (Error Patterns #30, #32). Contrast sibling rules `CC-551.1-2`, `CC-551.6-2`, and `CC-551.7-2B`, which record their \"for the purpose of...\" prerequisites in `conditions`."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.3(2)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.3(2)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Cross-reference \"referred to in paragraph (1)(g)\" identifies the target power without overriding or displacing it."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term is used in subsection 551.3(2)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN \"shall order that a hearing be held for the purpose of exercising the power referred to in paragraph (1)(g)\" and FR \"ordonne la tenue d'une audience en vue d'exercer le pouvoir prévu à l'alinéa (1)g)\" agree.",
+        "frenchAnchor": "Il ordonne la tenue d’une audience en vue d’exercer le pouvoir prévu à l’alinéa (1)g)."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.3-3",
+      "provision": "551.3(3)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Fixes the legal characterization of exercising the paragraph 551.3(1)(g) power as occurring \"at trial\", fitting `definition` under `docs/rule-shape.md`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "`definition` rules carry `\"the Act\"` under `docs/rule-shape.md`."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states \"When the case management judge exercises the paragraph 551.3(1)(g) power, the judge does so at trial.\""
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` is `[]` on a conditional `definition` rule, omitting the statutory trigger \"When the case management judge exercises the power referred to in paragraph (1)(g)\" / \"Il exerce ce pouvoir, le cas échéant\" (Error Patterns #42, #32); not every act of the case management judge occurs \"at trial\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.3(3)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.3(3)."
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Provision \"When the case management judge exercises the power referred to in paragraph (1)(g), he or she is doing so at trial\" / \"Il exerce ce pouvoir, le cas échéant, au procès\" omits explicit \"deemed\"/\"réputé\" words, so `overrides: []` is plausible as a declarative definition, yet it functionally directs that pre-merits (1)(g) adjudication be treated as occurring \"at trial\", which may require a `deeming` edge (`targetEncoded: false`) under `docs/rule-shape.md`. Escalated."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.3(3)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN \"When the case management judge exercises the power referred to in paragraph (1)(g), he or she is doing so at trial\" and FR \"Il exerce ce pouvoir, le cas échéant, au procès\" agree in legal effect.",
+        "frenchAnchor": "Il exerce ce pouvoir, le cas échéant, au procès."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Appeal, certiorari, and procedural consequences of treating s. 551.3(1)(g) adjudication as occurring 'at trial'",
+          "whereItLives": "Criminal Code Part XXI / Part XXVI and criminal procedure jurisprudence",
+          "limitsFields": [
+            "statement",
+            "overrides"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does the declarative status rule in ss. 551.3(3) and 551.7(10) ('is doing so at trial' / 'en est une tranchée au procès') require a `deeming` override edge (`targetEncoded: false`) despite lacking express 'deemed'/'réputé' language?",
+          "readingA": "No: neither EN nor FR uses deeming trigger words ('deemed', 'réputé', 'assimilé'), so encoding as `kind: definition` with `overrides: []` is compliant (basis: \"he or she is doing so at trial\" / \"Il exerce ce pouvoir, le cas échéant, au procès\").",
+          "readingB": "Yes: under docs/rule-shape.md ('deeming (the provision directs that one thing be treated as another)'), treating a pre-merits or joint-hearing decision as occurring 'at trial' is a statutory legal fiction that requires a `deeming` edge (basis: \"When the case management judge exercises the power referred to in paragraph (1)(g), he or she is doing so at trial\").",
+          "whatTurnsOnIt": "Whether CC-551.3-3 and CC-551.7-10 must add a `deeming` override edge (`targetEncoded: false`)."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.3-4",
+      "provision": "551.3(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"is binding on the parties for the remainder of the trial\" / \"lient les parties jusqu'à la fin du procès\" establishes a binding obligation (`duty`)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the parties to the trial\" matches \"is binding on the parties for the remainder of the trial\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Faithfully captures binding effect on the parties for the remainder of the trial (even with a different merits judge) and the non-exhaustive interests-of-justice exception including fresh evidence."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the paragraph 551.3(1)(g) source condition and the \"unless the court is satisfied that it would not be in the interests of justice because, among other considerations, fresh evidence has been adduced\" exception."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.3(4)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.3(4)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The \"unless\" clause is an internal condition/exception within subsection 551.3(4) and does not override another provision."
+        },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links `CC-2-PERSON` even though neither \"every one\", \"person\", nor \"owner\" appears in \"is binding on the parties for the remainder of the trial\", while sibling rules using \"the parties\" (`CC-551.4-1`, `CC-551.7-5`, `CC-551.7-7`) omit `CC-2-PERSON` (see CC-551.1-1 escalation)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN singular \"A decision\" and FR plural \"Les décisions\" express the same rule; both include the \"even if\" / \"même si\" clause and \"not in the interests of justice because, among other considerations, fresh evidence has been adduced\" / \"ne sert pas l'intérêt de la justice notamment parce qu'une preuve nouvelle a été fournie\".",
+        "frenchAnchor": "Les décisions découlant de l’exercice de ce pouvoir lient les parties jusqu’à la fin du procès"
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Case-law threshold for when maintaining a s. 551.3(1)(g) ruling would not be in the interests of justice",
+          "whereItLives": "Criminal law jurisprudence outside the statutory text",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.4-1",
+      "provision": "551.4(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative words \"shall ensure that the court record includes information\" / \"vérifie que les renseignements ... sont consignés au dossier\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge\" matches \"When the case management judge is of the opinion ... he or she shall ensure...\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Covers the pre-merits record-inclusion duty and items (a)–(e), and explicitly records the bilingual difference in (d) (\"The French text specifies the decisions and orders made by the judge\"). Note: in FR (d) \"les décisions et ordonnances qu'il a rendues\" is narrower than EN (d) \"any orders and decisions\" and supplies the presumptive R. v. Daoust shared meaning."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the triggering opinion precondition that pre-merits measures to promote a fair and efficient trial (including adjudicating issues that can be decided) have been taken; note \"that can be taken\" is compressed into \"pre-merits measures\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.4(1)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.4(1)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subsection 551.4(1) contains no override words; the exception edge sits on `CC-551.4-2` pointing to `551.4(1)`."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Ordinary English \"information\" corresponds to FR \"renseignements\" (not `CC-2-IND` 'an information' / 'dénonciation'); no encoded s. 2 term is omitted."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "In paragraph (d), EN says \"any orders and decisions\" (unqualified), whereas FR says \"les décisions et ordonnances qu'il a rendues\" ('the decisions and orders that he or she made'). Under R. v. Daoust Step 1, the narrower FR wording (orders and decisions made by the case management judge) is the shared meaning; `statement` explicitly records the FR specification. Note also FR \"vérifie que\" ('verifies that ... are recorded') vs EN \"shall ensure that\" ('shall ensure that ... includes'), which converge on mandatory record-inclusion responsibility.",
+        "frenchAnchor": "d) les décisions et ordonnances qu’il a rendues;"
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.4-2",
+      "provision": "551.4(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"This section does not apply to a case management judge who also hears the evidence on the merits\" / \"Le présent article ne s'applique pas...\" determines when s. 551.4 applies (`applicationGate`)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Carries `\"the Act\"` consistently with `applicationGate` scope rules."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that s. 551.4 does not apply to a case management judge who also hears the merits evidence."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the sole condition \"The case management judge also hears the evidence on the merits.\""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.4(2)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.4(2)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries `exception` edge targeting encoded `\"551.4(1)\"` (`targetEncoded: true`) quoting `\"This section does not apply\"`, matching `docs/rule-shape.md` (`DIV-83-2.2` pattern)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.4(2)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN \"This section does not apply to a case management judge who also hears the evidence on the merits\" and FR \"Le présent article ne s'applique pas au juge responsable de la gestion de l'instance qui est aussi celui qui entend la preuve sur le fond\" agree.",
+        "frenchAnchor": "Le présent article ne s’applique pas au juge responsable de la gestion de l’instance qui est aussi celui qui entend la preuve sur le fond."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.5",
+      "provision": "551.5",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"the trial of an accused shall proceed continuously\" and FR mandatory indicative \"le procès d'un accusé se poursuit continûment\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the court conducting the trial\" accurately identifies the court bearing the continuous-trial duty (which holds the adjournment power in \"subject to adjournment by the court\")."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that the trial must proceed continuously even if a different judge hears merits evidence, subject to adjournment by the court."
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "`conditions` is `[]`; while \"Even if the judge who hears the evidence on the merits is not the same as the case management judge\" is concessive (not a prerequisite), \"subject to adjournment by the court\" / \"Sous réserve d'ajournement par le tribunal\" is an express in-provision carve-out recorded in `overrides` (`subjectTo`) that `docs/rule-shape.md` and Error Pattern #30 expect in `conditions` as well (compare `CC-551.3-1`). Escalated."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in section 551.5."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in section 551.5."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries `subjectTo` edge to `\"adjournment by the court\"` (`targetEncoded: false`) quoting `\"subject to adjournment by the court\"`, properly pointing to the court's adjournment authority outside this block."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is directly used (note \"accused\" triggers the block-wide `CC-2-PERSON` question escalated under CC-551.1-1)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree on continuous trial regardless of judge change, subject to adjournment by the court.",
+        "frenchAnchor": "Sous réserve d’ajournement par le tribunal, le procès d’un accusé se poursuit continûment même si le juge qui entend la preuve sur le fond n’est pas celui nommé à titre de juge responsable de la gestion de l’instance."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Court adjournment powers outside Part XVIII.1",
+          "whereItLives": "Criminal Code adjournment provisions (e.g., Parts XVIII/XIX/XX/XXVII) and common law",
+          "limitsFields": [
+            "overrides"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Must CC-551.5 repeat 'subject to adjournment by the court' in `conditions` when that carve-out is already encoded in `overrides` (`subjectTo`)?",
+          "readingA": "No: 'Even if...' is concessive and 'subject to adjournment by the court' is already recorded in `overrides` and `statement`, so `conditions: []` is acceptable (basis: \"the trial of an accused shall proceed continuously, subject to adjournment by the court\").",
+          "readingB": "Yes: under docs/rule-shape.md ('carve-outs written inside the provision's own text') and Error Pattern #30, every express internal carve-out must also appear in `conditions`, as CC-551.3-1 did for 'subject to section 551.7' (basis: \"Sous réserve d'ajournement par le tribunal\").",
+          "whatTurnsOnIt": "Whether `conditions` on CC-551.5 requires adding the adjournment carve-out."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.6-1",
+      "provision": "551.6(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall adjudicate any issue referred to him or her\" and FR mandatory indicative \"tranche toute question que lui renvoie\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge\" matches \"the case management judge shall adjudicate...\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the CMJ's duty during presentation of merits evidence to adjudicate any issue referred by the merits judge."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the stage (\"During the presentation of the evidence on the merits\") and the referral trigger (\"referred to him or her by the judge hearing the evidence on the merits\")."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.6(1)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.6(1)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.6(1)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.6(1)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree completely.",
+        "frenchAnchor": "Au stade de la présentation de la preuve sur le fond, le juge responsable de la gestion de l’instance tranche toute question que lui renvoie le juge qui entend la preuve sur le fond."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.6-2",
+      "provision": "551.6(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"may exercise the powers of a trial judge\" / \"peut exercer tous les pouvoirs dévolus à un juge qui préside le procès\" confers a `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the case management judge\" matches the subject of subsection 551.6(2)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately links subsection 551.6(2) (\"For the purposes of adjudicating an issue\") to a referred issue during merits evidence and explicitly records the FR \"tous les pouvoirs\" ('all the powers') wording difference."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Records the purpose/stage prerequisite \"The power is exercised to adjudicate an issue during presentation of merits evidence.\""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.6(2)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.6(2)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.6(2)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.6(2)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR states \"tous les pouvoirs dévolus à un juge qui préside le procès\" ('all the powers vested in a judge presiding at trial'), whereas EN omits \"all\" (\"the powers of a trial judge\"). Under R. v. Daoust, both confer the full trial-judge powers needed to adjudicate the referred issue, and the rule records the broader FR wording.",
+        "frenchAnchor": "Pour ce faire, il peut exercer tous les pouvoirs dévolus à un juge qui préside le procès."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Trial-judge powers incorporated by reference outside Part XVIII.1",
+          "whereItLives": "Criminal Code trial-procedure provisions and inherent/statutory trial powers",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-1",
+      "provision": "551.7(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Operative words \"may ... determine if it is in the interests of justice\" / \"peut ... décider si cela servirait l'intérêt de la justice\" confer a `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches \"the Chief Justice or the Chief Judge of that court or his or her designate\" (with court qualification carried in `statement` and `conditions`)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Faithfully captures the 551.3(1)(g)(i)–(iii) issue scope, same province / same jurisdiction court prerequisite, application/own-motion initiation, and interests-of-justice determination for a joint hearing."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` omits the procedural initiation trigger \"on application by the prosecutor or the accused or on his or her own motion\" / \"sur demande du poursuivant ou de l'accusé ou de sa propre initiative\" (Error Pattern #32), whereas sibling rule `CC-551.1-1` explicitly places that exact trigger in `conditions`."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(1)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(1)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subsection 551.7(1) itself carries no override words (section 551.3(1)(g) is subject to s. 551.7, so the edge sits on `CC-551.3-1`)."
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "`defLinks` is `[]`, omitting `CC-2-PROSECUTOR` even though the enacted text explicitly relies on the s. 2 defined term \"prosecutor\" in \"on application by the prosecutor or the accused or on his or her own motion\" / \"sur demande du poursuivant ou de l'accusé ou de sa propre initiative\" (Error Pattern #17), and `CC-2-PROSECUTOR` is imported in `CcCaseManagementJudge.lean` and linked by `CC-551.1-1`, `CC-551.1-2`, and `CC-551.7-2B`."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree across all elements (both use singular \"a court of the same jurisdiction\" / \"une cour de même juridiction\" and \"some or all of those trials\" / \"ces procès ou de certains d'entre eux\").",
+        "frenchAnchor": "sur demande du poursuivant ou de l’accusé ou de sa propre initiative, décider si cela servirait l’intérêt de la justice"
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Case-law standards for 'related trials' and 'interests of justice' in joint hearings",
+          "whereItLives": "Criminal procedure jurisprudence outside the statutory text",
+          "limitsFields": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-2",
+      "provision": "551.7(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Paragraph 551.7(2)(a) \"shall take into account\" / \"tient notamment compte\" imposes a mandatory `duty` (properly split from discretionary paragraph (2)(b) under Error Pattern #93)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches the subsection 551.7(2) chapeau."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the subsection 551.7(2)(a) mandatory consideration (note: `provision` is \"551.7(2)\" while covering only paragraph (a), with paragraph (b) encoded as `CC-551.7-2B`; adding a marked-gap / split note or refining `provision` to `551.7(2)(a)` would improve provenance clarity)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the trigger \"To make the determination\" under subsection 551.7(1)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(2)(a)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(2)(a)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(2)(a)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is used in the subsection 551.7(2) chapeau or paragraph (2)(a)."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN \"shall take into account, among other considerations, the degree to which the evidence relating to the issue is similar in the related trials\" and FR \"tient notamment compte du degré de ressemblance des éléments de preuve concernant la question dans les procès en cause\" agree.",
+        "frenchAnchor": "il tient notamment compte du degré de ressemblance des éléments de preuve concernant la question dans les procès en cause"
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-2B",
+      "provision": "551.7(2)(b)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"may order that a conference ... or a hearing be held\" / \"peut ordonner la tenue d'une conférence ... ou la tenue d'une audience\" confers a `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches the subsection 551.7(2) chapeau."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the conference/hearing order power for making the subsection 551.7(1) determination. Bilingual pass: EN \"prosecutor and the accused or counsel for the accused\" and FR \"les parties ou leurs avocats\" converge via s. 2 `prosecutor`."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the purpose trigger \"To make the determination\" under subsection 551.7(1)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in paragraph 551.7(2)(b)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in paragraph 551.7(2)(b)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in paragraph 551.7(2)(b)."
+        },
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "Links `CC-2-PROSECUTOR` and `CC-2-COUNSEL` (matching EN), plus `CC-2-PERSON` even though neither \"every one\", \"person\", nor \"owner\" appears in \"may order that a conference between the prosecutor and the accused or counsel for the accused or a hearing be held\" (see CC-551.1-1 escalation)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN specifies \"between the prosecutor and the accused or counsel for the accused\", while FR specifies \"entre les parties ou leurs avocats\" ('between the parties or their counsel'); via s. 2 `prosecutor` (including counsel acting on behalf of the AG or private prosecutor), both converge on the prosecutor/accused or their respective counsel.",
+        "frenchAnchor": "il peut ordonner la tenue d’une conférence entre les parties ou leurs avocats ou la tenue d’une audience."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-3",
+      "provision": "551.7(3)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"he or she shall issue an order\" / \"il rend une ordonnance\" imposes a mandatory `duty` upon making an affirmative interests-of-justice determination."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches \"the Chief Justice or the Chief Judge or his or her designate\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately covers the mandatory order and all four required contents in paragraphs (a)–(d). Bilingual note: EN \"for some or all of the related trials\" vs. FR \"dans le cadre de plusieurs des procès en cause\" ('several', implying >=2, which aligns with a joint hearing)."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` records only the chapeau interests-of-justice determination and omits paragraph (d)'s branch condition \"if the trials are being held in different territorial divisions\" / \"si les procès visés se tiennent dans des circonscriptions territoriales différentes\" (Error Pattern #50)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(3)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(3)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Subsection 551.7(3) contains no override words; the indictment-preferral restriction sits in subsection 551.7(4)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded s. 2 term is relied upon; uses unencoded s. 2 term `territorial division` (recorded as gap call)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says \"for some or all of the related trials\", whereas FR says \"dans le cadre de plusieurs des procès en cause\" ('several of the trials in question', requiring at least two); in (b), EN says \"who are to appear\" vs. FR \"qui y seront convoquées\" ('who will be summoned to appear'). Under R. v. Daoust, a joint hearing applies to two or more (some or all) related trials and requires the named parties to be called/appear.",
+        "frenchAnchor": "dans le cadre de plusieurs des procès en cause, il rend une ordonnance dans laquelle : a) il déclare qu’une audience conjointe doit être tenue"
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "s. 2 definition of 'territorial division' ('circonscription territoriale') used in s. 551.7(3)(d)",
+          "whereItLives": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-4",
+      "provision": "551.7(4)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"However, the order may only be made in respect of a trial for an indictable offence, other than a trial before a provincial court judge, if the indictment has been preferred\" gates when a s. 551.7(3) order can apply (`applicationGate`)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" accurately identifies the maker of \"the order\" restricted by subsection 551.7(4)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the indictable-offence indictment-preferral prerequisite and the provincial-court-judge trial carve-out."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the provincial-court-judge carve-out and the preferred-indictment prerequisite."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(4)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(4)."
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Encoded as `kind: \"applicationGate\"` restricting when \"the order\" / \"L'ordonnance\" under encoded subsection 551.7(3) may be made (\"However, the order may only be made in respect of a trial for an indictable offence, other than a trial before a provincial court judge, if the indictment has been preferred\" / \"L'ordonnance ne peut toutefois viser un procès pour un acte criminel... que si l'acte d'accusation a été présenté\"), yet `overrides` is `[]`, leaving the gate disconnected from encoded `CC-551.7-3` (`\"551.7(3)\"`) under `docs/rule-shape.md` and Error Patterns #36/#101."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links both `CC-2-PROVINCIAL-COURT-JUDGE` (\"a provincial court judge\") and `CC-2-IND` (\"indictment\")."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN \"However, the order may only be made in respect of a trial for an indictable offence, other than a trial before a provincial court judge, if the indictment has been preferred\" and FR \"L'ordonnance ne peut toutefois viser un procès pour un acte criminel, à l'exception d'un procès devant un juge de la cour provinciale, que si l'acte d'accusation a été présenté\" agree.",
+        "frenchAnchor": "L’ordonnance ne peut toutefois viser un procès pour un acte criminel, à l’exception d’un procès devant un juge de la cour provinciale, que si l’acte d’accusation a été présenté."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-5",
+      "provision": "551.7(5)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall cause a copy of the order to be included ... and to be provided\" and FR mandatory indicative \"fait consigner ... et en fait transmettre copie\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"Chief Justice or Chief Judge, or designate\" matches \"The Chief Justice or the Chief Judge or his or her designate\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures both inclusion of the order in each specified trial's court record and transmission to each named party."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Subsection 551.7(5) applies unconditionally whenever the subsection (3) order issues (\"specified in the order\" / \"named in it\" identify the order's terms)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(5)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(5)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(5)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is directly used."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN directs causing \"a copy of the order\" to be included in each court record and provided to each party, whereas FR directs \"fait consigner l'ordonnance au dossier\" (recording the order in each file) and \"en fait transmettre copie\" (transmitting a copy to the parties). Under R. v. Daoust, both require recording the order in each specified trial's court record and providing a copy to every named party.",
+        "frenchAnchor": "fait consigner l’ordonnance au dossier de chacun des procès qui y sont visés et en fait transmettre copie aux parties qui y sont nommées."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-6",
+      "provision": "551.7(6)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall, when he or she receives the order, transmit\" and FR \"est tenu, sur réception de l'ordonnance, de les transmettre\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the officer holding the indictment or information and trial writings\" accurately describes \"the officer in that territorial division who has custody of the indictment or information and the writings relating to the trial\" (with territorial-division context carried in `conditions[0]`)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the cross-division record-transmission duty upon receiving the order to the clerk of the joint-hearing court."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both the cross-division prerequisite and receipt of the order."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(6)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(6)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(6)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links both `CC-2-CLERK` (\"clerk of the court\") and `CC-2-IND` (\"indictment or information\"); unencoded s. 2 terms `territorial division` and `writing` are recorded as gap calls."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN requires transmission \"without delay\", whereas FR uses \"immédiatement\" ('immediately'). Under R. v. Daoust, FR \"immédiatement\" is the stricter timing standard and both converge on prompt, unpostponed transmission upon receipt of the order.",
+        "frenchAnchor": "est tenu, sur réception de l’ordonnance, de les transmettre immédiatement au greffier du tribunal devant lequel se tiendra l’audience."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "s. 2 definitions of 'territorial division' ('circonscription territoriale') and 'writing' ('écrit') used in s. 551.7(6)",
+          "whereItLives": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-7",
+      "provision": "551.7(7)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall require the parties ... to appear\" and FR mandatory indicative \"convoque les parties ... à comparaître\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the judge appointed under the order\" matches \"The judge appointed under the order\" / \"Le juge nommé au titre de l'ordonnance\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the appointed judge's duty to require the parties named in the order to appear at the joint hearing."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Subsection 551.7(7) is unconditional once the judge is appointed under the order."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(7)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(7)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(7)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is directly relied upon."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree.",
+        "frenchAnchor": "Le juge nommé au titre de l’ordonnance convoque les parties qui y sont nommées à comparaître à l’audience conjointe."
+      },
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-8",
+      "provision": "551.7(8)",
+      "fields": {
+        "kind": {
+          "verdict": "wrong",
+          "reason": "Bundles two distinct norms into a single `power` rule (Error Pattern #39): (1) statutory warrant/authority status of the subsection (2) or (3) order (\"is sufficient warrant, justification and authority to all sheriffs, keepers of prisons and peace officers for an accused's removal, disposal and reception\"), and (2) the sheriff's discretionary delegation power (\"and the sheriff may appoint and authorize any peace officer to convey the accused to a prison\")."
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Combines two distinct actors with a semicolon (\"the order, as authority for all sheriffs, prison keepers and peace officers; a sheriff for the appointment power\"), and names \"the order\" (an instrument rather than a norm-bearing actor) for the first norm, violating `docs/rule-shape.md` and Error Pattern #39 on \"The order made under subsection (2) or (3) is sufficient warrant, justification and authority to all sheriffs, keepers of prisons and peace officers ... and the sheriff may appoint and authorize any peace officer\"."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Compresses two separate norms and actors into one statement (Error Pattern #39), and omits the second-clause bilingual difference where FR specifies \"à toute prison desservant la circonscription territoriale où l'audience se tiendra\" ('any prison serving the territorial division') while EN says \"to a prison for the territorial division in which the hearing, as the case may be, is to be held\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the precondition \"The order is made under subsection 551.7(2) or (3).\""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(8)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(8)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No inter-provision override or deeming phrases appear in subsection 551.7(8)."
+        },
+        "defLinks": {
+          "verdict": "wrong",
+          "reason": "Links `CC-2-PERSON` even though neither \"every one\", \"person\", nor \"owner\" appears in subsection 551.7(8) and the provision governs physical custody and transfer of a prisoner (\"for an accused's removal, disposal and reception ... convey the accused to a prison\" / \"transférer et recevoir un accusé ... transférer l'accusé à toute prison\"), where \"Her Majesty and an organization\" cannot apply (Error Pattern #19)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "Two bilingual differences: (1) EN \"removal, disposal and reception in accordance with the terms of the order\" vs. FR \"transférer et recevoir un accusé et à prendre à son égard les mesures prévues dans l'ordonnance\" (converging on custody transfer, reception, and order-authorized measures); (2) EN \"a prison for the territorial division\" vs. FR \"toute prison desservant la circonscription territoriale\" ('any prison serving the territorial division', accommodating facilities outside the division that serve it). Only (1) was noted in `statement`.",
+        "frenchAnchor": "à transférer et recevoir un accusé et à prendre à son égard les mesures prévues dans l’ordonnance, et le shérif peut préposer et autoriser tout agent de la paix à transférer l’accusé à toute prison desservant la circonscription territoriale où l’audience se tiendra."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "s. 2 definitions of 'peace officer' ('agent de la paix'), 'prison' ('prison'), and 'territorial division' ('circonscription territoriale') used in s. 551.7(8)",
+          "whereItLives": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-9",
+      "provision": "551.7(9)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Text \"may, as a trial judge ... exercise the powers of a trial judge\" / \"peut ... exercer tous les pouvoirs dévolus à un tel juge\" confers a `power`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the judge appointed under the order\" matches \"The judge appointed under the order\"."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "Omits the statutory judicial capacity \"as a trial judge\" (\"may, as a trial judge and for the purpose of adjudicating the issue at the joint hearing, exercise the powers of a trial judge\" / \"à titre de juge qui préside le procès\") and silently drops the EN/FR divergence where FR says \"tous les pouvoirs\" ('all the powers') while EN says \"the powers\" (unlike sibling `CC-551.6-2`, which records this exact bilingual difference)."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` is `[]`, omitting the explicit statutory purpose and capacity prerequisites \"as a trial judge and for the purpose of adjudicating the issue at the joint hearing\" / \"Pour trancher la question à l'audience conjointe ... à titre de juge qui préside le procès\" (Error Patterns #30, #32; contrast sibling `CC-551.6-2`, which places its adjudication-purpose limit in `conditions`)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(9)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(9)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(9)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.7(9)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "FR states \"exercer tous les pouvoirs dévolus à un tel juge\" ('exercise all the powers vested in such a judge'), whereas EN omits \"all\" (\"exercise the powers of a trial judge\"). Under R. v. Daoust, both confer the full powers of a trial judge for adjudicating the issue at the joint hearing (identical to the divergence recorded on s. 551.6(2), though omitted from CC-551.7-9's statement).",
+        "frenchAnchor": "Pour trancher la question à l’audience conjointe, le juge nommé au titre de l’ordonnance peut, à titre de juge qui préside le procès, exercer tous les pouvoirs dévolus à un tel juge."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Trial-judge powers incorporated by reference outside Part XVIII.1",
+          "whereItLives": "Criminal Code trial-procedure provisions and inherent/statutory trial powers",
+          "limitsFields": [
+            "statement"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-10",
+      "provision": "551.7(10)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Fixes the legal characterization of adjudicating the issue at the joint hearing as occurring \"at trial\", fitting `definition` under `docs/rule-shape.md`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "`definition` rules carry `\"the Act\"` under `docs/rule-shape.md`."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states \"An issue adjudicated by the appointed judge under this section is adjudicated at trial.\""
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` is `[]` on a conditional `definition` rule, omitting the trigger \"When the judge adjudicates the issue\" / \"La question ainsi tranchée\" (i.e., adjudication by the judge appointed under the s. 551.7 joint-hearing order) (Error Patterns #42, #32)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(10)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(10)."
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Provision \"When the judge adjudicates the issue, he or she is doing so at trial\" / \"La question ainsi tranchée en est une tranchée au procès\" lacks express \"deemed\"/\"réputé\" words, so `overrides: []` is plausible as a declarative definition, yet functionally treats a joint-hearing adjudication as occurring \"at trial\", which may require a `deeming` edge (`targetEncoded: false`) under `docs/rule-shape.md` (same escalation as CC-551.3-3)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No s. 2 defined term encoded in the slice is relied upon in subsection 551.7(10)."
+        }
+      },
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN frames the rule around the judge's act (\"When the judge adjudicates the issue, he or she is doing so at trial\"), whereas FR frames it around the issue adjudicated (\"La question ainsi tranchée en est une tranchée au procès\"). Both establish the same legal status: the joint-hearing adjudication occurs at trial.",
+        "frenchAnchor": "La question ainsi tranchée en est une tranchée au procès."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "Appeal, certiorari, and procedural consequences of treating s. 551.7 joint-hearing adjudication as occurring 'at trial'",
+          "whereItLives": "Criminal Code Part XXI / Part XXVI and criminal procedure jurisprudence",
+          "limitsFields": [
+            "statement",
+            "overrides"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-551.7-11",
+      "provision": "551.7(11)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "EN \"shall cause his or her decision, with reasons, to be included ... and ... shall have the documents returned\" and FR mandatory indicative \"fait consigner ... fait renvoyer\" impose a `duty`."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the judge who adjudicated the issue\" matches \"Once the issue has been adjudicated, the judge...\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures both the duty to include the decision with reasons in each related trial's court record and the duty to return transmitted documents to the transmitting officer."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "`conditions` records only \"The issue has been adjudicated by the judge\" and omits the conditional trigger for the document-return obligation: \"in the case of a trial for which an indictment, information or writings were transmitted by an officer under subsection (6)\" / \"s'agissant d'un procès pour lequel un fonctionnaire a transmis un acte d'accusation, une dénonciation ou des écrits au titre du paragraphe (6)\" (Error Pattern #50)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric values appear in subsection 551.7(11)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No arithmetic computation appears in subsection 551.7(11)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in subsection 551.7(11)."
+        },
+        "defLinks": {
+          "verdict": "missing",
+          "reason": "`defLinks` is `[]`, omitting `CC-2-IND` even though subsection 551.7(11) explicitly uses \"indictment\" and \"information\" (\"for which an indictment, information or writings were transmitted by an officer under subsection (6)\" / \"un acte d'accusation, une dénonciation ou des écrits\") (Error Pattern #17), `CC-2-IND` defines `indictment` as including `information`, and sibling `CC-551.7-6` links `CC-2-IND` for the identical phrase."
+        }
+      },
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR versions agree across both the record-inclusion duty and the document-return duty.",
+        "frenchAnchor": "Une fois la question tranchée, le juge fait consigner sa décision, motifs à l’appui, au dossier de chacun des procès à l’égard desquels l’audience conjointe s’est tenue et, s’agissant d’un procès pour lequel un fonctionnaire a transmis un acte d’accusation, une dénonciation ou des écrits au titre du paragraphe (6), fait renvoyer les documents à ce dernier."
+      },
+      "gapCalls": [
+        {
+          "whatIsMissing": "s. 2 definition of 'writing' ('écrit') used in s. 551.7(11)",
+          "whereItLives": "Criminal Code s. 2",
+          "limitsFields": [
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    }
+  ]
+}

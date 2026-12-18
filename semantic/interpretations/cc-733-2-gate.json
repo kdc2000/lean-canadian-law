@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-733-2-gate-v1",
+  "provision": "Criminal Code 733(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:733(2)",
+      "language": "en",
+      "text": "Where court unable to act(2)Where a court that has made a probation order or to which a probation order has been transferred pursuant to subsection (1) is for any reason unable to act, the powers of that court in relation to the probation order may be exercised by any other court that has equivalent jurisdiction in the same province.",
+      "sha256": "87ee1b685d41d9b493d1ab44a1f3d2bc22f615d717138b30c2e79ceee07d307b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:733(2)",
+      "language": "fr",
+      "text": "Incapacité d’agir du tribunal(2)Lorsque le tribunal qui a rendu une ordonnance de probation ou à qui une ordonnance de probation a été transférée en vertu du paragraphe (1) est pour quelque raison dans l’incapacité d’agir, les pouvoirs de ce tribunal concernant cette ordonnance peuvent être exercés par tout autre tribunal ayant une compétence équivalente dans la même province.",
+      "sha256": "67bebb5abb55e2d764907dc5c7252dd037402f92ba238f6d92a77f83991061a9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A court of equivalent jurisdiction in the same province may exercise the powers of the court that made or received the probation order if that court is unable to act for any reason.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 733(2) (CC-733-2). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = For any reason the issuing court or the transferee under subsection (1) cannot act.",
+    "p2 = The replacement court has equivalent jurisdiction in the same province, applying the Interpretation Act s. 35(1) inclusive definition subject to contrary intention."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

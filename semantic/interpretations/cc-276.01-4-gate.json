@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-276.01-4-gate-v1",
+  "provision": "Criminal Code 276.01(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:276.01(4)",
+      "language": "en",
+      "text": "Hearing(4)If the judge, provincial court judge or justice is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice, and that the evidence sought to be adduced is capable of being admissible under subsection 276(2), the judge, provincial court judge or justice shall grant the application and hold a hearing under section 276.02 to determine whether the evidence is admissible under subsection 276(2).",
+      "sha256": "f5a79549f2d5844da142bfdf288ff4af1269fa3a238dbe7e7bd93c01cd6b4978"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:276.01(4)",
+      "language": "fr",
+      "text": "Audience(4)Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au poursuivant et déposée auprès du greffier du tribunal au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice, et qu’il y a des possibilités que la preuve en cause soit admissible, le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et tient l’audience prévue à l’article 276.02 pour décider de l’admissibilité de la preuve au titre du paragraphe 276(2).",
+      "sha256": "4aed841727c20fb6f5de3fdc017b6328f20ed306665d3d1d07fce15438816371"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If satisfied that the application complied with s. 276.01(2), was given to the prosecutor and filed with the clerk at least 60 days previously (or within a shorter interval allowed in the interests of justice), and that the evidence is capable of being admissible under s. 276(2), the judge, provincial court judge or justice shall grant the application and hold a hearing under s. 276.02. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 276.01(4) (CC-276.01-4). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the judge, provincial court judge or justice is satisfied that the application was made in accordance with s. 276.01(2)",
+    "p2 = a copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval allowed in the interests of justice",
+    "p3 = the evidence sought to be adduced is capable of being admissible under s. 276(2)"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

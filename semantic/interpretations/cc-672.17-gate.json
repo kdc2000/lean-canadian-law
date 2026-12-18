@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.17-gate-v1",
+  "provision": "Criminal Code 672.17",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.17",
+      "language": "en",
+      "text": "Assessment order takes precedence over bail hearing672.17During the period that an assessment order made by a court in respect of an accused charged with an offence is in force, no order for the interim release or detention of the accused may be made by virtue of Part XVI or section 679 in respect of that offence or an included offence.1991, c. 43, s. 4; 2005, c. 22, s. 8",
+      "sha256": "e19ccb1651682673dae2b76a6d8e49daeca801e6ca0752d3b350e723f9d0f4bc"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.17",
+      "language": "fr",
+      "text": "Primauté du renvoi sur le cautionnement672.17Pendant la période de validité d’une ordonnance d’évaluation rendue par le tribunal et visant une personne accusée d’infraction, aucune ordonnance de mise en liberté provisoire ou de détention de l’accusé ne peut être rendue en vertu de la partie XVI ou de l’article 679 à l’égard de cette infraction ou d’une infraction incluse.1991, ch. 43, art. 4; 2005, ch. 22, art. 8",
+      "sha256": "7cf2a610d999a567a8bff3d90f2782373828e732cd29468d195ec2231329996e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "While a court-issued assessment order is in force, do not make a Part XVI or section 679 interim release or detention order concerning the same charged offence or an included offence.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.17 (CC-672.17). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court’s assessment order remains in force.",
+    "p2 = The court’s assessment order concerns an accused charged with an offence.",
+    "p3 = The proposed order concerns the offence charged or an included offence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

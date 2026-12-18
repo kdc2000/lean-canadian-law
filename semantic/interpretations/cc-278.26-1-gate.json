@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.26-1-gate-v1",
+  "provision": "Criminal Code 278.26(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.26(1)",
+      "language": "en",
+      "text": "(1)The judge shall provide reasons for ordering or refusing to order the production of the record or therapeutic record, or part of it, under subsection 278.23(1) or 278.25(1) or (2).",
+      "sha256": "35fcedb883cb91b40c4197d05d86b258d9fff6619306ff8b8712d908f956a055"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.26(1)",
+      "language": "fr",
+      "text": "(1)Le juge est tenu de motiver sa décision de rendre ou refuser de rendre l’ordonnance prévue aux paragraphes 278.23(1) ou 278.25(1) ou (2).",
+      "sha256": "147a7792cc559679f552c4a909fdd879a856378a9b763fd1ecc54ca81aa9c071"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The judge shall provide reasons for ordering or refusing to order production of a record or therapeutic record (or part) under s. 278.23(1) or s. 278.25(1) or (2).",
+    "formal_gate": "(orderProduction|refuseProduction)&reasonsRequiredAtStage",
+    "scope": "Criminal Code 278.26(1) (CC-278.26-1). Declared findings for duty before overrides. Test: (orderProduction|refuseProduction)&reasonsRequiredAtStage."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

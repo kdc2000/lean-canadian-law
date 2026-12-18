@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-721-3d-gate-v1",
+  "provision": "Criminal Code 721(3)(d)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:721(3)",
+      "language": "en",
+      "text": "Content of report(3)Unless otherwise specified by the court, the report must, wherever possible, contain information on the following matters:(a)the offender’s age, maturity, character, behaviour, attitude and willingness to make amends;(b)subject to subsection 119(2) of the Youth Criminal Justice Act, the history of previous dispositions under the Young Offenders Act, chapter Y-1 of the Revised Statutes of Canada, 1985, the history of previous sentences under the Youth Criminal Justice Act, and of previous findings of guilt under this Act and any other Act of Parliament;(c)the history of any alternative measure or restorative justice process, as those terms are defined in section 715.44, that is used to deal with the offender, and the offender’s response to those measures; and(d)any matter required, by any regulation made under subsection (2), to be included in the report.",
+      "sha256": "e40ef4e1d4c3c678d2a7f80f722914ea67965ce7f9434997d0612f0d974635e3"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:721(3)",
+      "language": "fr",
+      "text": "Contenu du rapport(3)Sauf détermination contraire du tribunal, les renseignements suivants figurent dans le rapport, si possible :a)l’âge, le degré de maturité, le caractère et le comportement du délinquant et son désir de réparer le tort;b)sous réserve du paragraphe 119(2) de la Loi sur le système de justice pénale pour les adolescents, les antécédents du délinquant en ce qui concerne les décisions rendues en application de la Loi sur les jeunes contrevenants, chapitre Y-1 des Lois révisées du Canada (1985), et les peines imposées en application de la Loi sur le système de justice pénale pour les adolescents ou les déclarations de culpabilité prononcées en application de la présente loi ou d’une autre loi fédérale;c)les antécédents du délinquant en ce qui concerne les mesures de rechange ou les processus de justice réparatrice, au sens de l’article 715.44, qui lui ont été appliqués et leurs effets sur lui;d)les autres renseignements qui doivent figurer dans le rapport aux termes des règlements d’application du paragraphe (2).",
+      "sha256": "f346e22f5b00e7528e36c903d6644915373dcfe458d3d8883b839eeee70e92ec"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The report must include any matter required by a subsection (2) regulation, wherever possible and unless the court specifies otherwise.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 721(3)(d) (CC-721-3D). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A regulation under subsection 721(2) requires the matter.",
+    "p2 = The information is possible to include and the court has not otherwise specified."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

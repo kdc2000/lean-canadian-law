@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.22-gate-v1",
+  "provision": "Criminal Code 672.22",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.22",
+      "language": "en",
+      "text": "Presumption of fitness672.22An accused is presumed fit to stand trial unless the court is satisfied on the balance of probabilities that the accused is unfit to stand trial.1991, c. 43, s. 4",
+      "sha256": "8e4e21c1925795dc3025a4d6c619d753d6ef6bcbdbd853e61a459299740f1a10"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.22",
+      "language": "fr",
+      "text": "Présomption672.22L’accusé est présumé apte à subir son procès sauf si le tribunal, compte tenu de la prépondérance des probabilités, est convaincu de son inaptitude.1991, ch. 43, art. 4",
+      "sha256": "a09a89cc15b7472ea1adc25586a47d670819d2171f377e5d6ebda4cc72aae73e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An accused is presumed fit to stand trial unless the court is satisfied on the balance of probabilities that the accused is unfit to stand trial.",
+    "formal_gate": "accused&!unfitnessEstablished",
+    "scope": "Criminal Code 672.22 (CC-672.22). Declared findings for definition before overrides. Test: accused&!unfitnessEstablished."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

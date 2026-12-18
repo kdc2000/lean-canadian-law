@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-216-gate-v1",
+  "provision": "Criminal Code 216",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:216",
+      "language": "en",
+      "text": "Duty of persons undertaking acts dangerous to life216Every one who undertakes to administer surgical or medical treatment to another person or to do any other lawful act that may endanger the life of another person is, except in cases of necessity, under a legal duty to have and to use reasonable knowledge, skill and care in so doing.R.S., c. C-34, s. 198",
+      "sha256": "2d4da269c1f19c6899fdadda3dcfece53efebc41afa681984f9c3cf1377daa33"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:216",
+      "language": "fr",
+      "text": "Obligation des personnes qui pratiquent des opérations dangereuses216Quiconque entreprend d’administrer un traitement chirurgical ou médical à une autre personne ou d’accomplir un autre acte légitime qui peut mettre en danger la vie d’une autre personne est, sauf dans les cas de nécessité, légalement tenu d’apporter, en ce faisant, une connaissance, une habileté et des soins raisonnables.S.R., ch. C-34, art. 198",
+      "sha256": "b0863c9ee4e3ac80b007210798761ea59552b59dde175719b42637a31a7e5d9c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who undertakes to administer surgical or medical treatment to another person, or to do any other lawful act that may endanger another person's life, is under a legal duty to have and to use reasonable knowledge, skill and care in doing so, except in cases of necessity. Case-law gaps: 'reasonable knowledge, skill and care' and 'cases of necessity'. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "undertakesMedicalOrLifeEndangeringAct&!isCaseOfNecessity",
+    "scope": "Criminal Code 216 (CC-216). Typed condition before overrides. Test: undertakesMedicalOrLifeEndangeringAct&!isCaseOfNecessity."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

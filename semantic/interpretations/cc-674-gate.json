@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-674-gate-v1",
+  "provision": "Criminal Code 674",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:674",
+      "language": "en",
+      "text": "Procedure abolished674No proceedings other than those authorized by this Part and Part XXVI shall be taken by way of appeal in proceedings in respect of indictable offences.R.S., c. C-34, s. 602",
+      "sha256": "e67adbd3229afdd4c569e0ea609fdb9b366cdc05df3550c52caded2df141b315"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:674",
+      "language": "fr",
+      "text": "Procédure abolie674Nulle procédure autre que celles qui sont autorisées par la présente partie et la partie XXVI ne peut être intentée par voie d’appel dans des procédures concernant des actes criminels.S.R., ch. C-34, art. 602",
+      "sha256": "3e01e7a04ed022d43ca5c6551300a94c6fd0d77b12924cd590902d5afae21f05"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No appeal proceedings respecting an indictable offence may be taken except those authorized by Part XXI or Part XXVI.",
+    "formal_gate": "indictableAppeal&!authorisedRoute",
+    "scope": "Criminal Code 674 (CC-674). Declared findings for prohibition before overrides. Test: indictableAppeal&!authorisedRoute."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

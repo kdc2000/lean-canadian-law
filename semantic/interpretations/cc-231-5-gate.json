@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-5-gate-v1",
+  "provision": "Criminal Code 231(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(5)",
+      "language": "en",
+      "text": "Hijacking, sexual assault or kidnapping(5)Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder in respect of a person when the death is caused by that person while committing or attempting to commit an offence under one of the following sections:(a)section 76 (hijacking an aircraft);(b)section 271 (sexual assault);(c)section 272 (sexual assault with a weapon, threats to a third party or causing bodily harm);(d)section 273 (aggravated sexual assault);(e)section 279 (kidnapping and forcible confinement); or(f)section 279.1 (hostage taking).",
+      "sha256": "f68f4711f0f64aadc1da084d51d0fe90b47fe56f3e98079fac4e05b7c7c0659c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(5)",
+      "language": "fr",
+      "text": "Détournement, enlèvement, infraction sexuelle ou prise d’otage(5)Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré lorsque la mort est causée par cette personne, en commettant ou tentant de commettre une infraction prévue à l’un des articles suivants :a)l’article 76 (détournement d’aéronef);b)l’article 271 (agression sexuelle);c)l’article 272 (agression sexuelle armée, menaces à une tierce personne ou infliction de lésions corporelles);d)l’article 273 (agression sexuelle grave);e)l’article 279 (enlèvement et séquestration);f)l’article 279.1 (prise d’otage).",
+      "sha256": "b242418f36beaa4a8e9631e11cdf5efa21108d6d6061a0ed473c8dbb51b3845e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Whether or not the murder is planned and deliberate, murder is first degree murder in respect of a person when that person causes the death while committing or attempting to commit an offence under s. 76 (hijacking an aircraft), s. 271 (sexual assault), s. 272 (sexual assault with a weapon, threats to a third party or causing bodily harm), s. 273 (aggravated sexual assault), s. 279 (kidnapping and forcible confinement) or s. 279.1 (hostage taking). The listed offences are cross-references outside this block. Relied on from cc-parties-defences: attempt (s. 24). Case-law gaps: the accused must be a substantial and integral cause of the death, and 'while committing' is read as one continuous transaction. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isMurder&(whileCommittingOrAttemptingS76Hijacking|whileCommittingOrAttemptingS271SexualAssault|whileCommittingOrAttemptingS272WeaponOrHarmSexualAssault|whileCommittingOrAttemptingS273AggravatedSexualAssault|whileCommittingOrAttemptingS279KidnappingConfinement|whileCommittingOrAttemptingS279_1HostageTaking)",
+    "scope": "Criminal Code 231(5) (CC-231-5). Typed condition before overrides. Test: isMurder&(whileCommittingOrAttemptingS76Hijacking|whileCommittingOrAttemptingS271SexualAssault|whileCommittingOrAttemptingS272WeaponOrHarmSexualAssault|whileCommittingOrAttemptingS273AggravatedSexualAssault|whileCommittingOrAttemptingS279KidnappingConfinement|whileCommittingOrAttemptingS279_1HostageTaking)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

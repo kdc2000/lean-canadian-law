@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-320-7-gate-v1",
+  "provision": "Criminal Code 320(7)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:320(7)",
+      "language": "en",
+      "text": "Consent(7)No proceeding under this section shall be instituted without the consent of the Attorney General.",
+      "sha256": "8220bb9039cf26f052357364a806571896d6bb6e16087799c15f4c9e33f19d2e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:320(7)",
+      "language": "fr",
+      "text": "Consentement(7)Il ne peut être engagé de poursuites en vertu du présent article sans le consentement du procureur général.",
+      "sha256": "954698a6cf0c611a94b4b81db61fe3be8effa7b3dc73bd8b2e3d4fea7846c577"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No proceeding under section 320 shall be instituted without the consent of the Attorney General (defined in s. 2, outside this block). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 320(7) (CC-320-7). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the Attorney General has not consented to instituting the proceeding"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-314-gate-v1",
+  "provision": "Criminal Code 314",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:314",
+      "language": "en",
+      "text": "Giving information to person interested314No person shall be deemed to publish a defamatory libel by reason only that he publishes to another person defamatory matter for the purpose of giving information to that person with respect to a subject-matter in which the person to whom the information is given has, or is believed on reasonable grounds by the person who gives it to have, an interest in knowing the truth with respect to that subject-matter if(a)the conduct of the person who gives the information is reasonable in the circumstances;(b)the defamatory matter is relevant to the subject-matter; and(c)the defamatory matter is true, or if it is not true, is made without ill-will toward the person who is defamed and is made in the belief, on reasonable grounds, that it is true.R.S., c. C-34, s. 278",
+      "sha256": "336996e6d948f9b12225cd06cfc54f4a288980b8ee5fc915dc5b5fd3e775606b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:314",
+      "language": "fr",
+      "text": "Le fait de donner des renseignements à la personne intéressée314Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il révèle à une autre personne une matière diffamatoire, dans le dessein de donner à cette personne des renseignements sur un sujet à l’égard duquel elle a, ou, de l’avis raisonnablement motivé de la personne qui les fournit, possède un intérêt à connaître la vérité sur ce sujet, pourvu que, à la fois :a)la conduite de la personne qui donne les renseignements soit raisonnable dans les circonstances;b)la matière diffamatoire se rapporte au sujet;c)la matière diffamatoire soit vraie ou, si elle ne l’est pas, qu’elle soit faite sans malveillance envers la personne diffamée, et avec la croyance raisonnablement motivée qu’elle est vraie.S.R., ch. C-34, art. 278",
+      "sha256": "a357e52a6f11a4957f48733ca444ef7094ad2bc6a8ce2abe1fa6404515410e91"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish to another person defamatory matter to give that person information about a subject-matter in which that person has, or is believed on reasonable grounds by the giver to have, an interest in knowing the truth, if (a) the giver's conduct is reasonable in the circumstances, (b) the matter is relevant to the subject-matter, and (c) the matter is true or, if not true, is made without ill-will toward the person defamed and in the belief, on reasonable grounds, that it is true. Gaps: reasonable grounds and ill-will (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesToAnotherForPurposeOfGivingInfo&(recipientHasInterestInKnowingTruth|publisherBelievesOnReasonableGroundsRecipientHasInterest)&giversConductReasonableInCircumstances&relevantToSubjectMatter&(matterIsTrue|!hasIllWillToPersonDefamed&believesMatterIsTrue&beliefOfTruthOnReasonableGrounds)&noOtherGroundForLibel",
+    "scope": "Criminal Code 314 (CC-314). Typed condition before overrides. Test: publishesToAnotherForPurposeOfGivingInfo&(recipientHasInterestInKnowingTruth|publisherBelievesOnReasonableGroundsRecipientHasInterest)&giversConductReasonableInCircumstances&relevantToSubjectMatter&(matterIsTrue|!hasIllWillToPersonDefamed&believesMatterIsTrue&beliefOfTruthOnReasonableGrounds)&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

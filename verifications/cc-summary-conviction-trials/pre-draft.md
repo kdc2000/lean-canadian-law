@@ -1,0 +1,12 @@
+# Owner source-first cases for Summary Conviction Trials
+
+Fixed from the bilingual July 18, 2026 C-46 pin before drafting or seeing the Steward reviewer case list. Scope on #1512 is ss. 798–803, including 802.1. Use only abstract proceedings.
+
+1. A summary conviction court hears a Part XXVII matter in the territorial division in which the person constituting it has jurisdiction. The §798 scope applies. A territorial mismatch does not establish this branch of jurisdiction.
+2. The defendant appears but the duly notified prosecutor is absent from the original trial. In §799 dismissal and adjournment are discretionary alternatives. Distinguish the prosecutor's absence at the resumption of an adjourned trial, where §803(4) has its own discretionary dismissal authority.
+3. Both parties appear, so the §800(1) duty attaches. Compare personal and representative appearances and the distinct §800(3) organizational rule, including proof of service before the statutory ex parte option for an absent organization.
+4. The information concerns either a summary offence or a proceeding for an authorized order. The substance is stated in both, while the question and response branches are different. A plea of not guilty or stated cause engages §801(3) evidence procedure without assuming the ultimate outcome.
+5. In a case with a possible imprisonment term of exactly six months, the §802.1 greater-than gate is not met. Above the threshold, test each of the organization, adjournment request, and provincial authorization exceptions independently. The restriction concerns an agent rather than every form of representation. The oath requirement remains a distinct §802 duty.
+6. On the current July 18 version the court considering an adjournment must consider the interests of justice. A victim's interests are included where the related information is readily available. Earlier adjournment dates require the actual version applicable at that time.
+7. A defendant is absent in a case satisfying the first-appearance notification branch or the duly adjourned-resumption branch. Section 803(2) offers two discretionary options. The §803(3) Attorney General consent gate under §145 requires the ex parte choice and the named relationship to that failure. It does not attach to every adjournment.
+8. Record the three repeal entries for §800(2.1), §§801(4)–(5) and §§803(5)–(8). Keep the French-only replacement at §800(2) and the July 18, 2026 addition at §803(1.1) separately versioned.

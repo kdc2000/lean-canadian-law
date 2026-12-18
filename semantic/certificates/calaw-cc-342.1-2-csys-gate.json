@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-342.1-2-csys-gate",
+  "declaration": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate",
+  "module": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "57d1084e192af6c8bda99cf0ea91d9de62413d2e9590e32a814137758f24dc5f",
+    "interpretation_sha256": "105ff0a6732399d2f8f9ad26a6c0f2d058f213fb780cbb7087c47b956d750a64",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "a920ab7092010fecfa0746be105da6ed9b26fe916a15ddb9c3bd874d80596f44"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-342.1-2-csys-gate",
+    "declaration": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate",
+    "theorem": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "389c21d42720faf73e951979b7f94f52a48ebf658940f7a97b425fce29317993",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings), (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x) ↔ (CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-342.1-2-csys-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning",
+    "declaration": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:342.1(2)",
+        "revision": "855cdfc",
+        "sha256": "8427e5652c34c7b9890c316a0aa1e20405089284cad05975ad9160dd340afc77",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:342.1(2)",
+        "revision": "855cdfc",
+        "sha256": "9ce37167e0ae5051b24ffe3882358760552c9d39c3fc9822b6491bab8ac8ebe0",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-342.1-2-csys-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.Findings",
+      "proposition": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.reference x",
+      "target": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "deviceOrConnectedGroup": "x.hasDeviceOrConnectedGroup = true",
+      "containsProgramsOrData": "x.hasContainsProgramsOrData = true",
+      "performsLogicAndControl": "x.hasPerformsLogicAndControl = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.TheftDevicesMisappropriationMeaning.CC_342_1_2_CSYS.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 342.1(2) (CC-342.1-2-CSYS). Declared findings for definition before overrides. Test: deviceOrConnectedGroup&containsProgramsOrData&performsLogicAndControl."
+  },
+  "envelope_id": "5ba0b011e23d9e88362cd1d68aa1ac5d5340b1a27f600fbf5c7c147ff8f94f9c"
+}

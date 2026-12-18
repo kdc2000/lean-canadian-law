@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-766-3-gate-v1",
+  "provision": "Criminal Code 766(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:766(3)",
+      "language": "en",
+      "text": "Certificate and entry of render(3)If a court, provincial court judge or justice issues an order under subsection (1) and receives from the sheriff a certificate that the person named in the order has been committed to prison under subsection (2), the court, provincial court judge or justice shall order an entry of the committal to be endorsed on the release order or recognizance, as the case may be.",
+      "sha256": "7ead6c9e3d70d465023f02e68687ffe29041a9b022fc3d541cebf14662b2319b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:766(3)",
+      "language": "fr",
+      "text": "Certificat et enregistrement de la remise(3)Le tribunal, le juge de paix ou le juge de la cour provinciale qui a rendu l’ordonnance et qui reçoit du shérif un certificat portant que la personne nommée dans l’ordonnance a été envoyée en prison conformément au paragraphe (2) ordonne qu’une inscription de l’envoi en prison soit portée sur l’ordonnance de mise en liberté ou l’engagement, selon le cas.",
+      "sha256": "97c80dfec198298001c57e6a454ceca20f1d4adf0b28c1103348e6a09cf35a8a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Order that the committal be endorsed on the applicable release order or recognizance.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 766(3) (CC-766-3). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A court, provincial court judge or justice made a committal order under subsection 766(1).",
+    "p2 = The issuing court, provincial court judge or justice receives the sheriff’s certificate that the person named in the order was committed to prison under subsection 766(2)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

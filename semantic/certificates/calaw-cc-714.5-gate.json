@@ -1,0 +1,154 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-714.5-gate",
+  "declaration": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate",
+  "module": "CaLaw.Semantics.AttendanceEvidenceBMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "018bca73f97cc1bd7287411af33f321e4b779af20f3b9d08c768b56cc328374e",
+    "interpretation_sha256": "e13ee0a24ee200ec711d21608f04d9d3a89bcb6326b94ed131adcf538f2565cf",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "2d7235301fc1da10ee613c5792728165d2fc1087b2704ccde1177bb950086e51"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-714.5-gate",
+    "declaration": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate",
+    "theorem": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "c3b145abddaf31076508b32ea063ac5800c9caa4a714203c30ef8511bd9f3ffb",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings), (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x) ↔ (CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-714.5-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.AttendanceEvidenceBMeaning",
+    "declaration": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:714.5",
+        "revision": "855cdfc",
+        "sha256": "4489af77e13dd73ccd1d241ff67b1f6707c54c702967297bd0d6d2b8832bbf0a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:714.5",
+        "revision": "855cdfc",
+        "sha256": "3999f7ebf36e3861e8dde14ea30bed90ab5d72b70b058d7dd02129c2c436c318",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-714.5-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.Findings",
+      "proposition": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.reference x",
+      "target": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true",
+      "p3": "x.p3 = true",
+      "p4": "x.p4 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.AttendanceEvidenceBMeaning.CC_714_dot_5.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 714.5 (CC-714.5). Declared findings for duty before overrides. Test: p1&p2&p3&p4."
+  },
+  "envelope_id": "986112227ada0cce3644b934063784dbc6e7a0aad4c45235c8a20a19d75617f9"
+}

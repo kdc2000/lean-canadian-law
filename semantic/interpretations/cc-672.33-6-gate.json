@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.33-6-gate-v1",
+  "provision": "Criminal Code 672.33(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.33(6)",
+      "language": "en",
+      "text": "Where prima facie case not made(6)Where, on the completion of an inquiry under this section, the court is satisfied that sufficient evidence cannot be adduced to put the accused on trial, the court shall acquit the accused.",
+      "sha256": "405a48ce4bc88ffd549c0c6d77f662e1e06a557d9671d45c342003e9c38fa4d5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.33(6)",
+      "language": "fr",
+      "text": "Absence de preuve prima facie(6)Le tribunal acquitte l’accusé s’il est convaincu que le poursuivant n’a pas démontré, à l’audience tenue en conformité avec le paragraphe (1), qu’il existe toujours suffisamment d’éléments de preuve pour ordonner que l’accusé subisse son procès.",
+      "sha256": "b42c0e4bc437be57a6fecee4e5cd50525a39126c425f5acfa320da100ffed033"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The English text requires acquittal on completion of the inquiry if the court is satisfied that sufficient evidence cannot be adduced to put the accused on trial. The French text requires acquittal if, at an inquiry under subsection (1), the prosecutor has not demonstrated that sufficient evidence still exists. This slice records both formulations and reserves any case turning on their distinct test or timing.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.33(6) (CC-672.33-6). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An inquiry under section 672.33 is complete.",
+    "p2 = English text: the court is satisfied sufficient evidence cannot be adduced to put the accused on trial.",
+    "p3 = French text: at an inquiry under subsection (1), the prosecutor has not demonstrated that sufficient evidence still exists to order trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The English text requires acquittal on completion of the inquiry if the court is satisfied that sufficient evidence cannot be adduced to put the accused on trial. The French text requires acquittal if, at an inquiry under subsection (1), the prosecutor has not demonstrated that sufficient evidence still exists. This slice records both formulations and reserves any case turning on their distinct test or timing."
+  ],
+  "authorities": []
+}

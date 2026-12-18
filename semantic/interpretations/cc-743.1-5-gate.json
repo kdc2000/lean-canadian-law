@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.1-5-gate-v1",
+  "provision": "Criminal Code 743.1(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(5)",
+      "language": "en",
+      "text": "Transfer to penitentiary(5)Where, at any time, a person who is imprisoned in a prison or place of confinement other than a penitentiary is subject to two or more terms of imprisonment, each of which is for less than two years, that are to be served one after the other, and the aggregate of the unexpired portions of those terms at that time amounts to two years or more, the person shall be transferred to a penitentiary to serve those terms, but if any one or more of such terms is set aside or reduced and the unexpired portions of the remaining term or terms on the day on which that person was transferred under this section amounted to less than two years, that person shall serve that term or terms in accordance with subsection (3).",
+      "sha256": "265a47213f74f1edb524b3d5541a9b9ebfe2970ffce632a586c3c6b8c5d72c61"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(5)",
+      "language": "fr",
+      "text": "Transfèrement dans un pénitencier(5)La personne qui est détenue dans une prison ou un autre lieu de détention qu’un pénitencier et qui doit purger de façon consécutive plusieurs peines d’emprisonnement dont chacune est inférieure à deux ans est transférée dans un pénitencier si la durée totale à purger est égale ou supérieure à deux ans; toutefois, si l’une des peines est annulée ou si sa durée est réduite de telle façon que la période d’emprisonnement restant à purger à la date du transfert devient inférieure à deux ans, cette personne purge sa peine en conformité avec le paragraphe (3).",
+      "sha256": "d57696d01bcbfeb479a02c330bb5095c3bb9234f648b83bae4ee2009f0beca2b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person serving two or more consecutive terms, each shorter than two years, in a non-penitentiary place must be transferred to a penitentiary when the aggregate unexpired portions at any time amount to at least two years.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 743.1(5) (CC-743.1-5). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is imprisoned in a prison or other place of confinement outside a penitentiary.",
+    "p2 = The person is subject to two or more consecutive terms, each shorter than two years.",
+    "p3 = The aggregate unexpired portions at the time in question amount to at least two years."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-771-1-b-gate-v1",
+  "provision": "Criminal Code 771(1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:771(1)",
+      "language": "en",
+      "text": "(1)If an undertaking, release order or recognizance has been endorsed with a certificate and has been received by the clerk of the court,(a)a judge of the court shall, on the request of the clerk of the court or the Attorney General or counsel acting on the Attorney General’s or counsel’s behalf, as the case may be, fix a time and place for the hearing of an application for the forfeiture of the amount set out in the undertaking, release order or recognizance; and(b)the clerk of the court shall, not less than 10 days before the time fixed under paragraph (a) for the hearing, send by registered mail, or have served in the manner directed by the court or prescribed by the rules of court, to each principal and surety, at the address set out in the certificate, a notice requiring the person to appear at the time and place fixed by the judge to show cause why the amount set out in the undertaking, release order or recognizance should not be forfeited.",
+      "sha256": "ff63d0aa3304258065f67b2ccc19b516eabf39b0acb5035b8ed0c3fcaa493a44"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:771(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une promesse, une ordonnance de mise en liberté ou un engagement a été endossé d’un certificat et a été reçu par le greffier du tribunal :a)un juge du tribunal fixe, à la demande du greffier ou du procureur général ou de l’avocat agissant en son nom, les date, heure et lieu pour l’audition d’une demande en vue de la confiscation des sommes prévues dans la promesse, l’ordonnance ou l’engagement;b)le greffier du tribunal, au moins dix jours avant la date fixée en vertu de l’alinéa a) pour l’audition, envoie par courrier recommandé ou fait signifier de la manière exigée par le tribunal ou prévue par les règles de pratique, à chaque intéressé et à chaque caution, à l’adresse indiquée dans le certificat, un avis lui enjoignant de comparaître aux date, heure et lieu indiqués par le juge afin d’exposer les raisons pour lesquelles les sommes prévues dans la promesse, l’ordonnance ou l’engagement ne devraient pas être confisquées.",
+      "sha256": "3759b2c0a22e88e88316d8004d24d9120c91fa940f64771331861fe50eb0a138"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Not less than 10 days before the time fixed for the hearing, send by registered mail or have served, as the court directs or court rules prescribe, a notice to each principal and surety at the certificate address. The notice requires appearance at the judge's fixed time and place to show cause why the amount should not be forfeited.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 771(1)(b) (CC-771-1-b). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An undertaking, release order or recognizance has been endorsed with the default certificate.",
+    "p2 = The clerk of the court has received the endorsed instrument.",
+    "p3 = The judge has fixed the hearing under subsection 771(1)(a)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

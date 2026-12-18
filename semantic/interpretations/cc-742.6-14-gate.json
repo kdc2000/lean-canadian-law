@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-14-gate-v1",
+  "provision": "Criminal Code 742.6(14)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(14)",
+      "language": "en",
+      "text": "Unreasonable delay in execution(14)Despite subsection (10), if there was unreasonable delay in the execution of a warrant, the court may, at any time, order that any period between the issuance and execution of the warrant that it considers appropriate in the interests of justice is deemed to be time served under the conditional sentence order unless the period has been so deemed under subsection (15).",
+      "sha256": "d447c1942038d29aeb5bfdba682fc9586d54602c557d0708dd0a423e5df668e6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(14)",
+      "language": "fr",
+      "text": "Exécution du mandat dans un délai non raisonnable(14)Par dérogation au paragraphe (10), si le mandat n’a pas été exécuté dans un délai raisonnable, le tribunal peut, à tout moment, ordonner que tout ou partie de la période comprise entre la délivrance du mandat et son exécution dont, à son avis, il devrait être tenu compte dans l’intérêt de la justice soit réputé valoir comme temps écoulé au titre de l’ordonnance de sursis, sauf s’il en a été tenu compte au titre du paragraphe (15).",
+      "sha256": "15c5ee422bcf5688220edf45281bab0048fcaa3c964221e29d3756c8faec215a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite subsection (10), if execution of the warrant was unreasonably delayed, the court may at any time order that an appropriate part or all of the issuance-to-execution period count as time served under the conditional sentence order in the interests of justice, except a period already so deemed under subsection (15).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 742.6(14) (CC-742.6-14). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = There was unreasonable delay in executing the warrant.",
+    "p2 = The court considers the claimed period appropriate in the interests of justice.",
+    "p3 = Subsection (15) has not already deemed that period served."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

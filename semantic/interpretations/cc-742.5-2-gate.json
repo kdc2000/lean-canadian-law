@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.5-2-gate-v1",
+  "provision": "Criminal Code 742.5(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.5(2)",
+      "language": "en",
+      "text": "Where court unable to act(2)Where a court that has made a conditional sentence order or to which a conditional sentence order has been transferred pursuant to subsection (1) is for any reason unable to act, the powers of that court in relation to the conditional sentence order may be exercised by any other court that has equivalent jurisdiction in the same province.",
+      "sha256": "ac24b5d2dca22e36ce2bcb19fb7ca2edaca16be66e68909259aee13acaf4b44a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.5(2)",
+      "language": "fr",
+      "text": "Incapacité d’agir du tribunal(2)Lorsque le tribunal qui a rendu une ordonnance de sursis ou à qui une ordonnance de sursis a été transférée en application du paragraphe (1) est pour quelque raison dans l’incapacité d’agir, les pouvoirs de ce tribunal concernant cette ordonnance peuvent être exercés par tout autre tribunal ayant une juridiction équivalente dans la même province.",
+      "sha256": "7501e6936ed192471ae56e1cb787bd00b2706b6ca96cc4d516c49155aa4767f7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Exercise the powers of the issuing or transferee court in relation to the conditional sentence order when that court is unable to act for any reason.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 742.5(2) (CC-742.5-2). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court made the order or received it by transfer under subsection 742.5(1).",
+    "p2 = That court is unable to act for any reason.",
+    "p3 = The other court has equivalent jurisdiction and is in the same province as the unable issuing or transferee court."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

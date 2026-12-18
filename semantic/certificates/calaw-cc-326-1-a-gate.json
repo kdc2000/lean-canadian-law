@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-326-1-a-gate",
+  "declaration": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate",
+  "module": "CaLaw.Semantics.CcSpecialTheftRulesMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e6a6aade7c752378b40e5c62fde25c66776725c1844d9bd2b814602ec2239373",
+    "interpretation_sha256": "2c0fc9f8dbfef6b41dcd29f61a8d590c461e5ff601f1d5db4f4c3ee8dce6b533",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "df65897035ce207627e909ff332b089a02e60d6440d31ccb53b1d79b7a060995"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-326-1-a-gate",
+    "declaration": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate",
+    "theorem": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "a2d58c9408aab6edcf0bed667a51b5e6237340662ce4992e6a4cbcfe71ec8d92",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings), (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x) ↔ (CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-326-1-a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcSpecialTheftRulesMeaning",
+    "declaration": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:326(1)",
+        "revision": "855cdfc",
+        "sha256": "9217db9009213326466ef89e783163d4010547a85298efb16f0a7b8dc4df3b86",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:326(1)",
+        "revision": "855cdfc",
+        "sha256": "d81a1f424a9b55f84dd0bca030cd0cbad5b777087c6637c3cab58a111992399e",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-326-1-a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.Findings",
+      "proposition": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.reference x",
+      "target": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcSpecialTheftRulesMeaning.CC_326_1_A.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 326(1)(a) (CC-326-1-A). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "envelope_id": "9ae74d3a42866cab7d70f4e9d3e73d0020f9094cd0243245c8a83c7a42a5a521"
+}

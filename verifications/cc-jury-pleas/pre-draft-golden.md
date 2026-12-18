@@ -1,0 +1,12 @@
+# Owner cases in advance of a Jury Pleas draft
+
+Prepared before author implementation and without seeing an independent Steward case list. Each case uses the current July 18, 2026 paired Criminal Code and abstract statutory predicates.
+
+1. A court is satisfied on the named voluntary, understanding and factual-support conditions. Acceptance is permitted and does not depend on any agreement binding the court. A procedural failure to fully inquire carries the specific validity saving under §606(1.2).
+2. A person called on to plead refuses or does not answer directly. The court directs the clerk to enter not guilty. A separate request for time engages adjournment discretion under §606(3).
+3. A not-guilty plea to the charge and guilty plea to another offence arise in the same transaction. With prosecutor consent the court may accept the other plea, even outside included-offence status. Acceptance activates the separate paired findings and entry duties.
+4. An accepted plea follows an agreement in the §606(4.1) class. The court inquiries apply at the stated later stage. Apply the separate §606(4.2) request-and-inquiry rule only to its named other class and qualifying maximum. The prosecutor's after-acceptance steps and the limited validity rule remain separate.
+5. A listed special plea requires disposition by a judge without jury before further pleading. If decided against the accused, the next plea may be guilty or not guilty. Compare the sufficiency requirements for acquittal, conviction or the specified discharge and their time and place.
+6. A conviction abroad within the named statutory classes was in absentia without counsel acting on the accused’s instructions. The exception to the domestic deemed-status protection also requires the distinct punishment predicate. Treat these conditions cumulatively.
+7. A former matter and new count overlap partly. The listed evidence can prove or disprove identity. Complete discharge requires the specified sameness and prior possibility for all currently available offences. Partial coverage preserves only the named former-offence bar and the plea for an additional legally distinct offence.
+8. A prior disposition and later indictment use one of §610's reciprocal statutory categories for the same event or involve the named aggravating addition. Preserve the actual protected relationship and the specific prior conviction or acquittal predicate.

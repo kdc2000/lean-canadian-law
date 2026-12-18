@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-779-1-security-gate-v1",
+  "provision": "Criminal Code 779(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:779(1)",
+      "language": "en",
+      "text": "(1)A court that has authority to quash a conviction, order or other proceeding on certiorari may prescribe by general order that no motion to quash any such conviction, order or other proceeding removed to the court by certiorari shall be heard unless the defendant has entered into a recognizance with one or more sufficient sureties, before one or more justices of the territorial division in which the conviction or order was made or before a judge or other officer, or has made a deposit to be prescribed with a condition that the defendant will prosecute the writ of certiorari at his own expense, without wilful delay, and, if ordered, will pay to the person in whose favour the conviction, order or other proceeding is affirmed his full costs and charges to be taxed according to the practice of the court where the conviction, order or proceeding is affirmed.",
+      "sha256": "754ac005f042ccb314dbaa8638650245de4fee68b8a8ca92178447ad57a82872"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:779(1)",
+      "language": "fr",
+      "text": "(1)Un tribunal compétent pour annuler une condamnation, ordonnance ou autre procédure sur certiorari peut prescrire, au moyen d’une ordonnance générale, qu’aucune motion pour annuler une condamnation, ordonnance ou autre procédure de ce genre, évoquée devant le tribunal par certiorari, ne soit entendue à moins que le défendeur n’ait contracté un engagement, avec une ou plusieurs cautions suffisantes, devant un ou plusieurs juges de paix de la circonscription territoriale où la condamnation ou l’ordonnance a été rendue, ou devant un juge ou autre fonctionnaire, ou n’ait opéré le dépôt prescrit, portant comme condition qu’il poursuivra le bref de certiorari, à ses propres frais, sans retard volontaire, et, s’il en est requis, qu’il paiera à la personne en faveur de qui la condamnation, l’ordonnance ou autre procédure est confirmée, tous ses frais et dépens à taxer selon la pratique du tribunal devant lequel la condamnation, l’ordonnance ou la procédure est confirmée.",
+      "sha256": "1f741b3c4d43dec37394982b271a009b1b7cc263429aabbae3645bc8da5b828c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Under the general order, hear the motion only after a qualifying recognizance or prescribed deposit. The security requires the defendant to prosecute the writ at their own expense and without wilful delay and, if ordered, to pay the person in whose favour the conviction, order or proceeding is affirmed the full costs and charges, taxed according to the practice of the court where it is affirmed.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 779(1) (CC-779-1-SECURITY). Declared findings for applicationGate before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A qualifying general order under subsection 779(1) applies to this motion to quash an item removed to the court by certiorari.",
+    "p2 = The defendant has entered into a recognizance with one or more sufficient sureties before one or more justices of the division where the conviction or order was made, or before a judge or other officer, or has made the prescribed deposit.",
+    "p3 = The security carries the subsection's prosecution, delay and, if ordered, costs conditions."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-715-36-2-gate",
+  "declaration": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate",
+  "module": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "c4ccfea2a2fc47205e619f0227f49b3370e0b0afb98fd82c41919ee41b71b87a",
+    "interpretation_sha256": "b75cf5c7f9fc5ad91722a671776e129b79241221454028dc5fa531db5e13974b",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "d71d955d152de65bb211dbc4848c9a181a7f3e5b8c9dc4c8a75e05e2581638ab"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-715-36-2-gate",
+    "declaration": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate",
+    "theorem": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "f05491116d2441f902145a5e94b8bb36b442973ac55bd123ad0dbe436fd52168",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings), (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x) ↔ (CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-715-36-2-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning",
+    "declaration": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:715.36(2)",
+        "revision": "855cdfc",
+        "sha256": "3ed5535c6fe49ba3e5ae0323deeb21c819e274151f99b375d40c94c813a803d8",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:715.36(2)",
+        "revision": "855cdfc",
+        "sha256": "7fee6d4734b6e63b5757721ed86000c505548abc8901335d6492ab71b04c324c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-715-36-2-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.Findings",
+      "proposition": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.reference x",
+      "target": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "noticeRegime": "x.hasNoticeRegime = true",
+      "reasonableApplication": "x.hasReasonableApplication = true",
+      "likelyInterference": "x.hasLikelyInterference = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcRemediationAgreementsApprovalMeaning.cc_715_36_2.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 715.36(2) (CC-715-36-2). Declared findings for definition before overrides. Test: noticeRegime&reasonableApplication&!likelyInterference."
+  },
+  "envelope_id": "ae1534ac198bcc30aa81519dacbdf83d2ba022db6d0451bbde80686e21f60e40"
+}

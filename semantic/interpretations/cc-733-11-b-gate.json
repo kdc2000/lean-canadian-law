@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-733-11-b-gate-v1",
+  "provision": "Criminal Code 733(1.1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:733(1.1)",
+      "language": "en",
+      "text": "Attorney General’s consent(1.1)The transfer may be granted only with(a)the consent of the Attorney General of the province in which the probation order was made, if the two territorial divisions are not in the same province; or(b)the consent of the Attorney General of Canada, if the proceedings that led to the issuance of the probation order were instituted by or on behalf of the Attorney General of Canada.",
+      "sha256": "4f924d4f7ac62c331a2c3a87a254aea869216c36ac29cc62c91c77741087078a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:733(1.1)",
+      "language": "fr",
+      "text": "Consentement du procureur général(1.1)L’ordonnance ne peut être transférée :a)qu’avec le consentement du procureur général de la province où elle a été rendue, si les deux circonscriptions territoriales ne sont pas situées dans la même province;b)qu’avec le consentement du procureur général du Canada, si les procédures à l’origine de l’ordonnance ont été engagées par celui-ci ou en son nom.",
+      "sha256": "778009a42780ab940038fdfdebb989db3818fa9546aa3a832547d37a44ffa222"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The federal-prosecution transfer route requires consent of the Attorney General of Canada when the proceedings leading to the order were instituted by or on behalf of that Attorney General.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 733(1.1)(b) (CC-733-11-B). Declared findings for applicationGate before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A probation transfer is proposed.",
+    "p2 = Proceedings leading to the order were instituted by or on behalf of the Attorney General of Canada.",
+    "p3 = If the transfer is also between provinces, see the joint-trigger reservation in subsection (1.1)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

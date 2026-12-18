@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-696.3-2-opinion-gate",
+  "declaration": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate",
+  "module": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "4a16b502e6af4b2421403db0a34355f4a26b9e3e3dae127201bda8aac5b17926",
+    "interpretation_sha256": "ce592c6cf5e406663622ef160eb387c3bcdf6259611594668b08cd871681cf18",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "97453b2ca2c04a21585e1b2379dc0e3da3008bba09392484d8a56ff22e4b8fcb"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-696.3-2-opinion-gate",
+    "declaration": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate",
+    "theorem": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "8ecde4f3ba5edf47ca8e810ababfce889c0ac7f3b7a4faf44f74297ab621f605",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings), (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x) ↔ (CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-696.3-2-opinion-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning",
+    "declaration": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:696.3(2)",
+        "revision": "855cdfc",
+        "sha256": "5d65e5a1e7d6a744d788ac6b7e64ec0759afd0440b1758b0953c3fc117d44bca",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:696.3(2)",
+        "revision": "855cdfc",
+        "sha256": "d8f43242484eb49ccec6fde7d9a64586797cf5c8651ea9d5b76c7987965b1720",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-696.3-2-opinion-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.Findings",
+      "proposition": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.reference x",
+      "target": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.MiscarriagesOfJusticeMeaning.CC_696_dot_3_2_OPINION.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 696.3(2) (CC-696.3-2-OPINION). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "a727c6f2a26ef4d2075cec659f3e6c5a593c5d44c77d25fe14f1840d936ad6ac"
+}

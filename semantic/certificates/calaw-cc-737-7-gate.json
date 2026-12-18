@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-737-7-gate",
+  "declaration": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate",
+  "module": "CaLaw.Semantics.SentencingSurchargesMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "94682313f857093cb9a5e191142611d9942eb54673b9a3d2dc24aa88810d2f50",
+    "interpretation_sha256": "41b6447612d0a6c1db18650bce6df2d70869303e5b6ce83b76636132b3f24f91",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "14ec23246b0c1347513aaf68b0bc8d365ff0bdf4993f74235a50ba01d9e57038"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-737-7-gate",
+    "declaration": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate",
+    "theorem": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "3b8b3271709382e169599a128cd52c4b799d0e40a556b4b38ae6ed200afea6ed",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings), (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x) ↔ (CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-737-7-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.SentencingSurchargesMeaning",
+    "declaration": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:737(7)",
+        "revision": "855cdfc",
+        "sha256": "beb142ecae6550b516257d8e58148aa6775442811c3d114a01e72cb0e6fe4d53",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:737(7)",
+        "revision": "855cdfc",
+        "sha256": "e9cc1960a4b8656fe98768fd9d8137715c3fd929c84f23a8b613abe973c13bbb",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-737-7-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.Findings",
+      "proposition": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.reference x",
+      "target": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.SentencingSurchargesMeaning.CC_737_7.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 737(7) (CC-737-7). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "envelope_id": "d494d75e9d68a64ef335dfee49048d7a50d572a0a0ca597c931c4132d3344fbf"
+}

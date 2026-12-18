@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.36-gate-v1",
+  "provision": "Criminal Code 672.36",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.36",
+      "language": "en",
+      "text": "Verdict not a previous conviction672.36A verdict of not criminally responsible on account of mental disorder is not a previous conviction for the purposes of any offence under any Act of Parliament for which a greater punishment is provided by reason of previous convictions.1991, c. 43, s. 4",
+      "sha256": "43625cd44190d8fcb92257d9591e3ceba163c199aaf9347be23d861eef6d587e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.36",
+      "language": "fr",
+      "text": "Nature du verdict672.36Un verdict de non-responsabilité criminelle pour cause de troubles mentaux ne constitue pas une condamnation antérieure à l’égard de toute infraction prévue par une loi fédérale pour laquelle une peine plus élevée peut être infligée en raison de telles condamnations.1991, ch. 43, art. 4",
+      "sha256": "1cf607bb372ebe0c8fb4e789c39c0c1a595ec3d38155612c68231038c202ffee"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For a federal offence carrying greater punishment by reason of a previous conviction, an NCR verdict does not count as a previous conviction.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 672.36 (CC-672.36). Declared findings for definition before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The federal offence provides for greater punishment by reason of previous convictions."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

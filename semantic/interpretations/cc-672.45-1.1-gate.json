@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.45-1.1-gate-v1",
+  "provision": "Criminal Code 672.45(1.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.45(1.1)",
+      "language": "en",
+      "text": "Transmittal of transcript to Review Board(1.1)If the court does not hold a hearing under subsection (1), it shall send without delay, following the verdict, in original or copied form, any transcript of the court proceedings in respect of the accused, any other document or information related to the proceedings, and all exhibits filed with it, to the Review Board that has jurisdiction in respect of the matter, if the transcript, document, information or exhibits are in its possession.",
+      "sha256": "ff9a1d10fbd0a97a29b8dd0fa48014d83be4dc4462f4f85fb23a79cf135dd3d9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.45(1.1)",
+      "language": "fr",
+      "text": "Transmission des documents à la commission d’examen(1.1)S’il ne tient pas d’audience en vertu du paragraphe (1), le tribunal est tenu de faire parvenir à la commission d’examen compétente, sans délai après le prononcé du verdict, tout procès-verbal et tout autre renseignement ou pièce se rapportant à l’instance qui sont en sa possession, ou des copies de ceux-ci.",
+      "sha256": "b637be9852b8d5e6deee5edc8e525a113e7160783dc00165929065b7d8995f80"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the court holds no subsection (1) hearing, it must send the competent Review Board without delay after the verdict each item in its possession from these categories: a transcript of the proceedings in respect of the accused, other related documents or information, and all exhibits filed with the court. It may send originals or copies. The French refers to the procès-verbal and other related information or exhibits in possession. Reserve cases that turn on the precise scope of the named material.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.45(1.1) (CC-672.45-1.1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court does not hold a hearing under subsection (1).",
+    "p2 = The court possesses an item within the statutory categories."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: If the court holds no subsection (1) hearing, it must send the competent Review Board without delay after the verdict each item in its possession from these categories: a transcript of the proceedings in respect of the accused, other related documents or information, and all exhibits filed with the court. It may send originals or copies. The French refers to the procès-verbal and other related information or exhibits in possession. Reserve cases that turn on the precise scope of the named material."
+  ],
+  "authorities": []
+}

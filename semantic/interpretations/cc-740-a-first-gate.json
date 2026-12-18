@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-740-a-first-gate-v1",
+  "provision": "Criminal Code 740(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:740",
+      "language": "en",
+      "text": "Priority to restitution740Where the court finds it applicable and appropriate in the circumstances of a case to make, in relation to an offender, an order of restitution under section 738 or 739, and(a)an order of forfeiture under this or any other Act of Parliament may be made in respect of property that is the same as property in respect of which the order of restitution may be made, or(b)the court is considering ordering the offender to pay a fine and it appears to the court that the offender would not have the means or ability to comply with both the order of restitution and the order to pay the fine,the court shall first make the order of restitution and shall then consider whether and to what extent an order of forfeiture or an order to pay a fine is appropriate in the circumstances.R.S., 1985, c. C-46, s. 740; 1995, c. 22, s. 6",
+      "sha256": "8cf762caed2063d2fd6ea74744b9f7d0801e5cb691581cf0ca8723acc5175917"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:740",
+      "language": "fr",
+      "text": "Priorité au dédommagement740Le tribunal estimant que les circonstances justifient l’ordonnance de dédommagement prévue aux articles 738 ou 739 à l’égard d’un délinquant rend d’abord cette ordonnance et étudie ensuite la possibilité, compte tenu des circonstances :a)soit de rendre une ordonnance de confiscation prévue par la présente loi ou une autre loi fédérale à l’égard des biens visés par l’ordonnance de dédommagement;b)soit d’infliger une amende au délinquant s’il estime que celui-ci a les moyens, à la fois, de se conformer à l’ordonnance de dédommagement et de payer l’amende.L.R. (1985), ch. C-46, art. 740; 1995, ch. 22, art. 6",
+      "sha256": "9f470ec37d2e8c85e246c54ea8bc006e5f3ffdf6480120c7b74a29d06e610f41"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Make the restitution order before considering whether and to what extent forfeiture of the same property is appropriate.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 740(a) (CC-740-A-FIRST). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court finds a restitution order under s. 738 or 739 applicable and appropriate.",
+    "p2 = Forfeiture under this or another Act of Parliament may be ordered for the same property."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

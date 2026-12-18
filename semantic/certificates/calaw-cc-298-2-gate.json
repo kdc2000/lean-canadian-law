@@ -1,0 +1,157 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-298-2-gate",
+  "declaration": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate",
+  "module": "CaLaw.Semantics.DefamatoryLibelMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "c1cc9f27c070bda1452f09bc312a77678351f1a5bb9bce7911656d9786240c06",
+    "interpretation_sha256": "68e569157c27fb1a6c56b606d29da35b6a558340615aa0a263b4bab3b9dfd25a",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c81f143edf8806700b5745bc63c6339c9f83c1cdf7de1ecd9e9a8cd509a5eea6"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-298-2-gate",
+    "declaration": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate",
+    "theorem": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "a84d33021fea270278b7c46a9b69d9d92d16ae67d7e4c7c32685b6484adfdbd1",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings), (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x) ↔ (CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-298-2-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.DefamatoryLibelMeaning",
+    "declaration": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:298(2)",
+        "revision": "855cdfc",
+        "sha256": "e54ed28bb65de74147da524a3d5efbd5cfc2d8320d3370d77f55f174cf9e3368",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:298(2)",
+        "revision": "855cdfc",
+        "sha256": "5a1f45145ae0fd8eb65ff8c4ece73e11f49363bb7f6e165792d6950ebb9914d0",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-298-2-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.Findings",
+      "proposition": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.reference x",
+      "target": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "directExpression": "x.hasDirectExpression = true",
+      "insinuation": "x.hasInsinuation = true",
+      "irony": "x.hasIrony = true",
+      "legibleWords": "x.hasLegibleWords = true",
+      "signifyingObject": "x.hasSignifyingObject = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.DefamatoryLibelMeaning.CC_298_2.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 298(2) (CC-298-2). Declared findings for definition before overrides. Test: (directExpression|insinuation|irony)&(legibleWords|signifyingObject)."
+  },
+  "envelope_id": "667ec5e78cfb0918ccd2d31e25f352acb9688972d19c8906821fc86597fce34a"
+}

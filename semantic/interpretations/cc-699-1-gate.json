@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-699-1-gate-v1",
+  "provision": "Criminal Code 699(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:699(1)",
+      "language": "en",
+      "text": "(1)If a person is required to attend to give evidence before a superior court of criminal jurisdiction, a court of appeal, an appeal court or a court of criminal jurisdiction other than a provincial court judge acting under Part XIX, a subpoena directed to that person shall be issued out of the court before which the attendance of that person is required.",
+      "sha256": "27b90b18e71b2a40edfe43eeeedb50418a2c5982a1aebafdcb365e77a9e87cd9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:699(1)",
+      "language": "fr",
+      "text": "(1)L’assignation d’un témoin devant une cour supérieure de juridiction criminelle, une cour d’appel ou une cour de juridiction criminelle autre qu’un juge de la cour provinciale agissant sous le régime de la partie XIX doit émaner du tribunal devant lequel sa présence est requise.",
+      "sha256": "fb3e01d1013aa1884bfa7fc76f6a4c7e33f97d3e4abc5d6c0f0af855cd2433fb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the listed courts and proceedings, the subpoena must issue out of the court before which attendance is required. The English text also lists an appeal court, a separate category not expressly listed in French s. 699(1); this bilingual divergence is unresolved.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 699(1) (CC-699-1). Declared findings for duty before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Attendance is required before one of the courts listed in subsection 699(1)"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: For the listed courts and proceedings, the subpoena must issue out of the court before which attendance is required. The English text also lists an appeal court, a separate category not expressly listed in French s. 699(1); this bilingual divergence is unresolved."
+  ],
+  "authorities": []
+}

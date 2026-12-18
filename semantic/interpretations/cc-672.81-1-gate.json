@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.81-1-gate-v1",
+  "provision": "Criminal Code 672.81(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.81(1)",
+      "language": "en",
+      "text": "(1)A Review Board shall hold a hearing not later than twelve months after making a disposition and every twelve months thereafter for as long as the disposition remains in force, to review any disposition that it has made in respect of an accused, other than an absolute discharge under paragraph 672.54(a).",
+      "sha256": "6ff27956f2d2ab14e42e6dbfad51137a59ce85266209fba695b60d9233929655"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.81(1)",
+      "language": "fr",
+      "text": "(1)La commission d’examen qui a rendu une décision à l’égard d’un accusé tient une nouvelle audience au plus tard douze mois après la décision et à l’intérieur de chaque période de douze mois suivante tant que la décision rendue est en vigueur, à l’exception de la décision prononçant une libération inconditionnelle en vertu de l’alinéa 672.54a).",
+      "sha256": "60be616d9ec85d8bd99e875fbc974d0b33c64669514b14660d05c6a347d103fa"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Hold a hearing to review the Board’s own disposition no later than 12 months after it was made and during each subsequent 12-month period while it remains in force. An absolute discharge under paragraph 672.54(a) is outside this duty.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.81(1) (CC-672.81-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Board made a disposition concerning the accused that remains in force.",
+    "p2 = The disposition is other than an absolute discharge under paragraph 672.54(a)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

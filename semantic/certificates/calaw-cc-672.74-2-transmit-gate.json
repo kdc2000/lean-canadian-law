@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-672.74-2-transmit-gate",
+  "declaration": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate",
+  "module": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "9446c9ff345fd2a66f8ea086238fb14c9db79a048d86441503a70733db9c0533",
+    "interpretation_sha256": "7a06996005bcb5f4eb4bdda04c74ff679905a3ca34b5c6c8d9e231c440d89cfb",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "4bccd0dc74449b15566404557eb35c93660cf3ef82f92bb8e15b66c724d2df28"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-672.74-2-transmit-gate",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate",
+    "theorem": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "9461c7b9620588e40cfaebeb21f4ee260252345c591564b20e66c15833c31f70",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings), (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-672.74-2-transmit-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:672.74(2)",
+        "revision": "855cdfc",
+        "sha256": "743ab583dd1f188f180e97bdb67e754840eafa8a841da0016b166a89f0dfb325",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:672.74(2)",
+        "revision": "855cdfc",
+        "sha256": "8e27a45193ef6dfc651bd325d5d7ad6318414619fa05d5f5bce3bbf26ee14a99",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-672.74-2-transmit-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.Findings",
+      "proposition": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.reference x",
+      "target": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMentalDisorderAppealsMeaning.CC_672_74_2_TRANSMIT.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 672.74(2) (CC-672.74-2-TRANSMIT). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "be8a5bf1dc120a33d79da734e75d470cb4eab7ec288cb5b537e15efb0a0ae656"
+}

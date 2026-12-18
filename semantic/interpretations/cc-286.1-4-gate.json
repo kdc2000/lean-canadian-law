@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-286.1-4-gate-v1",
+  "provision": "Criminal Code 286.1(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:286.1(4)",
+      "language": "en",
+      "text": "Sequence of convictions only(4)In determining, for the purposes of this section, whether a convicted person has committed a subsequent offence, the only question to be considered is the sequence of convictions and no consideration shall be given to the sequence of commission of offences, whether any offence occurred before or after any conviction or whether offences were prosecuted by indictment or by way of summary conviction proceedings.",
+      "sha256": "d80d4525a540e109ecdd1bd39ac541416533b23cb1dd39a7b8b320c6a402364e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:286.1(4)",
+      "language": "fr",
+      "text": "Précision relative aux condamnations antérieures(4)Pour décider si la personne déclarée coupable se trouve en état de récidive pour l’application du présent article, il est tenu compte de l’ordre des déclarations de culpabilité et non de l’ordre de la perpétration des infractions ni du fait qu’une infraction a été commise avant ou après une déclaration de culpabilité ni du mode de poursuite retenu pour ces infractions.",
+      "sha256": "a621986d2183485efdb7c610607ba40ab173969e1cc294d6d3fb8e606ad8bd90"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For s. 286.1, in deciding whether a convicted person has committed a subsequent offence, the only question is the sequence of convictions; no consideration is given to the sequence in which the offences were committed, whether any offence occurred before or after any conviction, or whether the offences were prosecuted by indictment or summary conviction.",
+    "formal_gate": "repeatOffenceInquiry&convictionSequenceMet",
+    "scope": "Criminal Code 286.1(4) (CC-286.1-4). Declared findings for definition before overrides. Test: repeatOffenceInquiry&convictionSequenceMet."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

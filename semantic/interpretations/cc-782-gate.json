@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-782-gate-v1",
+  "provision": "Criminal Code 782",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:782",
+      "language": "en",
+      "text": "Defect in form782No warrant of committal shall, on certiorari or habeas corpus, be held to be void by reason only of any defect therein, where(a)it is alleged in the warrant that the defendant was convicted; and(b)there is a valid conviction to sustain the warrant.R.S., c. C-34, s. 716",
+      "sha256": "ef23e50f714996da715aa8841ac06cadf4e214f66d35b35e093f5fd7f24c89e9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:782",
+      "language": "fr",
+      "text": "Vice de forme782Aucun mandat de dépôt ne peut, sur certiorari ou habeas corpus, être tenu pour nul du seul fait d’un défaut y contenu dans le cas suivant :a)il est allégué dans le mandat que le défendeur a été déclaré coupable;b)il existe une déclaration de culpabilité valide pour appuyer le mandat.S.R., ch. C-34, art. 716",
+      "sha256": "a86ce2c911c9215a4f5bc40e83afde4697ca9d4190c3b728ba4a92c3acf1fbfb"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On certiorari or habeas corpus a warrant of committal may not be held void solely for a defect in the warrant if it alleges the defendant's conviction and a valid conviction sustains it.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 782 (CC-782). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is certiorari or habeas corpus and the proposed sole ground of invalidity is a warrant defect.",
+    "p2 = The warrant alleges that the defendant was convicted.",
+    "p3 = A valid conviction sustains the warrant."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

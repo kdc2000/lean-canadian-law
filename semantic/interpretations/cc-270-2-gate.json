@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-270-2-gate-v1",
+  "provision": "Criminal Code 270(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:270(2)",
+      "language": "en",
+      "text": "Punishment(2)Every one who commits an offence under subsection (1) is guilty of(a)an indictable offence and is liable to imprisonment for a term not exceeding five years; or(b)an offence punishable on summary conviction.",
+      "sha256": "91083769f8d11092c2fe5b1eae1f7b1c4c1e1c69e522f506c6fa7fd7a2b8fb8b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:270(2)",
+      "language": "fr",
+      "text": "Peine(2)Quiconque commet une infraction visée au paragraphe (1) est coupable :a)soit d’un acte criminel et passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "8989541aed1fc45e13ccffb8642a07a622f7d223bdecdddd0ac29e8b199d0fff"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every one who commits an offence under s. 270(1) is guilty of an indictable offence and liable to imprisonment for a term not exceeding five years, or is guilty of an offence punishable on summary conviction.",
+    "formal_gate": "offence270&(indictment|summary)",
+    "scope": "Criminal Code 270(2) (CC-270-2). Declared findings for penalty before overrides. Test: offence270&(indictment|summary)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

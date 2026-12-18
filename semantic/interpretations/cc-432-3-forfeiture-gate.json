@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-432-3-forfeiture-gate-v1",
+  "provision": "Criminal Code 432(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:432(3)",
+      "language": "en",
+      "text": "Forfeiture(3)In addition to any punishment that is imposed on a person who is convicted of an offence under this section, the court may order that anything that is used in the commission of the offence be forfeited to Her Majesty in right of the province in which the proceedings are taken. Anything that is forfeited may be disposed of as the Attorney General directs.",
+      "sha256": "b52cf8d7a974f5cac3338b1144e111aa2fe855a5ea0b505446261258b61d6124"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:432(3)",
+      "language": "fr",
+      "text": "Confiscation(3)Lorsqu’une personne est déclarée coupable d’une infraction prévue au présent article, la Cour peut ordonner que toute chose utilisée dans la perpétration de l’infraction soit, en plus de toute peine applicable en l’espèce, confisquée au profit de Sa Majesté du chef de la province où la poursuite a été intentée, après quoi il peut en être disposé conformément aux instructions du procureur général.",
+      "sha256": "3470ac3127edbe18a7d11b3857eda98dfe5b2e719160ca96ba65177a0f9ad3c3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In addition to any punishment, the court may order forfeiture of a thing used in the offence to the Crown in right of the province. English refers to the province where proceedings are taken and French to the province where the prosecution was instituted. A transferred proceeding that turns on the difference is reserved. Subsection (4) limits the order where a non-party owns the thing.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 432(3) (CC-432-3-FORFEITURE). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A person is convicted of a section 432 offence.",
+    "p2 = The thing was used in the commission of that offence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: In addition to any punishment, the court may order forfeiture of a thing used in the offence to the Crown in right of the province. English refers to the province where proceedings are taken and French to the province where the prosecution was instituted. A transferred proceeding that turns on the difference is reserved. Subsection (4) limits the order where a non-party owns the thing."
+  ],
+  "authorities": []
+}

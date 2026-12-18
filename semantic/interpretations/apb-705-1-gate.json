@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-apb-705-1-gate-v1",
+  "provision": "Criminal Code 705(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:705(1)",
+      "language": "en",
+      "text": "(1)If a person who has been served with a subpoena to give evidence in a proceeding does not attend or remain in attendance, the court, judge, justice or provincial court judge before whom that person was required to attend may issue a warrant in Form 17 for the arrest of that person if it is established(a)that the subpoena has been served in accordance with this Part, and(b)that the person is likely to give material evidence.",
+      "sha256": "aa259b50c27575543e00bacfea471d2b68f91fe0f7d5de30d3b5299c118e203b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:705(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une personne assignée à comparaître pour témoigner dans des procédures n’est pas présente ou ne demeure pas présente, le tribunal, le juge, le juge de paix ou le juge de la cour provinciale devant qui elle était tenue de comparaître peut décerner un mandat rédigé selon la formule 17 pour l’arrestation de cette personne, s’il est établi :a)d’une part, que l’assignation a été signifiée en conformité avec la présente partie;b)d’autre part, que vraisemblablement cette personne rendra un témoignage important.",
+      "sha256": "85a306dd92b0ccf4096bc3a9819199562ec49d29cb80fc45d52a3217b60c977d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If a person served with a subpoena to give evidence in a proceeding does not attend or remain in attendance, may issue a warrant in Form 17 for their arrest if established that (a) the subpoena was served in accordance with Part XXII, and (b) the person is likely to give material evidence.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 705(1) (APB-705-1). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Person served with a subpoena to give evidence does not attend or remain in attendance",
+    "p2 = (a) Established that the subpoena was served in accordance with Part XXII",
+    "p3 = (b) Established that the person is likely to give material evidence"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

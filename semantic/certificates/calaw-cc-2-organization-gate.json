@@ -1,0 +1,157 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-2-organization-gate",
+  "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate",
+  "module": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "7dad85b9a650f53720111c7470b212107034177ad68a26fa78ba07d6f103323a",
+    "interpretation_sha256": "22e828646508abb8a4f5b02d9b9e64147cb1c60f777e88955030bef041e9eb4c",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "8cbbdaabdeea8d50c069be6614cf44af5fd7a1936ea258b20d7dac0d94b65f1b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-2-organization-gate",
+    "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate",
+    "theorem": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "2b883ecbd40195b2328365e95770af2403d4f60f0d8a0fa8f1f0f9f2987ed2d4",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-2-organization-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning",
+    "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:2",
+        "revision": "855cdfc",
+        "sha256": "f7a8d9da4afde8e760d6ca30de8e835a1cbdc108efc9280d50234b92c21fadf1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:2",
+        "revision": "855cdfc",
+        "sha256": "f8009a13a6a609b4041daf4391a96c8aa244af879cffd4d07c051db4409d73d9",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-2-organization-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.Findings",
+      "proposition": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.reference x",
+      "target": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "listedBody": "x.hasListedBody = true",
+      "association": "x.hasAssociation = true",
+      "commonPurpose": "x.hasCommonPurpose = true",
+      "structure": "x.hasStructure = true",
+      "publicHoldingOut": "x.hasPublicHoldingOut = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_2_ORGANIZATION.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 2 (CC-2-ORGANIZATION). Declared findings for definition before overrides. Test: (listedBody|(association&commonPurpose&structure&publicHoldingOut))."
+  },
+  "envelope_id": "0f80630b37905d7776dc3c339d98a0fb2ecc3f03f6c42a4a24da3e75c1e1b594"
+}

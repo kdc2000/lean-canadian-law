@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-745.61-4-gate-v1",
+  "provision": "Criminal Code 745.61(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.61(4)",
+      "language": "en",
+      "text": "If no decision re new application(4)If the Chief Justice or judge determines that the applicant has not shown that there is a substantial likelihood that the application will succeed but does not set a time for another application or decide that such an application may not be made, the applicant may make another application no earlier than five years after the date of the determination.",
+      "sha256": "2ad0f09062ec4a59a9ec35e788c6521e0540b1f7e51fda75e48d31d83e189377"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.61(4)",
+      "language": "fr",
+      "text": "Aucune décision quant à la nouvelle demande(4)Si le juge décide que le requérant n’a pas démontré qu’il existe une probabilité marquée que la demande soit accueillie, sans toutefois fixer le délai prévu au paragraphe (3) ni décider qu’aucune nouvelle demande ne pourra être présentée, il sera loisible au requérant de présenter une nouvelle demande au plus tôt cinq ans après la date de la décision.",
+      "sha256": "cb29e306bdd386a0f1b3d9b6f434a645b5968dac5039fbb4350f9262c92db86b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the printed screening determination is negative and no time for reapplication was set and no order barring reapplication was made, the applicant may reapply no earlier than five years after the determination, within the applicable section 745.6 window. Earlier Code provisions use a two-year default where governing; S.C. 2011, c. 2, subsection 7(2) separately supplies the 180-day route for its specified pending-application class.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 745.61(4) (CC-745.61-4). Declared findings for permission before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Under the governing printed screening route, the Chief Justice or judge determines that the applicant did not show a substantial likelihood of success.",
+    "p2 = The Chief Justice or judge neither set a future application time nor decided another application may not be made.",
+    "p3 = At least five years have elapsed since the determination under the applicable printed route."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

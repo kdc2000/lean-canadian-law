@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-146-a-return-after-death",
+  "declaration": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2356d00e918f6c0fde0b67ff89490f7821636fbad389ea654a28d708c9bdd41a",
+    "interpretation_sha256": "b8d1d5ecfb80713468ac42812d0fce619fdba2dca7933c5fb1b1d3809c7293ae",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "1f6a84f6ab7a02ad8ae4b6ab4e2aa087483339f11af3ff991c6bb9bc14f00358"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-eia-146-a-return-after-death",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches_iff",
+    "expected_statement": "∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "dc99b78111ddc5c5e166bb17e5170701afefef48f2eb6b2a14b60de9359970e0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches_iff proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount), (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2) ↔ (CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-146-a-return-after-death",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:146",
+        "revision": "855cdfc",
+        "sha256": "c8904ce24022bcd42bf61bfcfdf90fd110e18051075c09db7bc18630a6035bf1",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:146",
+        "revision": "855cdfc",
+        "sha256": "0f8ae7bb234c45dce8ce257b1ae526bcd3f8b0d0f7370d6ec8d6b146e8b7ee67",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-146-returns-v1",
+    "reference_representation": {
+      "binder": "q : CaLaw.Rules.EiBrCase × Option CaLaw.Rules.Amount",
+      "proposition": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.reference q.1 = q.2",
+      "target": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches q",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "claimant required to make a benefit repayment": "q.1.facts.contains .requiredToMakeBenefitRepayment",
+      "claimant died after October 31 in the year and before May 1 in the next year": "q.1.facts.contains .diedAfterOctBeforeMayNextYear",
+      "proposed number of months after the day of death": "q.2"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.EiBenefitRepayment.ReturnAfterDeath.outcomeMatches_iff",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 146(a): the legal representative files within six months after the day of death, where a benefit repayment is declared required and the claimant died in the stated period. The six months come from the record's own amount."
+  },
+  "envelope_id": "0c7da8580a69b90e906dccbc429a0c3d97d94fdd670ca141b8d2f8872d14664d"
+}

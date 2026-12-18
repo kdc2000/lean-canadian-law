@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-672.61-2-ect-gate",
+  "declaration": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate",
+  "module": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2cd37b426c2b72ea81bc13dd8398f127a99e665e3bf098cac27c4fefe482c7dd",
+    "interpretation_sha256": "41b9f9a61055b3970c1ac25852463a57525a73097efc50a7b2c82cd33ebc9314",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "477197b7a741b3bb98b787f96553642a63f6ad13deb63f88354135e734595bff"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-672.61-2-ect-gate",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate",
+    "theorem": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "e38f871a1113dcb7ed7231aa143c2c2b4e726b301706e6a654016e5e437e5792",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings), (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-672.61-2-ect-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:672.61(2)",
+        "revision": "855cdfc",
+        "sha256": "3034d0dcafaaf4deb4ea0422346ef64aa77764d98eb43f0aff9c993ca63eed7d",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:672.61(2)",
+        "revision": "855cdfc",
+        "sha256": "2ae894b7cb803370d8c484c5e2fdab6bbb256ff8b8cfc88a383fc0743586b05f",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-672.61-2-ect-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.Findings",
+      "proposition": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.reference x",
+      "target": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "brainStimulation": "x.hasBrainStimulation = true",
+      "inducedGeneralisedConvulsions": "x.hasInducedGeneralisedConvulsions = true",
+      "treatment": "x.hasTreatment = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMentalDisorderTreatmentOrdersMeaning.CC_672_61_2_ECT.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 672.61(2) (CC-672.61-2-ECT). Declared findings for definition before overrides. Test: brainStimulation&inducedGeneralisedConvulsions&treatment."
+  },
+  "envelope_id": "f5ee60be99df9db296b57cd3e5d9002441909e1f0175bfdb7ee45ca99cbb0200"
+}

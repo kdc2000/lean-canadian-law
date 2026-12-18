@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-318-3-gate-v1",
+  "provision": "Criminal Code 318(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:318(3)",
+      "language": "en",
+      "text": "Consent(3)No proceeding shall be instituted under this section without the consent of the Attorney General.",
+      "sha256": "b68e64c10121fb2b4574796f74a5a6bbecc626847d3bca4471a1501467962cdd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:318(3)",
+      "language": "fr",
+      "text": "Consentement(3)Aucune poursuite ne peut être intentée au titre du présent article sans le consentement du procureur général.",
+      "sha256": "e6e3248b8f860b295eac3cf5035ea6747482963cbea112a65256d2fcb112c527"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No proceeding may be instituted under section 318 without the consent of the Attorney General (defined in s. 2, outside this block). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 318(3) (CC-318-3). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the Attorney General has not consented to instituting the proceeding"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

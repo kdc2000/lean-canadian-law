@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-338-3-gate-v1",
+  "provision": "Criminal Code 338(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:338(3)",
+      "language": "en",
+      "text": "Evidence of property in cattle(3)In any proceedings under this Act, evidence that cattle are marked with a brand or mark that is recorded or registered in accordance with any Act is, in the absence of any evidence to the contrary, proof that the cattle are owned by the registered owner of that brand or mark.",
+      "sha256": "8920d3ea6387cfb9f06349e844511faa22e6d5521a330c8f6624dcc17d76bd06"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:338(3)",
+      "language": "fr",
+      "text": "Preuve de la propriété de bestiaux(3)Dans toute poursuite engagée en vertu de la présente loi, la preuve que des bestiaux portent une marque ou empreinte inscrite ou enregistrée en conformité avec une loi quelconque, constitue, en l’absence de toute preuve contraire, une preuve que ces animaux appartiennent au propriétaire enregistré de cette empreinte ou marque.",
+      "sha256": "70941d4f035cd009511eab8b32856a058483ca32a28da6cec98f11a63446ccb3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Evidentiary presumption: in any proceedings under the Criminal Code, evidence that cattle are marked with a brand or mark recorded or registered under any Act is, absent evidence to the contrary, proof that the cattle are owned by the registered owner of that brand or mark.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 338(3) (CC-338-3). Declared findings for definition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the proceedings are under the Criminal Code",
+    "p2 = the cattle are marked with a brand or mark that is recorded or registered in accordance with any Act",
+    "p3 = there is no evidence to the contrary"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

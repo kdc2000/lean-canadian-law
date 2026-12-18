@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-cc-722.2-1-gate-v1",
+  "provision": "Criminal Code 722.2(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:722.2(1)",
+      "language": "en",
+      "text": "(1)When determining the sentence to be imposed on an offender or determining whether the offender should be discharged under section 730 in respect of any offence, the court shall consider any statement made by an individual on a community’s behalf that was prepared in accordance with this section and filed with the court describing the harm or loss suffered by the community as the result of the commission of the offence and the impact of the offence on the community.",
+      "sha256": "71c9297f10a71b1859a01f85eab851cadd07156631b754b9d87d87e9df6565ca"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:722.2(1)",
+      "language": "fr",
+      "text": "(1)Pour déterminer la peine à infliger ou pour décider si le délinquant devrait être absous en vertu de l’article 730, le tribunal prend en considération la déclaration, préparée en conformité avec le présent article et déposée auprès du tribunal par un particulier au nom d’une collectivité, décrivant les dommages ou les pertes qui ont été causés à la collectivité par suite de la perpétration de l’infraction ainsi que les répercussions que l’infraction a eues sur elle.",
+      "sha256": "5f87bec4e477b05affee0dc5d60eecc16864cb9b79984acf7022ee407d602ce3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "When sentencing or deciding discharge under s. 730 for any offence, the court must consider a compliant filed statement made by an individual on the community's behalf, describing the offence-caused harm or loss and impact on the community. The French text expressly attaches filing to the individual acting for the community.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 722.2(1) (CC-722.2-1). Declared findings for duty before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is determining the sentence or whether to discharge the offender under s. 730.",
+    "p2 = An individual made the statement on behalf of the community.",
+    "p3 = The statement was prepared in accordance with this section and filed with the court; French expressly attributes filing to the individual acting for the community.",
+    "p4 = It identifies the offence-caused harm or loss and the impact on the community."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: When sentencing or deciding discharge under s. 730 for any offence, the court must consider a compliant filed statement made by an individual on the community's behalf, describing the offence-caused harm or loss and impact on the community. The French text expressly attaches filing to the individual acting for the community."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-732.2-1-b-release-gate-v1",
+  "provision": "Criminal Code 732.2(1)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732.2(1)",
+      "language": "en",
+      "text": "(1)A probation order comes into force(a)on the date on which the order is made;(b)where the offender is sentenced to imprisonment under paragraph 731(1)(b) or was previously sentenced to imprisonment for another offence, as soon as the offender is released from prison or, if released from prison on conditional release, at the expiration of the sentence of imprisonment; or(c)where the offender is under a conditional sentence order, at the expiration of the conditional sentence order.",
+      "sha256": "8f7b1d6ca0ae6d237575482cef052d809106269ecf173f21d8778565cfe12de9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732.2(1)",
+      "language": "fr",
+      "text": "(1)L’ordonnance de probation entre en vigueur :a)à la date à laquelle elle est rendue;b)dans le cas où le délinquant est condamné à l’emprisonnement en vertu de l’alinéa 731(1)b), ou a été condamné antérieurement à l’emprisonnement pour une autre infraction, dès sa sortie de prison, ou, s’il est libéré sous condition, à la fin de sa période d’emprisonnement;c)lorsque le délinquant a été condamné avec sursis, à la fin de la période de sursis.",
+      "sha256": "a02c90a6045478de53fe3ebd87e9730dc6ce110f3f7a00a042048ac44661299c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The probation order comes into force as soon as the offender is released from prison, with a separate expiry rule for conditional release.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 732.2(1)(b) (CC-732.2-1-B-RELEASE). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is sentenced to imprisonment under s. 731(1)(b) or was previously sentenced to imprisonment for another offence.",
+    "p2 = The release from prison is unconditional."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

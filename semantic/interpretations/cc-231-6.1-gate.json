@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-6.1-gate-v1",
+  "provision": "Criminal Code 231(6.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(6.1)",
+      "language": "en",
+      "text": "Murder — criminal organization(6.1)Irrespective of whether a murder is planned and deliberate on the part of a person, murder is first degree murder when(a)the death is caused by that person for the benefit of, at the direction of or in association with a criminal organization; or(b)the death is caused by that person while committing or attempting to commit an indictable offence under this or any other Act of Parliament for the benefit of, at the direction of or in association with a criminal organization.",
+      "sha256": "23fadf409a1a964db2024f6e14ac6df0654fab228411ae638483e057be6d7d3e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(6.1)",
+      "language": "fr",
+      "text": "Meurtre : organisation criminelle(6.1)Indépendamment de toute préméditation, le meurtre que commet une personne est assimilé à un meurtre au premier degré :a)lorsque la mort est causée par cette personne au profit ou sous la direction d’une organisation criminelle, ou en association avec elle;b)lorsque celle-ci cause la mort au cours de la perpétration ou de la tentative de perpétration d’un acte criminel visé par la présente loi ou une autre loi fédérale, au profit ou sous la direction d’une organisation criminelle, ou en association avec elle.",
+      "sha256": "44348f8d7d3baa51e8935ad3fbd518d25f4afc5c5fcd21b5a0715aad79dfa661"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Whether or not the murder is planned and deliberate, murder is first degree murder when (a) the person causes the death for the benefit of, at the direction of or in association with a criminal organization, or (b) the person causes the death while committing or attempting to commit an indictable offence under the Criminal Code or any other Act of Parliament for the benefit of, at the direction of or in association with a criminal organization. External gap: criminal organization (s. 467.1). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isMurder&(deathCausedForBenefitDirectionOrAssociationWithCriminalOrg|whileCommittingOrAttemptingFederalIndictableOffence&committedForBenefitDirectionOrAssociationWithCriminalOrg)",
+    "scope": "Criminal Code 231(6.1) (CC-231-6.1). Typed condition before overrides. Test: isMurder&(deathCausedForBenefitDirectionOrAssociationWithCriminalOrg|whileCommittingOrAttemptingFederalIndictableOffence&committedForBenefitDirectionOrAssociationWithCriminalOrg)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

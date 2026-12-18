@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-694-gate",
+  "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate",
+  "module": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "2f550f067b2e68d78f771e84a91d748a4b72c07b493fac591d21326556f40d86",
+    "interpretation_sha256": "01913fa110d20acc166d6c9585579dd7736e342ede989a2a311cb9edf7ecb1c8",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "e8c3f626dc9a1109874c83103590d3e15bbc3d6d90f8085d1ee6092bc883f45e"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-694-gate",
+    "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate",
+    "theorem": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "1a0f3e67be25865d396a1131f0672b1865abe30acf4cedbe057d09d91a1a97ba",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings), (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x) ↔ (CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-694-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning",
+    "declaration": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:694",
+        "revision": "855cdfc",
+        "sha256": "596b6555437859a21a1a5d5d9289d4d1f0b9cd5e1069b1699662700493607846",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:694",
+        "revision": "855cdfc",
+        "sha256": "36fa6e5306ccad51b9f5196962684bedc6ccceffe866a6b761d6a3191ef7b456",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-694-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.Findings",
+      "proposition": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.reference x",
+      "target": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAppealsSupremeCourtMeaning.CC_694.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 694 (CC-694). Declared findings for applicationGate before overrides. Test: p1."
+  },
+  "envelope_id": "f1ee73496233ab23c2ddcd024952e5812c590051667031abca0337b779ee2b75"
+}

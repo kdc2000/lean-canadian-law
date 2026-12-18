@@ -1,0 +1,716 @@
+{
+  "block": "cc-jury-qualifications-empanelling",
+  "layer": "second-reading",
+  "who": "independent federal Criminal Code rules-block reviewer; OpenAI Codex GPT-6 Luna",
+  "agentRole": "independent lawyer-agent second reading",
+  "modelFamilyAndVersion": "OpenAI Codex GPT-6 Luna",
+  "sameFamilyAsDrafter": null,
+  "date": "2026-12-17",
+  "statementHash": "stmt-fac3c78f",
+  "sourceVersion": "Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; Criminal Code C-46, EN/FR, point-in-time 2026-07-18, XML current-date 2026-07-21",
+  "sourceFiles": {
+    "english": {
+      "path": "src-data/laws-lois-xml/eng/acts/C-46.xml",
+      "sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518"
+    },
+    "french": {
+      "path": "src-data/laws-lois-xml/fra/lois/C-46.xml",
+      "sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"
+    }
+  },
+  "applicablePeriod": "For live provisions, Justice Canada XML gives the in-force start dates in packet applicabilityEvidence and the pinned point-in-time date is 2026-07-18; each interval ends at that snapshot. The root records in-force=yes and current-date 2026-07-21. No post-pin or case-specific saved-rights conclusion is made.",
+  "packet": "verifications/cc-jury-qualifications-empanelling/packet-2026-12-17.json; packet includes full per-rule EN/FR text, s. 2 definition closure, override neighborhood, kernel golden assertions, and error-pattern snapshot.",
+  "scope": "All 32 records and all eight fields (kind, actor, statement, conditions, amounts, formula, overrides, defLinks). The packet contains the full provision text in both official languages for each record.",
+  "fieldOrder": [
+    "kind",
+    "actor",
+    "statement",
+    "conditions",
+    "amounts",
+    "formula",
+    "overrides",
+    "defLinks"
+  ],
+  "fieldVerdicts": [
+    {
+      "rule": "CC-2-AG",
+      "verdicts": [
+        "ok",
+        "ok",
+        "wrong",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "reasons": {
+        "statement": {
+          "verdict": "wrong",
+          "reason": "For s. 2.3(1) proceedings the encoded statement says Canada is included in addition to the provincial Attorney General. The text instead says “the Attorney General of Canada or the Attorney General or Solicitor General of the province” and includes “the lawful deputy of any of them,” preserving alternatives the statement collapses."
+        }
+      }
+    },
+    {
+      "rule": "CC-2-COUNT",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "Section 2 says “count means a charge in an information or indictment”; the linked indictment definition supplies the defined term."
+    },
+    {
+      "rule": "CC-2-ORGANIZATION",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement retains the enumerated bodies and the three association requirements, including “created for a common purpose” and “holds itself out to the public.”"
+    },
+    {
+      "rule": "CC-2-PERSON",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement tracks the text that “every one, person and owner, and similar expressions, include Her Majesty and an organization.”"
+    },
+    {
+      "rule": "CC-2-IND",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement preserves the three limbs: information/count, plea/other pleading, and “any record.”"
+    },
+    {
+      "rule": "CC-2-PROSECUTOR",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The definition preserves the Attorney General, non-intervention fallback, institution of proceedings, and counsel acting for either."
+    },
+    {
+      "rule": "CC-2-CLERK",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement retains a person “by any name or title” who from time to time performs clerk duties."
+    },
+    {
+      "rule": "CC-2-COUNSEL",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The statement preserves the provincial-law authorization and the respective barrister/solicitor functions."
+    },
+    {
+      "rule": "CC-626-1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The qualification follows provincial qualification and summons, and is limited to criminal proceedings in that province."
+    },
+    {
+      "rule": "CC-626-2",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok",
+        "ok"
+      ],
+      "basis": "The English rule and notwithstanding edge preserve the provincial-law override; the statement expressly reserves the French text's omission of “excused.”"
+    },
+    {
+      "rule": "CC-626.1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The statement includes both permitted trial-judge alternatives and expressly reserves the EN/FR descriptions of selection/constitution and court/jurisdiction."
+    },
+    {
+      "rule": "CC-627",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The statement preserves the judge's permission, juror disability and qualification, and support-service category; the French wording difference is reserved."
+    },
+    {
+      "rule": "CC-629-1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The challenge grounds remain partiality, fraud or wilful misconduct by the panel-returning officer."
+    },
+    {
+      "rule": "CC-629-2",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "Read with subsection (1), “applicable allegation” refers to the listed grounds; the writing requirement and panel-returning person remain present."
+    },
+    {
+      "rule": "CC-629-3",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The permission is limited to Form 40 as stated in subsection (3)."
+    },
+    {
+      "rule": "CC-630",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The judge determines whether the alleged ground “is true or not” when a section 629 challenge is made."
+    },
+    {
+      "rule": "CC-630-NEW-PANEL",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The duty to direct a new panel is conditioned on the judge being satisfied the challenge ground is true."
+    },
+    {
+      "rule": "CC-631-1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The card contents and separate-card requirement are retained; English “as far as possible” and the unqualified French identical-dimensions wording are expressly reserved."
+    },
+    {
+      "rule": "CC-631-2",
+      "verdicts": [
+        "ok",
+        "ok",
+        "wrong",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "reasons": {
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The English text says the clerk “shall cause them to be placed” and “to be thoroughly shaken”; French likewise says “les fait placer” and “mêler” The encoding makes the clerk personally place and shake the cards, changing the causative responsibility into a personal-performance requirement."
+        }
+      }
+    },
+    {
+      "rule": "CC-631-2.1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The one-or-two-alternate order is mandatory only if the judge considers it advisable in the interests of justice and must precede card drawing."
+    },
+    {
+      "rule": "CC-631-2.2",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The discretionary 13-or-14 order, instead of 12, retains the interests-of-justice condition and timing."
+    },
+    {
+      "rule": "CC-631-3",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement retains open-court sequential drawing, number call, identity confirmation, and the judge's sufficiency endpoint after excusals, challenges and stand-by directions."
+    },
+    {
+      "rule": "CC-631-3.1",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The authorized court/judge, necessity test, order to call name and number, and bilingual difference are represented and reserved."
+    },
+    {
+      "rule": "CC-631-4",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The clerk's oath duties preserve draw order, alternates, and the support person; the French category variation is stated."
+    },
+    {
+      "rule": "CC-631-5",
+      "verdicts": [
+        "ok",
+        "ok",
+        "wrong",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The repeated procedure continues on insufficient respondents and includes 12 or, where ordered, 13 or 14 jurors and alternates.",
+      "reasons": {
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement lists the endpoint as “12, 13 or 14 jurors” without preserving that 13 or 14 applies only “if the judge makes an order under subsection (2.2).” This omitted statutory gate is material because subsection (2.2) authorizes the departure from 12."
+        }
+      }
+    },
+    {
+      "rule": "CC-631-6-a",
+      "verdicts": [
+        "ok",
+        "ok",
+        "wrong",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "reasons": {
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The encoded statement limits the order to the summarized category “prohibit publication.” Paragraph (a) also covers information “transmitted in any way” and the French expressly covers “publier ou de diffuser de quelque façon que ce soit”; the statement omits dissemination/transmission."
+        }
+      }
+    },
+    {
+      "rule": "CC-631-6-b",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The statement retains both access and use limits, the prosecutor's application or own-motion route, and necessity for proper administration."
+    },
+    {
+      "rule": "CC-631.1",
+      "verdicts": [
+        "ok",
+        "contestable",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The permission for electronic or other automated selection remains conditioned on random selection under subsections (1) to (5).",
+      "reasons": {
+        "actor": {
+          "verdict": "contestable",
+          "reason": "The actor is inferred as “the authority selecting jurors,” but s. 631.1 says only “Any electronic or other automated means may be used to select jurors”; it does not name the user of those means."
+        }
+      }
+    },
+    {
+      "rule": "CC-632",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "basis": "The statement preserves the pre-trial timing, called or uncalled status, personal-interest/relationship grounds, and “personal hardship or any other reasonable cause”; its French reservation reflects the distinct “toute raison valable” wording."
+    },
+    {
+      "rule": "CC-633",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable"
+      ],
+      "basis": "The stand-by power is limited to a juror called under the specified subsections and preserves hardship, public confidence, and other reasonable cause with the French broader formulation reserved."
+    },
+    {
+      "rule": "CC-635-1",
+      "verdicts": [
+        "ok",
+        "contestable",
+        "contestable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "ok"
+      ],
+      "reasons": {
+        "actor": {
+          "verdict": "contestable",
+          "reason": "The rule assigns the actor as “the court,” but subsection (1) uses passive wording: “The accused shall be called on” and “the prosecutor and the accused shall be called on alternately” The packet does not identify who calls them, so attribution to the court is not established by this provision."
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "The statement says the prosecutor is first for remaining jurors. English says “the prosecutor and the accused shall be called on alternately” without expressly naming the first of that alternation; French lists them in that order, supporting but not conclusively resolving the added sequence."
+        }
+      }
+    },
+    {
+      "rule": "CC-635-2",
+      "verdicts": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "notApplicable",
+        "notApplicable",
+        "notApplicable",
+        "contestable"
+      ],
+      "basis": "The statement preserves joint trial, accused taking turns in indictment/agreed order, first juror before the prosecutor, and subsequent alternation under subsection (1).",
+      "reasons": {
+        "defLinks": {
+          "verdict": "contestable",
+          "reason": "The rule links the defined “person” rule, while the provision refers to “all of the accused” and does not use the word person. Whether the inclusion of organizations through the s. 2 person definition is needed for corporate accused remains uncertain."
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "rulesReviewed": 32,
+    "fieldsReviewed": 256,
+    "wrong": 4,
+    "contestable": 4,
+    "missing": 0,
+    "notApplicable": 126,
+    "wrongByField": {
+      "statement": 4
+    },
+    "contestableByField": {
+      "actor": 2,
+      "statement": 1,
+      "defLinks": 1
+    },
+    "byField": {
+      "kind": {
+        "wrong": 0,
+        "contestable": 0,
+        "missing": 0
+      },
+      "actor": {
+        "wrong": 0,
+        "contestable": 2,
+        "missing": 0
+      },
+      "statement": {
+        "wrong": 4,
+        "contestable": 1,
+        "missing": 0
+      },
+      "conditions": {
+        "wrong": 0,
+        "contestable": 0,
+        "missing": 0
+      },
+      "amounts": {
+        "wrong": 0,
+        "contestable": 0,
+        "missing": 0
+      },
+      "formula": {
+        "wrong": 0,
+        "contestable": 0,
+        "missing": 0
+      },
+      "overrides": {
+        "wrong": 0,
+        "contestable": 0,
+        "missing": 0
+      },
+      "defLinks": {
+        "wrong": 0,
+        "contestable": 1,
+        "missing": 0
+      }
+    }
+  },
+  "gapCalls": [
+    {
+      "what": "Provincial jury qualification and summons law incorporated by s. 626(1)",
+      "where": "applicable provincial legislation",
+      "fieldsLimited": [
+        "CC-626-1.statement",
+        "CC-626-1.conditions"
+      ]
+    },
+    {
+      "what": "Meaning/application of procedural terms and case-specific discretion standards identified in the definition-closure inventory",
+      "where": "outside the encoded Criminal Code slice and case-law record",
+      "fieldsLimited": [
+        "conditions",
+        "statement"
+      ]
+    },
+    {
+      "what": "Other statutory references in the Attorney General definition",
+      "where": "Director of Public Prosecutions Act; Canada Elections Act",
+      "fieldsLimited": [
+        "CC-2-AG.statement"
+      ]
+    },
+    {
+      "what": "No case-specific facts or separate savings/transition instruments were packetized; only official XML in-force metadata and repeal markers were assessed.",
+      "where": "applicable amendments, commencement orders, saved-rights facts, and Interpretation Act s. 43 outside this slice",
+      "fieldsLimited": [
+        "current-law applicability across all rules"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "question": "Whether s. 635(1) permits the statement's prosecutor-first ordering for remaining jurors and who bears the passive calling function.",
+      "readingA": "The text says the accused is called before the prosecutor for the first juror, then calls the prosecutor and accused alternately; this does not expressly name the first person in the remaining alternation or the caller.",
+      "basisA": "EN: “after that the prosecutor and the accused shall be called on alternately”; “shall be called on” is passive.",
+      "readingB": "The enumeration of “the prosecutor and the accused” and the French order may imply prosecutor-first, and ordinary trial procedure may identify the court as caller, but procedure outside the packet cannot establish that here.",
+      "basisB": "FR: “c’est à tour de rôle au poursuivant et à l’accusé”; the source does not name the caller.",
+      "whatTurnsOnIt": "CC-635-1 actor and the stated order for remaining jurors."
+    }
+  ],
+  "guidanceNotes": [],
+  "bilingualReview": "English and French were read for all 32 records. Identified differences in 626(2), 626.1, 627, 631(1), 631(3.1), 631(4), 632 and 633 are represented as reservations in the statements/conditions; the comparison is not an adjudication of any particular proceeding.",
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "priorRunComparison": "Compared against the prior same-family second-reading recorded in upstream/main. This run identifies CC-2-AG, CC-631-2, CC-631-5, CC-631-6-a, and contestable calls at CC-631.1 (actor), CC-635-1 (actor and statement), and CC-635-2 (defLinks) not recorded as remaining defects there.",
+  "mechanical": {
+    "golden": "PASS: python3 tools/check_golden.py --committed-only (0 faults)",
+    "counts": "PASS: python3 tools/check_counts.py",
+    "accounting": "PASS: 32 rules, 0 unaccounted items",
+    "comparators": "not applicable: no typed formulas",
+    "boundary": "not applicable: no typed formulas",
+    "lake": "PASS: existing recorded output in verifications/cc-jury-qualifications-empanelling/checks.md; lake build CaLaw completed successfully (229 jobs). A queued targeted check was stopped before execution to preserve the single shared Lake build slot."
+  },
+  "calibrationNote": "No seeded defects were identified in the packet.",
+  "jurisdictionalIntersections": "No CBCA or provincial Securities Act intersection identified in this Criminal Code jury procedure block.",
+  "independentCrossCheck": {
+    "role": "fresh isolated independent second reader, provided only rules data, packet and docs/rule-shape.md",
+    "modelFamilyAndVersion": "OpenAI Codex GPT-6 (gpt-6.2-sol unavailable; current runner used)",
+    "scope": "All 32 rules and all eight fields reviewed independently; no prior verdicts or summaries supplied.",
+    "result": "No clear substantive misclassification identified. This reader assessed most fields as supported by packet text and identified two wording compressions as contestable: CC-2-AG.statement and CC-626-1.statement. It considered the s. 631(2) placement/shaking wording, s. 631(5) incorporation, s. 631(6)(a) broadcast/transmission scope, s. 631.1 actor, s. 635(1) actor/sequence, and s. 635(2) defLinks acceptable.",
+    "disagreements": [
+      {
+        "rule": "CC-2-AG",
+        "field": "statement",
+        "thisRun": "wrong",
+        "independentRead": "contestable",
+        "basis": "EN: “the Attorney General of Canada or the Attorney General or Solicitor General of the province”; encoding compresses alternatives."
+      },
+      {
+        "rule": "CC-626-1",
+        "field": "statement",
+        "thisRun": "ok",
+        "independentRead": "contestable",
+        "basis": "EN: “qualified as a juror according to, and summoned as a juror in accordance with, the laws of a province”; FR describes qualification conditions and assignment under applicable provincial law."
+      },
+      {
+        "rule": "CC-631-2",
+        "field": "statement",
+        "thisRun": "wrong",
+        "independentRead": "ok",
+        "basis": "EN: “shall cause them to be placed” and “to be thoroughly shaken.”"
+      },
+      {
+        "rule": "CC-631-5",
+        "field": "statement",
+        "thisRun": "wrong",
+        "independentRead": "ok",
+        "basis": "EN: “proceed in accordance with subsections (3), (3.1) and (4).”"
+      },
+      {
+        "rule": "CC-631-6-a",
+        "field": "statement",
+        "thisRun": "wrong",
+        "independentRead": "ok",
+        "basis": "EN: “published in any document or broadcast or transmitted in any way.”"
+      },
+      {
+        "rule": "CC-631.1",
+        "field": "actor",
+        "thisRun": "contestable",
+        "independentRead": "ok",
+        "basis": "EN: “by means of an automated system” assigns no actor expressly; reader considered the encoded authority actor a supported inference."
+      },
+      {
+        "rule": "CC-635-1",
+        "field": "actor and statement",
+        "thisRun": "contestable",
+        "independentRead": "ok",
+        "basis": "EN: “shall be called on alternately”; FR orders the prosecutor and accused “à tour de rôle.”"
+      },
+      {
+        "rule": "CC-635-2",
+        "field": "defLinks",
+        "thisRun": "contestable",
+        "independentRead": "ok",
+        "basis": "EN: “all of the accused shall exercise their right”; reader considered the person link supportable."
+      }
+    ],
+    "notChecked": [
+      "French version",
+      "case law",
+      "guidance divergence",
+      "provisions outside the closure",
+      "versions after the pinned date"
+    ]
+  }
+}

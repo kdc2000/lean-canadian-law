@@ -1,0 +1,521 @@
+{
+  "run": {
+    "agentRole": "independent cross-family lawyer agent (Layer 4)",
+    "modelFamilyAndVersion": "OpenAI Codex, GPT-6",
+    "date": "2026-12-18",
+    "layer": "cross-family-judge",
+    "drafterFamily": "Anthropic Claude (recorded in the block entry on upstream/main)",
+    "sameFamilyAsDrafter": false,
+    "statementHash": "stmt-7f28dbe9",
+    "sourceVersion": {
+      "instrument": "Criminal Code (C-46)",
+      "justiceCanadaLawsLoisXmlCommit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+      "englishPath": "src-data/laws-lois-xml/eng/acts/C-46.xml",
+      "englishSha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+      "frenchPath": "src-data/laws-lois-xml/fra/lois/C-46.xml",
+      "frenchSha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+      "englishPitDate": "2026-07-18",
+      "englishCurrentDate": "2026-07-21",
+      "frenchPitDate": "2026-07-18",
+      "frenchCurrentDate": "2026-07-21"
+    },
+    "applicableInterval": "Current consolidated provisions are checked as at the pinned consolidation. Historical application remains fact-dependent: s. 737(8) uses its offence-commencement boundary for ss. 737(2.1)-(2.4); 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after the commencement of ss. 29 and 30 (the XML gives s. 737.1 an in-force start date of 2015-07-23). No target offence facts were supplied, so no individual sentence is assigned an outcome.",
+    "packet": "results/cc-sentencing-dispositions-surcharges-rules.json; official EN/FR sections 735, 736, 737 and 737.1 in the pinned XML; the s. 737.1 transition in the same instrument's RelatedOrNotInForce material; definitions, override neighbourhood, golden cases and docs/error-patterns.md.",
+    "mechanical": {
+      "sliceChecker": "PASS: 33 rules, 34 override edges (17 encoded, 17 unencoded), 2 definition links, 1 typed formula; all quote, override-words, section, defLink, amount, formula and golden-value checks pass.",
+      "golden": "PASS: committed-only golden expectations reproduced; 0 faults moved to table class.",
+      "counts": "PASS: counts.json agrees with every recountable CSV.",
+      "accounting": "33 rules, 1 T1 flag on shared s. 737(7) text ('deemed'); adjudicated as covered by CC-737-7-b's exact deeming edge for para. (b), which is the text containing that deeming.",
+      "comparators": "PASS: 1 typed-formula rule, 0 unaccounted EN/FR comparator items.",
+      "boundary": "Existing generated suite records 2 theorems over the s. 737(2)(a) formula; independently regenerated to /tmp with 2 theorems.",
+      "properties": "Registry records full-range proof for the s. 737(2)(a) amount, non-negativity on nonnegative fines, and monotonicity.",
+      "leanSlice": "PASS: lake env lean CaLaw/Rules/SentencingSurcharges.lean.",
+      "lakeBuild": "PASS: lake build CaLaw completed (239 jobs).",
+      "prohibitedAxioms": "No sorry or native_decide occurrences found in CaLaw or Rules."
+    },
+    "aggregate": {
+      "wrong": 6,
+      "contestable": 2,
+      "missing": 0,
+      "wrongByField": {"conditions": 6},
+      "wrongClass": "applicability/transition boundary omitted",
+      "contestableByField": {"statement": 2},
+      "contestableClass": "bilingual scope; Criminal Code's French term acte criminel can be technical, while ordinary usage also supports crime victims generally",
+      "accountingFlagsAdjudicated": 1,
+      "disagreements": [
+        "CC-737.1-1 through CC-737.1-5: this run finds each conditions field wrong for omitting the conduct-on-or-after commencement limit in 2015, c. 13, s. 44. The 2026-12-16 adversarial run reported no new rule defect and did not identify this transition as a gap.",
+        "CC-737-5 and CC-737-5-DIRECT: this run retains the French scope question as contestable, consistent with the earlier escalation; no disagreement on that point."
+      ]
+    },
+    "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+  },
+  "rules": [
+    {
+      "rule": "CC-735-1-a",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"Penalty liability; EN 'is liable ... to be fined' and FR 'est passible d’une amende'."},
+        "actor": {"verdict":"ok","reason":"The convicted organization is liable in both texts."},
+        "statement": {"verdict":"ok","reason":"Captures the indictable branch, discretionary amount, in-lieu imprisonment and contrary-law qualification."},
+        "conditions": {"verdict":"ok","reason":"Conviction, indictable classification and other-law proviso are represented."},
+        "amounts": {"verdict":"ok","reason":"No fixed amount applies to the discretionary indictable branch."},
+        "formula": {"verdict":"ok","reason":"No statutory formula is supplied for this branch."},
+        "overrides": {"verdict":"ok","reason":"The subject-to and in-lieu edges quote the operative language and point outward to law/imprisonment."},
+        "defLinks": {"verdict":"ok","reason":"No block definition link is required for the terms used here."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-735-1-b",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"Penalty liability; EN 'is liable ... to be fined' and FR 'est passible d’une amende'."},
+        "actor": {"verdict":"ok","reason":"The convicted organization is liable in both texts."},
+        "statement": {"verdict":"ok","reason":"Captures the summary branch, imprisonment substitution, $100,000 cap and contrary-law qualification."},
+        "conditions": {"verdict":"ok","reason":"Conviction, summary classification and other-law proviso are represented."},
+        "amounts": {"verdict":"ok","reason":"The one-hundred-thousand-dollar ceiling appears in the amounts record."},
+        "formula": {"verdict":"ok","reason":"A maximum fine is not a formula computation in this block."},
+        "overrides": {"verdict":"ok","reason":"The subject-to and in-lieu edges quote the operative language and point outward."},
+        "defLinks": {"verdict":"ok","reason":"No block definition link is required for the terms used here."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-735-1.1",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This is a mandatory court duty: EN 'shall make an order' and FR 'le tribunal ... rend une ordonnance'."},
+        "actor": {"verdict":"ok","reason":"The court imposing a fine is the duty bearer."},
+        "statement": {"verdict":"ok","reason":"Includes amount, payment manner, payment times and any other appropriate terms."},
+        "conditions": {"verdict":"ok","reason":"The fine must be imposed under s. 735(1) or another federal Act."},
+        "amounts": {"verdict":"ok","reason":"No numeric threshold or fixed amount appears in this duty."},
+        "formula": {"verdict":"ok","reason":"The order particulars are not calculated by a formula."},
+        "overrides": {"verdict":"ok","reason":"The provision states no override or deeming."},
+        "defLinks": {"verdict":"ok","reason":"No in-block defined term used here needs a link."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-735-2",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"It determines when s. 734.6 applies, matching the applicationGate convention."},
+        "actor": {"verdict":"ok","reason":"This is an application rule rather than a person-directed duty."},
+        "statement": {"verdict":"ok","reason":"Preserves the application of s. 734.6 with required modifications on organizational default."},
+        "conditions": {"verdict":"ok","reason":"Failure to pay in accordance with the order is the stated trigger."},
+        "amounts": {"verdict":"ok","reason":"No amount or numeric threshold is stated."},
+        "formula": {"verdict":"ok","reason":"No calculation is stated."},
+        "overrides": {"verdict":"ok","reason":"The subjectTo edge names the external s. 734.6 whose application is directed."},
+        "defLinks": {"verdict":"ok","reason":"No block definition link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-1-a",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The provision permits fine discharge by work credits: 'may ... discharge'."},
+        "actor": {"verdict":"ok","reason":"The offender fined under s. 734 holds the permission."},
+        "statement": {"verdict":"ok","reason":"Carries whole/part payment, default imprisonment, two-year maximum, provincial program and admissibility."},
+        "conditions": {"verdict":"ok","reason":"The program province, work period and admissibility conditions are retained."},
+        "amounts": {"verdict":"ok","reason":"The shared-chapeau two-year maximum is recorded here."},
+        "formula": {"verdict":"ok","reason":"Credits are not assigned a statutory formula in this provision."},
+        "overrides": {"verdict":"ok","reason":"No override edge is expressed in subsection (1)."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition is invoked by this rule."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-1-b",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The provision permits the alternative province program route."},
+        "actor": {"verdict":"ok","reason":"The offender fined under s. 734 holds the permission."},
+        "statement": {"verdict":"ok","reason":"Carries residence province, two-year maximum, agreement condition and program admissibility."},
+        "conditions": {"verdict":"ok","reason":"The agreement between the two provincial governments is expressly required."},
+        "amounts": {"verdict":"ok","reason":"The shared-chapeau two-year limit is carried in this rule's statement and conditions; the amount inventory records the shared limit on the paired route."},
+        "formula": {"verdict":"ok","reason":"No credit-rate formula is prescribed here."},
+        "overrides": {"verdict":"ok","reason":"No override edge is expressed in subsection (1)."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition is invoked by this rule."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-2-RATE",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The program shall determine a credit rate, a duty."},
+        "actor": {"verdict":"ok","reason":"The fine-option program determines the credit rate."},
+        "statement": {"verdict":"ok","reason":"Accurately records the mandatory rate determination."},
+        "conditions": {"verdict":"ok","reason":"The program must be one referred to in s. 736(1)."},
+        "amounts": {"verdict":"ok","reason":"The statute gives no numerical rate."},
+        "formula": {"verdict":"ok","reason":"The rate is left to the program, not fixed by a statutory formula."},
+        "overrides": {"verdict":"ok","reason":"No override is stated."},
+        "defLinks": {"verdict":"ok","reason":"No in-block defined term is relied on."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-2-OTHER",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The provision grants optional program design authority, not a duty."},
+        "actor": {"verdict":"ok","reason":"The program may decide incidental matters."},
+        "statement": {"verdict":"ok","reason":"Includes manner of crediting and other necessary or incidental matters."},
+        "conditions": {"verdict":"ok","reason":"Applies to a program under s. 736(1)."},
+        "amounts": {"verdict":"ok","reason":"No number is stated."},
+        "formula": {"verdict":"ok","reason":"No computation is supplied."},
+        "overrides": {"verdict":"ok","reason":"No override is stated."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is needed."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-3",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The deeming rule is encoded as a definition/computation rule under the project convention."},
+        "actor": {"verdict":"ok","reason":"The Act-level deeming carries no individual duty bearer."},
+        "statement": {"verdict":"ok","reason":"Work credits under s. 736(1) are deemed payment in respect of a fine."},
+        "conditions": {"verdict":"ok","reason":"The credits must be earned as provided by subsection (1)."},
+        "amounts": {"verdict":"ok","reason":"No amount is specified."},
+        "formula": {"verdict":"ok","reason":"The legal effect is a deeming, not arithmetic."},
+        "overrides": {"verdict":"ok","reason":"The deeming edge quotes the operative words and names the treated-as subject."},
+        "defLinks": {"verdict":"ok","reason":"No linked block definition is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-736-4",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The offender is permitted to use the provincial fine-option program."},
+        "actor": {"verdict":"ok","reason":"The offender whose fine proceeds belong to Canada receives the permission."},
+        "statement": {"verdict":"ok","reason":"Preserves whole/part discharge in a provincial program on an agreement with Canada."},
+        "conditions": {"verdict":"ok","reason":"Federal proceeds ownership and intergovernmental agreement are both stated."},
+        "amounts": {"verdict":"ok","reason":"No separate amount is given; subsection (1)'s credit-period limit is cross-referenced."},
+        "formula": {"verdict":"ok","reason":"No formula is prescribed."},
+        "overrides": {"verdict":"ok","reason":"The subsection cross-reference invokes subsection (1), not an override."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is needed."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-1",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The offender 'shall pay' the surcharge."},
+        "actor": {"verdict":"ok","reason":"The offender convicted or discharged under s. 730 is the duty bearer."},
+        "statement": {"verdict":"ok","reason":"Includes each offence and payment in addition to other punishment."},
+        "conditions": {"verdict":"ok","reason":"Conviction/discharge and the three named federal statutes are retained."},
+        "amounts": {"verdict":"ok","reason":"The amount is set by subsection (2), not subsection (1)."},
+        "formula": {"verdict":"ok","reason":"No formula appears in subsection (1)."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"The referenced s. 730 discharge is outside this block and named in its closure."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2-a",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This defines the surcharge amount by reference to the fine."},
+        "actor": {"verdict":"ok","reason":"It is an Act-level amount definition."},
+        "statement": {"verdict":"ok","reason":"The recorded rate is 30% of the fine imposed for that offence."},
+        "conditions": {"verdict":"ok","reason":"A fine must be imposed on the offender for this offence."},
+        "amounts": {"verdict":"ok","reason":"The 30/100 rate is recorded."},
+        "formula": {"verdict":"ok","reason":"The typed rate formula matches EN '30%' and FR 'trente pour cent'."},
+        "overrides": {"verdict":"ok","reason":"The two subject-to edges point to (2.1) and (3), as the shared chapeau requires."},
+        "defLinks": {"verdict":"ok","reason":"The fine input is a named formula variable, not an omitted in-block definition link."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2-b-i",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This defines the fixed surcharge for a summary-punishable offence with no fine."},
+        "actor": {"verdict":"ok","reason":"It is an Act-level amount definition."},
+        "statement": {"verdict":"ok","reason":"The no-fine and summary-conviction branch is explicit."},
+        "conditions": {"verdict":"ok","reason":"Both no fine and summary-punishable status are required."},
+        "amounts": {"verdict":"ok","reason":"The $100 amount is recorded."},
+        "formula": {"verdict":"ok","reason":"The branch is a fixed amount, not a formula."},
+        "overrides": {"verdict":"ok","reason":"Shared-chapeau subject-to edges to ss. 737(2.1) and (3) are present."},
+        "defLinks": {"verdict":"ok","reason":"No in-block defined term is omitted."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2-b-ii",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This defines the fixed surcharge for an indictable offence with no fine."},
+        "actor": {"verdict":"ok","reason":"It is an Act-level amount definition."},
+        "statement": {"verdict":"ok","reason":"The no-fine and indictable branch is explicit."},
+        "conditions": {"verdict":"ok","reason":"Both no fine and indictable-punishable status are required."},
+        "amounts": {"verdict":"ok","reason":"The $200 amount is recorded."},
+        "formula": {"verdict":"ok","reason":"The branch is a fixed amount, not a formula."},
+        "overrides": {"verdict":"ok","reason":"Shared-chapeau subject-to edges to ss. 737(2.1) and (3) are present."},
+        "defLinks": {"verdict":"ok","reason":"No in-block defined term is omitted."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2.1",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court is empowered to waive or reduce the surcharge."},
+        "actor": {"verdict":"ok","reason":"The court exercises the discretion on application or on its own motion."},
+        "statement": {"verdict":"ok","reason":"Includes no surcharge, reduction, both hardship/disproportionate branches and the two listed factors."},
+        "conditions": {"verdict":"ok","reason":"The two alternatives and motion/application routes track paragraphs (a) and (b)."},
+        "amounts": {"verdict":"ok","reason":"No fixed amount or threshold is added."},
+        "formula": {"verdict":"ok","reason":"The amount is discretionary, not arithmetically specified."},
+        "overrides": {"verdict":"ok","reason":"Despite clause correctly points against the ordinary surcharge duty in subsection (1)."},
+        "defLinks": {"verdict":"ok","reason":"The link to CC-737-2.2 carries the defined undue-hardship term."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2.2",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This provision defines undue hardship for subsection (2.1)."},
+        "actor": {"verdict":"ok","reason":"Definition rule appropriately attributes the term to the Act."},
+        "statement": {"verdict":"ok","reason":"Captures inability to pay due to precarious finances and the non-exhaustive examples."},
+        "conditions": {"verdict":"ok","reason":"Its scope is limited to subsection (2.1)."},
+        "amounts": {"verdict":"ok","reason":"No numerical amount is stated."},
+        "formula": {"verdict":"ok","reason":"This is a qualitative definition."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No further in-block definition is used."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2.3",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This clarifies the hardship definition, fitting the project definition convention."},
+        "actor": {"verdict":"ok","reason":"The provision states an Act-level interpretive rule."},
+        "statement": {"verdict":"ok","reason":"Imprisonment alone is not undue hardship."},
+        "conditions": {"verdict":"ok","reason":"It applies for subsection (2.2)'s undue-hardship definition."},
+        "amounts": {"verdict":"ok","reason":"No amount is stated."},
+        "formula": {"verdict":"ok","reason":"No calculation is stated."},
+        "overrides": {"verdict":"ok","reason":"The for-greater-certainty edge correctly attaches to the clarified definition."},
+        "defLinks": {"verdict":"ok","reason":"The link to CC-737-2.2 is correct."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-2.4",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court 'shall state its reasons', a duty."},
+        "actor": {"verdict":"ok","reason":"The court making the (2.1) order bears the duty."},
+        "statement": {"verdict":"ok","reason":"Requires reasons in the record of proceedings."},
+        "conditions": {"verdict":"ok","reason":"The duty arises when an order under subsection (2.1) is made."},
+        "amounts": {"verdict":"ok","reason":"No amount is specified."},
+        "formula": {"verdict":"ok","reason":"No computation is stated."},
+        "overrides": {"verdict":"ok","reason":"No override is stated."},
+        "defLinks": {"verdict":"ok","reason":"No definition link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-3",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court may order a higher surcharge, a discretionary power."},
+        "actor": {"verdict":"ok","reason":"The court is the decision maker."},
+        "statement": {"verdict":"ok","reason":"Includes excess over subsection (2), appropriateness and ability to pay the higher amount."},
+        "conditions": {"verdict":"ok","reason":"Both circumstances and ability-to-pay requirements are carried."},
+        "amounts": {"verdict":"ok","reason":"No separate numeric maximum is supplied."},
+        "formula": {"verdict":"ok","reason":"The statute provides discretion, not a prescribed computation."},
+        "overrides": {"verdict":"ok","reason":"No override edge is stated."},
+        "defLinks": {"verdict":"ok","reason":"No in-block term link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-4",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The provision defines when the surcharge is payable; definition/computation kind is the project convention for this temporal rule."},
+        "actor": {"verdict":"ok","reason":"The Act-level rule does not assign the payment duty to a new actor."},
+        "statement": {"verdict":"ok","reason":"Captures provincial established time and reasonable-time fallback."},
+        "conditions": {"verdict":"ok","reason":"The reasonable-time fallback applies only if no time is established."},
+        "amounts": {"verdict":"ok","reason":"No numeric payment period is prescribed."},
+        "formula": {"verdict":"ok","reason":"No computation is supplied."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition is omitted."}
+      },
+      "gapCalls": [{"what":"The applicable province's established payment time, if any, and the meaning of reasonable time in a concrete case.","where":"Provincial orders and case-specific law outside this packet.","limits":"the exact deadline under statement and conditions"}],
+      "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-5",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"Surcharge proceeds shall be applied to victim assistance, a duty on the province in the encoded allocation convention."},
+        "actor": {"verdict":"ok","reason":"The province administering the surcharge is the duty-bearing jurisdiction; the passive EN/FR drafting does not identify a different one."},
+        "statement": {"verdict":"contestable","reason":"EN says 'assistance to victims of offences'; FR says « l’aide aux victimes d’actes criminels ». The French phrase may be read technically as indictable offences or ordinarily as criminal acts, and this subsection alone does not resolve the shared scope."},
+        "conditions": {"verdict":"ok","reason":"The lieutenant governor in council's directions determine the assistance purposes."},
+        "amounts": {"verdict":"ok","reason":"No numerical allocation is stated."},
+        "formula": {"verdict":"ok","reason":"No formula is stated."},
+        "overrides": {"verdict":"ok","reason":"No override is stated."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is required."}
+      },
+      "gapCalls": [],
+      "escalations": [{"question":"Does FR « victimes d’actes criminels » in s. 737(5) share the English scope of all victims of offences, including summary offences?","readingA":"Ordinary French usage can mean victims of criminal acts generally, supporting the broad EN 'victims of offences'.","readingB":"Acte criminel is the Criminal Code's technical French term for an indictable offence, which could narrow the French beneficiary class.","turnsOn":"The scope of provincial uses of surcharge proceeds."}],
+      "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-5-DIRECT",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The lieutenant governor in council may direct the assistance purposes, a power."},
+        "actor": {"verdict":"ok","reason":"The lieutenant governor in council is named as the decision maker."},
+        "statement": {"verdict":"contestable","reason":"EN says 'assistance to victims of offences'; FR says « l’aide aux victimes d’actes criminels ». The French phrase may be technical or ordinary, so the two texts do not settle the beneficiary scope."},
+        "conditions": {"verdict":"ok","reason":"Directions may be made from time to time for the province where the surcharge is imposed."},
+        "amounts": {"verdict":"ok","reason":"No numerical amount is stated."},
+        "formula": {"verdict":"ok","reason":"No calculation is stated."},
+        "overrides": {"verdict":"ok","reason":"No override is stated."},
+        "defLinks": {"verdict":"ok","reason":"No in-block defined term is omitted."}
+      },
+      "gapCalls": [],
+      "escalations": [{"question":"Does FR « victimes d’actes criminels » in s. 737(5) share the English scope of all victims of offences, including summary offences?","readingA":"Ordinary usage supports victims of criminal acts generally.","readingB":"The Code also uses acte criminel as the technical equivalent of indictable offence.","turnsOn":"The scope of the direction-making power."}],
+      "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-6",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court 'shall cause' written notice to be given, a duty."},
+        "actor": {"verdict":"ok","reason":"The court imposing the surcharge administers notice."},
+        "statement": {"verdict":"ok","reason":"Includes amount, manner, time and procedure for changing terms under s. 734.3."},
+        "conditions": {"verdict":"ok","reason":"The duty is triggered by imposing the surcharge."},
+        "amounts": {"verdict":"ok","reason":"The amount is notice content, not a new amount set by this subsection."},
+        "formula": {"verdict":"ok","reason":"No calculation is prescribed."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"The s. 734.3 procedure is an external dependency named in the closure."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-7",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"It sets which fine-default provisions apply to victim surcharges, an application gate."},
+        "actor": {"verdict":"ok","reason":"This is an Act-level application rule."},
+        "statement": {"verdict":"ok","reason":"Lists ss. 734(3)-(7), 734.3, 734.5, 734.7, 734.8 and 736 and required modifications."},
+        "conditions": {"verdict":"ok","reason":"Application is limited to a surcharge imposed under s. 737."},
+        "amounts": {"verdict":"ok","reason":"No amount is fixed here."},
+        "formula": {"verdict":"ok","reason":"No formula is stated."},
+        "overrides": {"verdict":"ok","reason":"All listed application targets are represented; the non-encoded external edges are explicitly marked. Shared-subsection accounting's 'deemed' is the separate edge on CC-737-7-b."},
+        "defLinks": {"verdict":"ok","reason":"No definition link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-7-a",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"This is a read-as rule, encoded under the definition/computation convention."},
+        "actor": {"verdict":"ok","reason":"It states how the Act is read, not an actor duty."},
+        "statement": {"verdict":"ok","reason":"Fine references are read as victim surcharge references, except in s. 734.8(5)."},
+        "conditions": {"verdict":"ok","reason":"The exception and the list of provisions applied to a surcharge are preserved."},
+        "amounts": {"verdict":"ok","reason":"No amount is stated."},
+        "formula": {"verdict":"ok","reason":"No formula is stated."},
+        "overrides": {"verdict":"ok","reason":"The deeming/read-as edge quotes the transformation phrase and identifies the affected fine references."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition is omitted."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-7-b",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The notice is deemed an order, a definition/deeming rule."},
+        "actor": {"verdict":"ok","reason":"It states the Act's deeming effect."},
+        "statement": {"verdict":"ok","reason":"The s. 737(6) notice is deemed an order under s. 734.1."},
+        "conditions": {"verdict":"ok","reason":"The deeming operates when s. 737(7) provisions are applied to a surcharge."},
+        "amounts": {"verdict":"ok","reason":"No numeric amount is stated."},
+        "formula": {"verdict":"ok","reason":"No calculation is involved."},
+        "overrides": {"verdict":"ok","reason":"The edge covers the full subsection (7)(b) deeming phrase and identifies s. 734.1."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737-8",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"It fixes the temporal application of subsections (2.1)-(2.4), an application gate."},
+        "actor": {"verdict":"ok","reason":"This is an Act-level temporal rule."},
+        "statement": {"verdict":"ok","reason":"The covered sentencing statutes and strictly-after offence boundary match EN 'after the day' and FR 'postérieurement au jour'."},
+        "conditions": {"verdict":"ok","reason":"Both sentencing under a named Act and commission after commencement are stated."},
+        "amounts": {"verdict":"ok","reason":"No amount is stated."},
+        "formula": {"verdict":"ok","reason":"No calculation is stated."},
+        "overrides": {"verdict":"ok","reason":"The four subject-to edges identify the only covered subsections (2.1)-(2.4)."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is needed."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-1",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court must consider restitution, a duty to consider rather than a duty to make an order."},
+        "actor": {"verdict":"ok","reason":"The sentencing or discharging court is identified."},
+        "statement": {"verdict":"ok","reason":"Accurately preserves 'consider making' and the additional-measure language."},
+        "conditions": {"verdict":"wrong","reason":"The provision is also limited by 2015, c. 13, s. 44: EN 'apply only in respect of conduct engaged in on or after the day' and FR « s’appliquent seulement à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». The rule omits this transition, so it overstates application to pre-commencement conduct."},
+        "amounts": {"verdict":"ok","reason":"The subsection contains no fixed amount."},
+        "formula": {"verdict":"ok","reason":"No amount calculation is prescribed."},
+        "overrides": {"verdict":"ok","reason":"The references to ss. 738 and 739 identify the restitution-order provisions rather than an override."},
+        "defLinks": {"verdict":"ok","reason":"The external s. 730 and ss. 738-739 dependencies are named in the closure."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-2",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court must inquire of the prosecutor, a duty."},
+        "actor": {"verdict":"ok","reason":"The court bears the inquiry duty."},
+        "statement": {"verdict":"ok","reason":"Retains soon-as-feasible timing, before sentence, reasonable steps, victim opportunity and readily ascertainable amount."},
+        "conditions": {"verdict":"wrong","reason":"Section 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after commencement: EN 'apply only in respect of conduct engaged in on or after the day' and FR « à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». The condition is absent."},
+        "amounts": {"verdict":"ok","reason":"No numeric amount is fixed by this inquiry duty."},
+        "formula": {"verdict":"ok","reason":"Readily ascertainable loss is not specified by arithmetic formula here."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-3",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court may adjourn, a discretionary power."},
+        "actor": {"verdict":"ok","reason":"The court acts on prosecutor application or its own motion."},
+        "statement": {"verdict":"ok","reason":"Captures both purposes and the proper-administration-of-justice limit."},
+        "conditions": {"verdict":"wrong","reason":"Section 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after commencement: EN 'apply only in respect of conduct engaged in on or after the day' and FR « à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». The condition is absent."},
+        "amounts": {"verdict":"ok","reason":"No amount is set."},
+        "formula": {"verdict":"ok","reason":"No calculation is supplied."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is omitted."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-4-a",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"Victims and others may use one of the authorized indication methods, a permission."},
+        "actor": {"verdict":"ok","reason":"Victims and other persons hold the permission."},
+        "statement": {"verdict":"ok","reason":"Includes Form 34.1, provincial form and any court-approved method."},
+        "conditions": {"verdict":"wrong","reason":"Section 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after commencement: EN 'apply only in respect of conduct engaged in on or after the day' and FR « à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». This scope condition is absent."},
+        "amounts": {"verdict":"ok","reason":"No fixed amount is stated in the permission limb."},
+        "formula": {"verdict":"ok","reason":"No calculation is specified."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"Form 34.1 is named as an external closure dependency."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-4-b",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"Those seeking restitution 'shall establish' losses, a duty."},
+        "actor": {"verdict":"ok","reason":"Victims and other persons seeking restitution carry the duty."},
+        "statement": {"verdict":"ok","reason":"Preserves same manner and readily ascertainable amount."},
+        "conditions": {"verdict":"wrong","reason":"Section 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after commencement: EN 'apply only in respect of conduct engaged in on or after the day' and FR « à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». This boundary is absent."},
+        "amounts": {"verdict":"ok","reason":"The amount must be readily ascertainable; no number is fixed here."},
+        "formula": {"verdict":"ok","reason":"Readily ascertainability is qualitative, not a statutory calculation."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is required."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    },
+    {
+      "rule": "CC-737.1-5",
+      "fields": {
+        "kind": {"verdict":"ok","reason":"The court must state reasons, a duty."},
+        "actor": {"verdict":"ok","reason":"The court deciding not to order restitution bears the duty."},
+        "statement": {"verdict":"ok","reason":"Includes victim's request, no restitution order and reasons in the record."},
+        "conditions": {"verdict":"wrong","reason":"Section 2015, c. 13, s. 44 limits s. 737.1 to conduct on or after commencement: EN 'apply only in respect of conduct engaged in on or after the day' and FR « à l’égard des actes commis à l’entrée en vigueur ... ou postérieurement ». This boundary is absent."},
+        "amounts": {"verdict":"ok","reason":"No amount is fixed."},
+        "formula": {"verdict":"ok","reason":"No calculation is stated."},
+        "overrides": {"verdict":"ok","reason":"No override is expressed."},
+        "defLinks": {"verdict":"ok","reason":"No in-block definition link is needed."}
+      },
+      "gapCalls": [], "escalations": [], "guidanceNotes": [], "notChecked": ["case law", "guidance divergence", "provisions outside the closure", "versions after the pinned date"]
+    }
+  ]
+}

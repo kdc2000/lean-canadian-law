@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-730-2-gate-v1",
+  "provision": "Criminal Code 730(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:730(2)",
+      "language": "en",
+      "text": "Period for which appearance notice, etc., continues in force(2)Subject to Part XVI, if an accused who has not been taken into custody or who has been released from custody under any provision of that Part pleads guilty to or is found guilty of an offence but is not convicted, the appearance notice, summons, undertaking or release order issued to, given or entered into by the accused continues in force, subject to its terms, until a disposition in respect of the accused is made under subsection (1) unless, at the time the accused pleads guilty or is found guilty, the court, judge or justice orders that the accused be taken into custody pending such a disposition.",
+      "sha256": "f15e53421b1388dbfddcf752c79756fa7bb5de78dd6e2716e307cb117cc1dcf9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:730(2)",
+      "language": "fr",
+      "text": "Période de validité de la citation à comparaître, etc.(2)Sous réserve de la partie XVI, lorsque l’accusé qui n’a pas été mis sous garde ou qui a été mis en liberté en vertu de la partie XVI plaide coupable ou est reconnu coupable d’une infraction mais n’est pas condamné, la sommation, la citation à comparaître, la promesse ou l’ordonnance de mise en liberté le visant demeure en vigueur, sous réserve de ses dispositions, jusqu’à ce qu’une décision soit rendue à son égard en vertu du paragraphe (1), à moins que, au moment où il plaide coupable ou est reconnu coupable, le tribunal, le juge ou le juge de paix n’ordonne qu’il soit mis sous garde en attendant cette décision.",
+      "sha256": "858b667ba4643ca1097a2759021c852f9fac1ec7adcd0d43cb9cf656933bd487"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The appearance notice, summons, undertaking or release order issued to, given or entered into by the accused continues in force until disposition under s. 730(1). Part XVI and the instrument's own terms govern the continuation. If the court, judge or justice orders the accused into custody pending that disposition at the time of the plea or finding, the instrument does not continue under this subsection.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 730(2) (CC-730-2). Declared findings for applicationGate before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused has not been taken into custody or was released from custody under a provision of Part XVI.",
+    "p2 = The accused pleads guilty or is found guilty and has not been convicted.",
+    "p3 = Continuation lasts until disposition under s. 730(1), subject to Part XVI and the instrument's own terms.",
+    "p4 = At the plea or finding, the court, judge or justice does not order custody pending the s. 730(1) disposition."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

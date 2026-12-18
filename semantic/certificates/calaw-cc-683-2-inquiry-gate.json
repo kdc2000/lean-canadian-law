@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-683-2-inquiry-gate",
+  "declaration": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate",
+  "module": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "7a6b58968c9e835ff442757ebc80b7c21c32414db72d7e9fe20ba7f53826ee39",
+    "interpretation_sha256": "9890b88e6fe703da7e01834b4ae399bc8605f3422e9dc915af7b879917498331",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "c230cc523bc8da2b88860655907b67768d7b967631375df4dc88c34819e34e6b"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-683-2-inquiry-gate",
+    "declaration": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate",
+    "theorem": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "52c6fb5015cae734b1343eab913e031394a898d76605f6dcb96944edb188bb94",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings), (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x) ↔ (CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-683-2-inquiry-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning",
+    "declaration": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:683(2)",
+        "revision": "855cdfc",
+        "sha256": "37efd7720153f76847c1ccb2a6655ad4259f860590dee283ec8294809b1a3023",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:683(2)",
+        "revision": "855cdfc",
+        "sha256": "ee6fdd31b5e7860fd532d758d59aebe6ed6dad667c2783702429ba95d1f5eb12",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-683-2-inquiry-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.Findings",
+      "proposition": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.reference x",
+      "target": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAppealsIndictableProcedureMeaning.CC_683_2_INQUIRY.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 683(2) (CC-683-2-INQUIRY). Declared findings for permission before overrides. Test: p1."
+  },
+  "envelope_id": "a2a3c1a04fc5263fb18b4e7eae29e836fc267fba6c595f22919ebabdcf5cb8ac"
+}

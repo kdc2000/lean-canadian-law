@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-325-gate-v1",
+  "provision": "Criminal Code 325",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:325",
+      "language": "en",
+      "text": "Agent pledging goods, when not theft325A factor or an agent does not commit theft by pledging or giving a lien on goods or documents of title to goods that are entrusted to him for the purpose of sale or for any other purpose, if the pledge or lien is for an amount that does not exceed the sum of(a)the amount due to him from his principal at the time the goods or documents are pledged or the lien is given; and(b)the amount of any bill of exchange that he has accepted for or on account of his principal.R.S., c. C-34, s. 286",
+      "sha256": "9e8b04ececfaca71438f0633b58f37b9a4ce4225005ea882a095e6932894134e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:325",
+      "language": "fr",
+      "text": "Quand la mise en gage par un agent n’est pas un vol325Un facteur ou agent ne commet pas un vol en mettant en gage des marchandises ou des titres de marchandises qui lui sont confiés pour les vendre ou pour toute autre fin, ou en donnant un droit de rétention sur ces marchandises ou titres, si le gage ou droit de rétention représente un montant qui n’excède pas l’ensemble des montants suivants :a)le montant que lui doit son commettant au moment où les marchandises ou titres sont gagés ou le droit de rétention donné;b)le montant de toute lettre de change acceptée par lui pour son commettant ou pour le compte de ce dernier.S.R., ch. C-34, art. 286",
+      "sha256": "bbfecbef6c90adb6244e923afa1ef402151529ffb1cbb95f1accb3abdcbbb521"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The factor or agent commits no theft by pledging or giving a lien on the entrusted goods or title documents if the secured amount does not exceed the amount then due from the principal plus the amount of any bill of exchange accepted for or on behalf of the principal.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 325 (CC-325). Declared findings for exemption before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The goods or title documents are entrusted for sale or any other purpose.",
+    "p2 = The pledge or lien amount is at most the amount due at the pledge or lien plus the amount of any qualifying bill of exchange."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

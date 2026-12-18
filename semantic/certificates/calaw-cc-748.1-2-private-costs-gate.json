@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-748.1-2-private-costs-gate",
+  "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate",
+  "module": "CaLaw.Semantics.CcCustodyAdministrationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "e24d74e11c9849e806d261bf45f196cd60c88ccbdbfe3de8800387adf98125aa",
+    "interpretation_sha256": "58b31a44c0abe38112575cebb5b3e1086879a7ef1947970bcb6c9772870fc802",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "9dfc4657af97e7d407fe12f2a454ef5c761b8a59c2d38bc138a2c9f88fca96fd"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-748.1-2-private-costs-gate",
+    "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate",
+    "theorem": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "c1357e4c431fb7ef48d559054f67cffc31d72b8cc50ebaed5ffc81d487630ada",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-748.1-2-private-costs-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcCustodyAdministrationMeaning",
+    "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:748.1(2)",
+        "revision": "855cdfc",
+        "sha256": "ac9636ef10508768ead0b370d5288c3f74ced4330ccac645337e08dc2b2f3c8c",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:748.1(2)",
+        "revision": "855cdfc",
+        "sha256": "fdadcc7060fbf0c9d08269e89ae905fb530975fe6004f0438c937718486c96ea",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-748.1-2-private-costs-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.Findings",
+      "proposition": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.reference x",
+      "target": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_748_1_2_PRIVATE_COSTS.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 748.1(2) (CC-748.1-2-PRIVATE-COSTS). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "envelope_id": "13d49959a4b4a825683a4470bcc5c165ce828c91d492aee36e6d1d67d1307410"
+}

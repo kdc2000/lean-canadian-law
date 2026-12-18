@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-672.45-1.1-gate",
+  "declaration": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate",
+  "module": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "07dec735301f774279886b28df24985da7c7e84a5907d01fef25875b5e9ab3f9",
+    "interpretation_sha256": "d99857e3e2644b11cefb44d0ab4ccb953c24861a4030a34b825b3275cdce2519",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b4434c92f793a61c6b83c4ea205e3553a422377cc666ecfec7f85df9d4b44ad6"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-672.45-1.1-gate",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate",
+    "theorem": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "104423a0dd87984c4c883915fb479eaa8341d4aee15132f1f09354cb88d1dd16",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings), (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x) ↔ (CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-672.45-1.1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning",
+    "declaration": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:672.45(1.1)",
+        "revision": "855cdfc",
+        "sha256": "ff9a1d10fbd0a97a29b8dd0fa48014d83be4dc4462f4f85fb23a79cf135dd3d9",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:672.45(1.1)",
+        "revision": "855cdfc",
+        "sha256": "b637be9852b8d5e6deee5edc8e525a113e7160783dc00165929065b7d8995f80",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-672.45-1.1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.Findings",
+      "proposition": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.reference x",
+      "target": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMentalDisorderInitialHearingsMeaning.CC_672_45_1_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 672.45(1.1) (CC-672.45-1.1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "envelope_id": "78d6fa1f766d378cafc231a458e1a9b8754bad932cafd845747668385e564a4e"
+}

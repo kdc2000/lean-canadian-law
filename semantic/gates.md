@@ -63,3 +63,50 @@ lake env lean tests/FederalGateCases.lean
 lake env lean tests/PilotGateCases.lean
 python3 -m unittest discover -s tests -p 'test_semantic_*.py'
 ```
+
+## Remaining Criminal Code blocks
+
+The 82 modules ending in `Meaning` contain 2,512 correspondence theorems.
+Each [binding](bindings.json) names its evaluator and reference. Look up
+the binding ID in [targets](targets.json) for its block and rule, since
+the same rule ID can occur in more than one block.
+
+* 256 compare the generated typed condition on a case with a proposition
+  over the underlying facts and numeric fields. These use the generated
+  rule directly, including its thresholds, negations and alternatives.
+* 490 evaluate named findings on a particular reading of the rule's
+  statement. The evaluator checks the generated statement and rule kind
+  before following a decision tree. The proposition expresses the same
+  reading. Some cover only an included example or a particular branch.
+* 1,766 check the listed prose premises against findings keyed by the
+  exact condition text. Read each premise as a whole. A finding about
+  considering a factor means the factor was considered when applicable.
+  It does not require the factor to favour the decision. The usual test
+  requires all listed premises. The section 268(3) test asks whether
+  either exception applies. For the party definition in section 672.1
+  the proceeding must qualify and at least one listed role must hold.
+
+These are scoped tests. For example, satisfying the listed premises for
+a power does not mean the power must be exercised. The tests do not
+establish the supplied facts, compute a penalty, settle conflicts
+between the two languages or adjudicate the result after overrides.
+The individual interpretation bundles record the readings and limits.
+Reviewers should check the choice of premises, their grouping and the
+scope against both pinned texts. Paired examples demonstrate that the
+test can both pass and fail. They cannot establish translation accuracy.
+
+The six Part XXVI entry proofs in [ExtraordinaryRemedies](../CaLaw/Semantics/ExtraordinaryRemedies.lean)
+come from [kdc2000's contribution](https://github.com/richardsondx/lean-canadian-law/pull/1500).
+They retain the competing readings for sections 774 and 774.1.
+
+Run the examples and inventory checks from the repository root.
+
+```sh
+lake build CaLawSemantics CaLaw.Semantics.CriminalPilot
+lake env lean tests/CriminalMeaningCases.lean
+python3 -m unittest discover -s tests -p 'test_semantic_*.py'
+```
+
+To replay several certificates concurrently, pass `--jobs 2` to the
+[replay command](README.md). Every certificate still gets its own
+SDK replay and comparison before regeneration publishes the set.

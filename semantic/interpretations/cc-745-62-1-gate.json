@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-745-62-1-gate-v1",
+  "provision": "Criminal Code 745.62(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.62(1)",
+      "language": "en",
+      "text": "(1)The applicant or the Attorney General may appeal to the Court of Appeal from a determination or a decision made under section 745.61 on any question of law or fact or mixed law and fact.",
+      "sha256": "6721aa44d476b3d2d327b0f4c936a7e6d7f209822bf6e1b42693c9ede7dc447b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.62(1)",
+      "language": "fr",
+      "text": "(1)Le requérant ou le procureur général peuvent interjeter appel à la cour d’appel d’une décision rendue en vertu de l’article 745.61 sur toute question de droit ou de fait ou toute question mixte de droit et de fait.",
+      "sha256": "78267356fa85d7fe4d4560594a674e00331b821f0e11eb293d9916e342c8bb67"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The applicant or the Attorney General may appeal to the Court of Appeal from a determination or decision under section 745.61 on a question of law, fact, or mixed law and fact.",
+    "formal_gate": "(applicant|attorneyGeneral)&determinationOrDecisionUnder745_61&(questionOfLaw|questionOfFact|mixedQuestion)",
+    "scope": "Criminal Code 745.62(1) (CC-745-62-1). Declared findings for permission before overrides. Test: (applicant|attorneyGeneral)&determinationOrDecisionUnder745_61&(questionOfLaw|questionOfFact|mixedQuestion)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

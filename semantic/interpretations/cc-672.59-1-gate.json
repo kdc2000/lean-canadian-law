@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.59-1-gate-v1",
+  "provision": "Criminal Code 672.59(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.59(1)",
+      "language": "en",
+      "text": "(1)No disposition may be made under section 672.58 unless the court is satisfied, on the basis of the testimony of a medical practitioner, that a specific treatment should be administered to the accused for the purpose of making the accused fit to stand trial.",
+      "sha256": "00ac337877ce78290215c19aa4e53eb2f0ebd713986e742b85ec29ce69b259cd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.59(1)",
+      "language": "fr",
+      "text": "(1)Aucune décision ne peut être rendue en vertu de l’article 672.58 à moins que le tribunal ne soit convaincu, à la lumière du témoignage d’un médecin, qu’un traitement particulier devrait être donné à l’accusé afin de le rendre apte à subir son procès.",
+      "sha256": "101c13af11eb310270740e4a467ff4bdb51a55f926776151af16c17740cbffc0"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may make a section 672.58 disposition only if the testimony of a medical practitioner satisfies it that a specific treatment should be administered to make the accused fit to stand trial.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.59(1) (CC-672.59-1). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is considering a disposition under section 672.58.",
+    "p2 = The testimony of a medical practitioner satisfies the court that a specific treatment should be administered for the purpose of making the accused fit to stand trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

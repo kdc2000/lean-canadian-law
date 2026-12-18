@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-733.1-2-consent-gate-v1",
+  "provision": "Criminal Code 733.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:733.1(2)",
+      "language": "en",
+      "text": "Where accused may be tried and punished(2)An accused who is charged with an offence under subsection (1) may be tried and punished by any court having jurisdiction to try that offence in the place where the offence is alleged to have been committed or in the place where the accused is found, is arrested or is in custody, but where the place where the accused is found, is arrested or is in custody is outside the province in which the offence is alleged to have been committed, no proceedings in respect of that offence shall be instituted in that place without the consent of the Attorney General of that province.",
+      "sha256": "36fd05f2da11406a76580e4bfafd61cf41267f789038eb772a3b4ba2ca215fb9"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:733.1(2)",
+      "language": "fr",
+      "text": "Tribunal compétent(2)Le délinquant qui est inculpé d’une infraction aux termes du paragraphe (1) peut être jugé et condamné par tout tribunal compétent au lieu où l’infraction est présumée avoir été commise, ou au lieu où il est trouvé, est arrêté ou est sous garde, mais si ce dernier lieu est situé à l’extérieur de la province où l’infraction est présumée avoir été commise, aucune poursuite concernant cette infraction ne peut être engagée en ce lieu sans le consentement du procureur général de la province.",
+      "sha256": "e9e6911874513b204f2c78e034ed812383719327832c180638c798e30012fcb7"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Proceedings at the place where the accused is found, arrested or in custody, outside the province of alleged commission, must not be instituted there without consent of the Attorney General of the province of alleged commission.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 733.1(2) (CC-733.1-2-CONSENT). Declared findings for prohibition before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An authority proposes to institute proceedings for an alleged s. 733.1(1) offence.",
+    "p2 = The proposed place of institution is where the person subject to the proposed proceedings is found, arrested or in custody.",
+    "p3 = That place is outside the province of alleged commission.",
+    "p4 = Province includes Yukon, the Northwest Territories and Nunavut under Interpretation Act s. 35(1), subject to contrary intention."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

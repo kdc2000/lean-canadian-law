@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-285-gate-v1",
+  "provision": "Criminal Code 285",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:285",
+      "language": "en",
+      "text": "Defence285No one shall be found guilty of an offence under sections 280 to 283 if the court is satisfied that the taking, enticing away, concealing, detaining, receiving or harbouring of any young person was necessary to protect the young person from danger of imminent harm or if the person charged with the offence was escaping from danger of imminent harm.R.S., 1985, c. C-46, s. 285; 1993, c. 45, s. 6",
+      "sha256": "41f9b750dfa2ee7c93031c5b87a66025c15c9b2fda8dd3a0387296defe17c0c1"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:285",
+      "language": "fr",
+      "text": "Défense285Nul ne peut être déclaré coupable d’une infraction prévue aux articles 280 à 283 si le tribunal est convaincu que les actes reprochés étaient nécessaires pour protéger la jeune personne en question d’un danger imminent ou si l’accusé fuyait pour se protéger d’un tel danger.L.R. (1985), ch. C-46, art. 285; 1993, ch. 45, art. 6",
+      "sha256": "e3f353779289ef505db1b0ee1642a4f195e6e6b4bd951d1ff3346c3b27d4f4c4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No one is found guilty of an offence under ss. 280 to 283 if the court is satisfied that the taking, enticing away, concealing, detaining, receiving or harbouring of any young person was necessary to protect the young person from danger of imminent harm, or if the person charged was escaping from danger of imminent harm. Gaps: young person and imminent harm (no statutory definition). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(chargedUnderS280|chargedUnderS281|chargedUnderS282|chargedUnderS283)&(courtSatisfiedNecessaryToProtectYoungPersonFromImminentHarm|accusedEscapingFromDangerOfImminentHarm)",
+    "scope": "Criminal Code 285 (CC-285). Typed condition before overrides. Test: (chargedUnderS280|chargedUnderS281|chargedUnderS282|chargedUnderS283)&(courtSatisfiedNecessaryToProtectYoungPersonFromImminentHarm|accusedEscapingFromDangerOfImminentHarm)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

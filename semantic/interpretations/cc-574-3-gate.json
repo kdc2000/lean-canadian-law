@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-574-3-gate-v1",
+  "provision": "Criminal Code 574(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:574(3)",
+      "language": "en",
+      "text": "Private prosecutor requires consent(3)In a prosecution conducted by a prosecutor other than the Attorney General and in which the Attorney General does not intervene, an indictment may not be preferred under any of subsections (1) to (1.2) before a court without the written order of a judge of that court.",
+      "sha256": "b12762ea090b7fa12eb065ccbaa14efa88f7c3df6b0ea00c1cd2176f4442d7ca"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:574(3)",
+      "language": "fr",
+      "text": "Consentement dans le cas de poursuites privées(3)Dans le cas de poursuites menées par un poursuivant autre que le procureur général et dans lesquelles le procureur général n’intervient pas, aucun acte d’accusation ne peut être déposé en vertu de l’un des paragraphes (1) à (1.2) devant un tribunal sans une ordonnance écrite de ce tribunal ou d’un juge de ce tribunal.",
+      "sha256": "5c7c361541400fe10ff79e61de4aa45a8808c112374ed3e7f53b237a814ab377"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For a prosecution conducted by a prosecutor other than the Attorney General in which the Attorney General does not intervene, preferral before a court under any of subsections (1) to (1.2) requires a written order. The English names a judge of that court. The French names the court or a judge of that court. Reserve outcomes turning on that issuer difference.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 574(3) (CC-574-3). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A prosecutor other than the Attorney General conducts the prosecution and the Attorney General does not intervene.",
+    "p2 = The contemplated preferral before a court is under subsection (1), (1.1) or (1.2)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: For a prosecution conducted by a prosecutor other than the Attorney General in which the Attorney General does not intervene, preferral before a court under any of subsections (1) to (1.2) requires a written order. The English names a judge of that court. The French names the court or a judge of that court. Reserve outcomes turning on that issuer difference."
+  ],
+  "authorities": []
+}

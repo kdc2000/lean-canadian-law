@@ -17,6 +17,7 @@ def rule_CC_774 : Rule :=
     actor := "the Act",
     statement := "Part XXVI applies to proceedings in criminal matters by way of certiorari, habeas corpus, mandamus, procedendo and prohibition.",
     conditions := ["The proceeding is in a criminal matter and uses one of the five listed routes."],
+    extraordinaryRemedyCond := some .partScope,
     overrides := [],
     quote := "This Part applies to proceedings in criminal matters",
     defLinks := [] }
@@ -41,6 +42,7 @@ def rule_CC_775_DETENTION : Rule :=
     actor := "the judge or court having jurisdiction",
     statement := "In exercising the combined interim power under section 775, the competent judge or court may order the person's further detention without determining the legality of the imprisonment and issue the accompanying direction recorded in CC-775-DIRECTION.",
     conditions := ["A proceeding to which Part XXVI applies has been instituted before a competent judge or court.", "The proceeding was brought by or in respect of a person in custody because they are charged with or convicted of an offence.", "The proceeding seeks a determination of the legality of the person's imprisonment."],
+    extraordinaryRemedyCond := some .furtherDetention,
     overrides := [],
     quote := "without determining the question, make an order for the further detention of that person",
     defLinks := [] }
@@ -53,6 +55,7 @@ def rule_CC_775_DIRECTION : Rule :=
     actor := "the judge or court having jurisdiction",
     statement := "In the exercise of the court's power under this section without determining legality of imprisonment, the judge or court may direct the judge, justice or provincial court judge under whose warrant the person is in custody, or any other judge, justice or provincial court judge, to take proceedings, hear evidence or otherwise act as, in the directing judge's or court's opinion, will best further the ends of justice.",
     conditions := ["A proceeding to which Part XXVI applies has been instituted before a competent judge or court.", "The proceeding was brought by or in respect of a person in custody because they are charged with or convicted of an offence.", "The proceeding seeks a determination of the legality of the person's imprisonment.", "The direction accompanies exercise of the interim detention power without deciding legality of the imprisonment.", "The recipient is the judge, justice or provincial court judge under whose warrant the person is in custody, or another judge, justice or provincial court judge.", "The directing judge or court considers that the directed proceeding, evidence or act will best further the ends of justice."],
+    extraordinaryRemedyCond := some .judicialDirection,
     overrides := [],
     quote := "will best further the ends of justice",
     defLinks := [] }
@@ -65,6 +68,7 @@ def rule_CC_776_a : Rule :=
     actor := "the judge or court considering certiorari removal",
     statement := "The conviction or order cannot be removed by certiorari if an appeal was taken, whether or not it reached a conclusion.",
     conditions := ["An appeal of the conviction or order sought to be removed by certiorari was taken, regardless of whether it reached a conclusion."],
+    extraordinaryRemedyCond := some .priorAppeal,
     overrides := [],
     quote := "where an appeal was taken, whether or not the appeal has been carried to a conclusion",
     defLinks := [] }
@@ -77,6 +81,7 @@ def rule_CC_776_b : Rule :=
     actor := "the judge or court considering certiorari removal",
     statement := "The conviction or order cannot be removed by certiorari when the defendant appeared and pleaded, the merits were tried, an appeal might have been taken and the defendant did not appeal.",
     conditions := ["The defendant appeared and pleaded.", "The merits were tried.", "An appeal might have been taken from the conviction or order sought to be removed by certiorari.", "The defendant did not appeal that conviction or order."],
+    extraordinaryRemedyCond := some .availableAppealNotTaken,
     overrides := [],
     quote := "where the defendant appeared and pleaded and the merits were tried",
     defLinks := [] }
@@ -101,5 +106,61 @@ theorem golden_available_appeal_not_taken : rule_CC_776_b.kind = .prohibition :=
 theorem golden_unfinished_appeal : "An appeal of the conviction or order sought to be removed by certiorari was taken, regardless of whether it reached a conclusion." ∈ rule_CC_776_a.conditions := by decide
 theorem golden_possible_appeal : "An appeal might have been taken from the conviction or order sought to be removed by certiorari." ∈ rule_CC_776_b.conditions := by decide
 theorem golden_trial_of_merits : "The merits were tried." ∈ rule_CC_776_b.conditions := by decide
+private def applies (r : Rule) (c : ExtraordinaryRemedyCase) : Bool :=
+  (r.extraordinaryRemedyCond.map (ExtraordinaryRemedyCond.eval c)).getD false
+
+private def inquiry : ExtraordinaryRemedyCase :=
+  { route := some .habeasCorpus, criminalMatter := true
+    institutedBeforeCompetentCourt := true, broughtByOrForDetainee := true
+    custodyBecauseCharged := true, seeksReviewOfImprisonment := true }
+
+example : applies rule_CC_774 inquiry = true := by decide
+example : applies rule_CC_774 { inquiry with route := none } = false := by decide
+example : applies rule_CC_774 { inquiry with criminalMatter := false } = false := by decide
+example : rule_CC_774_dot_1.extraordinaryRemedyCond = none := by decide
+example : applies rule_CC_775_DETENTION inquiry = true := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with custodyBecauseCharged := false, custodyBecauseConvicted := true } = true := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with custodyBecauseCharged := false } = false := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with institutedBeforeCompetentCourt := false } = false := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with broughtByOrForDetainee := false } = false := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with seeksReviewOfImprisonment := false } = false := by decide
+example : applies rule_CC_775_DETENTION
+    { inquiry with legalityDetermined := true } = false := by decide
+
+private def direction :=
+  { inquiry with
+    interimDetentionOrdered := true
+    recipientIsJudgeOrJustice := true
+    courtConsidersDirectionFurthersJustice := true }
+
+example : applies rule_CC_775_DIRECTION direction = true := by decide
+example : applies rule_CC_775_DIRECTION
+    { direction with interimDetentionOrdered := false } = false := by decide
+example : applies rule_CC_775_DIRECTION
+    { direction with recipientIsJudgeOrJustice := false } = false := by decide
+example : applies rule_CC_775_DIRECTION
+    { direction with courtConsidersDirectionFurthersJustice := false } = false := by decide
+
+private def certiorari : ExtraordinaryRemedyCase :=
+  { route := some .certiorari, criminalMatter := true, defendantAppeared := true, defendantPleaded := true
+    meritsTried := true, appealAvailable := true }
+
+example : applies rule_CC_776_a { certiorari with appealTaken := true } = true := by decide
+example : applies rule_CC_776_a certiorari = false := by decide
+example : applies rule_CC_776_a
+    { certiorari with criminalMatter := false, appealTaken := true } = false := by decide
+example : applies rule_CC_776_b certiorari = true := by decide
+example : applies rule_CC_776_b { certiorari with criminalMatter := false } = false := by decide
+example : applies rule_CC_776_b { certiorari with appealTaken := true } = false := by decide
+example : applies rule_CC_776_b { certiorari with defendantAppeared := false } = false := by decide
+example : applies rule_CC_776_b { certiorari with defendantPleaded := false } = false := by decide
+example : applies rule_CC_776_b { certiorari with meritsTried := false } = false := by decide
+example : applies rule_CC_776_b { certiorari with appealAvailable := false } = false := by decide
+example : applies rule_CC_776_b { certiorari with route := some .mandamus } = false := by decide
 
 end CaLaw.Rules.ExtraordinaryRemediesEntry

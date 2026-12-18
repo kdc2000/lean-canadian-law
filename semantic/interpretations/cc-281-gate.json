@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-281-gate-v1",
+  "provision": "Criminal Code 281",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:281",
+      "language": "en",
+      "text": "Abduction of person under age of 14281Every person who, not being the parent, guardian or person having the lawful care or charge of a person under the age of 14 years, unlawfully takes, entices away, conceals, detains, receives or harbours that person with intent to deprive a parent or guardian, or any other person who has the lawful care or charge of that person, of the possession of that person is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than 10 years; or(b)an offence punishable on summary conviction.R.S., 1985, c. C-46, s. 2812019, c. 25, s. 107",
+      "sha256": "268e1edd90ce991e95c8bb60217de6923f52ee1645ed3bdfdbf5a8d98cdd7381"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:281",
+      "language": "fr",
+      "text": "Enlèvement d’une personne âgée de moins de 14 ans281Quiconque, n’étant pas le père, la mère, le tuteur ou une personne ayant la garde ou la charge légale d’une personne âgée de moins de quatorze ans, enlève, entraîne, retient, reçoit, cache ou héberge cette personne avec l’intention de priver de la possession de celle-ci le père, la mère, le tuteur ou une autre personne ayant la garde ou la charge légale de cette personne est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de dix ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.L.R. (1985), ch. C-46, art. 2812019, ch. 25, art. 107",
+      "sha256": "939f3964cc60c2e9d7d0aa1ae7dc55e11ae7562a569b6a1680ccb59fbc75c57b"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who, not being the parent, guardian or person having the lawful care or charge of a person under the age of 14 years, unlawfully takes, entices away, conceals, detains, receives or harbours that person with intent to deprive a parent or guardian, or any other person who has the lawful care or charge of that person, of the possession of that person is guilty of an indictable offence and liable to imprisonment for not more than 10 years, or of an offence punishable on summary conviction. Gaps: unlawfully, possession, and lawful care or charge (no statutory definition); the intent element lives in case law. The French has no equivalent of \"unlawfully\"; the condition follows the English. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "!offenderIsParentGuardianOrLawfulCaregiverS281To283&victimAgeUnder_14&unlawfullyTakesEnticesConcealsDetainsReceivesOrHarboursChild&intentToDepriveParentGuardianOrCaregiverOfPossession",
+    "scope": "Criminal Code 281 (CC-281). Typed condition before overrides. Test: !offenderIsParentGuardianOrLawfulCaregiverS281To283&victimAgeUnder_14&unlawfullyTakesEnticesConcealsDetainsReceivesOrHarboursChild&intentToDepriveParentGuardianOrCaregiverOfPossession."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: Every person who, not being the parent, guardian or person having the lawful care or charge of a person under the age of 14 years, unlawfully takes, entices away, conceals, detains, receives or harbours that person with intent to deprive a parent or guardian, or any other person who has the lawful care or charge of that person, of the possession of that person is guilty of an indictable offence and liable to imprisonment for not more than 10 years, or of an offence punishable on summary conviction. Gaps: unlawfully, possession, and lawful care or charge (no statutory definition); the intent element lives in case law. The French has no equivalent of \"unlawfully\"; the condition follows the English. Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-771-4-transfer-gate",
+  "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate",
+  "module": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "66ce36e8b9cbded5c4b854669ba1dc2460e5bcf4f65ef1689abf3b38c4d077a9",
+    "interpretation_sha256": "18b3612ab5a30586abeacbbba181a487cafdb7c9d8896c40998047a691812378",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "3f4457c6a4d7eb86fc64566ab382a19dcb69cc6382f7e79d4657121c64ac7d6f"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-771-4-transfer-gate",
+    "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate",
+    "theorem": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "6a810f44df8e277452b1f6c1d542fab0078f20704f576354420788617cb4f483",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings), (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x) ↔ (CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-771-4-transfer-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning",
+    "declaration": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:771(4)",
+        "revision": "855cdfc",
+        "sha256": "7e397c0c080b6b085b6983394b77b23d121571693c2951289c58b5fb64b5baf0",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:771(4)",
+        "revision": "855cdfc",
+        "sha256": "6d5fed67d394ab6dc28dd99f337a935e8b2920e99accc608b98cc30a913f97c5",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-771-4-transfer-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.Findings",
+      "proposition": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.reference x",
+      "target": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.RecognizancesDefaultEnforcementMeaning.CC_771_4_TRANSFER.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 771(4) (CC-771-4-TRANSFER). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "bc6b3667e4e3390247988abd1d34474093910e8644cff21dc8e5dd0fe19ce4fb"
+}

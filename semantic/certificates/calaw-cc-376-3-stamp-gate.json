@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-376-3-stamp-gate",
+  "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate",
+  "module": "CaLaw.Semantics.ForgeryDocumentsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "b6de4ac741096ac6f47d6a8470f14b59b8a720fbf92ee682876a08b76e72275f",
+    "interpretation_sha256": "3ed69cfb563aecf435e2e86d24875ca933e2e266ad4b2b72341579e77bf88ee8",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "e0aa9c71f94e0db43f489e4d2e665b97fbdef68dbea0a720d7ed65f2feed72e4"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-376-3-stamp-gate",
+    "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate",
+    "theorem": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "cb2de00c5b80e3a53513b8a562d9178dd8ecd1fc77ba591ed7dd0def6c9144fa",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings), (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x) ↔ (CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-376-3-stamp-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ForgeryDocumentsMeaning",
+    "declaration": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:376(3)",
+        "revision": "855cdfc",
+        "sha256": "e30b395182e4d2ed1096e44145553fc0a778aa3a6310cfa51d5a489a93a1d987",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:376(3)",
+        "revision": "855cdfc",
+        "sha256": "ac8f83937c45ed28f1d3e50ddf4dd484a7c1841af95bc6cf41146b0455985c65",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-376-3-stamp-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.Findings",
+      "proposition": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.reference x",
+      "target": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "impressed": "x.hasImpressed = true",
+      "adhesive": "x.hasAdhesive = true",
+      "governmentalRevenue": "x.hasGovernmentalRevenue = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ForgeryDocumentsMeaning.CC_376_3_STAMP.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 376(3) (CC-376-3-STAMP). Declared findings for definition before overrides. Test: (impressed|adhesive)&governmentalRevenue."
+  },
+  "envelope_id": "edd1d9c9f4901e7c3e1a23bf469abfc16c8da480b9a14ccfda8ff989a5bd4959"
+}

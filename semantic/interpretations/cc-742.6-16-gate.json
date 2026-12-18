@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-16-gate-v1",
+  "provision": "Criminal Code 742.6(16)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(16)",
+      "language": "en",
+      "text": "Powers of court(16)If a court is satisfied, on a balance of probabilities, that the offender has without reasonable excuse, the proof of which lies on the offender, breached a condition of the conditional sentence order, the court may, in exceptional cases and in the interests of justice, order that some or all of the period of suspension referred to in subsection (10) is deemed to be time served under the conditional sentence order.",
+      "sha256": "ccc45890ee864e903ae17ce073bee572d762e5427032844fc063aaebc51354e7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(16)",
+      "language": "fr",
+      "text": "Pouvoir du tribunal(16)S’il est convaincu, par une preuve prépondérante, que le délinquant a enfreint, sans excuse raisonnable dont la preuve lui incombe, une condition de l’ordonnance de sursis, le tribunal peut, dans les cas exceptionnels et dans l’intérêt de la justice, ordonner que tout ou partie de la période de suspension visée au paragraphe (10) soit réputé valoir comme temps écoulé au titre de l’ordonnance.",
+      "sha256": "10065e888b49d20b956822134099d8c9ed89321e62535ea94dc63af536e94a9d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On a balance-of-probabilities finding of breach without reasonable excuse, for which the offender bears proof of excuse, the court may in exceptional cases and in the interests of justice deem all or part of the subsection (10) suspended period served under the order. Subsection (17) supplies mandatory considerations for exercising this discretion.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 742.6(16) (CC-742.6-16). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = On a balance of probabilities, the court is satisfied that the offender breached a condition without reasonable excuse, which the offender has the burden to prove.",
+    "p2 = The case is exceptional and the order would serve the interests of justice."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

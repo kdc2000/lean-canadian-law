@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-320.1-1-gate-v1",
+  "provision": "Criminal Code 320.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:320.1(1)",
+      "language": "en",
+      "text": "(1)If a judge is satisfied by information on oath that there are reasonable grounds to believe that there is material that is hate propaganda within the meaning of subsection 320(8) or computer data within the meaning of subsection 342.1(2) that makes hate propaganda available, that is stored on and made available to the public through a computer system within the meaning of subsection 342.1(2) that is within the jurisdiction of the court, the judge may order the custodian of the computer system to(a)give an electronic copy of the material to the court;(b)ensure that the material is no longer stored on and made available through the computer system; and(c)provide the information necessary to identify and locate the person who posted the material.",
+      "sha256": "7a15392120e93855b2b52f225f307597253eb17e82cc0d3aff3c966bbbae85c4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:320.1(1)",
+      "language": "fr",
+      "text": "(1)Le juge peut, s’il est convaincu par une dénonciation sous serment qu’il y a des motifs raisonnables de croire qu’il existe une matière — qui constitue de la propagande haineuse au sens du paragraphe 320(8) ou contient des données informatiques, au sens du paragraphe 342.1(2), qui rendent la propagande haineuse accessible — qui est emmagasinée et rendue accessible au public au moyen d’un ordinateur au sens du paragraphe 342.1(2) situé dans le ressort du tribunal, ordonner au gardien de l’ordinateur :a)de remettre une copie électronique de la matière au tribunal;b)de s’assurer que la matière n’est plus emmagasinée ni accessible au moyen de l’ordinateur;c)de fournir les renseignements nécessaires pour identifier et trouver la personne qui a affiché la matière.",
+      "sha256": "6b444bcc18a9a1198897fa7713560c03523c45cba0c816ba9d149b0b5be0cec6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If satisfied by information on oath of reasonable grounds to believe publicly available hate propaganda (s. 320(8)) or computer data making it available (s. 342.1(2), outside this block) is stored on a computer system (s. 342.1(2)) within the court's jurisdiction, a judge may order the custodian to provide an electronic copy of the material to the court, stop storing/making it available, and provide information to identify and locate the poster. Reasonable grounds is a named gap. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 320.1(1) (CC-320.1-1). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the judge is satisfied by information on oath",
+    "p2 = there are reasonable grounds to believe material is hate propaganda under s. 320(8) or computer data under s. 342.1(2) making hate propaganda available",
+    "p3 = the material is stored on and made available to the public through a computer system under s. 342.1(2) within the jurisdiction of the court"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

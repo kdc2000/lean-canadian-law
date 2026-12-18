@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-723-5-hearsay-gate",
+  "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate",
+  "module": "CaLaw.Semantics.SentencingHearingsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "c3bcdcdf501ff332d1277d90218128f4a4e5b7f89fb00738785f96778b39064f",
+    "interpretation_sha256": "563a11aa2675e29450c5288baa597d075a0a8d28c92b9d3aa44ba74fb279134b",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "96c639014de96824cfe536bc736db5f1c24da16cc62f1aaa73564439db796b8a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-723-5-hearsay-gate",
+    "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate",
+    "theorem": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "61096ae05819fc770825d7c158dc06055512ac6e800b5f474055f6f955a89070",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-723-5-hearsay-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.SentencingHearingsMeaning",
+    "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:723(5)",
+        "revision": "855cdfc",
+        "sha256": "abbd80d5002372c5b94495d45a7a3b3bbae4be15a90fd3ea31498f7e7e1d51f7",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:723(5)",
+        "revision": "855cdfc",
+        "sha256": "51ea0a9d822e963b2ad58ee010877a99c3164864118864f927f61a4f083573e4",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-723-5-hearsay-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.Findings",
+      "proposition": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.reference x",
+      "target": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.SentencingHearingsMeaning.CC_723_5_HEARSAY.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 723(5) (CC-723-5-HEARSAY). Declared findings for permission before overrides. Test: p1."
+  },
+  "envelope_id": "e28e37cf98dc1bc1bac9c02c6a8ddc1b6f3dbbf495b351dc166d8d8d57b03d09"
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.42-1-gate-v1",
+  "provision": "Criminal Code 715.42(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.42(1)",
+      "language": "en",
+      "text": "(1)Subject to subsection (2), the following must be published by the court as soon as practicable:(a)the remediation agreement approved by the court;(b)an order made under any of sections 715.37 to 715.41 and the reasons for that order or the reasons for the decision not to make that order; and(c)a decision made under subsection (2) or (5) and the reasons for that decision.",
+      "sha256": "eff08e174601540cdf809f9981f38e8f0196907b00a08c9ebddfee3d18a91221"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.42(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve du paragraphe (2), le tribunal est tenu de publier dans les meilleurs délais :a)l’accord de réparation approuvé par lui;b)toute ordonnance rendue au titre de l’un des articles 715.37 à 715.41 et les motifs justifiant de la rendre ou de ne pas la rendre;c)toute décision rendue au titre des paragraphes (2) ou (5), motifs à l’appui.",
+      "sha256": "5dfbf80e0a4ed24f9dcd7f3e20f8f897122dfdab5419cceee0ce92291b336db8"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to subsection (2), the court must publish as soon as practicable the approved remediation agreement; any order made under sections 715.37 to 715.41 and the reasons for making that order or the reasons for not making it; and any decision under subsection (2) or (5) and its reasons.",
+    "formal_gate": "courtDecisionWithinPublicationDuty&!subsectionTwoException",
+    "scope": "Criminal Code 715.42(1) (CC-715.42-1). Declared findings for duty before overrides. Test: courtDecisionWithinPublicationDuty&!subsectionTwoException."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

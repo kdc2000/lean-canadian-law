@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-304-1-gate-v1",
+  "provision": "Criminal Code 304(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:304(1)",
+      "language": "en",
+      "text": "(1)No person shall be deemed to publish a defamatory libel by reason only that he sells a book, magazine, pamphlet or other thing, other than a newspaper that contains defamatory matter, if, at the time of the sale, he does not know that it contains the defamatory matter.",
+      "sha256": "c9e71cf8b19885c00a7b672706b6327eb869954cf6507ab1ccc874cd3b537602"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:304(1)",
+      "language": "fr",
+      "text": "(1)Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il vend un livre, un magazine, une brochure ou autre chose, à l’exclusion d’un journal, qui contient une matière diffamatoire, si, au moment de la vente, il ne sait pas que la publication renferme la matière diffamatoire.",
+      "sha256": "9c732691a4543ef0377cc1e8d843c6e7248764a10948e073f1bcebb90a8220dc"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they sell a book, magazine, pamphlet or other thing, other than a newspaper, that contains defamatory matter, if at the time of the sale they do not know that it contains the defamatory matter. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "sellsNonNewspaperItemContainingDefamatoryMatter&!knowsAtTimeOfSaleItemContainsDefamatoryMatter&noOtherGroundForLibel",
+    "scope": "Criminal Code 304(1) (CC-304-1). Typed condition before overrides. Test: sellsNonNewspaperItemContainingDefamatoryMatter&!knowsAtTimeOfSaleItemContainsDefamatoryMatter&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

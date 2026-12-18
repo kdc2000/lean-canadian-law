@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.72-1-gate-v1",
+  "provision": "Criminal Code 672.72(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.72(1)",
+      "language": "en",
+      "text": "(1)Any party may appeal against a disposition made by a court or a Review Board, or a placement decision made by a Review Board, to the court of appeal of the province where the disposition or placement decision was made on any ground of appeal that raises a question of law or fact alone or of mixed law and fact.",
+      "sha256": "aa16772d1ae78ae835cfb9c2e20269c5736ecd628abb05d1ed81897bae8f06c6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.72(1)",
+      "language": "fr",
+      "text": "(1)Toute partie aux procédures peut interjeter appel à la cour d’appel de la province où elles sont rendues d’une décision d’un tribunal ou d’une commission d’examen, ou d’une ordonnance de placement rendue par cette dernière pour tout motif de droit, de fait ou mixte de droit et de fait.",
+      "sha256": "e95b47bacc0a750709c1ea53f0063159d972d091da4b2956e0c7295d7cfad2cc"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A party may appeal a court or Review Board disposition, or a Review Board placement decision, to the court of appeal of the province in which it was made. A ground may raise law alone, fact alone, or mixed law and fact.",
+    "formal_gate": "party&(disposition|placementDecision)&provinceOfDecision",
+    "scope": "Criminal Code 672.72(1) (CC-672.72-1). Declared findings for permission before overrides. Test: party&(disposition|placementDecision)&provinceOfDecision."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

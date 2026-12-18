@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-276.02-4-gate",
+  "declaration": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate",
+  "module": "CaLaw.Semantics.SexualActivityEvidenceMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "fe9a77d6b468ed12d8199d5a0b701806eae844e2d5d1102ec9e6168aebca18af",
+    "interpretation_sha256": "f945176a832888334b5c5a09b56ddcc11b9711531f63a1e56a010dd607428b66",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "aa87b42e521630eb603908fbf1ea9a852754e1cc33fe0805f1883bd6cfe87180"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-276.02-4-gate",
+    "declaration": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate",
+    "theorem": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "7c0c6368302613be7c698d3192aa5391fc9ec8e3dd4c66650beac1f0745b460f",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings), (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x) ↔ (CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-276.02-4-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.SexualActivityEvidenceMeaning",
+    "declaration": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:276.02(4)",
+        "revision": "855cdfc",
+        "sha256": "e79d0428d94f9bd728b23d9c8b07baa5f1791daad41f5491a0da3023b77a803b",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:276.02(4)",
+        "revision": "855cdfc",
+        "sha256": "8ef890d321fec4fb5579da69c751934b15f5f8d8a3bb76ba4a9f0fe6b06b9141",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-276.02-4-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.Findings",
+      "proposition": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.reference x",
+      "target": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.SexualActivityEvidenceMeaning.CC_276_02_4.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 276.02(4) (CC-276.02-4). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "3bd2a68643dce81a3f90d31c388686918bfb3394a8cfb470ffd5a1fbba924505"
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-733-1-transfer-gate",
+  "declaration": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate",
+  "module": "CaLaw.Semantics.ProbationAdministrationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "4ca14aac8ab794a470e6c2b58c7b67443fa1bd2b5b8895dbddaac4aec47c47ea",
+    "interpretation_sha256": "d68cd32d85a7ab653575a3a0b7d6b00604dc0e8144d222669c05068b8fc96e5d",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "aef108eba5901c408c4e4346f0576697ac3da294d60464b29b5d8a4715e58a7a"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-733-1-transfer-gate",
+    "declaration": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate",
+    "theorem": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "c66234da1c7ed0360ba2e9b45297f092156a89c6db8cfdeaa2e4cc6c88296b9f",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings), (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x) ↔ (CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-733-1-transfer-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ProbationAdministrationMeaning",
+    "declaration": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:733(1)",
+        "revision": "855cdfc",
+        "sha256": "42cb9c39bbd5e9f7041d49a57c7f1ffb4132c7e851aa2c56f1845fff32c1efc6",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:733(1)",
+        "revision": "855cdfc",
+        "sha256": "1fbdf88e7cbcfcd1e7bb08f0234242ebca726a5d5b2fbc78d0816b6bf3bff5f3",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-733-1-transfer-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.Findings",
+      "proposition": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.reference x",
+      "target": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true",
+      "p2": "x.p2 = true",
+      "p3": "x.p3 = true",
+      "p4": "x.p4 = true",
+      "p5": "x.p5 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ProbationAdministrationMeaning.r_CC_733_1_TRANSFER.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 733(1) (CC-733-1-TRANSFER). Declared findings for power before overrides. Test: p1&p2&p3&p4&p5."
+  },
+  "envelope_id": "06f9676847d9142e6bae77cd4dcf16869fe546c69c234e1bd9aa9826aa338f60"
+}

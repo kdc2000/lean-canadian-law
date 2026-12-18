@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-684-2-gate-v1",
+  "provision": "Criminal Code 684(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:684(2)",
+      "language": "en",
+      "text": "Counsel fees and disbursements(2)Where counsel is assigned pursuant to subsection (1) and legal aid is not granted to the accused pursuant to a provincial legal aid program, the fees and disbursements of counsel shall be paid by the Attorney General who is the appellant or respondent, as the case may be, in the appeal.",
+      "sha256": "ab8d180fe48b5cf645e02df52fad5c04c3cb2bed18e81ce6b1f22277926d1737"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:684(2)",
+      "language": "fr",
+      "text": "Honoraires et dépenses(2)Dans le cas où l’accusé ne bénéficie pas de l’aide juridique prévue par un régime provincial, le procureur général en cause paie les honoraires et les dépenses de l’avocat désigné au titre du paragraphe (1).",
+      "sha256": "b32b8598f8cc70f17f114dd8dbfa7c726e0987cc50e0391180176f6cafc83240"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where counsel is assigned under s. 684(1) and legal aid is not granted to the accused under a provincial legal aid program, the fees and disbursements of counsel must be paid by the Attorney General who is the appellant or respondent, as the case may be, in the appeal.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 684(2) (CC-684-2). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = counsel is assigned under s. 684(1)",
+    "p2 = legal aid is not granted to the accused under a provincial legal aid program"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

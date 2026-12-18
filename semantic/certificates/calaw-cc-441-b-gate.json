@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-441-b-gate",
+  "declaration": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate",
+  "module": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "1679adc17fa36b1cf9ce1d6f174aeda71ee5bf120152abb01dca1cb9043db720",
+    "interpretation_sha256": "d9f09853d341445182552be067cd3095b6e7a53792e7e3c9194c14d3245982ed",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "dc5c05a554c6b2e08537e95c4b9bbc3a4589ba29e665c517b57fe2d95a2624cf"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-441-b-gate",
+    "declaration": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate",
+    "theorem": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "aa83f3d13985d011911935742707d7355c463672cc372954428f88b9921727ab",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings), (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x) ↔ (CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-441-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning",
+    "declaration": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:441",
+        "revision": "855cdfc",
+        "sha256": "c2e5766a1e63969b83e7f199c8ba3fe95587c09ab2ac0c308943f1e7ceaebddf",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:441",
+        "revision": "855cdfc",
+        "sha256": "5f3a871109d5290e198e4b75125d7ac469f48c20b6f6dbc5bb65069b0aef6b71",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-441-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.Findings",
+      "proposition": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.reference x",
+      "target": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcMaritimePropertyBoundariesMeaning.CC_441_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 441(b) (CC-441-b). Declared findings for penalty before overrides. Test: p1."
+  },
+  "envelope_id": "663d0167a9f7f343b96e89143f6761702c9115cd404b404a164a5ae90caa7b6a"
+}

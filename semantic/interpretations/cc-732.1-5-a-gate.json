@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-732.1-5-a-gate-v1",
+  "provision": "Criminal Code 732.1(5)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732.1(5)",
+      "language": "en",
+      "text": "Obligations of court(5)The court that makes a probation order shall(a)cause a copy of the order to be given to the offender and, on request, to the victim;(b)explain the conditions of the order set under subsections (2) to (3.1) and the substance of section 733.1 to the offender;(c)cause an explanation to be given to the offender of the procedure for applying under subsection 732.2(3) for a change to the optional conditions and of the substance of subsections 732.2(3) and (5); and(d)take reasonable measures to ensure that the offender understands the order and the explanations.",
+      "sha256": "b46f5de7e5cf87030b0d699725a8d98729b1f5c9bff45d74d81b45a279c3e585"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732.1(5)",
+      "language": "fr",
+      "text": "Obligations du tribunal(5)Le tribunal qui rend l’ordonnance de probation :a)en fait remettre une copie au délinquant et, sur demande, à la victime;b)lui explique les conditions imposées au titre des paragraphes (2) à (3.1) et le contenu de l’article 733.1;c)veille à ce que les modalités de présentation de la demande de modification des conditions facultatives prévue au paragraphe 732.2(3) et le contenu des paragraphes 732.2(3) et (5) lui soient expliqués;d)prend les mesures voulues pour s’assurer qu’il comprend l’ordonnance elle-même et les explications qui lui sont fournies.",
+      "sha256": "fb401fd125d9c6d89643436aa1d05acdf44176c1050d5491e49011aa00c8f1ea"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court must cause a copy of the order to be given to the offender and, if requested, to the victim. The request condition applies only to the victim copy.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 732.1(5)(a) (CC-732.1-5-A). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court makes a probation order.",
+    "p2 = A request is required for the victim copy."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-719-4-gate-v1",
+  "provision": "Criminal Code 719(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:719(4)",
+      "language": "en",
+      "text": "When time begins to run(4)Notwithstanding subsection (1), a term of imprisonment, whether imposed by a trial court or the court appealed to, commences or shall be deemed to be resumed, as the case may be, on the day on which the convicted person is arrested and taken into custody under the sentence.",
+      "sha256": "678727a337c4be7879dc3e19daccd1ba19129de888081b2d2881ce1d04b1e1ee"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:719(4)",
+      "language": "fr",
+      "text": "Début de l’emprisonnement(4)Malgré le paragraphe (1), une période d’emprisonnement, infligée par un tribunal de première instance ou par le tribunal saisi d’un appel, commence à courir ou est censée reprise, selon le cas, à la date où la personne déclarée coupable est arrêtée et mise sous garde aux termes de la sentence.",
+      "sha256": "38ae167627e3c9eaeefa35580ea3dfcd0a24d3b8e0c2da36f3f3dd1137bc79b4"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For imprisonment imposed at trial or on appeal, the term begins or is deemed resumed, as applicable, on the day the convicted person is arrested and taken into custody under the sentence.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 719(4) (CC-719-4). Declared findings for definition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A trial or appeal court imposed a term of imprisonment.",
+    "p2 = The convicted person is arrested and taken into custody under the sentence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

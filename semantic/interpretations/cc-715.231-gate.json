@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.231-gate-v1",
+  "provision": "Criminal Code 715.231",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.231",
+      "language": "en",
+      "text": "Preliminary inquiry715.231The court may, with the consent of the prosecutor and the accused, allow an accused to appear by videoconference at the preliminary inquiry.2022, c. 17, s. 46",
+      "sha256": "358012f987717bc2f7da177ee9e4ec308592a3e77e70eebe8a5c33ba12523efc"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.231",
+      "language": "fr",
+      "text": "Enquête préliminaire715.231Avec le consentement du poursuivant et de l’accusé, le tribunal peut permettre à ce dernier de comparaître par vidéoconférence durant l’enquête préliminaire.2022, ch. 17, art. 46",
+      "sha256": "f50236465feef9c150e217026781d5f39b9a32d2f6b3d3a7b358d99e01a90fc5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may allow the accused to appear by videoconference at the preliminary inquiry with the consent of the prosecutor and the accused. The appropriateness gate in s. 715.23 applies. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 715.231 (CC-715.231). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceeding is the accused's preliminary inquiry.",
+    "p2 = The accused consents to appearing by videoconference.",
+    "p3 = The prosecutor consents to the accused appearing by videoconference."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

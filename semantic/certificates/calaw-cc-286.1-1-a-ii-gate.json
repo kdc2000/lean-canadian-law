@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-286.1-1-a-ii-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcScCond",
+  "module": "CaLaw.Semantics.SexualCommodificationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcScCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "5bb2225a048d9a1b20713d8f7d134dd4f3ff9529ed7ada2778e732a3288a926e",
+    "interpretation_sha256": "96f0a3048a184888810c18fc0e26ea8cb54ffc206b7b39e9449a27c4502fb47c",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "ab0b92e76e1c48ce10455d4f2d440e161ab62f134a3eb6fed865fbe5735e7762"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-286.1-1-a-ii-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcScCond",
+    "theorem": "CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "0fedcec30c9da4e230d8974f902aa31b6ac4f68fd46e87453a136cea7038cf30",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcScCase), (CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x) ↔ (CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-286.1-1-a-ii-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.SexualCommodificationMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcScCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:286.1(1)",
+        "revision": "855cdfc",
+        "sha256": "17122bae989352330aebb942fbb6f6294753cfc4e5832ff7698aea0d771e792c",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:286.1(1)",
+        "revision": "855cdfc",
+        "sha256": "09193670254eb240392369f5408a6ca47e1a6e70efc74e86aa224bb3d48ee386",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-286.1-1-a-ii-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcScCase",
+      "proposition": "CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.reference x",
+      "target": "CaLaw.Rules.evalRuleCcScCond CaLaw.Rules.SexualCommodification.rule_CC_286_1_1_a_ii x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "prosecutedByIndictment": "x.facts.contains .prosecutedByIndictment = true",
+      "caseUnder286_1_1_a_i": "x.facts.contains .caseUnder286_1_1_a_i = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.SexualCommodificationMeaning.CC_286_1_1_a_ii.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 286.1(1)(a)(ii) (CC-286.1-1-a-ii). Typed condition before overrides. Test: prosecutedByIndictment&!caseUnder286_1_1_a_i."
+  },
+  "envelope_id": "50975308884384319f92175d30d9e8f7976fcef8e00b990c190d02bfd7a1d66c"
+}

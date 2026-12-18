@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.1-1-gate-v1",
+  "provision": "Criminal Code 743.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(1)",
+      "language": "en",
+      "text": "(1)Except where otherwise provided, a person who is sentenced to imprisonment for(a)life,(b)a term of two years or more, or(c)two or more terms of less than two years each that are to be served one after the other and that, in the aggregate, amount to two years or more,shall be sentenced to imprisonment in a penitentiary.",
+      "sha256": "c1fbfefe096a49be71ac4cfb64b162ea7f47b5a7c4c46358fc8078d0344bb948"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(1)",
+      "language": "fr",
+      "text": "(1)Sauf disposition contraire de la présente loi ou de toute autre loi fédérale, une personne doit être condamnée à l’emprisonnement dans un pénitencier si elle est condamnée, selon le cas :a)à l’emprisonnement à perpétuité;b)à un emprisonnement de deux ans ou plus;c)à l’emprisonnement pour deux ou plusieurs périodes de moins de deux ans chacune, à purger l’une après l’autre et dont la durée totale est de deux ans ou plus.",
+      "sha256": "6c7afea3d2fcd7a98f99aabbebaa58151bc7851a168383a69056861018de4e78"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Except where otherwise provided, a person sentenced to imprisonment for life, for a term of at least two years, or for consecutive terms each shorter than two years whose aggregate is at least two years must be sentenced to imprisonment in a penitentiary.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743.1(1) (CC-743.1-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = No other provision provides otherwise. The French text specifies that the contrary provision is in this Act or another federal Act.",
+    "p2 = The person is sentenced to imprisonment for life, to a term of at least two years, or to consecutive terms each shorter than two years whose aggregate is at least two years."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

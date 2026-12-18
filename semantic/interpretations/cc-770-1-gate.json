@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-770-1-gate-v1",
+  "provision": "Criminal Code 770(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:770(1)",
+      "language": "en",
+      "text": "(1)If, in proceedings to which this Act applies, a person who is subject to an undertaking, release order or recognizance does not comply with any of its conditions, a court, provincial court judge or justice having knowledge of the facts shall endorse or cause to be endorsed on the undertaking, release order or recognizance a certificate in Form 33 setting out(a)the nature of the default;(b)the reason for the default, if it is known;(c)whether the ends of justice have been defeated or delayed by reason of the default; and(d)the names and addresses of the principal and sureties.",
+      "sha256": "09a41481cab03e98bbc358768a4795da211aa234c39d1f49e80214cb9667e066"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:770(1)",
+      "language": "fr",
+      "text": "(1)Lorsque, dans des procédures visées par la présente loi, une personne visée par une promesse, une ordonnance de mise en liberté ou un engagement ne se conforme pas à l’une de ses conditions, le tribunal, le juge de paix ou le juge de la cour provinciale connaissant les faits inscrit ou fait inscrire sur la promesse, l’ordonnance ou l’engagement un certificat rédigé selon la formule 33 indiquant :a)la nature du manquement;b)la raison du manquement, si elle est connue;c)si les fins de la justice ont été frustrées ou retardées en raison du manquement;d)les noms et adresses de l’intéressé et des cautions.",
+      "sha256": "ba2c771738f7c1b11f646107676196e7222e32cf91960b8423139d4b0be8254f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Endorse or cause to be endorsed a Form 33 certificate on the defaulted undertaking, release order or recognizance, setting out the nature of the default, its reason if known, whether it defeated or delayed the ends of justice, and the names and addresses of the principal and sureties.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 770(1) (CC-770-1). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proceedings are ones to which the Criminal Code applies.",
+    "p2 = A person subject to an undertaking, release order or recognizance has failed to comply with a condition of it.",
+    "p3 = The court, provincial court judge or justice has knowledge of the facts."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

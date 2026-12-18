@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-313-gate-v1",
+  "provision": "Criminal Code 313",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:313",
+      "language": "en",
+      "text": "Answer to inquiries313No person shall be deemed to publish a defamatory libel by reason only that he publishes, in answer to inquiries made to him, defamatory matter relating to a subject-matter in respect of which the person by whom or on whose behalf the inquiries are made has an interest in knowing the truth or who, on reasonable grounds, the person who publishes the defamatory matter believes has such an interest, if(a)the matter is published, in good faith, for the purpose of giving information in answer to the inquiries;(b)the person who publishes the defamatory matter believes that it is true;(c)the defamatory matter is relevant to the inquiries; and(d)the defamatory matter does not in any respect exceed what is reasonably sufficient in the circumstances.R.S., c. C-34, s. 277",
+      "sha256": "84c8afac00e0ccefe5d78d7d4b978b5e19248bcd139087dd625e5965a179939c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:313",
+      "language": "fr",
+      "text": "Réponse à des demandes de renseignements313Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il publie, en réponse à des demandes de renseignements qui lui sont faites, une matière diffamatoire sur un sujet concernant lequel la personne par qui, ou pour le compte de qui, les demandes sont adressées, a intérêt à connaître la vérité, ou que, pour des motifs raisonnables, la personne qui publie la matière diffamatoire croit avoir un tel intérêt, si, à la fois :a)la matière est publiée de bonne foi dans le dessein de fournir des renseignements en réponse aux demandes;b)la personne qui publie la matière diffamatoire la croit vraie;c)la matière diffamatoire se rapporte aux demandes;d)la matière diffamatoire n’excède, sous aucun rapport, ce qui est raisonnablement suffisant dans les circonstances.S.R., ch. C-34, art. 277",
+      "sha256": "e3575ad3df31f1480d64b02e74f0b43108711820b0e25a1cb42f1e58e12af8ce"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish, in answer to inquiries made to them, defamatory matter relating to a subject-matter in which the person by whom or on whose behalf the inquiries are made has an interest in knowing the truth, or is believed on reasonable grounds by the publisher to have such an interest, if (a) the matter is published in good faith to give information in answer to the inquiries, (b) the publisher believes it is true, (c) it is relevant to the inquiries, and (d) it does not in any respect exceed what is reasonably sufficient in the circumstances. Gaps: good faith and reasonable grounds (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesInAnswerToInquiries&(inquirerHasInterestInKnowingTruth|publisherBelievesOnReasonableGroundsInquirerHasInterest)&publishesInGoodFaith&forPurposeOfGivingInfoInAnswerToInquiries&believesMatterIsTrue&relevantToInquiries&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel",
+    "scope": "Criminal Code 313 (CC-313). Typed condition before overrides. Test: publishesInAnswerToInquiries&(inquirerHasInterestInKnowingTruth|publisherBelievesOnReasonableGroundsInquirerHasInterest)&publishesInGoodFaith&forPurposeOfGivingInfoInAnswerToInquiries&believesMatterIsTrue&relevantToInquiries&!exceedsWhatIsReasonablySufficientInCircumstances&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

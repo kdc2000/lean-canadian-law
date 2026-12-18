@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-724-2b-gate-v1",
+  "provision": "Criminal Code 724(2)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:724(2)",
+      "language": "en",
+      "text": "Jury(2)Where the court is composed of a judge and jury, the court(a)shall accept as proven all facts, express or implied, that are essential to the jury’s verdict of guilty; and(b)may find any other relevant fact that was disclosed by evidence at the trial to be proven, or hear evidence presented by either party with respect to that fact.",
+      "sha256": "189c292534869a7ab3a22e67eaac5ebd5cf0984b3252255e6627f3ea9aeb428c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:724(2)",
+      "language": "fr",
+      "text": "Jury(2)Le tribunal composé d’un juge et d’un jury :a)considère comme prouvés tous les faits, exprès ou implicites, essentiels au verdict de culpabilité qu’a rendu le jury;b)à l’égard des autres faits pertinents qui ont été révélés lors du procès, peut les accepter comme prouvés ou permettre aux parties d’en faire la preuve.",
+      "sha256": "36698fdedf8509213c467353c5b9379758ea1f63dd25c15bccb2b34f0aea9cd9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Find another relevant fact disclosed by the trial evidence proved, or hear evidence about that fact from either party.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 724(2)(b) (CC-724-2B). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is composed of a judge and jury.",
+    "p2 = The other fact is relevant and was disclosed by trial evidence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

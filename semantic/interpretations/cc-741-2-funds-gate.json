@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-741-2-funds-gate-v1",
+  "provision": "Criminal Code 741(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:741(2)",
+      "language": "en",
+      "text": "Moneys found on offender(2)All or any part of an amount that is ordered to be paid under section 738 or 739 may be taken out of moneys found in the possession of the offender at the time of the arrest of the offender if the court making the order, on being satisfied that ownership of or right to possession of those moneys is not disputed by claimants other than the offender, so directs.",
+      "sha256": "dc83c60e42b03802517ff31e1ef8b44a296daedbcd8aa60e9a4d23947703a43a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:741(2)",
+      "language": "fr",
+      "text": "Somme trouvée sur le délinquant(2)Le tribunal peut ordonner que toute somme d’argent trouvée en la possession du délinquant au moment de son arrestation soit, en tout ou en partie, affectée au versement des sommes d’argent payables en application des articles 738 ou 739, s’il est convaincu que personne d’autre que le délinquant n’en réclame la propriété ou la possession.",
+      "sha256": "ec017c78a30d186e356daf645b520e3ae58020cb3e4e50ff524ed4cab8151547"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Direct all or part of the restitution amount to be taken out of money found in the offender's possession at the time of arrest.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 741(2) (CC-741-2-FUNDS). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court makes an order under s. 738 or 739.",
+    "p2 = Money was found in the offender's possession at the time of arrest.",
+    "p3 = English: the court is satisfied that no claimant other than the offender disputes ownership or the right to possession. French: the court is satisfied that nobody other than the offender claims ownership or possession."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.62-1-gate-v1",
+  "provision": "Criminal Code 672.62(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.62(1)",
+      "language": "en",
+      "text": "(1)No court shall make a disposition under section 672.58 without the consent of(a)the person in charge of the hospital where the accused is to be treated; or(b)the person to whom responsibility for the treatment of the accused is assigned by the court.",
+      "sha256": "cc2714b3b727f317aacaf61eb7280db836c7913f9ef144af7522ae158b350481"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.62(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal ne peut rendre une décision en vertu de l’article 672.58 sans le consentement du responsable de l’hôpital où l’accusé doit subir le traitement, ou de la personne que le tribunal charge de ce traitement.",
+      "sha256": "1fe9a6604874cac1b94ece82122998e8a19e75b3c4f0b5d431518bc3dd9a3e7d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may make a section 672.58 disposition only with consent of the person in charge of the hospital where the accused is to be treated or of the person to whom the court assigns treatment responsibility. The consent concerns the disposition and its terms, including timing, as explained in R. v. Conception.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.62(1) (CC-672.62-1). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is considering a disposition under section 672.58.",
+    "p2 = The person in charge of the treating hospital, or the person the court assigns responsibility for treating the accused, consents to the disposition."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

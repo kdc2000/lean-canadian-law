@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-269.1-torture-gate",
+  "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate",
+  "module": "CaLaw.Semantics.CcAssaultsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "43324b1091f9b13ec72f5b7cac0ebd9d4e328ddbe40f990149d6849e1aeff098",
+    "interpretation_sha256": "2c02d958884ed43d6a0cb5a905f1466e9d337b2a6c130eaa18a70de91af2cb10",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "e34af59067332b2103da6d673ac6b9ac8b97d860c90627af7acd67dd91013b35"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-269.1-torture-gate",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate",
+    "theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "de066a992cbfefbf5da800add7a5c40be755869938065e200ca2f4c42eedfd87",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-269.1-torture-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAssaultsMeaning",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:269.1(2)",
+        "revision": "855cdfc",
+        "sha256": "c78dfb4267534dd021ae99c0954f45511382b6e5f6d6358d9690e358aa6bda8b",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:269.1(2)",
+        "revision": "855cdfc",
+        "sha256": "973075ae087adf7888b44cbee5dd5ddb9f2735f0efe91bafa9e9f10b955a9125",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-269.1-torture-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.Findings",
+      "proposition": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.reference x",
+      "target": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_TORTURE.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 269.1(2) (CC-269.1-TORTURE). Declared findings for definition before overrides. Test: p1."
+  },
+  "envelope_id": "fa0d05f250a253bef71d54253633b500ce274666c827ff1ee2b9185c7a3c67ca"
+}

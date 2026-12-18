@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.31-1-gate-v1",
+  "provision": "Criminal Code 241.31(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.31(1)",
+      "language": "en",
+      "text": "(1)Unless they are exempted under regulations made under subsection (3), a medical practitioner or nurse practitioner who carries out an assessment of whether a person meets the criteria set out in subsection 241.2(1) or who receives a written request for medical assistance in dying must, in accordance with those regulations, provide the information required by those regulations to the recipient designated in those regulations.",
+      "sha256": "b60e2d09f213e96aba4360628e71007b924b85a8401cda3912887fa6a3ceb752"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.31(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve d’une exemption accordée au titre des règlements pris en vertu du paragraphe (3), le médecin ou l’infirmier praticien qui procède à l’évaluation de l’admissibilité d’une personne à l’aide médicale à mourir selon les critères prévus au paragraphe 241.2(1) ou qui reçoit une demande écrite d’aide médicale à mourir doit, en conformité avec ces règlements, fournir les renseignements qui y sont exigés à la personne qui y est désignée à titre de destinataire.",
+      "sha256": "03c03a1a21e023f6cf9990c3372b92f5a1a76e1ecf49dded4c2724596cffb6b1"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Unless exempted under the s. 241.31(3) regulations, a medical practitioner or nurse practitioner who carries out an assessment of whether a person meets the criteria in s. 241.2(1), or who receives a written request for medical assistance in dying, must provide the information those regulations require to the recipient they designate, in accordance with them. Gap: the regulations made under s. 241.31(3) (outside the statute). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(practitionerCarriesOutS241_2_1Assessment|practitionerReceivesWrittenMaidRequest)&!exemptedUnderS241_31_3Regulations",
+    "scope": "Criminal Code 241.31(1) (CC-241.31-1). Typed condition before overrides. Test: (practitionerCarriesOutS241_2_1Assessment|practitionerReceivesWrittenMaidRequest)&!exemptedUnderS241_31_3Regulations."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-734-6-gate-v1",
+  "provision": "Criminal Code 734(6)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:734(6)",
+      "language": "en",
+      "text": "Moneys found on offender(6)All or any part of a fine imposed under this section may be taken out of moneys found in the possession of the offender at the time of the arrest of the offender if the court making the order, on being satisfied that ownership of or right to possession of those moneys is not disputed by claimants other than the offender, so directs.",
+      "sha256": "7c82d58c8941f65a719479633b07030f99a8f0a2e77b8baeda903881f3c434da"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:734(6)",
+      "language": "fr",
+      "text": "Somme trouvée sur le délinquant(6)Le tribunal peut ordonner que toute somme d’argent trouvée en la possession du délinquant au moment de son arrestation soit, en tout ou en partie, affectée au versement des sommes d’argent payables en application du présent article, s’il est convaincu que personne d’autre que le délinquant n’en réclame la propriété ou la possession.",
+      "sha256": "4f73defe1af431a2567493b49bcb17bde570d94112e2c1663868e73922d12db9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court making the order may direct that all or any part of a fine imposed under s. 734 be taken out of moneys found in the possession of the offender at the time of the arrest, if it is satisfied that ownership of or right to possession of those moneys is not disputed by claimants other than the offender.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 734(6) (CC-734-6). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = a fine is imposed under s. 734",
+    "p2 = the moneys were found in the possession of the offender at the time of the arrest of the offender",
+    "p3 = the court is satisfied that ownership of or right to possession of those moneys is not disputed by claimants other than the offender"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

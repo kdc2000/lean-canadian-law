@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-302-3-gate-v1",
+  "provision": "Criminal Code 302(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:302(3)",
+      "language": "en",
+      "text": "Punishment(3)Every person who commits an offence under this section is guilty of(a)an indictable offence and liable to imprisonment for a term of not more than five years; or(b)an offence punishable on summary conviction.",
+      "sha256": "5f7d27e8993e355e5016d4ba674c402ecdd7595877002b7fecf869ccc77192b4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:302(3)",
+      "language": "fr",
+      "text": "Peine(3)Quiconque commet une infraction visée au présent article est coupable :a)soit d’un acte criminel passible d’un emprisonnement maximal de cinq ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "51600a5e139b7c22c01a18d3df6b9413df62898ccb9390b11bdd34ded957d4ec"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Every person who commits an offence under s. 302 is guilty of an indictable offence and liable to imprisonment for not more than five years, or of an offence punishable on summary conviction. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel|offersToAbstainFromPublishingDefamatoryLibel|offersToPreventPublicationOfDefamatoryLibel)&(intendsToExtortMoney|intendsToInduceAppointmentOrOfficeOfProfitOrTrust)|(personRefusedMoneyExtortion|personRefusedAppointmentOrOffice)&actsAsResultOfRefusal&(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel)",
+    "scope": "Criminal Code 302(3) (CC-302-3). Typed condition before overrides. Test: (publishesDefamatoryLibel|threatensToPublishDefamatoryLibel|offersToAbstainFromPublishingDefamatoryLibel|offersToPreventPublicationOfDefamatoryLibel)&(intendsToExtortMoney|intendsToInduceAppointmentOrOfficeOfProfitOrTrust)|(personRefusedMoneyExtortion|personRefusedAppointmentOrOffice)&actsAsResultOfRefusal&(publishesDefamatoryLibel|threatensToPublishDefamatoryLibel)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

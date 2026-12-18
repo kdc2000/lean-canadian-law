@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-307-1-gate-v1",
+  "provision": "Criminal Code 307(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:307(1)",
+      "language": "en",
+      "text": "(1)No person shall be deemed to publish a defamatory libel by reason only that he publishes in good faith, for the information of the public, a fair report of the proceedings of the Senate or House of Commons or the legislature of a province, or a committee thereof, or of the public proceedings before a court exercising judicial authority, or publishes, in good faith, any fair comment on any such proceedings.",
+      "sha256": "666d08a6927f43a145e1d8a53934d82c6aef8fbde573fe1144c4ec262e1f64ed"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:307(1)",
+      "language": "fr",
+      "text": "(1)Nul n’est réputé publier un libelle diffamatoire du seul fait qu’il publie de bonne foi, pour l’information du public, un compte rendu loyal des délibérations du Sénat ou de la Chambre des communes, ou d’une législature provinciale, ou d’un de leurs comités, ou des délibérations publiques devant un tribunal exerçant l’autorité judiciaire, ou publie, de bonne foi, des commentaires honnêtes et loyaux sur l’une ou l’autre de ces délibérations.",
+      "sha256": "6c47c1ff6c1619b05a2f2557d13781d25a3d7b870314a678af795ee0b3ecf693"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish in good faith, for the information of the public, a fair report of the proceedings of the Senate or House of Commons or the legislature of a province, or a committee of any of them, or of the public proceedings before a court exercising judicial authority, or publish in good faith any fair comment on any such proceedings. Subject to the s. 307(2) carve-out for marriage and divorce petitions. Gaps: good faith, fair report and fair comment (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesInGoodFaith&(forInformationOfPublic&fairReportOfParliamentaryOrPublicCourtProceedings|fairCommentOnParliamentaryOrPublicCourtProceedings)&!(publishesReportOfParliamentaryMarriageOrDivorceEvidence&(!hasAuthorityOrLeaveOfHouse|contraryToRuleOrderOrPracticeOfHouse))&noOtherGroundForLibel",
+    "scope": "Criminal Code 307(1) (CC-307-1). Typed condition before overrides. Test: publishesInGoodFaith&(forInformationOfPublic&fairReportOfParliamentaryOrPublicCourtProceedings|fairCommentOnParliamentaryOrPublicCourtProceedings)&!(publishesReportOfParliamentaryMarriageOrDivorceEvidence&(!hasAuthorityOrLeaveOfHouse|contraryToRuleOrderOrPracticeOfHouse))&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

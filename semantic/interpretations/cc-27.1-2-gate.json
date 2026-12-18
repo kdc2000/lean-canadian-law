@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-27.1-2-gate-v1",
+  "provision": "Criminal Code 27.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:27.1(2)",
+      "language": "en",
+      "text": "Application of this section(2)This section applies in respect of any aircraft in flight in Canadian airspace and in respect of any aircraft registered in Canada in accordance with the regulations made under the Aeronautics Act in flight outside Canadian airspace.",
+      "sha256": "e678afd5adf82a998e5966705cac6384ebf9a58bbf015dc25ea6ddf47f8f25f8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:27.1(2)",
+      "language": "fr",
+      "text": "Application du présent article(2)Le présent article s’applique à tout aéronef immatriculé au Canada en conformité avec les règlements pris au titre de la Loi sur l’aéronautique, où qu’il se trouve, ainsi qu’à tout aéronef se trouvant dans l’espace aérien canadien.",
+      "sha256": "38122f9a5740d362fe175ce9b96891728962f4d1e15e7febcb14c39fcd9b767e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 27.1 applies to any aircraft in flight in Canadian airspace, and to any aircraft registered in Canada under the Aeronautics Act regulations while in flight outside Canadian airspace (the Aeronautics Act is a named gap). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "inFlight&(canadianAirspace|registeredInCanada)",
+    "scope": "Criminal Code 27.1(2) (CC-27.1-2). Declared findings for applicationGate before overrides. Test: inFlight&(canadianAirspace|registeredInCanada)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

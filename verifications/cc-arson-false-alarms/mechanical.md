@@ -1,0 +1,9 @@
+# Arson and false fire alarms mechanical record
+
+Claim #1471. Drafting base `cdadaafccd4f2ab98126acc34e030ac153069d05`, tree `40a59b2ff4a11f3cd2de458f202d15fb9a11f62d`. Exact main build and semantics succeeded. [Lean](https://github.com/richardsondx/lean-canadian-law/actions/runs/50132217497) [Semantics](https://github.com/richardsondx/lean-canadian-law/actions/runs/50132217492).
+
+- `python3 tools/rules_cc-arson-false-alarms.py` produced 21 rules, comprising 11 penalties, two evidentiary permissions and eight prohibitions. Zero override edges or combinations, 21 definition links, 34 prose conditions and 17 golden assertions. All quote, override wording and section checks passed. The generator validates all seven operative bilingual labels, their edition dates and the separate older and 2019 subsection dates in ss. 435 and 436.
+- `python3 tools/accounting.py --rules results/cc-arson-false-alarms-rules.json --xml <operative English scope packet>` returned 21 rules and zero unaccounted items on both drafts.
+- `lake env lean CaLaw/Rules/CcArsonFalseAlarms.lean` exited 0 on both drafts. The prebuilt core and its checked source match the `meaning-pilot-cc` checkout. The focused kernel verified the closing theorems and 17 golden assertions. The contributed PR’s full build remains a separate check.
+- `python3 tools/check_golden.py --committed-only` reproduced committed expectations. `python3 tools/check_counts.py` agreed with recountable CSVs. `python3 tools/check_design_rules.py` reported 87 warnings and zero errors. No `sorry` or `native_decide` occurs in the new slice.
+- Author pre-seal SHA-256 `3f94deed26f88c61d534f6803e0410f140226ff9d69552b2c1e0866400114907`. Separate source-only pre-seal SHA-256 `cc4a24b07f455c9f10bbec263a630672ebd72d88c7caf5edb979ae0f13586a4d`. Corrected Lean SHA-256 `11dc22c406be03421133bf517097e49e550551230d8f02086029abd36b5be1b6`.

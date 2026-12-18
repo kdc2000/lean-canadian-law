@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-286-gate-v1",
+  "provision": "Criminal Code 286",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:286",
+      "language": "en",
+      "text": "No defence286In proceedings in respect of an offence under sections 280 to 283, it is not a defence to any charge that a young person consented to or suggested any conduct of the accused.1980-81-82-83, c. 125, s. 20",
+      "sha256": "09a36a8b9f3532260831377693a7b0ad0a0b052ad289421d92fcc5f4ed21a147"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:286",
+      "language": "fr",
+      "text": "Défense irrecevable286Dans les procédures portant sur une infraction visée aux articles 280 à 283, ne constitue pas une défense le fait que la jeune personne a consenti aux actes posés par l’accusé ou les a suggérés.1980-81-82-83, ch. 125, art. 20",
+      "sha256": "5b2d4ead2efc74ef5bdb7e619529f6aeda97c36754c2d72eb01858769b49526c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "In proceedings in respect of an offence under ss. 280 to 283, it is not a defence to any charge that a young person consented to or suggested any conduct of the accused. Gap: young person (not defined for this Part).",
+    "formal_gate": "proceedings280To283&(youthConsented|youthSuggested)",
+    "scope": "Criminal Code 286 (CC-286). Declared findings for definition before overrides. Test: proceedings280To283&(youthConsented|youthSuggested)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,1192 @@
+{
+  "run": {
+    "block": "eta-admin-relief-direct-penalties",
+    "act": "Excise Tax Act (E-15)",
+    "role": "independent lawyer agent",
+    "modelFamilyVersion": "Google Gemini (Google Gemini 4 Hydrogen (High) runner + Google Gemini Pro advisor)",
+    "who": "independent lawyer agent, Google Gemini (Google Gemini 4 Hydrogen (High) runner + Google Gemini Pro advisor), second-reading judge",
+    "layer": "second-reading",
+    "layerBasis": "Registry entry for eta-admin-relief-direct-penalties on upstream/main records holder 'richardsondx' without a drafter model family; per docs/judge-prompt.md and docs/lawyer-agent.md, this run is filed as second-reading.",
+    "date": "2026-12-17",
+    "statementHash": "stmt-cb1b0747",
+    "claimIssue": 1136,
+    "sourceVersion": {
+      "instrument": "Excise Tax Act (E-15), English and French",
+      "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+      "pitDate": "2026-10-29",
+      "currentDate": "2026-10-29",
+      "consolidationDate": "2026-10-30",
+      "englishPath": "src-data/laws-lois-xml/eng/acts/E-15.xml",
+      "englishSha256": "a7177f17c66f30b37dc47c9bc38f672540840dd3fb86714b90cecaf49c9fbbac",
+      "frenchPath": "src-data/laws-lois-xml/fra/lois/E-15.xml",
+      "frenchSha256": "442c23e426c2eba8989870e11078136c0960f623043de1c950cb065cbe192c61",
+      "applicableInterval": "[2012-06-29, 2026-10-29] as represented by the pinned consolidation; s. 281.1(2)(a) preserves the historical pre-2007-04-01 cutoff; no post-pin or uncodified application-provision conclusion is made."
+    },
+    "applicabilityPreflight": {
+      "rootInForce": "yes",
+      "rootInForceStartDate": "2018-12-13",
+      "rootLastAmendedDate": "2026-10-29",
+      "sectionInForceDates": {
+        "125": "2003-01-01",
+        "281": "2010-07-12",
+        "281.1": "2009-12-15",
+        "282": "2012-06-29",
+        "283": "2006-06-22",
+        "284": "2003-01-01",
+        "284.01": "2009-12-15",
+        "284.1": "2010-07-12",
+        "285": "2003-01-01"
+      },
+      "repealPlaceholders": "none in ss. 281-285",
+      "nifProvs": "No NIF amendments to ss. 281-285 (the only NIF hit for '281' is 2026, c. 19, s. 88 amending s. 295(5.04)(a)(i)(D) cross-reference to Criminal Code s. 281)."
+    },
+    "packetSource": "Assembled directly from results/eta-admin-relief-direct-penalties-rules.json, src-data/laws-lois-xml/eng/acts/E-15.xml, src-data/laws-lois-xml/fra/lois/E-15.xml (ss. 123(1), 125, 273.2, 280, 280.1, 280.11, 281-285), docs/rule-shape.md, and docs/error-patterns.md, blind to prior runs' raw verdicts.",
+    "scope": "All 21 rules; all 8 fields per rule (168 fields); bilingual EN/FR text pass."
+  },
+  "mechanical": {
+    "golden": {
+      "command": "python3 tools/check_golden.py --committed-only",
+      "exit": 0,
+      "output": "GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)"
+    },
+    "counts": {
+      "command": "python3 tools/check_counts.py",
+      "exit": 0,
+      "output": "COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)"
+    },
+    "rulesDataCheck": {
+      "command": "python3 tools/rules_eta-admin-relief-direct-penalties.py",
+      "exit": 0,
+      "output": "E-15 eta-admin-relief-direct-penalties: 21 rules (3 definitions), 5 override edges (3 resolved inside the block, 2 marked unencoded), 1 defLinks, 3 typed formulas, 33 prose conditions, 3 combination theorems; all quote, override-words and section checks pass"
+    },
+    "accounting": {
+      "command": "python3 tools/accounting.py --rules results/eta-admin-relief-direct-penalties-rules.json --xml src-data/laws-lois-xml/eng/acts/E-15.xml --vars tools/accounting-vars-eta-admin-relief-direct-penalties.json",
+      "exit": 0,
+      "output": "accounting: 21 rules, 0 unaccounted items"
+    },
+    "comparators": {
+      "command": "python3 tools/comparators.py --rules results/eta-admin-relief-direct-penalties-rules.json --xml-en src-data/laws-lois-xml/eng/acts/E-15.xml --xml-fr src-data/laws-lois-xml/fra/lois/E-15.xml",
+      "exit": 1,
+      "findings": [
+        "ETA-RP-284.1-1 [fr/C1] formula uses amount 1000 as 'cap' but no comparator phrase attaches to that amount in the fr provision text",
+        "ETA-RP-284.1-2 [fr/C1] formula uses amount 1000 as 'cap' but no comparator phrase attaches to that amount in the fr provision text",
+        "ETA-RP-285 [fr/C1] formula uses amount 250 as 'floor-value' but no comparator phrase attaches to that amount in the fr provision text"
+      ],
+      "adjudication": "All 3 French C1 flags are documented regex false positives where French places the comparator after the dollar figure ('1 000 $ ou, s’il est moins élevé' for lesser; '250 $ ou, s’il est plus élevé' for greater). Verified clean in both languages."
+    },
+    "leanSlice": {
+      "command": "lake env lean CaLaw/Rules/EtaAdminReliefDirectPenalties.lean",
+      "exit": 0
+    },
+    "boundarySuite": {
+      "command": "lake env lean tests/boundary/BoundaryEtaAdminReliefDirectPenalties.lean",
+      "exit": 0,
+      "theorems": 6
+    }
+  },
+  "summary": {
+    "rulesJudged": 21,
+    "rulesAllOk": 10,
+    "fieldsJudged": 168,
+    "ok": 155,
+    "wrong": 8,
+    "missing": 2,
+    "contestable": 3,
+    "defectsByFieldAndClass": {
+      "kind": {
+        "contestable": ["ETA-RP-284-WAIVER"]
+      },
+      "statement": {
+        "wrong": ["ETA-RP-284.01", "ETA-RP-285-RETURN"],
+        "missing": ["ETA-RP-284-EFFORT"],
+        "contestable": ["ETA-RP-285"]
+      },
+      "conditions": {
+        "wrong": [
+          "ETA-RP-281-2-B",
+          "ETA-RP-281-2-C",
+          "ETA-RP-281-2-D",
+          "ETA-RP-282",
+          "ETA-RP-284",
+          "ETA-RP-284.01"
+        ],
+        "missing": ["ETA-RP-285"],
+        "contestable": ["ETA-RP-281.1-2-B"]
+      }
+    },
+    "gapCalls": 2,
+    "escalations": 3
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "notCheckedMenu": [
+    {
+      "item": "French version",
+      "status": "checked",
+      "note": "Bilingual EN/FR shared-meaning pass completed for all 21 rules, including all 3 French C1 comparator notices."
+    },
+    {
+      "item": "case law",
+      "status": "not checked"
+    },
+    {
+      "item": "guidance divergence",
+      "status": "not checked"
+    },
+    {
+      "item": "provisions outside the closure",
+      "status": "not checked"
+    },
+    {
+      "item": "versions after the pinned date",
+      "status": "not checked"
+    }
+  ],
+  "verdicts": [
+    {
+      "rule": "ETA-RP-281-1",
+      "provision": "281(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary Ministerial authorization matches \"The Minister may at any time extend in writing\" / \"Le ministre peut en tout temps proroger, par écrit\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\" / \"Le ministre\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states \"may at any time extend in writing the time for filing a return, or providing information, under this Part\" / \"peut en tout temps proroger, par écrit, le délai de production d’une déclaration ou de communication de renseignements selon la présente partie\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the Part IX scope qualifier \"under this Part\" / \"selon la présente partie\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Subsection 281(1) states no numeric amounts or durations."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No algebraic calculation appears in s. 281(1); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 281(1)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "\"Minister\" is defined in s. 123(1) outside this block's ss. 281-285 closure."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281-2-A",
+      "provision": "281(2)(a)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory obligation matches \"shall be filed, or information shall be provided\" / \"doit être produite ou les renseignements communiqués\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"a return of a person is to be filed or information is to be provided by a person\" in s. 281(2)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately paraphrases \"the return shall be filed, or information shall be provided, within the time as so extended\" / \"la déclaration doit être produite ou les renseignements communiqués dans le délai prorogé\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the shared chapeau trigger \"If the Minister extends the time within which a return of a person is to be filed or information is to be provided by a person\" / \"lorsque le ministre proroge le délai\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Paragraph 281(2)(a) contains no numeric amounts."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation appears in s. 281(2)(a); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 281(2)(a)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Referenced terms ('Minister', 'person') are defined in s. 123(1) outside this block's closure."
+        }
+      },
+      "bilingual": "versions agree (French chapeau compresses 'of a person / by a person' into 'lorsque le ministre proroge le délai'; shared meaning is identical)",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281-2-B",
+      "provision": "281(2)(b)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Mandatory duty matches \"shall be paid or remitted within the time so extended\" / \"doit être payée ou versée dans le délai prorogé\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"that the person is required to report in the return\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states payment/remittance of \"any tax or net tax payable that the person is required to report in the return ... within the time so extended\"."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[0] states \"The Minister extended the person's time for filing the return or providing information\", copying the \"or providing information\" disjunct from the s. 281(2) chapeau (Pattern 67). In s. 281(2)(b), \"any tax or net tax payable that the person is required to report in the return\" / \"à indiquer dans la déclaration\" anchors \"the return\" strictly to an extension of time for filing a return, so extending time only to provide information cannot defer tax payment on a return."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Paragraph 281(2)(b) contains no numeric amounts."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula appears in s. 281(2)(b); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Paragraph 281(2)(b) states no override or deeming words."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'tax' (s. 123(1)) and 'net tax' (s. 225(1)) lie outside this block's closure."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281-2-C",
+      "provision": "281(2)(c)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory deeming/calculation rule matches \"shall be calculated as though\" / \"sont calculés comme si\" under docs/rule-shape.md."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Act\" is the standard actor for definition/deeming rules."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Captures the deeming rule \"shall be calculated as though the tax or net tax were required to be paid on or before the day on which the extended time expires\" (minor note: omits 'payable' before 'tax or net tax', though constrained by 's. 280 interest')."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[0] wrongly includes \"or providing information\" from the s. 281(2) chapeau when s. 281(2)(c) applies only to \"the return\" (\"tax or net tax payable that the person is required to report in the return\" / \"à indiquer dans la déclaration\"). Additionally, conditions[1] (\"Section 280 interest is payable on tax or net tax required to be reported.\") omits \"in the return\" and \"payable\" on the tax/net tax."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 281(2)(c)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose calculation rule; null is appropriate."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Deeming edge with targetEncoded=false accurately quotes \"as though the tax or net tax were required to be paid on or before the day on which the extended time expires\"."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No intra-block defined terms are used."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281-2-D",
+      "provision": "281(2)(d)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory deeming rule matches \"shall be calculated as though\" / \"est calculée comme si\" under docs/rule-shape.md."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Act\" is the standard actor for definition/deeming rules."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states \"any penalty payable under section 280.1 in respect of the return shall be calculated as though the return were required to be filed on or before the day on which the extended time expires\"."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[0] wrongly includes \"or providing information\" from the s. 281(2) chapeau (Pattern 67), whereas s. 281(2)(d) applies exclusively to \"any penalty payable under section 280.1 in respect of the return\" / \"la pénalité payable aux termes de l’article 280.1 au titre de la déclaration\", which presupposes an extension for filing that return."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 281(2)(d)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose deeming rule; null is appropriate."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Deeming edge with targetEncoded=false accurately quotes \"as though the return were required to be filed on or before the day on which the extended time expires\"."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No intra-block defined terms are used."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281.1-1",
+      "provision": "281.1(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary relief authorization matches \"The Minister may ... waive or cancel\" / \"Le ministre peut ... annuler ... ou y renoncer\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\" / \"Le ministre\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately summarizes waiver/cancellation of \"interest payable by the person under section 280 on an amount that is required to be remitted or paid by the person under this Part in respect of the reporting period\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the 10-calendar-year deadline (\"on or before the day that is 10 calendar years after the end of a reporting period of a person, or on application by the person on or before that day\" / \"au plus tard le jour qui suit de dix années civiles...\") and the s. 280 interest liability."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"calendar years\", 10, 1]] matches \"10 calendar years\" / \"dix années civiles\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No algebraic calculation appears in s. 281.1(1); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Statutory waiver power carries no override or deeming phrases."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Defined terms ('Minister', 'person', 'reporting period') are in s. 123(1) outside the block closure."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281.1-2-A",
+      "provision": "281.1(2)(a)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary relief authorization matches \"The Minister may ... waive or cancel all or any portion\" / \"Le ministre peut ... annuler tout ou partie ... ou y renoncer\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\" / \"Le ministre\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately covers \"all or any portion of any (a) penalty that became payable by the person under section 280 before April 1, 2007, in respect of the reporting period\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the 10-calendar-year limit and the pre-April 1, 2007 s. 280 penalty requirement."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"calendar years\", 10, 1]] matches \"10 calendar years\" / \"dix années civiles\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No algebraic calculation appears in s. 281.1(2)(a); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree (FR marginal note says 'pénalité pour production tardive', but marginal notes are non-enacted under Interpretation Act s. 14 and the enacted text covers pre-2007 s. 280 penalties identically)",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-281.1-2-B",
+      "provision": "281.1(2)(b)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary relief authorization matches \"The Minister may ... waive or cancel all or any portion\" / \"Le ministre peut ... annuler tout ou partie ... ou y renoncer\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\" / \"Le ministre\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately covers \"all or any portion of any ... (b) penalty payable by the person under section 280.1, 280.11 or 284.01 in respect of a return for the reporting period\"."
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] (\"A penalty is payable under one of those sections in respect of the period's return.\") relies on an unresolved anaphor (\"those sections\") instead of naming \"section 280.1, 280.11 or 284.01\", omits \"by the person\" (\"payable by the person\" / \"payable par la personne\"), and narrows \"a return for the reporting period\" / \"une déclaration pour la période de déclaration\" to singular definite \"the period's return\" even though a person may file multiple returns (e.g., Division V and s. 284.01 returns) for one reporting period."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"calendar years\", 10, 1]] matches \"10 calendar years\" / \"dix années civiles\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation appears in s. 281.1(2)(b); null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-282",
+      "provision": "282",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Matches English \"The Minister may, on demand sent by the Minister, require any person to file\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the Ministerial power to send a demand requiring a Part IX return for the designated period or transaction within a stipulated reasonable time."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[0] states \"The Minister sends a demand that designates the period or transaction and stipulates a reasonable time.\" Because statement is \"The Minister may send a demand requiring...\", making \"The Minister sends a demand...\" a precondition creates a circular trigger: s. 282 (\"The Minister may, on demand sent by the Minister, require any person to file, within any reasonable time stipulated in the demand, a return under this Part for any period or transaction designated in the demand\") has no antecedent condition on the Minister's power to send a demand."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Section 282 contains no numeric amounts."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation appears in s. 282; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 282."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions diverge in normative framing, shared meaning captured across the pair: EN frames s. 282 as a Ministerial power ('The Minister may, on demand sent by the Minister, require any person to file'), while FR frames it as a taxpayer duty ('Toute personne doit, sur mise en demeure du ministre, produire') without 'sent'; encoding both ETA-RP-282 (power) and ETA-RP-282-DUTY (duty) preserves both sides.",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-282-DUTY",
+      "provision": "282",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Matches French \"Toute personne doit, sur mise en demeure du ministre, produire\" and English \"require any person to file\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"Toute personne\" / \"any person\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately expresses the recipient's duty to file the Part IX return for the designated period or transaction within the reasonable time stipulated in the demand."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Accurately captures the Ministerial demand condition (\"on demand sent by the Minister\" / \"sur mise en demeure du ministre\") specifying the period or transaction and a reasonable deadline."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Section 282 contains no numeric amounts."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation appears in s. 282; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 282."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions diverge in framing, shared meaning captured (FR 'Toute personne doit, sur mise en demeure du ministre, produire' directly expresses the duty; conditions follows EN 'on demand sent by the Minister')",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-283",
+      "provision": "283",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"is liable to a penalty equal to $250\" / \"est passible d’une pénalité de 250 $\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"Every person\" / \"Quiconque\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the $250 penalty for failing to file when required by a s. 282 demand (note: 'a return' is implied by 'section 282 demand')."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Matches \"fails to file a return when required pursuant to a demand issued under section 282\" / \"ne se conforme pas à une mise en demeure de produire une déclaration en application de l’article 282\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"dollars\", 250, 1]] matches \"$250\" / \"250 $\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Fixed $250 amount; null is appropriate for a non-computed penalty."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear (\"pursuant to\" is a cross-reference, not an override)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284",
+      "provision": "284",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"liable to a penalty of $100 for every failure\" / \"passible ... d’une pénalité de 100 $ pour chaque défaut\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"Every person\" / \"Toute personne\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the $100 per-failure penalty and notes both the waiver and reasonable-effort exceptions."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "conditions[2] states \"Either the information was not required in respect of another person, or the person did not make a reasonable effort to obtain it.\" While conditions[0] covers failing to provide \"information or a document\", conditions[2] presupposes the failed item is \"the information\". In s. 284 (\"fails to provide any information or document ... unless, in the case of information required in respect of another person, a reasonable effort was made\" / \"ne donne pas des renseignements ou des documents ... à moins que, s’il s’agit de renseignements concernant une autre personne...\"), \"document\" is separately defined in s. 123(1), and the reasonable-effort defence applies solely when the failure concerns information required in respect of another person."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"dollars per failure\", 100, 1]] matches \"$100 for every failure\" / \"100 $ pour chaque défaut\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Fixed $100 per-failure penalty; null is appropriate."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The two exception clauses are carried by ETA-RP-284-WAIVER and ETA-RP-284-EFFORT targeting '284'."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'document', 'Minister', and 'person' are defined in s. 123(1) outside this block's closure."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284-WAIVER",
+      "provision": "284",
+      "fields": {
+        "kind": {
+          "verdict": "contestable",
+          "reason": "Encoded as kind='power' (actor='the Minister', statement='The Minister may waive the section 284 penalty') while carrying an exception edge targeting '284' quoting \"except where the Minister waives the penalty\" / \"sauf renonciation du ministre\". Because s. 284 contains no standalone \"Minister may waive\" sentence (unlike ss. 281.1 and 284.1(3)), the clause literally states an exemption from the person's penalty liability upon Ministerial waiver while implicitly presupposing/granting waiver authority (Patterns 39 and 93)."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches the actor in \"except where the Minister waives the penalty\" / \"sauf renonciation du ministre\", consistent with the encoded power framing (subject to the kind escalation)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the waiver rule under \"except where the Minister waives the penalty\" (paired with the exception edge on '284')."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "\"A failure would otherwise attract the section 284 penalty\" accurately scopes when a s. 284 waiver operates."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No amounts in the waiver clause."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "exception edge targeting '284' with verbatim words \"except where the Minister waives the penalty\" resolves within the slice."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [
+        {
+          "question": "Should the s. 284 waiver clause ('except where the Minister waives the penalty' / 'sauf renonciation du ministre') be classified as kind='power' (actor: the Minister) or kind='exemption' (actor: the person), or split into both?",
+          "readingA": "kind='power' (actor='the Minister') with exception edge -> 284, because s. 284 is the sole statutory source of Ministerial authority to waive a s. 284 penalty (s. 281.1 does not cover s. 284) and the edge conveys the exception to s. 284.",
+          "readingB": "kind='exemption' (actor='the person') with exception edge -> 284, matching sibling ETA-RP-284-EFFORT and the literal syntax 'is, except where the Minister waives the penalty, liable' / 'est passible, sauf renonciation du ministre', with any implied Ministerial waiver power recorded separately if split.",
+          "whatTurnsOnIt": "Deontic norm classification (power vs exemption) and actor attribution on ETA-RP-284-WAIVER."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284-EFFORT",
+      "provision": "284",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Exemption matches \"unless, in the case of information required in respect of another person, a reasonable effort was made\" / \"à moins que, s’il s’agit de renseignements concernant une autre personne...\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"by the person\" / \"la personne\"."
+        },
+        "statement": {
+          "verdict": "missing",
+          "reason": "statement says \"if a reasonable effort was made to obtain it\", omitting \"by the person\" from both EN (\"a reasonable effort was made by the person to obtain the information\") and FR (\"la personne se soit raisonnablement appliquée à les obtenir\"), which could let a third party's effort satisfy the rule's prose statement despite conditions[0] requiring the person's effort."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Accurately records \"The required information is in respect of another person and the person made a reasonable effort to obtain it.\""
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No amounts in the exception clause."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No formula; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "exception edge targeting '284' quotes verbatim \"unless, in the case of information required in respect of another person, a reasonable effort was made by the person to obtain the information\"."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284.01",
+      "provision": "284.01",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"is liable to pay a penalty\" / \"est passible ... d’une pénalité\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"Every person\" / \"Toute personne\"."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "First, statement drops \"by regulation\" (\"visé par règlement\") from \"an amount prescribed by regulation\", \"information prescribed by regulation\", and \"a return prescribed by regulation\". Under s. 123(1), bare \"prescribed\" means authorized by the Minister for forms (para. (a)) and specified by the Minister for information on a form (para. (b)), so dropping \"by regulation\" alters the legal source from Governor-in-Council regulation to Ministerial specification. Second, \"or each misstatement in that return\" drops \"such an amount or such information\" from \"or that misstates such an amount or such information in such a return\" / \"ou qui indique un tel montant ou de tels renseignements de façon erronée\", widening misstatement liability beyond prescribed amounts/information (Pattern 23 / 80)."
+        },
+        "conditions": {
+          "verdict": "wrong",
+          "reason": "First, conditions[0] omits \"by regulation\" (\"visé par règlement\") on the amount, information, and return, triggering the s. 123(1)(a)-(b) Ministerial meaning instead of regulations. Second, conditions[0] injects the non-statutory gloss \"including when nonfiling causes such a failure\", which appears nowhere in EN (\"fails to report an amount prescribed by regulation, or to provide information prescribed by regulation, as and when required in a return prescribed by regulation\") or FR (\"omet de déclarer un montant visé par règlement, ou de transmettre des renseignements visés par règlement, dans le délai et selon les modalités prévus dans une déclaration visée par règlement\") and encodes one contested interpretation as statutory text."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Penalty quantum is delegated to regulations (\"determined in prescribed manner\" / \"déterminé selon les modalités réglementaires\"); no literal numeric amounts appear in s. 284.01."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Formula depends on unencoded regulations; null is appropriate."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "\"in addition to any other penalty under this Part\" states cumulative liability rather than overriding another provision."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'prescribed' and 'person' are in s. 123(1) outside the block closure."
+        }
+      },
+      "bilingual": "versions agree (FR 'selon les modalités réglementaires' confirms 'in prescribed manner' falls under s. 123(1)(d) regulatory prescription, and FR repeats 'visé par règlement' three times matching EN 'prescribed by regulation')",
+      "gapCalls": [
+        {
+          "whatIsMissing": "Regulations prescribing amounts, information, returns, and the manner of determining the s. 284.01 penalty ('prescribed by regulation', 'in prescribed manner' / 'visé par règlement', 'selon les modalités réglementaires').",
+          "whereItLives": "Excise Tax Act regulations outside E-15.xml and outside the ss. 281-285 block.",
+          "whichRuleFieldsItLimits": ["statement", "conditions", "formula", "amounts"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does s. 284.01 apply independently when a person fails to file the prescribed return at all, or must the failure occur in respect of reporting prescribed material where non-filing is penalized separately?",
+          "readingA": "Because s. 284.01 penalizes failing to report/provide prescribed items 'as and when required in a return prescribed by regulation' ('dans le délai et selon les modalités prévus dans une déclaration visée par règlement'), failing to file the return by the deadline prevents reporting 'when required' and therefore triggers s. 284.01 in addition to late-filing penalties.",
+          "readingB": "Section 284.01 contains no non-filing clause ('including when nonfiling causes such a failure' is absent from both EN and FR texts), unlike s. 280.1 ('fails to file a return') and s. 283 ('fails to file a return when required pursuant to a demand'), and applies to omissions/misstatements of prescribed amounts or information in a required prescribed return rather than silently treating return non-filing as a per-item reporting failure.",
+          "whatTurnsOnIt": "Whether non-filing of a prescribed return attracts per-item s. 284.01 penalties in addition to ss. 280.1/283, and whether the 'including when nonfiling causes such a failure' clause in conditions[0] must be removed or marked as an unresolved interpretive question."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284.1-1",
+      "provision": "284.1(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"is liable to a penalty\" / \"est passible ... d’une pénalité\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the reporting institution\" matches \"every reporting institution\" / \"Toute institution déclarante\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately summarizes the lesser of $1,000 and 1% of |actualAmount - reportedAmountOrZero| (where para. (a) sets zero on failure and para. (b) sets the reported amount on misstatement)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures failure/misstatement in the s. 273.2(3) information return, absence of s. 273.2(5) estimate permission, and lack of due diligence."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"dollars cap\", 1000, 1], [\"percent\", 1, 1]] matches \"$1,000\" and \"1%\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "lesser(1000, 1/100 * (excess(actualAmount, reportedAmountOrZero) + excess(reportedAmountOrZero, actualAmount))) equals min(1000, 0.01 * |actual - reportedOrZero|) over exact rationals, matching EN \"lesser of $1,000 and 1% of the absolute value of the difference\" and FR \"1 000 $ ou, s’il est moins élevé, au montant représentant 1 % de la valeur absolue de la différence\" (adjudicating the French C1 regex notice clean)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "The s. 273.2(5) reasonable-estimate carve-out is encoded on ETA-RP-284.1-1-ESTIMATE targeting '284.1(1)'."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'actual amount' and 'reporting institution' are defined in s. 273.2(1)-(2) outside this block's closure."
+        }
+      },
+      "bilingual": "versions diverge in phrasing, shared meaning preserves due diligence: EN uses 'does not exercise due diligence in attempting to report' while FR uses 'ne prend pas les mesures nécessaires pour parvenir à indiquer' (literally 'does not take the necessary measures'); shared meaning is reasonable/necessary care in attempting to report. French C1 comparator flag on 1000 is clean because '1 000 $ ou, s’il est moins élevé, au montant...' expresses the same cap.",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284.1-1-ESTIMATE",
+      "provision": "284.1(1)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Exemption matches \"other than an actual amount for which the reporting institution is allowed to provide a reasonable estimate pursuant to subsection 273.2(5)\" / \"sauf celui à l’égard duquel elle est autorisée...\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the reporting institution\" matches \"the reporting institution\" / \"elle\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the exclusion from the s. 284.1(1) actual-amount penalty when s. 273.2(5) allows a reasonable estimate."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Accurately records the s. 273.2(5) estimate-allowance trigger."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the parenthetical exclusion."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "exception edge targeting '284.1(1)' quotes verbatim \"other than an actual amount for which the reporting institution is allowed to provide a reasonable estimate pursuant to subsection 273.2(5)\"."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'actual amount' and 'reporting institution' are in s. 273.2(1)-(2) outside the block closure."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284.1-2",
+      "provision": "284.1(2)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"is liable to a penalty\" / \"est passible ... d’une pénalité\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the reporting institution\" matches \"every reporting institution\" / \"Toute institution déclarante\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately summarizes the lesser of $1,000 and 1% of Division II tax collectible/collected plus Division V ITCs claimed for reporting periods in the fiscal year."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the failure to provide a reasonable estimate in the s. 273.2(3) fiscal-year return, the covered amount classes (non-actual or s. 273.2(5)-permitted actual amount), and lack of due diligence."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"dollars cap\", 1000, 1], [\"percent\", 1, 1]] matches \"$1,000\" and \"1%\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "lesser(1000, 1/100 * (divisionIITax + inputTaxCreditsClaimed)) matches EN \"the lesser of $1,000 and 1% of the total of (a) ... and (b) ...\" and FR \"1 000 $ ou, s’il est moins élevé, au montant représentant 1 % du total des montants suivants\" (French C1 comparator flag on 1000 adjudicated clean; caller contract in accounting-vars prevents double counting amounts both collectible and collected)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 284.1(2)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Defined terms ('reporting institution', 'actual amount', 'fiscal year', 'reporting period', 'tax') lie outside this block's closure."
+        }
+      },
+      "bilingual": "versions diverge in phrasing, shared meaning agrees: EN 'does not exercise due diligence' vs FR 'ne prend pas les mesures nécessaires', and EN 'claimed as an input tax credit' vs FR 'a déduit à titre de crédit de taxe sur les intrants'. French C1 comparator flag on 1000 is clean.",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-284.1-3",
+      "provision": "284.1(3)",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Discretionary relief authorization matches \"The Minister may waive or cancel\" / \"Le ministre peut annuler ... ou y renoncer\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Minister\" matches \"The Minister\" / \"Le ministre\"."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states \"The Minister may waive or cancel all or any portion of a penalty payable under this section\" / \"Le ministre peut annuler tout ou partie d’une pénalité payable aux termes du présent article ou y renoncer\"."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "\"A penalty is payable under section 284.1.\" matches \"a penalty payable under this section\"."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 284.1(3)."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 284.1(3)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions only (s. 123(1))."
+        }
+      },
+      "bilingual": "versions agree",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-285-RETURN",
+      "provision": "285",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Section-scoped term definition matches \"(each of which is in this section referred to as a “return”)\" / \"appelés « déclaration » au présent article\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the Act\" is standard for definition rules."
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "statement reads \"For section 285, a return includes the listed return, application, form, certificate, statement, invoice or answer made in respect of a reporting period or transaction.\" Using \"includes\" converts an exhaustive seven-item statutory referent definition (\"a return, application, form, certificate, statement, invoice or answer (each of which is in this section referred to as a “return”)\" / \"une déclaration, une demande, un formulaire, un certificat, un état, une facture ou une réponse — appelés « déclaration » au présent article —\") into a non-exhaustive open class."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "The section-scope and reporting-period/transaction qualifiers are carried inside statement; empty conditions is acceptable for a definition rule."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in the definition."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "No calculation; null is correct."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming edges; this is a drafting referent definition."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'reporting period' is defined in s. 123(1) outside this block's closure."
+        }
+      },
+      "bilingual": "versions agree (EN 'made in respect of' vs FR 'établi pour')",
+      "gapCalls": [],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "ETA-RP-285",
+      "provision": "285",
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Penalty liability matches \"is liable to a penalty\" / \"est passible d’une pénalité\"."
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "\"the person\" matches \"Every person\" / \"Toute personne\"."
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "statement omits \"payable to the person\" from the rebate branch (\"the amount of the rebate payable to the person\" / \"remboursement payable à la personne\" in s. 285(c)) and \"by the person\" from tax payable in s. 285(b), and ends with an imperative caller instruction (\"Use zero for both inputs of any irrelevant branch.\") rather than stating the statutory relevance test and marking CaLaw.Rules.Expr's inability to represent conditional branches as prose/marked debt under docs/rule-shape.md (Pattern 95)."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "conditions captures only the chapeau mens rea and return-making prerequisites while completely omitting the three branch-relevance triggers gating the typed formula under s. 285(a)-(c): \"if the false statement or omission is relevant to the determination of the net tax of the person for a reporting period\", \"if the false statement or omission is relevant to the determination of an amount of tax payable by the person\", and \"if the false statement or omission is relevant to the determination of a rebate under this Part\" (Pattern 71)."
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "[[\"dollars minimum\", 250, 1], [\"percent\", 25, 1]] matches \"$250\" and \"25%\"."
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "greater(250, 25/100 * (excess(actualNetTax, representedNetTax) + excess(actualTaxPayable, representedTaxPayable) + excess(representedRebate, actualRebate))) accurately models the arithmetic of ss. 285(a)-(c) including the s. 125 nil floor on 'A - B' (Pattern 22), subject to the caller zeroing irrelevant branches (French C1 comparator flag on 250 adjudicated clean because 'de 250 $ ou, s’il est plus élevé, d’un montant égal à 25 %' expresses the same floor)."
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override or deeming phrases appear in s. 285 itself (s. 125 nil floor applies externally)."
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Properly links ETA-RP-285-RETURN."
+        }
+      },
+      "bilingual": "versions agree (EN 'made in respect of' vs FR 'établi pour'; French C1 comparator flag on 250 is clean)",
+      "gapCalls": [
+        {
+          "whatIsMissing": "External definitions and computation rules for 'net tax' (s. 225(1)), negative-amount nil floor (s. 125), 'tax' (s. 123(1)), and Part IX rebates.",
+          "whereItLives": "Excise Tax Act ss. 123(1), 125, 225(1), and Part IX Division VI outside this block's ss. 281-285 closure.",
+          "whichRuleFieldsItLimits": ["statement", "conditions", "formula", "defLinks"]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Should ETA-RP-285 retain a typed formula over conditional branches (a)-(c) with an input-zeroing convention, or stay in prose under docs/rule-shape.md?",
+          "readingA": "Retain the typed formula so exact rational boundary evaluation and s. 125 nil-floor checks remain Lean-verified, while moving the branch-relevance gates into conditions and explicitly marking the lack of conditional Expr branching as a marked gap in statement.",
+          "readingB": "Under docs/rule-shape.md ('where the expression type cannot state a computation, the computation stays in prose and the statement says so'), because CaLaw.Rules.Expr cannot enforce the 'if relevant to...' branch gates of ss. 285(a)-(c), encoding an unguarded sum relies on an unverified caller convention ('Use zero for both inputs of any irrelevant branch') and should either stay in prose or require explicit marked-gap wording.",
+          "whatTurnsOnIt": "Whether ETA-RP-285 keeps its typed formula AST (with improved conditions/marked gap) or drops formula to null."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    }
+  ]
+}

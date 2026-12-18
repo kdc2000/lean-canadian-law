@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-307-2-gate-v1",
+  "provision": "Criminal Code 307(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:307(2)",
+      "language": "en",
+      "text": "Divorce proceedings an exception(2)This section does not apply to a person who publishes a report of evidence taken or offered in any proceeding before the Senate or House of Commons or any committee thereof, on a petition or bill relating to any matter of marriage or divorce, if the report is published without authority from or leave of the House in which the proceeding is held or is contrary to any rule, order or practice of that House.",
+      "sha256": "9f51407e8ec5a794cfa76d9b9bfa40e6c08e6915b64f017ee4af55a851f9895e"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:307(2)",
+      "language": "fr",
+      "text": "Les procédures en matière de divorce constituent une exception(2)Le présent article ne s’applique pas à une personne qui publie un compte rendu d’une preuve recueillie ou offerte dans toute procédure devant le Sénat ou la Chambre des communes, ou d’un comité du Sénat ou de la Chambre des communes, sur une pétition ou un projet de loi concernant une question de mariage ou de divorce, si le compte rendu est publié sans l’autorisation ou la permission de la chambre où la procédure a lieu, ou est contraire à une règle, un ordre ou une pratique de cette chambre.",
+      "sha256": "3254b4e768b05b331a00ba969158e9ff32683a103db7be194474206154b5eb85"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 307 does not apply to a person who publishes a report of evidence taken or offered in any proceeding before the Senate or House of Commons or any committee of either, on a petition or bill relating to any matter of marriage or divorce, if the report is published without authority from or leave of the House in which the proceeding is held or is contrary to any rule, order or practice of that House. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesReportOfParliamentaryMarriageOrDivorceEvidence&(!hasAuthorityOrLeaveOfHouse|contraryToRuleOrderOrPracticeOfHouse)",
+    "scope": "Criminal Code 307(2) (CC-307-2). Typed condition before overrides. Test: publishesReportOfParliamentaryMarriageOrDivorceEvidence&(!hasAuthorityOrLeaveOfHouse|contraryToRuleOrderOrPracticeOfHouse)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

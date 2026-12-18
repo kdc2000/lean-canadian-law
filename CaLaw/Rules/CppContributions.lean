@@ -667,13 +667,13 @@ def rule_CPP_6_2 : Rule :=
     kind := .definition,
     actor := "the Act",
     statement := "“Excepted employment” is the employments listed in paragraphs (a) to (k): agriculture and similar work under the $250 cash remuneration or 25 working day limits in paragraph (a), casual employment not for the employer’s trade or business, exchange teachers, employment by a spouse or common-law partner (unless the remuneration is deductible under the Income Tax Act), members of a religious order who have taken a vow of perpetual poverty and whose remuneration is paid either directly or by the member to the order, employment for which no cash remuneration is paid where the person employed is the child of or maintained by the employer, Canadian Forces and RCMP employment except as provided by another Act, employment under a reciprocal agreement exemption, employment by Her Majesty in right of a province or a provincial agent, employment by a foreign government or an international organization, employment of an Indian whose earnings are not included in computing income under the Income Tax Act, and employment excepted by regulation under section 7. The paragraph (a) thresholds carry the amounts.",
-    conditions := ["paragraph (a): the employer pays the employee less than $250 in cash remuneration in a year, or employs the employee for less than 25 working days in a year on terms providing for payment of cash remuneration"],
+    conditions := ["paragraph (a): the employer pays the employee less than $250 in cash remuneration in a year, or employs the employee for less than 25 working days in a year on terms providing for payment of cash remuneration", "paragraph (b): employment of a casual nature otherwise than for the purpose of the employer’s trade or business", "paragraph (d): employment of a person by the person’s spouse or common-law partner, unless the remuneration paid to the person may be deducted under the Income Tax Act in computing the income of the spouse or common-law partner", "paragraph (e): employment of a member of a religious order who has taken a vow of perpetual poverty and whose remuneration is paid either directly or by the member to the order", "paragraph (f): employment for which no cash remuneration is paid where the person employed is the child of, or is maintained by, the employer", "paragraph (h): employment in Canada by an employer who employs persons in Canada but under the terms of a reciprocal agreement between the Government of Canada and the government of another country is exempt from liability to make the contributions imposed on an employer by this Act", "paragraph (j.1): employment of an Indian, as defined in the Indian Act, in respect of which the earnings are not included in computing income for purposes of the Income Tax Act"],
     overrides := [],
     quote := "Excepted employment is (a) employment in agriculture or an agricultural enterprise, horticulture, fishing, hunting, trapping, forestry, logging or lumbering by an employer who either pays the employee less than two hundred and fifty dollars in cash remuneration in a year or employs the employee, on terms providing for payment of cash remuneration, for a period of less than twenty-five working days in a year;",
     formula := none,
     amounts := [("250 dollars", ⟨250, 1⟩), ("25 working days", ⟨25, 1⟩)],
     defLinks := ["CPP-2-PENSIONABLEEMP"],
-    contributionCond := some (ContributionCond.and (ContributionCond.fact .employmentInParagraph6_2_aIndustries) (ContributionCond.or (ContributionCond.cashBelow 250) (ContributionCond.and (ContributionCond.fact .termsProvideForCashRemuneration) (ContributionCond.workingDaysBelow 25)))) }
+    contributionCond := some (ContributionCond.or (ContributionCond.or (ContributionCond.or (ContributionCond.or (ContributionCond.or (ContributionCond.or (ContributionCond.and (ContributionCond.fact .employmentInParagraph6_2_aIndustries) (ContributionCond.or (ContributionCond.cashBelow 250) (ContributionCond.and (ContributionCond.fact .termsProvideForCashRemuneration) (ContributionCond.workingDaysBelow 25)))) (ContributionCond.and (ContributionCond.fact .employmentOfACasualNature) (ContributionCond.fact .otherwiseThanForEmployersTradeOrBusiness))) (ContributionCond.and (ContributionCond.fact .employmentBySpouseOrCommonLawPartner) (ContributionCond.not (ContributionCond.fact .remunerationDeductibleUnderIncomeTaxAct)))) (ContributionCond.and (ContributionCond.fact .memberOfReligiousOrderWithVowOfPerpetualPoverty) (ContributionCond.fact .remunerationPaidDirectlyOrByMemberToTheOrder))) (ContributionCond.and (ContributionCond.fact .noCashRemunerationPaid) (ContributionCond.or (ContributionCond.fact .employedPersonIsChildOfEmployer) (ContributionCond.fact .employedPersonIsMaintainedByEmployer)))) (ContributionCond.and (ContributionCond.fact .employmentInCanadaByEmployerEmployingPersonsInCanada) (ContributionCond.fact .employerExemptUnderReciprocalAgreement))) (ContributionCond.and (ContributionCond.fact .isIndianAsDefinedInIndianAct) (ContributionCond.fact .earningsNotIncludedInIncomeUnderIncomeTaxAct))) }
 
 def rule_CPP_7_1 : Rule :=
   { id := "CPP-7-1",
@@ -3539,6 +3539,44 @@ def case_cpp_6_2_days_no_terms : ContributionCase := { employmentInParagraph6_2_
 
 def case_cpp_6_2_not_industry : ContributionCase := { cashRemuneration := 249, workingDays := 24, termsProvideForCashRemuneration := true }
 
+def case_cpp_6_2_b_both : ContributionCase := { employmentOfACasualNature := true, otherwiseThanForEmployersTradeOrBusiness := true }
+
+def case_cpp_6_2_b_for_trade : ContributionCase := { employmentOfACasualNature := true }
+
+def case_cpp_6_2_b_not_casual : ContributionCase := { otherwiseThanForEmployersTradeOrBusiness := true }
+
+def case_cpp_6_2_d_excepted : ContributionCase := { employmentBySpouseOrCommonLawPartner := true }
+
+def case_cpp_6_2_d_deductible : ContributionCase := { employmentBySpouseOrCommonLawPartner := true, remunerationDeductibleUnderIncomeTaxAct := true }
+
+def case_cpp_6_2_d_not_spouse : ContributionCase := {  }
+
+def case_cpp_6_2_e_both : ContributionCase := { memberOfReligiousOrderWithVowOfPerpetualPoverty := true, remunerationPaidDirectlyOrByMemberToTheOrder := true }
+
+def case_cpp_6_2_e_no_pay : ContributionCase := { memberOfReligiousOrderWithVowOfPerpetualPoverty := true }
+
+def case_cpp_6_2_e_no_vow : ContributionCase := { remunerationPaidDirectlyOrByMemberToTheOrder := true }
+
+def case_cpp_6_2_f_child : ContributionCase := { noCashRemunerationPaid := true, employedPersonIsChildOfEmployer := true }
+
+def case_cpp_6_2_f_maintained : ContributionCase := { noCashRemunerationPaid := true, employedPersonIsMaintainedByEmployer := true }
+
+def case_cpp_6_2_f_neither : ContributionCase := { noCashRemunerationPaid := true }
+
+def case_cpp_6_2_f_cash_child : ContributionCase := { employedPersonIsChildOfEmployer := true }
+
+def case_cpp_6_2_h_exempt : ContributionCase := { employmentInCanadaByEmployerEmployingPersonsInCanada := true, employerExemptUnderReciprocalAgreement := true }
+
+def case_cpp_6_2_h_not_exempt : ContributionCase := { employmentInCanadaByEmployerEmployingPersonsInCanada := true }
+
+def case_cpp_6_2_h_no_employment : ContributionCase := { employerExemptUnderReciprocalAgreement := true }
+
+def case_cpp_6_2_j1_both : ContributionCase := { isIndianAsDefinedInIndianAct := true, earningsNotIncludedInIncomeUnderIncomeTaxAct := true }
+
+def case_cpp_6_2_j1_included : ContributionCase := { isIndianAsDefinedInIndianAct := true }
+
+def case_cpp_6_2_j1_not_indian : ContributionCase := { earningsNotIncludedInIncomeUnderIncomeTaxAct := true }
+
 def case_y2018 : ContributionCase := { year := 2018 }
 
 def case_y2019 : ContributionCase := { year := 2019 }
@@ -3643,6 +3681,25 @@ theorem cond_cpp_6_2_days_24 : contribCondHolds rule_CPP_6_2 case_cpp_6_2_days_2
 theorem cond_cpp_6_2_days_25 : contribCondHolds rule_CPP_6_2 case_cpp_6_2_days_25 = false := by decide
 theorem cond_cpp_6_2_days_no_terms : contribCondHolds rule_CPP_6_2 case_cpp_6_2_days_no_terms = false := by decide
 theorem cond_cpp_6_2_not_industry : contribCondHolds rule_CPP_6_2 case_cpp_6_2_not_industry = false := by decide
+theorem cond_cpp_6_2_b_casual_not_for_trade : contribCondHolds rule_CPP_6_2 case_cpp_6_2_b_both = true := by decide
+theorem cond_cpp_6_2_b_casual_for_trade : contribCondHolds rule_CPP_6_2 case_cpp_6_2_b_for_trade = false := by decide
+theorem cond_cpp_6_2_b_not_casual : contribCondHolds rule_CPP_6_2 case_cpp_6_2_b_not_casual = false := by decide
+theorem cond_cpp_6_2_d_spouse_not_deductible : contribCondHolds rule_CPP_6_2 case_cpp_6_2_d_excepted = true := by decide
+theorem cond_cpp_6_2_d_spouse_deductible : contribCondHolds rule_CPP_6_2 case_cpp_6_2_d_deductible = false := by decide
+theorem cond_cpp_6_2_d_not_spouse : contribCondHolds rule_CPP_6_2 case_cpp_6_2_d_not_spouse = false := by decide
+theorem cond_cpp_6_2_e_vow_and_paid_to_order : contribCondHolds rule_CPP_6_2 case_cpp_6_2_e_both = true := by decide
+theorem cond_cpp_6_2_e_vow_not_paid_to_order : contribCondHolds rule_CPP_6_2 case_cpp_6_2_e_no_pay = false := by decide
+theorem cond_cpp_6_2_e_paid_without_vow : contribCondHolds rule_CPP_6_2 case_cpp_6_2_e_no_vow = false := by decide
+theorem cond_cpp_6_2_f_no_cash_child : contribCondHolds rule_CPP_6_2 case_cpp_6_2_f_child = true := by decide
+theorem cond_cpp_6_2_f_no_cash_maintained : contribCondHolds rule_CPP_6_2 case_cpp_6_2_f_maintained = true := by decide
+theorem cond_cpp_6_2_f_no_cash_neither : contribCondHolds rule_CPP_6_2 case_cpp_6_2_f_neither = false := by decide
+theorem cond_cpp_6_2_f_cash_child : contribCondHolds rule_CPP_6_2 case_cpp_6_2_f_cash_child = false := by decide
+theorem cond_cpp_6_2_h_exempt : contribCondHolds rule_CPP_6_2 case_cpp_6_2_h_exempt = true := by decide
+theorem cond_cpp_6_2_h_not_exempt : contribCondHolds rule_CPP_6_2 case_cpp_6_2_h_not_exempt = false := by decide
+theorem cond_cpp_6_2_h_no_employment : contribCondHolds rule_CPP_6_2 case_cpp_6_2_h_no_employment = false := by decide
+theorem cond_cpp_6_2_j1_indian_excluded : contribCondHolds rule_CPP_6_2 case_cpp_6_2_j1_both = true := by decide
+theorem cond_cpp_6_2_j1_indian_included : contribCondHolds rule_CPP_6_2 case_cpp_6_2_j1_included = false := by decide
+theorem cond_cpp_6_2_j1_not_indian : contribCondHolds rule_CPP_6_2 case_cpp_6_2_j1_not_indian = false := by decide
 theorem cond_cpp_8_1_1_2018 : contribCondHolds rule_CPP_8_1_1 case_y2018 = false := by decide
 theorem cond_cpp_8_1_1_2019 : contribCondHolds rule_CPP_8_1_1 case_y2019 = true := by decide
 theorem cond_cpp_8_1_1_2026 : contribCondHolds rule_CPP_8_1_1 case_y2026 = true := by decide

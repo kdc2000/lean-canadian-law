@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.232-a-gate-v1",
+  "provision": "Criminal Code 715.232(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.232",
+      "language": "en",
+      "text": "Trial — summary conviction offence715.232The court may allow an accused to appear by videoconference at a trial for a summary conviction offence(a)if the accused is not in custody, with the consent of the accused and the prosecutor; and(b)if the accused is in custody, with the consent of the accused.2022, c. 17, s. 46",
+      "sha256": "76cb66d1259b29a865b999fad7726f6b8bf5c04e290ac48f592645ad7bc1c882"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.232",
+      "language": "fr",
+      "text": "Procès — procédure sommaire715.232Le tribunal peut permettre à l’accusé de comparaître par vidéoconférence à son procès pour une infraction punissable sur déclaration de culpabilité par procédure sommaire avec le consentement :a)de l’accusé et du poursuivant, dans le cas où l’accusé n’est pas sous garde;b)de l’accusé, dans le cas où ce dernier est sous garde.2022, ch. 17, art. 46",
+      "sha256": "d077fc21b2cb9a3790c513be207381582fc455713d7810332df3434870dac6e9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "At a trial for a summary conviction offence the court may allow an accused who is not in custody to appear by videoconference with the consent of the accused and prosecutor. The appropriateness gate in s. 715.23 applies. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 715.232(a) (CC-715.232-a). Declared findings for power before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The trial is for a summary conviction offence.",
+    "p2 = The accused is not in custody.",
+    "p3 = The accused consents to appearing by videoconference.",
+    "p4 = The prosecutor consents to the accused appearing by videoconference."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

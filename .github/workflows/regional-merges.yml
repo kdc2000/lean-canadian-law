@@ -1,0 +1,30 @@
+name: Regional merge approvals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+  actions: write
+  issues: read
+  pull-requests: read
+concurrency: regional-merge-reconciliation
+jobs:
+  reconcile:
+    if: github.repository == 'richardsondx/lean-canadian-law' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - id: receipts
+        run: python3 tools/regional_merges.py --apply
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REGIONAL_READ_TOKEN: ${{ secrets.REGIONAL_READ_TOKEN }}
+      - if: steps.receipts.outputs.updated == 'true'
+        run: gh workflow run site-data.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-293.1-gate",
+  "declaration": "CaLaw.Rules.evalRuleCcCmCond",
+  "module": "CaLaw.Semantics.ConjugalMarriageMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Rules.evalRuleCcCmCond"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "40313feba23148c5b5bcb7a457e9f110f51fb0fd2e4f834dbfdf9f85259d98ee",
+    "interpretation_sha256": "5d453e204be392fce4a897c8b3afcb8a36344eb28d2b4cd88ba927d33aa8ad66",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "564a9d5438b4bc6e797a64dfc70a8e260a07bea30423cab590d55877e723d453"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-293.1-gate",
+    "declaration": "CaLaw.Rules.evalRuleCcCmCond",
+    "theorem": "CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "26e92038e803fa255eecfba7adbd976cdda6ade58c3a9a0c61c7eb10b31317c0",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Rules.CcCmCase), (CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x) ↔ (CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-293.1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.ConjugalMarriageMeaning",
+    "declaration": "CaLaw.Rules.evalRuleCcCmCond",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:293.1",
+        "revision": "855cdfc",
+        "sha256": "044c49fb298c72aa7b16ac3f3f13638ab05962a38f795d272a0e687f400fb050",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:293.1",
+        "revision": "855cdfc",
+        "sha256": "f3c1a26f27c2fa32325f1c3dbe80c3e345b1b6aa795601a09538e432cecf5be7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-293.1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Rules.CcCmCase",
+      "proposition": "CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.reference x",
+      "target": "CaLaw.Rules.evalRuleCcCmCond CaLaw.Rules.ConjugalMarriage.rule_CC_293_1 x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "celebratesAidsOrParticipatesInMarriageRiteOrCeremony": "x.facts .celebratesAidsOrParticipatesInMarriageRiteOrCeremony = true",
+      "knowsPersonMarryingAgainstTheirWill": "x.facts .knowsPersonMarryingAgainstTheirWill = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.ConjugalMarriageMeaning.CC_293_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 293.1 (CC-293.1). Typed condition before overrides. Test: celebratesAidsOrParticipatesInMarriageRiteOrCeremony&knowsPersonMarryingAgainstTheirWill."
+  },
+  "envelope_id": "aca29b26154f43329502b0d478b403d3c399ea610b6cb08ee91cc8e385057727"
+}

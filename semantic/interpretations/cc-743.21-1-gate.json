@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.21-1-gate-v1",
+  "provision": "Criminal Code 743.21(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.21(1)",
+      "language": "en",
+      "text": "(1)The sentencing judge may issue an order prohibiting the offender from communicating, directly or indirectly, with any victim, witness or other person identified in the order during the custodial period of the sentence, except in accordance with any conditions specified in the order that the sentencing judge considers necessary.",
+      "sha256": "ff4143a6d74b26f742e9a0d024ae07421e0aa4b95604de15a0541ba5f852784b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.21(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal peut ordonner au délinquant de s’abstenir, pendant la période de détention en cause, de communiquer directement ou indirectement avec toute personne — victime, témoin ou autre — identifiée dans l’ordonnance si ce n’est en conformité avec les conditions qui y sont prévues et qu’il estime nécessaires.",
+      "sha256": "fd969cff2dae8a2b68b1bf6ab7fb5def434a08739f5a8797786e31a9182996aa"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "During the custodial period of a sentence, the sentencing judge may prohibit an offender from communicating directly or indirectly with a victim, witness or other person identified in the order, except under conditions the judge considers necessary. The English text names the sentencing judge; French says the court. Cases in which that difference changes who may make the order are reserved.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743.21(1) (CC-743.21-1). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The order identifies the victim, witness or other person.",
+    "p2 = The order operates during the custodial period of the sentence."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: During the custodial period of a sentence, the sentencing judge may prohibit an offender from communicating directly or indirectly with a victim, witness or other person identified in the order, except under conditions the judge considers necessary. The English text names the sentencing judge; French says the court. Cases in which that difference changes who may make the order are reserved."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,52 @@
+{
+  "run": {
+    "block": "cc-attendance-process-b",
+    "layer": "second-reading",
+    "status": "refused-source-version-mismatch",
+    "reviewerRole": "independent cross-family lawyer agent; source-version preflight only",
+    "modelFamily": "OpenAI Codex",
+    "modelVersion": "GPT-6 Luna",
+    "date": "2026-12-18",
+    "targetJurisdiction": "Federal (Canada)",
+    "statementHash": "stmt-bb984339",
+    "drafterFamilyRecordedOnMain": false,
+    "sourceVersionExpected": "Criminal Code (C-46), EN and FR, lims:pit-date 2026-10-29 as recorded by the prior verification in docs/rules-blocks.json; the block entry itself does not identify a sourceVersion",
+    "sourceVersionInspected": "justicecanada/laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; English and French C-46.xml both report lims:pit-date 2026-07-18 and lims:current-date 2026-07-21",
+    "sourceDigests": {
+      "english": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+      "french": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679"
+    },
+    "sourceCommitMatchesRepositoryPin": true,
+    "judgment": "No substantive rule-field verdicts issued. The required source-version preflight does not pass: the prior block verification records pit-date 2026-10-29, while both checked-out official XML files report pit-date 2026-07-18. Following docs/lawyer-agent.md procedure 1 and docs/law-sources.md, the run is withheld until the source packet matches the recorded consolidation. The live block brief returned by law.nshipyard.com states statement hash stmt-b003ed18, which conflicts with main's registry notes; main controls for this run and records stmt-bb984339.",
+    "rulesJudged": [],
+    "fieldsJudged": [],
+    "gapCalls": [
+      {
+        "what": "The official EN/FR Criminal Code XML at the block's recorded 2026-10-29 pit date is absent from the pinned source checkout.",
+        "where": "src-data/laws-lois-xml/eng/acts/C-46.xml and src-data/laws-lois-xml/fra/lois/C-46.xml; repository pin docs/source-commit.txt",
+        "whichRuleFieldsItLimits": "All eight fields for all 25 rules; no statutory judgment issued."
+      }
+    ],
+    "escalations": [],
+    "guidanceNotes": [],
+    "disagreementsWithPriorRuns": [
+      "No substantive disagreement. The 2026-12-16 run in the registry likewise refused substantive judgments because the pinned XML pit date was 2026-07-18 rather than the block's recorded 2026-10-29."
+    ],
+    "notChecked": [
+      "French version",
+      "case law",
+      "guidance divergence",
+      "provisions outside the closure",
+      "versions after the pinned date"
+    ],
+    "mechanicalChecks": {
+      "blockRuleGenerator": "pass: 25 rules; all quote, override-words, section and defLink checks pass",
+      "golden": "pass: python3 tools/check_golden.py --committed-only",
+      "counts": "pass: python3 tools/check_counts.py",
+      "accounting": "pass: 25 rules, 0 unaccounted items; no accounting vars file exists for this prose-only block",
+      "comparators": "not-applicable: 0 typed formula rules; 0 unaccounted items",
+      "boundary": "not-applicable: 0 typed formula rules",
+      "sorryNativeDecideScan": "pass: no matches in CaLaw or Rules"
+    }
+  }
+}

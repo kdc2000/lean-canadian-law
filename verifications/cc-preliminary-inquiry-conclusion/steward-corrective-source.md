@@ -1,0 +1,17 @@
+# Corrective bilingual source record
+
+Claim #1646, statement `stmt-678232d9`, Criminal Code Part XVIII, sections 548–551. The four sections supply 14 distinct rule designations and 15 records because subsection 549(2) has separate endorsement and deeming effects. [Approved split #1342](https://github.com/richardsondx/lean-canadian-law/issues/1342)
+
+The generator reads the [Justice Canada XML at revision 855cdfc65207a6906c414e09a77d7f93267c5356](https://github.com/justicecanada/laws-lois-xml/tree/855cdfc65207a6906c414e09a77d7f93267c5356). Both C-46 files are point-in-time July 18, 2026, current to July 21. EN `eng/acts/C-46.xml` SHA-256 `acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518`. FR `fra/lois/C-46.xml` SHA-256 `b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679`. The earlier reader receipt remains as a historical record. Its listed XML digest prefixes do not identify these pinned files.
+
+## Scope and dates
+
+Section 548(3) English covers any facial defect. French names a facial defect of form. Both permit the validity-saving rule to yield when the court hearing the objection finds the defect misled or prejudiced the defence. The rule and its exception record that shared scope and reserve the application of the broader English reading beyond it. [English §548](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-548.html?wbdisable=true) · [French §548](https://laws-lois.justice.gc.ca/fra/lois/c-46/section-548.html)
+
+Section 550(1) English uses “material” and French uses “essentielle.” The rule reserves evidence that is material but not essential. Section 550(4) depends on a lawful demand under subsection (1) or (3). The subsection (1) reservation remains relevant when subsection (4) is invoked on that basis. [English §550](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-550.html) · [French §550](https://laws-lois.justice.gc.ca/fra/lois/c-46/section-550.html)
+
+The 2019 replacement for §549(1.1) took effect September 19, 2019 under S.C. 2019, c. 25, ss. 247 and 406. The replacements for §§550(2) and 551 took effect December 18, 2019 under ss. 248–249 and 407. The pinned XML dates for §§549(1) and (2) are June 1, 2004. S.C. 2002, c. 13, s. 30 added subsection (1.1) and replaced subsection (2), effective June 1, 2004 under SI/2003-182. Section 548(2.1) has an earlier amendment history. Its XML baseline date is a snapshot label and does not itself establish commencement. For a proceeding on or before a version boundary, consult the applicable predecessor and savings. [2019 amending Act](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2019_25/FullText.html) · [Canada Gazette SI/2003-182](https://publications.gc.ca/Collection/SP2-2-137-25.pdf#page=141)
+
+## Definition closure
+
+The exact definitions link the landed justice rule in Jury Prior Convictions and Jurisdiction, and the prosecutor and clerk rules in Jury Qualifications and Empanelling. There are 16 link occurrences and three definition IDs. The filed information in Part XVIII and any venue implication of §548(2.1) require their own scoped source. Recognizance, prison, territorial division, appearance notice, undertaking and release order remain named external Code s. 2 terms. The encoded duties refer to §§536.5 and 541, Form 24 for witness committal, Form 39 for discharge and the forms associated with the referenced obligations. [Code definitions](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-2.html) · [Code ss. 549–551](https://laws-lois.justice.gc.ca/eng/acts/C-46/page-100.html)

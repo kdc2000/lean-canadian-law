@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-764-1-gate-v1",
+  "provision": "Criminal Code 764(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:764(1)",
+      "language": "en",
+      "text": "(1)If an accused is bound by an undertaking or release order to appear for trial, their arraignment or conviction does not cancel the undertaking or release order, and it continues to bind them and their sureties for their appearance until the accused is discharged or sentenced, as the case may be.",
+      "sha256": "98758737ec3699fa7f3c93e327c4e25404d00674253edbab67a25cd519e3c7e0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:764(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’un prévenu est tenu, aux termes d’une promesse ou d’une ordonnance de mise en liberté, de comparaître pour procès, son interpellation ou la déclaration de sa culpabilité n’annule pas la promesse ou l’ordonnance de mise en liberté, et celles-ci continuent de le lier ainsi que ses cautions pour sa comparution jusqu’à ce qu’il soit élargi ou condamné, selon le cas.",
+      "sha256": "9aa5914fae9ffbe4d0a33ab834ec19ca4ad6aeeedac34d4a2531b36a5384e8a5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Arraignment or conviction does not cancel the undertaking or release order. It continues to bind the accused and their sureties for the accused’s appearance until the accused is discharged or sentenced, as the case may be.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 764(1) (CC-764-1). Declared findings for saving before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is bound by an undertaking or a release order to appear for trial.",
+    "p2 = The accused is arraigned or convicted."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-342-2-gate-v1",
+  "provision": "Criminal Code 342(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:342(2)",
+      "language": "en",
+      "text": "Jurisdiction(2)An accused who is charged with an offence under subsection (1) may be tried and punished by any court having jurisdiction to try that offence in the place where the offence is alleged to have been committed or in the place where the accused is found, is arrested or is in custody, but where the place where the accused is found, is arrested or is in custody is outside the province in which the offence is alleged to have been committed, no proceedings in respect of that offence shall be commenced in that place without the consent of the Attorney General of that province.",
+      "sha256": "d1a54699c80b699f7ab85b0fcaa422f4fd49321cbe42fb4400c9ab4f32413973"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:342(2)",
+      "language": "fr",
+      "text": "Compétence(2)Le prévenu qui est inculpé d’une infraction visée au paragraphe (1) peut être jugé et puni par un tribunal compétent pour juger cette infraction à l’endroit où l’infraction est présumée avoir été commise ou à l’endroit où le prévenu est trouvé, arrêté ou gardé; toutefois, si cet endroit se trouve à l’extérieur de la province où l’infraction est présumée avoir été commise, aucune procédure relative à cette infraction ne doit y être engagée sans le consentement du procureur général de cette province.",
+      "sha256": "9be9a8ccd1cded5e8baba4687985ac328fc50d3d27e9d3c4ed7a10d810af8bcc"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An accused charged with an offence under s. 342(1) may be tried and punished by any court having jurisdiction to try that offence in the place where the offence is alleged to have been committed, or in the place where the accused is found, is arrested or is in custody; subject to the consent rule for a place outside the province of the alleged offence.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 342(2) (CC-342-2). Declared findings for power before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the accused is charged with an offence under s. 342(1)",
+    "p2 = the court has jurisdiction to try that offence in the place where it is alleged to have been committed, or where the accused is found, is arrested or is in custody"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

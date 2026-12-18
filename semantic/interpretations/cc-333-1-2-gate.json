@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-333-1-2-gate-v1",
+  "provision": "Criminal Code 333.1(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:333.1(2)",
+      "language": "en",
+      "text": "Subsequent offences(2)For the purpose of determining whether a convicted person has committed a third or subsequent offence, an offence for which the person was previously convicted is considered to be an earlier offence whether it was prosecuted by indictment or by way of summary conviction proceedings.",
+      "sha256": "2435d3e2f0425002f1063171d6f9e056b1f4e567c134f7f00b6b802b652b3f91"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:333.1(2)",
+      "language": "fr",
+      "text": "Récidive(2)Afin qu’il soit décidé s’il s’agit d’une troisième infraction ou de toute autre récidive subséquente, il est tenu compte de toute condamnation antérieure, que l’infraction en cause ait été poursuivie par mise en accusation ou par procédure sommaire.",
+      "sha256": "a8128785bbd0ebfbf95aa066c9073f9c8dc0a48b1dd93383504b848fce8e2f9a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For the purpose of determining whether a convicted person has committed a third or subsequent offence under s. 333.1(1), an offence for which the person was previously convicted is considered to be an earlier offence whether it was prosecuted by indictment or by way of summary conviction proceedings.",
+    "formal_gate": "thirdOrSubsequentInquiry&priorQualifyingConviction&(indictment|summary)",
+    "scope": "Criminal Code 333.1(2) (CC-333_1-2). Declared findings for definition before overrides. Test: thirdOrSubsequentInquiry&priorQualifyingConviction&(indictment|summary)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

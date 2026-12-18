@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.16-2-gate-v1",
+  "provision": "Criminal Code 672.16(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(2)",
+      "language": "en",
+      "text": "Report of medical practitioner(2)For the purposes of paragraphs (1)(a) and (1.1)(b), if the prosecutor and the accused agree, the evidence of a medical practitioner may be received in the form of a report in writing.",
+      "sha256": "551d8052bbf7e91b093bb7895d76faef90ea6b81260ab17d6d39eddbca32e0e4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(2)",
+      "language": "fr",
+      "text": "Rapport écrit(2)Pour l’application des alinéas (1)a) et (1.1)b), le témoignage d’un médecin peut, si l’accusé et le poursuivant y consentent, être présenté sous la forme d’un rapport écrit.",
+      "sha256": "d146ae707199f22755e412a6130b831983e23a1b98559d373791097893c0bd5c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Receive medical-practitioner evidence in the form of a written report for the purposes of paragraph (1)(a) or (1.1)(b), if the accused and prosecutor agree.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.16(2) (CC-672.16-2). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The evidence is for paragraph (1)(a) or (1.1)(b).",
+    "p2 = Both the prosecutor and the accused agree to the written form."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-725-1a-gate-v1",
+  "provision": "Criminal Code 725(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:725(1)",
+      "language": "en",
+      "text": "(1)In determining the sentence, a court(a)shall consider, if it is possible and appropriate to do so, any other offences of which the offender was found guilty by the same court, and shall determine the sentence to be imposed for each of those offences;(b)shall consider, if the Attorney General and the offender consent, any outstanding charges against the offender to which the offender consents to plead guilty and pleads guilty, if the court has jurisdiction to try those charges, and shall determine the sentence to be imposed for each charge unless the court is of the opinion that a separate prosecution for the other offence is necessary in the public interest;(b.1)shall consider any outstanding charges against the offender, unless the court is of the opinion that a separate prosecution for one or more of the other offences is necessary in the public interest, subject to the following conditions:(i)the Attorney General and the offender consent,(ii)the court has jurisdiction to try each charge,(iii)each charge has been described in open court,(iv)the offender has agreed with the facts asserted in the description of each charge, and(v)the offender has acknowledged having committed the offence described in each charge; and(c)may consider any facts forming part of the circumstances of the offence that could constitute the basis for a separate charge.",
+      "sha256": "b7dca5c2ab2636bd3ceb1b394bca1415d11d18192f4702f8d51b1645b30d4854"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:725(1)",
+      "language": "fr",
+      "text": "(1)Pour la détermination de la peine, le tribunal :a)est tenu, s’il est possible et opportun de le faire, de prendre en considération toutes les infractions dont le délinquant a été déclaré coupable par le même tribunal et de déterminer la peine à infliger pour chacune;b)est tenu, si le procureur général et le délinquant y consentent, de prendre en considération toutes autres accusations, relevant de sa compétence, portées contre le délinquant à l’égard desquelles celui-ci consent à plaider coupable et plaide coupable et de déterminer la peine à infliger pour chacune, à l’exception de celle qui, à son avis, devrait, pour l’intérêt public, faire l’objet d’une nouvelle poursuite;b.1)est tenu de prendre en considération chacune des autres accusations portées contre le délinquant — à l’exception de celle qui, à son avis, devrait, pour l’intérêt public, faire l’objet d’une nouvelle poursuite — si les conditions suivantes sont remplies :(i)le procureur général et le délinquant y consentent,(ii)l’accusation relève de sa compétence,(iii)la procédure s’est déroulée dans le cadre d’une audience publique,(iv)le délinquant reconnaît la véracité des faits en cause,(v)le délinquant reconnaît avoir commis l’infraction en cause;c)peut prendre en considération les faits liés à la perpétration de l’infraction sur lesquels pourrait être fondée une accusation distincte.",
+      "sha256": "2ba0d4f9e1cf7310373178c0465bb3fc37cd8b728cc0abd14e0ce931dbd5fc4e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Consider the other offences of which the same court found the offender guilty when it is possible and appropriate to do so.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 725(1)(a) (CC-725-1A). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court is determining the sentence.",
+    "p2 = The same court found the offender guilty of each other offence.",
+    "p3 = It is possible and appropriate to do so."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

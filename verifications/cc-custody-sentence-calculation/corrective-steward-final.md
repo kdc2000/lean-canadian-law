@@ -1,0 +1,25 @@
+# Steward corrective second reading · Custody sentence calculation #1478
+
+Pass on the exact maintained rule data. Independent OpenAI Codex GPT-6 Steward, same family and separate context from the contributing and corrective authors. December 17, 2026 Toronto. This is a supplemental reread of repairs to contributor head `a58e4e5bd8ab182f7cf0e2db0c9330fc410781e1`. It retains the original contributor source and rubric receipts. It does not certify a claim reservation, exact public checks or landing. Approved Criminal Code Part XXIII §§743–744 under retained split #1451/#975, governing stmt-eaea42af.
+
+- Generator SHA-256 `f13a38e83f77936ed3ba114e74968bd5ed519fcb6056d4aad0a3b98aba7501e4`.
+- Export SHA-256 `bc2cd57b68fb41837b9bd2473db9360a588705518f5b93ea7926edd95df10ffe`.
+- Exact Lean SHA-256 `6e55722393fadfe9c1e8c355f1f06ee8c1cb1d5f02e5f31e75dc6379fcb8bbcc`.
+- Independent source-first expectations `74e2d358a2a08bbcfe1501643d8e91bc4d09c150981d6cd9dda21e9198e5f0b3`, fixed after reading original contributor head and before viewing amended data.
+- Exact corrective source note SHA-256 `07a1bd678801fbd5954f22919e3aa63c935c9af15a55d280a9803432681273ae`. Justice Canada laws-lois-xml `855cdfc65207a6906c414e09a77d7f93267c5356`, C-46 bilingual July 18, 2026 point in time and July 21 edition currency. [EN pin](https://github.com/justicecanada/laws-lois-xml/blob/855cdfc65207a6906c414e09a77d7f93267c5356/eng/acts/C-46.xml) · [FR pin](https://github.com/justicecanada/laws-lois-xml/blob/855cdfc65207a6906c414e09a77d7f93267c5356/fra/lois/C-46.xml).
+
+## Corrective review
+
+Exact static differential confirms ten changes across seven of 26 records. The record IDs, rule kinds, actors, exact quotes, ordinary numeric data, definition links and all three formula expressions remain original, with repaired conditions, statements and overrides only. Paired source conditions and the independent seven outcome groups pass. The maintained bundle continues to cover eight operative sections and the single §743.4 repeal marker. Prospective §743.2 remains accounted for and outside the operative Body slice.
+
+| Affected provision | Revised fields | Exact recheck |
+| --- | --- | --- |
+| 743.1(2) | Conditions, edge | The later shorter term is imposed before the earlier penitentiary sentence expires, without requiring earlier service to have begun. Set-aside displaces the named penitentiary service duty, with subsection (3) as the resulting placement authority. |
+| 743.1(5) reduced-transfer branch | Edge | The exception targets the relevant penitentiary service duty, with the actual condition keyed to the unexpired aggregate on the transfer date and the fallback to subsection (3). |
+| 743.1(6) | Statement, conditions | Only the (3) usage is defined. Both statutory language versions of CCRA §15(2) identify Her Majesty’s Penitentiary. The rule covers no date fixed or a date before the specified day. The existence and date of a Governor in Council order remain source-dependent. |
+| 743.5(1) | Statement, conditions | The sentence for the offence must be imposed while the person is subject to the named current or former youth disposition. Separate reverse timing and limited aggregation deeming under (2)/(3) remain intact. |
+| 743.6(1), (1.1), (1.2) | Statements | Preserve difference between EN release and FR eligibility within the shared statutory minimum-service calculation, and the affected EN/FR deterrence wording. Preserve different schedule, indictment, sentence-date and life eligibility predicates and the distinct judicial adequacy exception. |
+
+The existing subsection 743.1(3) rules retain explicit priority for qualifying (1) and (2) placements. The encoded (3) record applies outside them, and its special-prison exception remains direct. Dependencies now include paired CCRA §§15, 120 and 139 and both schedules, Criminal Code references, Youth Criminal Justice Act §§42, 159, 161 and 199, and former Young Offenders Act §20 with archived language and repeal status. The archived early operative s. 20 is used to identify a qualifying former disposition. [CCRA s. 15](https://laws-lois.justice.gc.ca/eng/acts/C-44.6/section-15.html) · [CCRA s. 139](https://laws-lois.justice.gc.ca/eng/acts/C-44.6/section-139.html) · [YCJA s. 42](https://laws-lois.justice.gc.ca/eng/acts/Y-1.5/section-42.html).
+
+All three finite formulas are unchanged and implement the lesser of half the sentence and ten years. Independent examples give 9, 10 and 10 from 18, 20 and 30 years. This numeric representation does not supply an actual grant or release date, an applicable schedule or a finite proxy for life. The raw accounting T1 in 743.1(5) denotes factual subjection to two or more terms, so no priority trigger. Six unchanged C1 comparator findings correspond to the same ten-year cap reported once for each of three formulas in each language. They are duration-vocabulary accounting limitations, checked against the actual lesser expression and supplied boundary suite. No unrelated original rule values were altered.

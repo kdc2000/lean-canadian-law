@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-730-4b-gate-v1",
+  "provision": "Criminal Code 730(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:730(4)",
+      "language": "en",
+      "text": "Where person bound by probation order convicted of offence(4)Where an offender who is bound by the conditions of a probation order made at a time when the offender was directed to be discharged under this section is convicted of an offence, including an offence under section 733.1, the court that made the probation order may, in addition to or in lieu of exercising its authority under subsection 732.2(5), at any time when it may take action under that subsection, revoke the discharge, convict the offender of the offence to which the discharge relates and impose any sentence that could have been imposed if the offender had been convicted at the time of discharge, and no appeal lies from a conviction under this subsection where an appeal was taken from the order directing that the offender be discharged.",
+      "sha256": "16466aab76610b9a8ff87cd24274f4a13395da07224f609e9859d659d8edc7f0"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:730(4)",
+      "language": "fr",
+      "text": "Déclaration de culpabilité d’une personne soumise à une ordonnance de probation(4)Lorsque le délinquant soumis aux conditions d’une ordonnance de probation rendue à une époque où son absolution a été ordonnée en vertu du présent article est déclaré coupable d’une infraction, y compris une infraction visée à l’article 733.1, le tribunal qui a rendu l’ordonnance de probation peut, en plus ou au lieu d’exercer le pouvoir que lui confère le paragraphe 732.2(5), à tout moment où il peut prendre une mesure en vertu de ce paragraphe, annuler l’absolution, déclarer le délinquant coupable de l’infraction à laquelle se rapporte l’absolution et infliger toute peine qui aurait pu être infligée s’il avait été déclaré coupable au moment de son absolution; il ne peut être interjeté appel d’une déclaration de culpabilité prononcée en vertu du présent paragraphe lorsqu’il a été fait appel de l’ordonnance prescrivant que le délinquant soit absous.",
+      "sha256": "7df1b72a5e4dd56223b7965b2cddaa0a905097bd27d8f5ffcf03cca0dfdb4bae"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "An appeal from the conviction entered under s. 730(4) does not lie if the original discharge order was appealed.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 730(4) (CC-730-4B). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The conviction is entered under s. 730(4).",
+    "p2 = An appeal was taken from the order directing the discharge."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

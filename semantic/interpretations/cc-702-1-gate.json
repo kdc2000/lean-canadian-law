@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-702-1-gate-v1",
+  "provision": "Criminal Code 702(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:702(1)",
+      "language": "en",
+      "text": "(1)A subpoena that is issued by a provincial court judge or out of a superior court of criminal jurisdiction, a court of appeal, an appeal court or a court of criminal jurisdiction has effect anywhere in Canada according to its terms.",
+      "sha256": "11d00788acacca5a15945b25d7d4425daee64538e7ef34f15a09432f7e03ac9a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:702(1)",
+      "language": "fr",
+      "text": "(1)L’assignation qui émane d’un juge de la cour provinciale, d’une cour supérieure de juridiction criminelle, d’une cour d’appel, d’un tribunal siégeant en appel ou d’une cour de juridiction criminelle est valable partout au Canada, selon ses termes.",
+      "sha256": "ccf438969cc851d86166e06b667decec2c170b21693a2af99086380107359ccd"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A subpoena issued by a provincial court judge or from one of the listed courts has effect throughout Canada according to its terms.",
+    "formal_gate": "(provincialJudge|listedCourt)&subpoena",
+    "scope": "Criminal Code 702(1) (CC-702-1). Declared findings for definition before overrides. Test: (provincialJudge|listedCourt)&subpoena."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-25.3-2-gate-v1",
+  "provision": "Criminal Code 25.3(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:25.3(2)",
+      "language": "en",
+      "text": "Limitation(2)The annual report shall not contain any information the disclosure of which would(a)compromise or hinder an ongoing investigation of an offence under an Act of Parliament;(b)compromise the identity of a public officer acting in an undercover capacity, of a confidential informant or of a person acting covertly under the direction and control of a public officer;(c)endanger the life or safety of any person;(d)prejudice a legal proceeding; or(e)otherwise be contrary to the public interest.",
+      "sha256": "f92a02900ea691445f4ea4870fae21f1dea62deb000d371c8fc1f81fd6b9d706"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:25.3(2)",
+      "language": "fr",
+      "text": "Réserve(2)Sont exclus du rapport annuel les renseignements dont la divulgation, selon le cas :a)compromettrait une enquête en cours relativement à une infraction à une loi fédérale ou nuirait à une telle enquête;b)compromettrait la confidentialité de l’identité d’un fonctionnaire public ou d’un informateur ou celle d’une personne agissant sous la direction et l’autorité d’un fonctionnaire public;c)mettrait en danger la vie ou la sécurité d’une personne;d)porterait atteinte à une procédure judiciaire;e)serait contraire à l’intérêt public.",
+      "sha256": "da9688fd7aefc256c3c36966ed5daa725b8b237c5b5033bdea25297f52374096"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The annual report shall not contain any information whose disclosure would (a) compromise or hinder an ongoing investigation of an offence under an Act of Parliament, (b) compromise the identity of an undercover public officer, a confidential informant or a person acting covertly under a public officer's direction and control, (c) endanger the life or safety of any person, (d) prejudice a legal proceeding, or (e) otherwise be contrary to the public interest. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(investigationRisk|identityRisk|safetyRisk|proceedingRisk|contraryPublicInterest)",
+    "scope": "Criminal Code 25.3(2) (CC-25.3-2). Declared findings for prohibition before overrides. Test: (investigationRisk|identityRisk|safetyRisk|proceedingRisk|contraryPublicInterest)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

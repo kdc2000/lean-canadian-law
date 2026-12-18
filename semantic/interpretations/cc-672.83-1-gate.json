@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.83-1-gate-v1",
+  "provision": "Criminal Code 672.83(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.83(1)",
+      "language": "en",
+      "text": "(1)At a hearing held pursuant to section 672.81 or 672.82, the Review Board shall, except where a determination is made under subsection 672.48(1) that the accused is fit to stand trial, review the disposition made in respect of the accused and make any other disposition that the Review Board considers to be appropriate in the circumstances.",
+      "sha256": "aad95052492c367417cd629033df947930edb4b752f8017a1723b17fcc96ff01"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.83(1)",
+      "language": "fr",
+      "text": "(1)À l’audience tenue en conformité avec les articles 672.81 ou 672.82, la commission d’examen, sauf dans le cas où il a été déterminé en vertu du paragraphe 672.48(1) que l’accusé est apte à subir son procès, révise la décision et rend toute décision indiquée dans les circonstances.",
+      "sha256": "c5eb9d6a6eaa020b28554342afa714da9c72e6b81faf7c74fc3811e0933fe0d9"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Review the existing disposition and make any other disposition the Board considers appropriate in the circumstances, except where a determination under subsection 672.48(1) finds the accused fit to stand trial.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.83(1) (CC-672.83-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Review Board holds a hearing under section 672.81 or 672.82.",
+    "p2 = No subsection 672.48(1) determination has found the accused fit to stand trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

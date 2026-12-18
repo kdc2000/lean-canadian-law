@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-715-1-gate-v1",
+  "provision": "Criminal Code 715(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715(1)",
+      "language": "en",
+      "text": "(1)Where, at the trial of an accused, a person whose evidence was given at a previous trial on the same charge, or whose evidence was taken in the investigation of the charge against the accused or on the preliminary inquiry into the charge, refuses to be sworn or to give evidence, or if facts are proved on oath from which it can be inferred reasonably that the person(a)is dead,(b)has since become and is insane,(c)is so ill that he is unable to travel or testify, or(d)is absent from Canada,and where it is proved that the evidence was taken in the presence of the accused, it may be admitted as evidence in the proceedings without further proof, unless the accused proves that the accused did not have full opportunity to cross-examine the witness.",
+      "sha256": "e3e8c640903f381cf485474a6fbca416976056d6bc3140dca349115f0db0e866"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715(1)",
+      "language": "fr",
+      "text": "(1)Lorsque, au procès d’un accusé, une personne qui a témoigné au cours d’un procès antérieur sur la même inculpation ou qui a témoigné au cours d’un examen de l’inculpation contre l’accusé ou lors de l’enquête préliminaire sur l’inculpation, refuse de prêter serment ou de témoigner, ou si sont établis sous serment des faits dont il est raisonnablement permis de conclure que la personne, selon le cas :a)est décédée;b)est depuis devenue aliénée et est aliénée;c)est trop malade pour voyager ou pour témoigner;d)est absente du Canada,et s’il est établi que son témoignage a été reçu en présence de l’accusé, ce témoignage peut être admis en preuve dans les procédures, sans autre preuve, à moins que l’accusé n’établisse qu’il n’a pas eu l’occasion voulue de contre-interroger le témoin.",
+      "sha256": "b4c53ed9db9b4b9d0b498e373852e463194dac9f2f38db5d9f7dc15242e67a17"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "At trial the court may receive the earlier evidence without further proof when the prescribed unavailability and presence conditions are established.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 715(1) (CC-715-1). Declared findings for permission before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = Evidence was given at a previous trial on the same charge or was taken in the investigation of that charge or its preliminary inquiry.",
+    "p2 = The witness refuses to be sworn or to testify, or facts proved on oath support a reasonable inference that the witness is dead, has since become and remains insane (the statutory wording), is too ill to travel or testify, or is outside Canada.",
+    "p3 = It is proved that the evidence was taken in the accused’s presence.",
+    "p4 = The accused has not proved a lack of full opportunity to cross-examine."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

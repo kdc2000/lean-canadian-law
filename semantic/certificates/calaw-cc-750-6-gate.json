@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-750-6-gate",
+  "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate",
+  "module": "CaLaw.Semantics.CcCustodyAdministrationMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "a50ed9cd12c7675799ebab0745c4f1c6a5aebb5d1dfc1371715a46233bc28506",
+    "interpretation_sha256": "2f652b5adb6a57ad8a72c46cd57a10663c812b2031ff5c6c3af9625f44bf93fe",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "575c9cfe7ddab536d6fba4f7656f3c7eda9c53443efd8ee7b3a2f53a74950ab9"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-750-6-gate",
+    "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate",
+    "theorem": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "7a402c5735f347ffc0e76904d35ac7754e5a454b3eb87fdac4f2bf6abee00300",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings), (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x) ↔ (CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-750-6-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcCustodyAdministrationMeaning",
+    "declaration": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:750(6)",
+        "revision": "855cdfc",
+        "sha256": "c697ded93891c5f32be496db5a06d3687f12a33748dd2e801795c27c500019d3",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:750(6)",
+        "revision": "855cdfc",
+        "sha256": "28c15566f5d0bb18723b528a3860ddbca05d093cf373c1990d987d53d04f3971",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-750-6-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.Findings",
+      "proposition": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.reference x",
+      "target": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcCustodyAdministrationMeaning.CC_750_6.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 750(6) (CC-750-6). Declared findings for definition before overrides. Test: p1."
+  },
+  "envelope_id": "0693991e51b3fa171299731b9c468a126a692ef90a4f7369bfc0f58cbdf8592e"
+}

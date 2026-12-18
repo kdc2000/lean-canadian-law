@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-309-gate-v1",
+  "provision": "Criminal Code 309",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:309",
+      "language": "en",
+      "text": "Public benefit309No person shall be deemed to publish a defamatory libel by reason only that he publishes defamatory matter that, on reasonable grounds, he believes is true, and that is relevant to any subject of public interest, the public discussion of which is for the public benefit.R.S., c. C-34, s. 273",
+      "sha256": "317e2d80cea6b811d7951d6b8b97225666216716ec41ba4c63bc9808df04d0fa"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:309",
+      "language": "fr",
+      "text": "Bien public309Nul n’est réputé publier un libelle diffamatoire pour la seule raison qu’il publie une matière diffamatoire que, pour des motifs raisonnables, il croit vraie et qui est pertinente à toute question d’intérêt public, dont la discussion publique a lieu pour le bien public.S.R., ch. C-34, art. 273",
+      "sha256": "33fbcc14085dbbc4b1974f677e73f65ef04a972aa743cddacb76b33093a11605"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No person is deemed to publish a defamatory libel only because they publish defamatory matter that, on reasonable grounds, they believe is true, and that is relevant to any subject of public interest the public discussion of which is for the public benefit. Gaps: reasonable grounds, public interest and public benefit (case law). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "publishesDefamatoryMatter&believesMatterIsTrue&beliefOfTruthOnReasonableGrounds&relevantToPublicInterestDiscussionForPublicBenefit&noOtherGroundForLibel",
+    "scope": "Criminal Code 309 (CC-309). Typed condition before overrides. Test: publishesDefamatoryMatter&believesMatterIsTrue&beliefOfTruthOnReasonableGrounds&relevantToPublicInterestDiscussionForPublicBenefit&noOtherGroundForLibel."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

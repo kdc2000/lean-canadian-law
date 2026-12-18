@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-278.3-5-gate-v1",
+  "provision": "Criminal Code 278.3(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:278.3(5)",
+      "language": "en",
+      "text": "Hearing(5)If the judge, provincial court judge or justice is satisfied that the application was made in accordance with subsection (2), that a copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval that the judge, provincial court judge or justice may allow in the interests of justice, and that the record or therapeutic record, or the part of it, sought to be adduced is capable of being admissible, the judge, provincial court judge or justice shall grant the application and hold a hearing under section 278.31 to determine whether the evidence is admissible under subsection 278.29(2).",
+      "sha256": "88c8181ac9136b26963ad04a965c3ee29d8422bd6b27e416f0531900f0e2ddf7"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:278.3(5)",
+      "language": "fr",
+      "text": "Audience(5)Une fois convaincu que la demande a été établie conformément au paragraphe (2), qu’une copie en a été donnée au poursuivant et déposée auprès du greffier du tribunal au moins soixante jours auparavant, ou dans le délai inférieur autorisé par lui dans l’intérêt de la justice, et qu’il y a des possibilités que le dossier ou le dossier thérapeutique en cause, ou une partie de l’un ou l’autre, soit admissible, le juge, le juge de la cour provinciale ou le juge de paix accorde la demande et tient l’audience prévue à l’article 278.31 pour décider de l’admissibilité de la preuve au titre du paragraphe 278.29(2).",
+      "sha256": "0ab9fe8ef5218ce89a0991e72e30e12d74bd2f2c5d637b11b47a9d98944fb73a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If satisfied that the application complied with s. 278.3(2), a copy was given to the prosecutor and filed with the clerk at least 60 days previously (or shorter interval allowed in the interests of justice), and the record or therapeutic record is capable of being admissible, the judge shall grant the application and hold a s. 278.31 hearing.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 278.3(5) (CC-278.3-5). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The application was made in accordance with subsection 278.3(2)",
+    "p2 = A copy of the application was given to the prosecutor and filed with the clerk of the court at least 60 days previously or within any shorter interval allowed in the interests of justice",
+    "p3 = The record or therapeutic record, or part of it, sought to be adduced is capable of being admissible"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

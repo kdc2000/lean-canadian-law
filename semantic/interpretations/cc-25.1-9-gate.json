@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-25.1-9-gate-v1",
+  "provision": "Criminal Code 25.1(9)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:25.1(9)",
+      "language": "en",
+      "text": "Requirements for certain acts(9)No public officer is justified in committing an act or omission that would otherwise constitute an offence and that would be likely to result in loss of or serious damage to property, or in directing the commission of an act or omission under subsection (10), unless, in addition to meeting the conditions set out in paragraphs (8)(a) to (c), he or she(a)is personally authorized in writing to commit the act or omission — or direct its commission — by a senior official who believes on reasonable grounds that committing the act or omission, as compared to the nature of the offence or criminal activity being investigated, is reasonable and proportional in the circumstances, having regard to such matters as the nature of the act or omission, the nature of the investigation and the reasonable availability of other means for carrying out the public officer’s law enforcement duties; or(b)believes on reasonable grounds that the grounds for obtaining an authorization under paragraph (a) exist but it is not feasible in the circumstances to obtain the authorization and that the act or omission is necessary to(i)preserve the life or safety of any person,(ii)prevent the compromise of the identity of a public officer acting in an undercover capacity, of a confidential informant or of a person acting covertly under the direction and control of a public officer, or(iii)prevent the imminent loss or destruction of evidence of an indictable offence.",
+      "sha256": "dffb6f237791e6e78850d8720493e9ff78f3402792827700f65ca10fc550d1ff"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:25.1(9)",
+      "language": "fr",
+      "text": "Circonstances donnant lieu à la justification(9)Le fonctionnaire public n’est justifié de commettre un acte ou une omission qui constituerait par ailleurs une infraction et qui entraînerait vraisemblablement la perte de biens ou des dommages importants à ceux-ci, ou d’ordonner la commission d’un acte ou d’une omission au titre du paragraphe (10), que si les conditions prévues aux alinéas (8)a) à c) sont remplies et que si, selon le cas :a)il y est personnellement autorisé par écrit par un fonctionnaire supérieur qui croit, pour des motifs raisonnables, que la commission de l’acte ou de l’omission est, par rapport à la nature de l’infraction ou des activités criminelles faisant l’objet de l’enquête, juste et proportionnelle dans les circonstances, compte tenu notamment de la nature de l’acte ou de l’omission, de la nature de l’enquête ainsi que des solutions de rechange acceptables pour l’exercice des fonctions de contrôle d’application;b)il croit, pour des motifs raisonnables, que les conditions pour obtenir l’autorisation prévue à l’alinéa a) sont réunies, mais que son obtention est difficilement réalisable et que l’acte ou l’omission est nécessaire afin :(i)soit de préserver la vie ou la sécurité d’une personne,(ii)soit d’éviter de compromettre la confidentialité de l’identité d’un fonctionnaire public ou d’un informateur ou celle d’une personne agissant sous la direction et l’autorité d’un fonctionnaire public,(iii)soit de prévenir la perte ou la destruction imminentes d’éléments de preuve d’un acte criminel.",
+      "sha256": "38bc396e7e738af3b44dac2f0d0294b9438d88c5499c1fa484624c6d836cbc32"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "No public officer is justified in committing an act or omission that would otherwise be an offence and would be likely to result in loss of or serious damage to property, or in directing the commission of any act or omission under s. 25.1(10) (the property words qualify only the committing limb, in English and French), unless, besides meeting s. 25.1(8)(a) to (c), the officer (a) is personally authorized in writing by a senior official who believes on reasonable grounds that it is reasonable and proportional, or (b) believes on reasonable grounds that the grounds for that authorization exist but it is not feasible to obtain it, and that the act or omission is necessary to preserve the life or safety of any person, to prevent the compromise of the identity of an undercover officer, a confidential informant or a person acting covertly under a public officer's direction and control, or to prevent the imminent loss or destruction of evidence of an indictable offence. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "(likelySeriousPropertyLossOrDamage|directsCommission)&(!(baseRequirements&(personalWrittenAuthority|qualifyingExigency)))",
+    "scope": "Criminal Code 25.1(9) (CC-25.1-9). Declared findings for prohibition before overrides. Test: (likelySeriousPropertyLossOrDamage|directsCommission)&(!(baseRequirements&(personalWrittenAuthority|qualifyingExigency)))."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: No public officer is justified in committing an act or omission that would otherwise be an offence and would be likely to result in loss of or serious damage to property, or in directing the commission of any act or omission under s. 25.1(10) (the property words qualify only the committing limb, in English and French), unless, besides meeting s. 25.1(8)(a) to (c), the officer (a) is personally authorized in writing by a senior official who believes on reasonable grounds that it is reasonable and proportional, or (b) believes on reasonable grounds that the grounds for that authorization exist but it is not feasible to obtain it, and that the act or omission is necessary to preserve the life or safety of any person, to prevent the compromise of the identity of an undercover officer, a confidential informant or a person acting covertly under a public officer's direction and control, or to prevent the imminent loss or destruction of evidence of an indictable offence. Prose conditions marked debt (Design Plan v2)."
+  ],
+  "authorities": []
+}

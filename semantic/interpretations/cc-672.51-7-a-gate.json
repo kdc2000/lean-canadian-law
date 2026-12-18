@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.51-7-a-gate-v1",
+  "provision": "Criminal Code 672.51(7)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.51(7)",
+      "language": "en",
+      "text": "Prohibition of disclosure in certain cases(7)No disposition information shall be made available for inspection or disclosed to any person who is not a party to the proceedings(a)where the disposition information has been withheld from the accused or any other party pursuant to subsection (3) or (5); or(b)where the court or Review Board is of the opinion that disclosure of the disposition information would be seriously prejudicial to the accused and that, in the circumstances, protection of the accused takes precedence over the public interest in disclosure.",
+      "sha256": "d3ae97ab89d1779d2b5dd8d6941a24287f12d93c249e4356da70fecbcbb16428"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.51(7)",
+      "language": "fr",
+      "text": "Interdiction de communication dans certains cas(7)Les renseignements décisionnels ne peuvent être communiqués à une autre personne qui n’est pas partie aux procédures ou mis à sa disposition lorsque :a)soit, ils n’ont pas été communiqués à l’accusé ou à une autre partie, en vertu des paragraphes (3) ou (5);b)soit, le tribunal ou la commission d’examen est d’avis que leur communication causerait un préjudice sérieux à l’accusé et que, dans les circonstances, ce préjudice l’emporte sur l’intérêt public à la communication de tout le dossier.",
+      "sha256": "bbe53158459065ef3ab2c243b19315c3ea366a59aaebbc0196ce37dbd9f6261d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Subject to subsection (9), disposition information withheld from the accused or another party under subsection (3) or (5) must not be available for inspection by or disclosed to a nonparty.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.51(7)(a) (CC-672.51-7-a). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The proposed recipient is not a party to the proceeding.",
+    "p2 = The disposition information has been withheld from the accused or another party under subsection (3) or (5)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-766-2-keeper-gate-v1",
+  "provision": "Criminal Code 766(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:766(2)",
+      "language": "en",
+      "text": "Arrest(2)An order issued by a court, provincial court judge or justice under subsection (1) must be given to the surety and, on receipt of it, the surety or any peace officer may arrest the person named in the order and deliver that person with the order to the keeper of the prison named in the order, and the keeper shall receive and imprison that person until the person is discharged according to law.",
+      "sha256": "35cfe2ca213a874aaf2b94a608d592ffdd897338564c0e0ffc61ef3cc122c6d5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:766(2)",
+      "language": "fr",
+      "text": "Arrestation(2)L’ordonnance du tribunal, juge de paix ou juge de la cour provinciale est décernée à la caution et, dès sa réception, la caution ou tout agent de la paix peut arrêter la personne nommée dans l’ordonnance et remettre cette personne en même temps que l’ordonnance au gardien de la prison qui y est nommé; le gardien reçoit cette personne et l’emprisonne jusqu’à ce qu’elle soit élargie en conformité avec la loi.",
+      "sha256": "a33b79af7ef35d59e64fc1781fa2178dcd440c6038c2635293732965075de414"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Receive the person and imprison them until they are discharged according to law.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 766(2) (CC-766-2-KEEPER). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = A court, provincial court judge or justice made a committal order under subsection 766(1).",
+    "p2 = The named person is delivered with the order to the keeper of the prison named in it."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

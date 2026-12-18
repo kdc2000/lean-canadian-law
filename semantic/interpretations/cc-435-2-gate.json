@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-435-2-gate-v1",
+  "provision": "Criminal Code 435(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:435(2)",
+      "language": "en",
+      "text": "Holder or beneficiary of fire insurance policy(2)Where a person is charged with an offence under subsection (1), the fact that the person was the holder of or was named as a beneficiary under a policy of fire insurance relating to the property in respect of which the offence is alleged to have been committed is a fact from which intent to defraud may be inferred by the court.",
+      "sha256": "5bec4230c28ad35b2dd8a322520ea86303f6a716ffb0a95f63e218c53811c91b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:435(2)",
+      "language": "fr",
+      "text": "Détenteur ou bénéficiaire d’une police d’assurance-incendie(2)Le fait qu’une personne accusée de l’infraction visée au paragraphe (1) était détentrice ou bénéficiaire désignée d’une police d’assurance-incendie sur le bien à l’égard duquel l’infraction aurait été commise est un fait dont le tribunal peut conclure à l’intention de frauder.",
+      "sha256": "04ab28760ebf25cef2271dce47eca333fb45bc20bc943724326e351a5cb5415a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "When deciding a subsection (1) charge, the court may infer intent to defraud from the person’s status as holder or named beneficiary of a fire insurance policy relating to the property at issue.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 435(2) (CC-435-2). Declared findings for permission before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is charged under subsection 435(1).",
+    "p2 = The person was the holder or a named beneficiary of a fire insurance policy relating to the property identified in the charge."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

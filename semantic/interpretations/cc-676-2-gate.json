@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-676-2-gate-v1",
+  "provision": "Criminal Code 676(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:676(2)",
+      "language": "en",
+      "text": "Acquittal(2)For the purposes of this section, a judgment or verdict of acquittal includes an acquittal in respect of an offence specifically charged where the accused has, on the trial thereof, been convicted or discharged under section 730 of any other offence.",
+      "sha256": "afb9971df4e1d06413fe1d9f6b6a2d6fe4347b61a5e47d1157cb635a19ea457b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:676(2)",
+      "language": "fr",
+      "text": "Acquittement(2)Pour l’application du présent article, est assimilé à un jugement ou verdict d’acquittement un acquittement à l’égard d’une infraction spécifiquement mentionnée dans l’acte d’accusation lorsque l’accusé a, lors du procès, été déclaré coupable ou absous en vertu de l’article 730 de toute autre infraction.",
+      "sha256": "5d76fbd88d6f454162a8e93a4914f1fe48602be7cb8176a7efadb151e8d6f0f6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For section 676, a judgment or verdict of acquittal includes acquittal of a specifically charged offence where the accused was convicted or discharged under section 730 of another offence.",
+    "formal_gate": "acquittedOnCharge&convictedOfIncludedOffence",
+    "scope": "Criminal Code 676(2) (CC-676-2). Declared findings for definition before overrides. Test: acquittedOnCharge&convictedOfIncludedOffence."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

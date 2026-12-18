@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-734.7-1-gate-v1",
+  "provision": "Criminal Code 734.7(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:734.7(1)",
+      "language": "en",
+      "text": "(1)Where time has been allowed for payment of a fine, the court shall not issue a warrant of committal in default of payment of the fine(a)until the expiration of the time allowed for payment of the fine in full; and(b)unless the court is satisfied(i)that the mechanisms provided by sections 734.5 and 734.6 are not appropriate in the circumstances, or(ii)that the offender has, without reasonable excuse, refused to pay the fine or discharge it under section 736.",
+      "sha256": "8acdced04f90ac2f57706ce45621335fdf6257f4b9c1435c445b21a4cd573ad6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:734.7(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’un délai de paiement a été accordé, l’émission d’un mandat d’incarcération par le tribunal à défaut du paiement de l’amende est subordonné aux conditions suivantes :a)le délai accordé pour le paiement intégral de l’amende est expiré;b)le tribunal est convaincu que l’application des articles 734.5 et 734.6 n’est pas justifiée dans les circonstances ou que le délinquant a, sans excuse raisonnable, refusé de payer l’amende ou de s’en acquitter en application de l’article 736.",
+      "sha256": "ff9e227abe36a8e3bb60328a210c3baaefd2187712fabf6313f851b3b2b9a46c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where time has been allowed for payment of a fine, the court must not issue a warrant of committal in default of payment of the fine (a) until the time allowed for payment of the fine in full has expired, and (b) unless the court is satisfied that the mechanisms provided by ss. 734.5 and 734.6 are not appropriate in the circumstances, or that the offender has, without reasonable excuse, refused to pay the fine or discharge it under s. 736.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 734.7(1) (CC-734.7-1). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = time has been allowed for payment of the fine",
+    "p2 = the time allowed for payment of the fine in full has not expired, or the court is not satisfied that the mechanisms provided by ss. 734.5 and 734.6 are not appropriate in the circumstances and is not satisfied that the offender has, without reasonable excuse, refused to pay the fine or discharge it under s. 736"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

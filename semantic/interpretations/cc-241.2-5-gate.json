@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-241.2-5-gate-v1",
+  "provision": "Criminal Code 241.2(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(5)",
+      "language": "en",
+      "text": "Independent witness(5)Any person who is at least 18 years of age and who understands the nature of the request for medical assist­ance in dying may act as an independent witness, except if they(a)know or believe that they are a beneficiary under the will of the person making the request, or a recipient, in any other way, of a financial or other material benefit resulting from that person’s death;(b)are an owner or operator of any health care facility at which the person making the request is being treated or any facility in which that person resides;(c)are directly involved in providing health care serv­ices to the person making the request; or(d)directly provide personal care to the person making the request.",
+      "sha256": "852d26478ef3bd631773f2b992f51fb32c6d3580c3bf91686457e433e975cddb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:241.2(5)",
+      "language": "fr",
+      "text": "Témoins indépendants(5)Toute personne qui est âgée d’au moins dix-huit ans et qui comprend la nature de la demande d’aide médicale à mourir peut agir en qualité de témoin indépendant, sauf si :a)elle sait ou croit qu’elle est bénéficiaire de la succession testamentaire de la personne qui fait la demande ou qu’elle recevra autrement un avantage matériel, notamment pécuniaire, de la mort de celle-ci;b)elle est propriétaire ou exploitant de l’établissement de soins de santé où la personne qui fait la demande reçoit des soins ou de l’établissement où celle-ci réside;c)elle participe directement à la prestation de services de soins de santé à la personne qui fait la demande;d)elle fournit directement des soins personnels à la personne qui fait la demande.",
+      "sha256": "35f49579de8cc5d0cfb374f751b2d31dde76e3ff707678f15ce722976c579dc8"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Any person who is at least 18 and understands the nature of the request for medical assistance in dying may act as an independent witness, except a person who (a) knows or believes that they are a beneficiary under the requester's will, or a recipient in any other way of a financial or other material benefit resulting from the requester's death; (b) is an owner or operator of a health care facility at which the requester is being treated or a facility in which they reside; (c) is directly involved in providing health care services to the requester; or (d) directly provides personal care to the requester. Carried as a definition: it fixes who is an independent witness for s. 241.2(3)(c) and (3.1)(c). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "ageYearsAtLeast_18&understandsNatureOfMaidRequest&!knowsOrBelievesBeneficiaryOrMaterialBenefitFromDeath&!ownsOrOperatesRequesterCareOrResidenceFacility&!directlyInvolvedInProvidingHealthCareToRequester&!directlyProvidesPersonalCareToRequester",
+    "scope": "Criminal Code 241.2(5) (CC-241.2-5). Typed condition before overrides. Test: ageYearsAtLeast_18&understandsNatureOfMaidRequest&!knowsOrBelievesBeneficiaryOrMaterialBenefitFromDeath&!ownsOrOperatesRequesterCareOrResidenceFacility&!directlyInvolvedInProvidingHealthCareToRequester&!directlyProvidesPersonalCareToRequester."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

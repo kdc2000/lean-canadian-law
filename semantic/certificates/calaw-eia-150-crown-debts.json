@@ -1,0 +1,153 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.EiBenefitRepayment.CrownDebt.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-eia-150-crown-debts",
+  "declaration": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable",
+  "module": "CaLaw.Semantics.EiBenefitRepayment",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "d1c4b72ae9800586549766290198e2be51313b83a559fbb7ed042f8b8e9da477",
+    "interpretation_sha256": "43648748ae6ae883fca9cd6f5c6ca4c3751e6883462eed555e67eccbea0507b3",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "f86a7c06062e6c274f694c9e8a81a81f290c83e5639958138ff2e0dd2f21c338"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-eia-150-crown-debts",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable",
+    "theorem": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "1105508b9ffe1394923a1dc8486919bcaae17225cb255d034701f0f356deb158",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.EiBenefitRepayment.CrownDebt.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings), (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x) ↔ (CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-eia-150-crown-debts",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.EiBenefitRepayment",
+    "declaration": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:E-5.6:150",
+        "revision": "855cdfc",
+        "sha256": "a4087d95a53dc3fd7bc66c17560431dfb2f8eb0a9d36a25fc7b788783350297a",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:E-5.6:150",
+        "revision": "855cdfc",
+        "sha256": "323ca8eba6c21b1006dea821e8aa91f64fb906a4037eec50df74eae834c912c7",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-eia-150-crown-debts-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.EiBenefitRepayment.CrownDebt.Findings",
+      "proposition": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.reference x",
+      "target": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.recoverable x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "amount payable by a claimant": "x.payableByClaimant",
+      "provisions the amount is payable under": "x.source",
+      "proposed way of recovering it": "x.route"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.EiBenefitRepayment.CrownDebt.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Section 150 on declared findings: an amount payable by a claimant under Part VII or the applied Income Tax Act provisions is a debt due to Her Majesty, recoverable in the Federal Court, another competent court or a manner the Income Tax Act provides. A reading of a prose record, matched to its statement and kind."
+  },
+  "envelope_id": "972bd2fcaa19a7eebcec6e81b482eddecb4c205fa899e0b3c11293374ab84198"
+}

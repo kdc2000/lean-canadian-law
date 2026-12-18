@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-767-commit-gate-v1",
+  "provision": "Criminal Code 767",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:767",
+      "language": "en",
+      "text": "Render of accused in court by sureties767A surety for a person who is subject to a release order or recognizance may bring that person before the court where the person is required to appear or where the person entered into the recognizance at any time during the sittings of that court and before the person’s trial, and the surety may discharge their obligation under the release order or recognizance by giving that person into the custody of the court. The court shall then commit that person to prison until the person is discharged according to law.R.S., 1985, c. C-46, s. 7672019, c. 25, s. 310",
+      "sha256": "8316a0845af147c3b78a1f5fb317a2988f1da4d8857bbcc4f8eca45673294d83"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:767",
+      "language": "fr",
+      "text": "Remise de l’accusé au tribunal767La caution d’une personne visée par une ordonnance de mise en liberté ou un engagement peut l’amener devant le tribunal où elle est tenue de comparaître ou devant lequel elle a contracté l’engagement, à tout moment pendant les sessions du tribunal et avant son procès, et peut se libérer de son obligation aux termes de l’ordonnance ou de l’engagement en remettant cette personne à la garde du tribunal, qui envoie alors celle-ci en prison jusqu’à ce qu’elle soit élargie en conformité avec la loi.L.R. (1985), ch. C-46, art. 7672019, ch. 25, art. 310",
+      "sha256": "b401c262394c29fd0f8dd4368a74922daa0669476c05e5dea2eda3c82f369387"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Commit the person to prison until they are discharged according to law.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 767 (CC-767-COMMIT). Declared findings for duty before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The surety has given the person into the court’s custody under section 767."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

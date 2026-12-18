@@ -1,0 +1,1282 @@
+{
+  "block": "cc-attendance-evidence-c",
+  "act": "Criminal Code (C-46)",
+  "statementHash": "stmt-8f0e6a1e",
+  "layer": "cross-family-judge",
+  "layerNote": "Independent cross-family blind bilingual verification: docs/rules-blocks.json on upstream/main records the earlier second-reading run as 'OpenAI Codex GPT-6 family, same family as drafter', establishing OpenAI Codex (GPT-6) as the drafter's model family. This judge is Google Gemini (different model family), judging all 15 rules blind to the prior run's raw verdicts against official English and French C-46.xml.",
+  "who": "independent cross-family blind bilingual judge (all 15 rules, EN and FR): Google Gemini (Gemini 4 Hydrogen (High) with isolated Gemini Pro second-reading advisor) judging an OpenAI Codex (GPT-6) encoding",
+  "model": "Google Gemini (Gemini 4 Hydrogen (High) runner; isolated Gemini Pro advisor)",
+  "date": "2026-12-17",
+  "sourceVersion": "Criminal Code (C-46), English (src-data/laws-lois-xml/eng/acts/C-46.xml, sha256 acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518) and French (src-data/laws-lois-xml/fra/lois/C-46.xml, sha256 b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679), lims:pit-date 2026-07-18, lims:current-date 2026-07-21, Justice Canada laws-lois-xml commit 855cdfc65207a6906c414e09a77d7f93267c5356; external dependency check C-46 ss. 2, 183, 537, 540 and I-21 s. 43 (lims:pit-date 2024-11-27, current-date 2025-07-24)",
+  "applicabilityPreflight": {
+    "sourcePair": {
+      "en": {
+        "path": "src-data/laws-lois-xml/eng/acts/C-46.xml",
+        "sha256": "acfbc183b0281f0e2817193a002a4a1893bb15abf8ebef5e761d3657b794e518",
+        "inForce": "yes",
+        "pitDate": "2026-07-18",
+        "currentDate": "2026-07-21"
+      },
+      "fr": {
+        "path": "src-data/laws-lois-xml/fra/lois/C-46.xml",
+        "sha256": "b55a7f16c667b5fbe3c6ba37d79570391e8e50f2bdde1f5c5dcf66c91831a679",
+        "inForce": "yes",
+        "pitDate": "2026-07-18",
+        "currentDate": "2026-07-21"
+      }
+    },
+    "checkingDate": "2026-12-17",
+    "sections": {
+      "715": {
+        "enFid": "130565",
+        "frFid": "127155",
+        "inforceStartDate": "2008-05-29",
+        "lastAmendedDate": "2008-05-29",
+        "interval": "[2008-05-29, 2026-07-21]",
+        "repealOrNifNotices": "none"
+      },
+      "715.01": {
+        "enFid": "1202911",
+        "frFid": "1189151",
+        "enactedDate": "2019-06-21",
+        "inforceStartDate": "2019-09-19",
+        "lastAmendedDate": "2019-09-19",
+        "interval": "[2019-09-19, 2026-07-21]",
+        "repealOrNifNotices": "none"
+      },
+      "715.1": {
+        "enFid": "130584",
+        "frFid": "127174",
+        "inforceStartDate": "2006-01-02",
+        "lastAmendedDate": "2006-01-02",
+        "interval": "[2006-01-02, 2026-07-21]",
+        "repealOrNifNotices": "none"
+      },
+      "715.2": {
+        "enFid": "130591",
+        "frFid": "127181",
+        "inforceStartDate": "2006-01-02",
+        "lastAmendedDate": "2006-01-02",
+        "interval": "[2006-01-02, 2026-07-21]",
+        "repealOrNifNotices": "none"
+      }
+    }
+  },
+  "scope": "15 of 15 rules (120 of 120 fields: kind, actor, statement, conditions, amounts, formula, overrides, defLinks), English and French, every non-ok verdict mechanically anchored to a verbatim normalized substring of the official EN or FR XML packet",
+  "mechanical": {
+    "blockChecker": "python3 tools/rules_cc-attendance-evidence-c.py: C-46 cc-attendance-evidence-c: 15 rules {'applicationGate': 3, 'definition': 2, 'permission': 7, 'power': 3}; 25 edges (21 resolved, 4 marked unencoded); 2 definition links; 29 prose conditions; 8 combinations; 5 golden kind theorems; all quote, override-words and section checks pass",
+    "goldenCheck": "python3 tools/check_golden.py --committed-only: GOLDEN CHECK PASSED (committed-only): every committed-file golden expectation reproduced (0 fault(s) moved to the table class, listed above)",
+    "countsCheck": "python3 tools/check_counts.py: COUNTS CHECK PASSED: counts.json agrees with every recountable CSV (sections, subdivisions and tombstones exist only in counts.json and are unchecked here)",
+    "leanChecks": "lake env lean CaLaw/Rules/AttendanceEvidence.lean passed (exit 0); 0 sorry/native_decide in CaLaw/ or Rules/",
+    "accounting": "python3 tools/accounting.py --rules results/cc-attendance-evidence-c-rules.json --xml src-data/laws-lois-xml/eng/acts/C-46.xml: accounting: 15 rules, 0 unaccounted items",
+    "comparators": "python3 tools/comparators.py --rules results/cc-attendance-evidence-c-rules.json --xml-en src-data/laws-lois-xml/eng/acts/C-46.xml --xml-fr src-data/laws-lois-xml/fra/lois/C-46.xml: comparator accounting: 0 formula rules, 0 unaccounted items (not-applicable)",
+    "boundary": "not-applicable (0 typed formula rules)"
+  },
+  "summary": {
+    "rulesTotal": 15,
+    "rulesAllOk": 5,
+    "fieldsTotal": 120,
+    "countsByVerdict": {
+      "ok": 106,
+      "wrong": 4,
+      "missing": 5,
+      "contestable": 5
+    },
+    "countsByField": {
+      "kind": {
+        "ok": 15,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "actor": {
+        "ok": 12,
+        "wrong": 3,
+        "missing": 0,
+        "contestable": 0
+      },
+      "statement": {
+        "ok": 13,
+        "wrong": 1,
+        "missing": 0,
+        "contestable": 1
+      },
+      "conditions": {
+        "ok": 10,
+        "wrong": 0,
+        "missing": 4,
+        "contestable": 1
+      },
+      "amounts": {
+        "ok": 15,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "formula": {
+        "ok": 15,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      },
+      "overrides": {
+        "ok": 11,
+        "wrong": 0,
+        "missing": 1,
+        "contestable": 3
+      },
+      "defLinks": {
+        "ok": 15,
+        "wrong": 0,
+        "missing": 0,
+        "contestable": 0
+      }
+    },
+    "anchorFailures": 0,
+    "bilingualSummary": {
+      "agree": 9,
+      "diverge-shared-meaning": 5,
+      "diverge-escalate": 1
+    },
+    "escalationsTotal": 3,
+    "gapCallsTotal": 5
+  },
+  "notChecked": [
+    "case law",
+    "guidance divergence",
+    "provisions outside the closure",
+    "versions after the pinned date"
+  ],
+  "verdicts": [
+    {
+      "rule": "CC-715-1",
+      "provision": "715(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN refers broadly to 'a person whose evidence was given ... or whose evidence was taken in the investigation of the charge' and 'the evidence', whereas FR specifies 'une personne qui a témoigné ... ou qui a témoigné au cours d’un examen de l’inculpation' and 'ce témoignage'. Under R. v. Daoust, the shared meaning is witness testimony given at a previous trial on the same charge, examination of the charge, or preliminary inquiry. Separately, EN 'full opportunity to cross-examine' pairs with FR 'l’occasion voulue de contre-interroger' (escalated for whether 'full' vs 'voulue' diverges).",
+        "frenchAnchor": "Lorsque, au procès d’un accusé, une personne qui a témoigné au cours d’un procès antérieur sur la même inculpation ou qui a témoigné au cours d’un examen de l’inculpation contre l’accusé ou lors de l’enquête préliminaire sur l’inculpation, refuse de prêter serment ou de témoigner"
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Section 715(1) grants evidentiary admissibility permission ('it may be admitted as evidence' / 'ce témoignage peut être admis en preuve'), matching kind 'permission'.",
+          "anchor": "it may be admitted as evidence in the proceedings without further proof"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The norm operates 'at the trial of an accused' ('au procès d’un accusé'), where the trial court receives the prior testimony into evidence.",
+          "anchor": "Where, at the trial of an accused"
+        },
+        "statement": {
+          "verdict": "wrong",
+          "reason": "The statement affirmatively restricts admissibility to 'when the prescribed unavailability and presence conditions are established' while omitting the statutory carve-out 'unless the accused proves that the accused did not have full opportunity to cross-examine the witness' (Step 4 operative-phrase accounting), and also collapses refusal in court ('refuses to be sworn or to give evidence') under 'unavailability'.",
+          "anchor": "unless the accused proves that the accused did not have full opportunity to cross-examine the witness"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "All four statutory condition groups are captured: qualifying prior proceeding (previous trial on same charge, investigation, or preliminary inquiry), refusal to be sworn/testify or facts proved on oath supporting a reasonable inference of (a)-(d), proved presence of the accused, and absence of proof by the accused of lack of full cross-examination opportunity. Note: 'at the trial of an accused' is carried via actor/statement rather than repeated in conditions, and FR says 'l'occasion voulue'.",
+          "anchor": "and where it is proved that the evidence was taken in the presence of the accused"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Section 715(1) contains no numeric amounts, rates, or day/year counts.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null); no computation is prescribed.",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Carries a self-targeting exception edge (target '715(1)', targetEncoded: true) for 'unless the accused proves that the accused did not have full opportunity to cross-examine the witness'. Under docs/rule-shape.md, internal carve-outs written within a provision's own text belong in conditions (where conditions[3] already records it) while overrides encode priority edges to other provisions; however, 'unless' / 'à moins que' is an exception phrase and resolves inside the slice.",
+          "anchor": "unless the accused proves that the accused did not have full opportunity to cross-examine the witness"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure (pilot-cc, cc-foundations-general) is used in s. 715(1); s. 2 'person' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Criminal Code s. 2 definition of 'person' and case-law/evidentiary standards for 'reasonable inference', 'insane', 'without further proof', and 'full opportunity to cross-examine' ('l'occasion voulue')",
+          "where": "C-46 s. 2 and Canadian criminal evidence case law outside the statutory packet",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Does FR 'l’occasion voulue de contre-interroger le témoin' establish the same standard as EN 'full opportunity to cross-examine the witness' in ss. 715(1), 715(3), and 715.01(5)?",
+          "readingA": "Established bilingual legislative equivalence (paired again in 2019 in s. 715.01(5)), meaning a full/due opportunity to cross-examine.",
+          "readingB": "Literal divergence: EN 'full opportunity' denotes complete/unrestricted cross-examination opportunity, whereas FR 'l'occasion voulue' denotes the requisite or proper opportunity for the proceeding.",
+          "whatTurnsOnIt": "Whether CC-715-1 conditions[3] and deeming descriptions in CC-715-3 and CC-715.01-5 should preserve both phrasings."
+        },
+        {
+          "question": "Should an internal 'unless...' proviso inside a single subsection be encoded solely in conditions (overrides: []) per docs/rule-shape.md lines 64-66 and 121-135, or also carry a reflexive self-targeting exception edge as in CC-715-1, CC-715.1-1, and CC-715.2-1?",
+          "readingA": "Internal carve-outs stay in conditions only; override edges express relations between distinct provisions ('another rule').",
+          "readingB": "Self-targeting exception edges surface the statutory 'unless' exception as an explicit edge in the rule graph without altering target resolution.",
+          "whatTurnsOnIt": "Whether the three self-targeting exception edges (and golden combo_7 / combo_8 in AttendanceEvidence.lean) remain as a convention or are removed."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715-2",
+      "provision": "715(2)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN refers to 'Evidence that has been taken on the preliminary inquiry or other investigation', whereas FR refers more narrowly to 'Les dépositions prises lors de l’enquête préliminaire ou autre examen' (depositions/testimony taken at a preliminary inquiry or other examination). Under R. v. Daoust, the shared meaning is the narrower French sense of recorded witness depositions/testimony.",
+        "frenchAnchor": "Les dépositions prises lors de l’enquête préliminaire ou autre examen portant sur une inculpation d’un accusé peuvent être admises en preuve lors de la poursuite de l’accusé pour toute autre infraction"
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Section 715(2) confers permission to admit evidence ('may be admitted as evidence' / 'peuvent être admises en preuve').",
+          "anchor": "may be admitted as evidence in the prosecution of the accused for any other offence"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The court hearing the prosecution of the accused for the other offence decides admissibility.",
+          "anchor": "in the prosecution of the accused for any other offence"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states prosecution for another offence against the same accused and incorporation of the same proof and manner as would be lawful for the original offence.",
+          "anchor": "on the same proof and in the same manner in all respects, as it might, according to law, be admitted as evidence in the prosecution of the offence with which the accused was charged when the evidence was taken"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Structured conditions omit the essential applicability trigger that the evidence is tendered 'in the prosecution of the accused for any other offence' ('lors de la poursuite de l’accusé pour toute autre infraction'). Under Error Pattern 32, stating this in prose statement does not cure its absence from conditions.",
+          "anchor": "in the prosecution of the accused for any other offence"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Section 715(2) contains no numeric amounts.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Contains no override triggers; incorporating 'on the same proof and in the same manner in all respects' according to law is an evidentiary cross-reference rather than an override (Pattern 94).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used in s. 715(2).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Scope of 'according to law' and 'on the same proof and in the same manner in all respects' (incorporating s. 715(1) and common-law admissibility rules)",
+          "where": "C-46 s. 715(1) and Canadian criminal evidence law outside the provision text",
+          "limits": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715-2.1",
+      "provision": "715(2.1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'evidence that has been taken at a preliminary inquiry in the absence of the accused', whereas FR specifies 'le témoignage fourni par un témoin lors de l’enquête préliminaire en l’absence de l’accusé' (testimony given by a witness). Under R. v. Daoust, the shared meaning is the narrower French sense, which the rule adopts via 'preliminary-inquiry testimony' and 'testimony was given by a witness'.",
+        "frenchAnchor": "Malgré les paragraphes (1) et (2), le témoignage fourni par un témoin lors de l’enquête préliminaire en l’absence de l’accusé peut être admis en preuve aux fins visées à ces paragraphes"
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Section 715(2.1) grants admissibility permission ('may be admitted as evidence' / 'peut être admis en preuve').",
+          "anchor": "evidence that has been taken at a preliminary inquiry in the absence of the accused may be admitted as evidence"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The trial court adjudicating admissibility under ss. 715(1) and (2) is the actor.",
+          "anchor": "may be admitted as evidence for the purposes referred to in those subsections"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately captures admission for purposes of ss. (1) and (2) despite the accused's actual absence pursuant to a justice's permission (with paragraph 537(1)(j.1) cited in conditions[0]).",
+          "anchor": "Despite subsections (1) and (2), evidence that has been taken at a preliminary inquiry in the absence of the accused may be admitted as evidence for the purposes referred to in those subsections"
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Structured conditions omit the express statutory scope/purpose constraint 'for the purposes referred to in those subsections' ('aux fins visées à ces paragraphes', i.e., ss. 715(1) and (2) and their non-presence preconditions such as witness refusal/unavailability). Without this condition, conditions alone make preliminary-inquiry testimony taken during a s. 537(1)(j.1) absence appear unconditionally admissible (Pattern 32).",
+          "anchor": "may be admitted as evidence for the purposes referred to in those subsections"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715(2.1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Records both notwithstanding edges to '715(1)' and '715(2)' quoting 'Despite subsections (1) and (2)' with an explanatory note on the first edge.",
+          "anchor": "Despite subsections (1) and (2)"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used; s. 2 'justice' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 537(1)(j.1) (justice's power to permit absence on conditions), s. 537(1.02) (mandatory warning to accused), and s. 2 definition of 'justice' ('juge de paix')",
+          "where": "C-46 Part XVIII (ss. 537(1)(j.1), (1.02)) and s. 2, outside the block",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715-3",
+      "provision": "715(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR align on the section-715 scope, the absconding trigger, and the dual deemings of presence and cross-examination opportunity (EN omits repeating 'during the taking of the evidence' only in FR's deeming phrase, where 'lorsque la preuve a été recueillie ... en son absence' supplies the same time anchor; 'full opportunity' / 'l’occasion voulue' is cross-referenced to the CC-715-1 escalation).",
+        "frenchAnchor": "Pour l’application du présent article, lorsque la preuve a été recueillie lors d’un procès antérieur, d’une enquête préliminaire ou de toute autre procédure à l’égard de l’accusé, en son absence parce qu’il s’est esquivé, ce dernier est réputé avoir été présent et avoir eu l’occasion voulue de contre-interroger le témoin."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory deeming rule properly classified as 'definition' under docs/rule-shape.md.",
+          "anchor": "the accused is deemed to have been present during the taking of the evidence and to have had full opportunity to cross-examine the witness"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Definition/deeming rules carry 'the Act' as actor under docs/rule-shape.md.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states section-715 scope and both deemings for the absconding accused.",
+          "anchor": "For the purposes of this section, where evidence was taken at a previous trial or preliminary hearing or other proceeding in respect of an accused in the absence of the accused, who was absent by reason of having absconded, the accused is deemed to have been present during the taking of the evidence and to have had full opportunity to cross-examine the witness."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Structured conditions omit the express statutory scope limit 'For the purposes of this section' ('Pour l’application du présent article'), restricting the deeming to s. 715 rather than s. 715.01 or the Act at large. Under Error Pattern 42, conditional definition/deeming rules must explicitly record 'for the purposes of this section' scope limits in conditions.",
+          "anchor": "For the purposes of this section"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715(3).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries two deeming edges (targetEncoded: false) covering both statutory fictions: presence during the taking of the evidence and full opportunity to cross-examine (Patterns 15 and 73 satisfied).",
+          "anchor": "deemed to have been present during the taking of the evidence"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law threshold for when an accused has 'absconded' ('s'est esquivé')",
+          "where": "Canadian criminal procedure case law outside the statutory packet",
+          "limits": [
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715-4",
+      "provision": "715(4)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'Subsections (1) to (3) do not apply in respect of evidence received under subsection 540(7)' and FR 'Les paragraphes (1) à (3) ne s’appliquent pas aux éléments de preuve reçus au titre du paragraphe 540(7)' align completely.",
+        "frenchAnchor": "Les paragraphes (1) à (3) ne s’appliquent pas aux éléments de preuve reçus au titre du paragraphe 540(7)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Disapplies ss. 715(1)-(3) for s. 540(7) evidence, matching 'applicationGate'.",
+          "anchor": "Subsections (1) to (3) do not apply"
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encoded actor is 'the trial court', whereas s. 715(4) states a statutory scope exclusion whose subject is 'Subsections (1) to (3)' and which disapplies s. 715(3) (actor 'the Act') as well as ss. (1), (2), and (2.1). Under docs/rule-shape.md, a statutory non-application gate of this form has actor 'the Act'.",
+          "anchor": "Subsections (1) to (3) do not apply in respect of evidence received under subsection 540(7)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states non-application of ss. (1) to (3), explicitly clarifying inclusion of (2.1) within the range, for evidence received under s. 540(7).",
+          "anchor": "Subsections (1) to (3) do not apply in respect of evidence received under subsection 540(7)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the sole statutory prerequisite ('The evidence was received under subsection 540(7).').",
+          "anchor": "in respect of evidence received under subsection 540(7)"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715(4).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Records exception edges targeting every encoded subsection in the stated range: 715(1), 715(2), 715(2.1), and 715(3) (Pattern 52 satisfied).",
+          "anchor": "Subsections (1) to (3) do not apply"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 540(7) (credible or trustworthy preliminary-inquiry hearsay/written/recorded statements)",
+          "where": "C-46 Part XVIII s. 540(7)-(9), outside the block",
+          "limits": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-1",
+      "provision": "715.01(1)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'Despite section 715, the transcript of testimony given by a police officer, as defined in section 183, in the presence of an accused during a voir dire or preliminary inquiry held in relation to the accused’s trial may be received in evidence at that trial' matches FR 'Malgré l’article 715, lors du procès d’un accusé, la transcription d’un témoignage fourni par un policier, au sens de l’article 183, en présence de l’accusé lors d’un voir dire ou de l’enquête préliminaire lié à ce procès est recevable en preuve'.",
+        "frenchAnchor": "ou de l’enquête préliminaire lié à ce procès est recevable en preuve."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Confers evidentiary admissibility permission ('may be received in evidence' / 'est recevable en preuve').",
+          "anchor": "may be received in evidence at that trial"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The trial court receiving the transcript at the accused's trial bears the permission.",
+          "anchor": "at that trial"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately summarizes admissibility at the accused's trial of a s. 183 police officer's transcript despite s. 715, delegating presence and proceeding-type requirements ('when its terms are met') to conditions[1].",
+          "anchor": "may be received in evidence at that trial"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures both s. 183 police officer status and testimony given in the accused's presence at a voir dire or preliminary inquiry held in relation to that trial, without duplicating separate subsections 715.01(2) and (6) (Pattern 66).",
+          "anchor": "in the presence of an accused during a voir dire or preliminary inquiry held in relation to the accused’s trial"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Records notwithstanding edges targeting all five encoded subsections of s. 715 (715(1), 715(2), 715(2.1), 715(3), 715(4)) quoting 'Despite section 715'.",
+          "anchor": "Despite section 715"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "The cross-referenced definition of 'police officer' in s. 183 is outside this block and its dependsOn closure; logged as a gapCall.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 183 definition of 'police officer' ('policier': 'any officer, constable or other person employed for the preservation and maintenance of the public peace')",
+          "where": "C-46 Part VI s. 183, outside the block and its dependsOn closure",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-2",
+      "provision": "715.01(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'No transcript is to be received in evidence unless the party intending to produce it has given to the party against whom it is intended to be produced reasonable notice of that intention together with a copy of the transcript' and FR 'La recevabilité en preuve de la transcription est subordonnée à la remise par la partie qui entend la produire d’un avis raisonnable de son intention à la partie contre laquelle elle doit servir, ainsi que d’une copie de ce document' agree on the mandatory notice-and-copy precondition for admissibility.",
+        "frenchAnchor": "La recevabilité en preuve de la transcription est subordonnée à la remise par la partie qui entend la produire d’un avis raisonnable de son intention à la partie contre laquelle elle doit servir, ainsi que d’une copie de ce document."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Classifies as 'applicationGate', directly supported by FR 'La recevabilité en preuve de la transcription est subordonnée à...' (conditioning admissibility under s. 715.01 on notice and copy; EN uses prohibitory syntax 'No transcript is to be received in evidence unless').",
+          "anchor": "No transcript is to be received in evidence unless"
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encoded actor is 'the party intending to produce the transcript', conflating the party who satisfies the notice condition with the norm-bearer. Both EN ('No transcript is to be received in evidence unless...') and FR ('La recevabilité en preuve de la transcription est subordonnée à...') govern receipt/admissibility in evidence by 'the trial court' (matching statement: 'The transcript may be received only after...'), or 'the Act' as statutory gate.",
+          "anchor": "No transcript is to be received in evidence unless the party intending to produce it has given to the party against whom it is intended to be produced reasonable notice of that intention together with a copy of the transcript."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that the transcript may be received only after reasonable notice of intention and a copy have been given to the opposing party.",
+          "anchor": "reasonable notice of that intention together with a copy of the transcript"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Accurately captures the producing party, opposing party, reasonable notice of intention, and copy of the transcript.",
+          "anchor": "the party intending to produce it has given to the party against whom it is intended to be produced reasonable notice of that intention together with a copy of the transcript"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "missing",
+          "reason": "Carries an exception edge only to '715.01(1)' and omits an exception edge to encoded '715.01(4)'. Section 715.01(2) applies to every s. 715.01 transcript ('No transcript is to be received in evidence unless...'), and s. 715.01(4) overrides only 'subsection (1)' ('Despite subsection (1)'), leaving s. 715.01(4) transcripts subject to s. 715.01(2)'s notice gate (Patterns 18, 36, and 52).",
+          "anchor": "No transcript is to be received in evidence unless"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law standard for what constitutes 'reasonable notice' ('avis raisonnable')",
+          "where": "Canadian criminal procedure case law outside the statutory packet",
+          "limits": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-3",
+      "provision": "715.01(3)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The court may require the attendance of the police officer for the purposes of examination or cross-examination, as the case may be' and FR 'Le tribunal peut ordonner que le policier comparaisse pour y être interrogé ou contre-interrogé' agree on the court's discretionary power to order the officer's attendance.",
+        "frenchAnchor": "Le tribunal peut ordonner que le policier comparaisse pour y être interrogé ou contre-interrogé."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants a discretionary judicial power ('The court may require' / 'Le tribunal peut ordonner').",
+          "anchor": "The court may require the attendance of the police officer"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "'The court' / 'Le tribunal' in the s. 715.01 trial proceeding is 'the trial court'.",
+          "anchor": "The court may require"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the court's power to require attendance for examination or cross-examination, as appropriate.",
+          "anchor": "for the purposes of examination or cross-examination, as the case may be"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Links 'the police officer' to a transcript proceeding concerning a s. 183 police officer.",
+          "anchor": "the police officer"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(3).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "No override phrases appear in s. 715.01(3).",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Relies on s. 183 'police officer' (unencoded external definition logged as a gapCall).",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 183 definition of 'police officer' ('policier')",
+          "where": "C-46 Part VI s. 183, outside the block and its dependsOn closure",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-4",
+      "provision": "715.01(4)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN says 'evidence that has been taken at a preliminary inquiry in the absence of an accused', whereas FR specifies 'le témoignage fourni par un témoin lors de l’enquête préliminaire en l’absence de l’accusé'. Under R. v. Daoust and the internal cross-reference 'for the purposes referred to in that subsection', the shared meaning is a witness's (s. 183 police officer's) preliminary-inquiry testimony, as encoded.",
+        "frenchAnchor": "Malgré le paragraphe (1), le témoignage fourni par un témoin lors de l’enquête préliminaire en l’absence de l’accusé peut être reçu en preuve aux fins visées à ce paragraphe"
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants evidentiary admissibility permission ('may be received in evidence' / 'peut être reçu en preuve').",
+          "anchor": "may be received in evidence for the purposes referred to in that subsection"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "The trial court receiving the preliminary-inquiry transcript at trial is the actor.",
+          "anchor": "may be received in evidence"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately links s. 715.01(4) to the subsection (1) police-officer transcript route and justice-authorized preliminary-inquiry absence.",
+          "anchor": "Despite subsection (1), evidence that has been taken at a preliminary inquiry in the absence of an accused may be received in evidence for the purposes referred to in that subsection"
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Unlike CC-715-2.1, conditions[1] explicitly unpacks 'for the purposes referred to in that subsection' (transcript, s. 183 police officer, preliminary inquiry held in relation to the trial) alongside the paragraph 537(1)(j.1) authorization in conditions[0].",
+          "anchor": "if the accused’s absence was authorized by a justice under paragraph 537(1)(j.1)"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(4).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Records notwithstanding edge to '715.01(1)' quoting 'Despite subsection (1)' with an explanatory note.",
+          "anchor": "Despite subsection (1)"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "External definitions (s. 183 'police officer', s. 2 'justice') and s. 537(1)(j.1) are outside the encoded closure and logged as gapCalls.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 183 ('police officer'), s. 537(1)(j.1) and (1.02) (authorized absence and mandatory warning), and s. 2 ('justice')",
+          "where": "C-46 ss. 2, 183, 537(1)(j.1), 537(1.02), outside the block",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-5",
+      "provision": "715.01(5)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN and FR align on the section-715.01 scope, absconding trigger, and dual deemings (FR 'du voir dire ou de l’enquête préliminaire' matches EN 'a voir dire or preliminary inquiry'; 'full opportunity' / 'l’occasion voulue' is cross-referenced to the CC-715-1 escalation).",
+        "frenchAnchor": "Pour l’application du présent article, lorsque la preuve a été recueillie lors du voir dire ou de l’enquête préliminaire en l’absence de l’accusé parce qu’il s’est esquivé, ce dernier est réputé avoir été présent et avoir eu l’occasion voulue de contre-interroger le témoin."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Statutory deeming rule properly classified as 'definition' under docs/rule-shape.md.",
+          "anchor": "the accused is deemed to have been present during the taking of the evidence and to have had full opportunity to cross-examine the witness"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Definition/deeming rules carry 'the Act' as actor under docs/rule-shape.md.",
+          "anchor": ""
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states s. 715.01 scope and both deemings for the absconding accused.",
+          "anchor": "For the purposes of this section, if evidence was taken during a voir dire or preliminary inquiry in the absence of an accused, who was absent by reason of having absconded, the accused is deemed to have been present during the taking of the evidence and to have had full opportunity to cross-examine the witness."
+        },
+        "conditions": {
+          "verdict": "missing",
+          "reason": "Structured conditions omit the express statutory scope limit 'For the purposes of this section' ('Pour l’application du présent article'), restricting the deeming to s. 715.01 rather than s. 715 or the Act generally (Error Pattern 42).",
+          "anchor": "For the purposes of this section"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(5).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Carries two deeming edges (targetEncoded: false) covering both statutory fictions verbatim (Patterns 15 and 73 satisfied).",
+          "anchor": "deemed to have been present during the taking of the evidence"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "Case-law meaning of 'absconded' ('s'est esquivé')",
+          "where": "Canadian criminal procedure case law outside the statutory packet",
+          "limits": [
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.01-6",
+      "provision": "715.01(6)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'This section does not apply to any evidence received under subsection 540(7)' and FR 'Le présent article ne s’applique toutefois pas aux éléments de preuve reçus au titre du paragraphe 540(7)' agree completely.",
+        "frenchAnchor": "Le présent article ne s’applique toutefois pas aux éléments de preuve reçus au titre du paragraphe 540(7)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Disapplies s. 715.01 for s. 540(7) evidence, matching 'applicationGate'.",
+          "anchor": "This section does not apply"
+        },
+        "actor": {
+          "verdict": "wrong",
+          "reason": "Encoded actor is 'the trial court', whereas s. 715.01(6) states a statutory scope exclusion whose subject is 'This section' ('Le présent article') and which disapplies all of ss. 715.01(1)-(5), including s. 715.01(5) (actor 'the Act') and s. 715.01(2). Under docs/rule-shape.md, the actor for this statutory application gate is 'the Act'.",
+          "anchor": "This section does not apply to any evidence received under subsection 540(7)."
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states that s. 715.01 does not apply to evidence received under s. 540(7).",
+          "anchor": "This section does not apply to any evidence received under subsection 540(7)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the sole prerequisite ('The evidence was received under subsection 540(7).').",
+          "anchor": "any evidence received under subsection 540(7)"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.01(6).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Records exception edges targeting all five encoded subsections 715.01(1) through 715.01(5).",
+          "anchor": "This section does not apply"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "No encoded definition in the block or its dependsOn closure is used.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 540(7) (preliminary-inquiry hearsay/recorded statements)",
+          "where": "C-46 Part XVIII s. 540(7), outside the block",
+          "limits": [
+            "statement",
+            "conditions"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.1-1",
+      "provision": "715.1(1)",
+      "bilingual": {
+        "status": "diverge-shared-meaning",
+        "note": "EN 'a video recording ... in which the victim or witness describes the acts complained of' is broader than FR 'l’enregistrement vidéo ... montrant la victime ou le témoin en train de décrire les faits à l’origine de l’accusation', which requires visually showing ('montrant') the person describing the acts. Under R. v. Daoust, the shared meaning is the narrower French requirement, which conditions[1] captures ('shows the victim or witness describing'). Also EN 'adopts' pairs with FR 'confirme dans son témoignage'.",
+        "frenchAnchor": "l’enregistrement vidéo réalisé dans un délai raisonnable après la perpétration de l’infraction reprochée et montrant la victime ou le témoin en train de décrire les faits à l’origine de l’accusation est, sauf si le juge ou le juge de paix qui préside est d’avis que cela nuirait à la bonne administration de la justice, admissible en preuve si la victime ou le témoin confirme dans son témoignage le contenu de l’enregistrement."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants evidentiary admissibility permission ('is admissible in evidence' / 'admissible en preuve').",
+          "anchor": "is admissible in evidence if the victim or witness, while testifying, adopts the contents of the video recording"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "'the court hearing the proceeding' accurately corresponds to 'In any proceeding against an accused' and the presiding judge or justice.",
+          "anchor": "In any proceeding against an accused"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states admissibility of the video recording when age, timing, content, and adoption requirements are met, subject to the presiding judge's or justice's proper-administration-of-justice exception.",
+          "anchor": "a video recording made within a reasonable time after the alleged offence, in which the victim or witness describes the acts complained of, is admissible in evidence if the victim or witness, while testifying, adopts the contents of the video recording, unless the presiding judge or justice is of the opinion that admission of the video recording in evidence would interfere with the proper administration of justice."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures proceeding against an accused, under-18 age at alleged offence, reasonable-time video showing description of acts complained of (matching narrower FR 'montrant'), adoption while testifying, and the administration-of-justice proviso.",
+          "anchor": "was under the age of eighteen years at the time the offence is alleged to have been committed"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null); under docs/rule-shape.md lines 190-193, age 'eighteen' lives in conditions[0] as prose text.",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Self-targeting exception edge (target '715.1(1)', targetEncoded: true) for the internal 'unless...' proviso already captured in conditions[3]. Under docs/rule-shape.md lines 64-66 and 121-135, internal carve-outs belong in conditions while overrides target other rules.",
+          "anchor": "unless the presiding judge or justice is of the opinion that admission of the video recording in evidence would interfere with the proper administration of justice"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-VICTIM for 'victim'. Contrary-intention check: nothing in s. 715.1(1) signals a different sense ('or other witness' covers non-victims, and CC-2-VICTIM's extended limb self-limits to ss. 672.5, 722, and 745.63). Section 2 'justice' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 2 definition of 'justice' ('juge de paix'), and case-law meaning of 'within a reasonable time', 'adopts the contents' ('confirme'), and 'interfere with the proper administration of justice'",
+          "where": "C-46 s. 2 and Canadian criminal evidence case law outside the packet",
+          "limits": [
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.1-2",
+      "provision": "715.1(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The presiding judge or justice may prohibit any other use of a recording referred to in subsection (1)' and FR 'Le juge ou le juge de paix qui préside peut interdire toute autre forme d’utilisation de l’enregistrement visé au paragraphe (1)' agree completely.",
+        "frenchAnchor": "Le juge ou le juge de paix qui préside peut interdire toute autre forme d’utilisation de l’enregistrement visé au paragraphe (1)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants discretionary judicial power ('may prohibit' / 'peut interdire').",
+          "anchor": "may prohibit any other use of a video recording referred to in subsection (1)"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The presiding judge or justice' / 'Le juge ou le juge de paix qui préside'.",
+          "anchor": "The presiding judge or justice"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the power to prohibit any other use of a s. 715.1(1) recording.",
+          "anchor": "The presiding judge or justice may prohibit any other use of a video recording referred to in subsection (1)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the sole prerequisite ('The video recording is one referred to in subsection (1).').",
+          "anchor": "a video recording referred to in subsection (1)"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.1(2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Contains no override edges; cross-reference to subsection (1) is not an override.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'victim' is not used in s. 715.1(2); s. 2 'justice' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 2 definition of 'justice' ('juge de paix')",
+          "where": "C-46 s. 2, outside the block",
+          "limits": [
+            "actor",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.2-1",
+      "provision": "715.2(1)",
+      "bilingual": {
+        "status": "diverge-escalate",
+        "note": "Primary conflict: EN 'is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability' contemplates possible difficulty, whereas FR 'est capable de communiquer les faits dans son témoignage mais éprouve de la difficulté à le faire en raison d’une déficience mentale ou physique' uses present indicative 'éprouve de la difficulté' (actually experiences difficulty). Secondary shared-meaning narrowing: FR 'montrant la victime ou le témoin en train de décrire' requires visual depiction (vs EN 'in which ... describes'), and FR adds 'dans son témoignage'.",
+        "frenchAnchor": "dans le cas où une victime ou un témoin est capable de communiquer les faits dans son témoignage mais éprouve de la difficulté à le faire en raison d’une déficience mentale ou physique, l’enregistrement vidéo réalisé dans un délai raisonnable après la perpétration de l’infraction reprochée et montrant la victime ou le témoin en train de décrire les faits à l’origine de l’accusation"
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants evidentiary admissibility permission ('is admissible in evidence' / 'admissible en preuve').",
+          "anchor": "is admissible in evidence if the victim or witness, while testifying, adopts the contents of the video recording"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "'the court hearing the proceeding' corresponds to 'In any proceeding against an accused' and the presiding judge or justice.",
+          "anchor": "In any proceeding against an accused"
+        },
+        "statement": {
+          "verdict": "contestable",
+          "reason": "First, statement writes 'A recording' rather than 'A video recording' (present in both EN 'a video recording' and FR 'l’enregistrement vidéo', and in conditions[2]). Second, while properly recording the EN/FR divergence rather than silently picking one language (Error Patterns 24 and 74), its provisional restriction to 'has difficulty' and reservation of 'Cases with only possible difficulty' requires Layer 6 adjudication under R. v. Daoust.",
+          "anchor": "is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability, a video recording"
+        },
+        "conditions": {
+          "verdict": "contestable",
+          "reason": "conditions[1] enforces 'has difficulty doing so ... satisfying both language texts', restricting the rule to FR 'éprouve de la difficulté' (actual difficulty) and excluding possible/anticipated courtroom difficulty under EN 'may have difficulty', which is genuinely contestable under R. v. Daoust Step 2 (remedial purpose vs narrower shared meaning) and escalated for Layer 6 adjudication.",
+          "anchor": "is able to communicate evidence but may have difficulty doing so by reason of a mental or physical disability"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.2(1).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "contestable",
+          "reason": "Self-targeting exception edge (target '715.2(1)', targetEncoded: true) for the internal 'unless...' proviso already captured in conditions[4]. Under docs/rule-shape.md lines 64-66 and 121-135, internal carve-outs belong in conditions while overrides target other rules.",
+          "anchor": "unless the presiding judge or justice is of the opinion that admission of the video recording in evidence would interfere with the proper administration of justice"
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "Links CC-2-VICTIM for 'victim'. Contrary-intention check: nothing in s. 715.2(1) signals a different sense; s. 2 'justice' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 2 definition of 'justice' ('juge de paix'), and case-law meaning of 'may have difficulty' / 'éprouve de la difficulté', 'within a reasonable time', 'adopts the contents' ('confirme'), and 'interfere with the proper administration of justice'",
+          "where": "C-46 s. 2 and Canadian criminal evidence case law outside the packet",
+          "limits": [
+            "statement",
+            "conditions",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [
+        {
+          "question": "Under R. v. Daoust, is C-46 s. 715.2(1) restricted to a witness who actually experiences difficulty communicating evidence (FR 'éprouve de la difficulté'), or does it also cover anticipated/possible difficulty at trial (EN 'may have difficulty')?",
+          "readingA": "R. v. Daoust Step 1 (shared meaning): FR 'éprouve de la difficulté à le faire' is narrower and unambiguous and falls inside EN 'may have difficulty doing so', so the shared meaning requires actual difficulty (supporting the rule's reservation of possible-difficulty-only cases).",
+          "readingB": "R. v. Daoust Step 2 (remedial statutory purpose): Parliament enacted s. 715.2(1) to accommodate victims and witnesses with mental or physical disabilities whose communication difficulty may arise or worsen during live testimony; restricting to already-demonstrated difficulty undercuts the protective accommodation.",
+          "whatTurnsOnIt": "Whether CC-715.2-1 conditions[1] and statement should remain narrowed to actual difficulty with possible-difficulty-only cases reserved as a contestable point, or be broadened to cover possible difficulty."
+        }
+      ],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    },
+    {
+      "rule": "CC-715.2-2",
+      "provision": "715.2(2)",
+      "bilingual": {
+        "status": "agree",
+        "note": "EN 'The presiding judge or justice may prohibit any other use of a recording referred to in subsection (1)' and FR 'Le juge ou le juge de paix qui préside peut interdire toute autre forme d’utilisation de l’enregistrement visé au paragraphe (1)' agree completely.",
+        "frenchAnchor": "Le juge ou le juge de paix qui préside peut interdire toute autre forme d’utilisation de l’enregistrement visé au paragraphe (1)."
+      },
+      "fields": {
+        "kind": {
+          "verdict": "ok",
+          "reason": "Grants discretionary judicial power ('may prohibit' / 'peut interdire').",
+          "anchor": "may prohibit any other use of a video recording referred to in subsection (1)"
+        },
+        "actor": {
+          "verdict": "ok",
+          "reason": "Matches 'The presiding judge or justice' / 'Le juge ou le juge de paix qui préside'.",
+          "anchor": "The presiding judge or justice"
+        },
+        "statement": {
+          "verdict": "ok",
+          "reason": "Accurately states the power to prohibit any other use of a s. 715.2(1) recording.",
+          "anchor": "The presiding judge or justice may prohibit any other use of a video recording referred to in subsection (1)."
+        },
+        "conditions": {
+          "verdict": "ok",
+          "reason": "Captures the sole prerequisite ('The video recording is one referred to in subsection (1).').",
+          "anchor": "a video recording referred to in subsection (1)"
+        },
+        "amounts": {
+          "verdict": "ok",
+          "reason": "No numeric amounts appear in s. 715.2(2).",
+          "anchor": ""
+        },
+        "formula": {
+          "verdict": "ok",
+          "reason": "Prose rule (formula is null).",
+          "anchor": ""
+        },
+        "overrides": {
+          "verdict": "ok",
+          "reason": "Contains no override edges; cross-reference to subsection (1) is not an override.",
+          "anchor": ""
+        },
+        "defLinks": {
+          "verdict": "ok",
+          "reason": "'victim' is not used in s. 715.2(2); s. 2 'justice' is unencoded outside the closure.",
+          "anchor": ""
+        }
+      },
+      "gapCalls": [
+        {
+          "what": "C-46 s. 2 definition of 'justice' ('juge de paix')",
+          "where": "C-46 s. 2, outside the block",
+          "limits": [
+            "actor",
+            "defLinks"
+          ]
+        }
+      ],
+      "escalations": [],
+      "guidanceNotes": [],
+      "notChecked": [
+        "case law",
+        "guidance divergence",
+        "provisions outside the closure",
+        "versions after the pinned date"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "what": "C-46 s. 183 definition of 'police officer' ('policier')",
+      "where": "C-46 Part VI s. 183 (outside block and dependsOn closure)",
+      "limits": [
+        "CC-715.01-1",
+        "CC-715.01-3",
+        "CC-715.01-4"
+      ]
+    },
+    {
+      "what": "C-46 s. 537(1)(j.1) (justice-authorized preliminary-inquiry absence) and s. 537(1.02) (mandatory warning to accused)",
+      "where": "C-46 Part XVIII ss. 537(1)(j.1), (1.02) (outside block)",
+      "limits": [
+        "CC-715-2.1",
+        "CC-715.01-4"
+      ]
+    },
+    {
+      "what": "C-46 s. 540(7)-(9) (credible/trustworthy preliminary-inquiry hearsay/recorded statements)",
+      "where": "C-46 Part XVIII s. 540(7)-(9) (outside block)",
+      "limits": [
+        "CC-715-4",
+        "CC-715.01-6"
+      ]
+    },
+    {
+      "what": "C-46 s. 2 unencoded procedural definitions ('justice' / 'juge de paix', 'person')",
+      "where": "C-46 s. 2 (outside encoded closure; only CC-2-VICTIM is in EXTERNAL_DEFINITIONS)",
+      "limits": [
+        "CC-715-1",
+        "CC-715-2.1",
+        "CC-715.01-4",
+        "CC-715.1-1",
+        "CC-715.1-2",
+        "CC-715.2-1",
+        "CC-715.2-2"
+      ]
+    },
+    {
+      "what": "Case-law evidentiary standards outside the statute book ('full opportunity' / 'l'occasion voulue', 'absconded' / 's'est esquivé', 'reasonable notice', 'reasonable time', 'adopts the contents', 'interfere with the proper administration of justice', 'according to law')",
+      "where": "Canadian criminal evidence jurisprudence (not in packet)",
+      "limits": [
+        "CC-715-1",
+        "CC-715-2",
+        "CC-715-3",
+        "CC-715.01-2",
+        "CC-715.01-5",
+        "CC-715.1-1",
+        "CC-715.2-1"
+      ]
+    }
+  ],
+  "escalations": [
+    {
+      "rule": "CC-715.2-1",
+      "question": "Under R. v. Daoust, is C-46 s. 715.2(1) restricted to a witness who actually experiences difficulty communicating evidence (FR 'éprouve de la difficulté'), or does it also cover anticipated/possible difficulty at trial (EN 'may have difficulty')?",
+      "readingA": "R. v. Daoust Step 1 (shared meaning): FR 'éprouve de la difficulté à le faire' is narrower and unambiguous and falls inside EN 'may have difficulty doing so', so the shared meaning requires actual difficulty (supporting the rule's reservation of possible-difficulty-only cases).",
+      "readingB": "R. v. Daoust Step 2 (remedial statutory purpose): Parliament enacted s. 715.2(1) to accommodate victims and witnesses with mental or physical disabilities whose communication difficulty may arise or worsen during live testimony; restricting to already-demonstrated difficulty undercuts the protective accommodation.",
+      "whatTurnsOnIt": "Whether CC-715.2-1 conditions[1] and statement should remain narrowed to actual difficulty with possible-difficulty-only cases reserved as a contestable point, or be broadened to cover possible difficulty."
+    },
+    {
+      "rule": "CC-715-1, CC-715-3, CC-715.01-5",
+      "question": "Does FR 'l’occasion voulue de contre-interroger le témoin' establish the same standard as EN 'full opportunity to cross-examine the witness' in ss. 715(1), 715(3), and 715.01(5)?",
+      "readingA": "Established bilingual legislative equivalence (re-enacted together in 2019 in s. 715.01(5)), meaning a full/due opportunity to cross-examine.",
+      "readingB": "Literal divergence: EN 'full opportunity' denotes complete/unrestricted cross-examination opportunity, whereas FR 'l'occasion voulue' denotes the requisite or proper opportunity for the proceeding.",
+      "whatTurnsOnIt": "Whether CC-715-1 conditions[3] and deeming descriptions in CC-715-3 and CC-715.01-5 should preserve both phrasings."
+    },
+    {
+      "rule": "CC-715-1, CC-715.1-1, CC-715.2-1",
+      "question": "Should an internal 'unless...' proviso inside a single subsection be encoded solely in conditions (overrides: []) per docs/rule-shape.md lines 64-66 and 121-135, or also carry a reflexive self-targeting exception edge?",
+      "readingA": "Internal carve-outs stay in conditions only; override edges express relations between distinct provisions ('another rule').",
+      "readingB": "Self-targeting exception edges surface the statutory 'unless' exception as an explicit edge in the rule graph without altering target resolution.",
+      "whatTurnsOnIt": "Whether the three self-targeting exception edges (and golden combo_7 / combo_8 in AttendanceEvidence.lean) remain as a convention or are removed."
+    }
+  ]
+}

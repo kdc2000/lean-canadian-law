@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-732.1-11-gate-v1",
+  "provision": "Criminal Code 732.1(11)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732.1(11)",
+      "language": "en",
+      "text": "Destruction of samples(11)The Attorney General of a province or the minister of justice of a territory, or a person authorized by the Attorney General or minister, shall cause all samples of bodily substances provided under a probation order to be destroyed within the periods prescribed by regulation unless the samples are reasonably expected to be used as evidence in a proceeding for an offence under section 733.1.",
+      "sha256": "46378ef9b07adacc1618b2544cdb4664b117c7161985eac6afa7039c95b3eef4"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732.1(11)",
+      "language": "fr",
+      "text": "Destruction des échantillons(11)Le procureur général d’une province ou le ministre de la justice d’un territoire, ou la personne autorisée par l’un ou l’autre, fait détruire, dans les délais prévus par règlement, les échantillons de substances corporelles fournis en application d’une ordonnance de probation, sauf s’il est raisonnable de s’attendre à ce qu’ils soient utilisés en preuve lors de poursuites intentées à l’égard de l’infraction prévue à l’article 733.1.",
+      "sha256": "7aa0dce96c83b036c8e1d1f5d5ff78d67b0263cf08bc1b6cbe13f53818dd9ade"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The authorized official or person must cause all bodily samples provided under a probation order to be destroyed by the regulatory deadline, unless they are reasonably expected to be used as evidence in a proceeding for a s. 733.1 offence. For samples provided in compliance with conditions prescribed under paragraph (3)(c.1) or (c.2), SOR/2014-304 ss. 2 and 8 require destruction within one year after the day the sample was provided, subject to the statutory evidence exception.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 732.1(11) (CC-732.1-11). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The samples were provided under a probation order.",
+    "p2 = The samples are not reasonably expected to be used as evidence in a proceeding for a s. 733.1 offence.",
+    "p3 = For paragraph (3)(c.1) or (c.2) samples covered by the regulation, the deadline is one year after the day the sample was provided."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

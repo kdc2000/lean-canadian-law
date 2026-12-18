@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-729.1-3-gate-v1",
+  "provision": "Criminal Code 729.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:729.1(3)",
+      "language": "en",
+      "text": "Notice of intention to produce certificate(3)No certificate shall be admitted in evidence unless the party intending to produce it has, before the trial or hearing, as the case may be, given reasonable notice and a copy of the certificate to the party against whom it is to be produced.",
+      "sha256": "04c35284304da51ca3fb16a35908a583f67f324b9cd4fbf2e3762338cf8c6f1b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:729.1(3)",
+      "language": "fr",
+      "text": "Préavis(3)Le certificat n’est recevable en preuve que si la partie qui entend le produire donne à la partie adverse, avant le procès ou l’audience, selon le cas, un préavis raisonnable de son intention de produire le certificat et une copie de celui-ci.",
+      "sha256": "baec60eb0eb010bbfa10a1b89367b7e8285a8743cf89183ee10817a546b1772f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A certificate may be admitted only if the intending producer gave the adverse party reasonable notice of that intent and a copy before the applicable trial or hearing.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 729.1(3) (CC-729.1-3). Declared findings for applicationGate before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The producing party gave the adverse party reasonable notice before the trial or hearing. The French text identifies it as notice of intent to produce the certificate.",
+    "p2 = The producing party gave the adverse party a copy of the certificate before that trial or hearing."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

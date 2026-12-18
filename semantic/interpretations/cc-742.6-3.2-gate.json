@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-742.6-3.2-gate-v1",
+  "provision": "Criminal Code 742.6(3.2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(3.2)",
+      "language": "en",
+      "text": "Attorney General’s consent(3.2)If the place where the offender is found, arrested or in custody is outside the province in which the breach is alleged to have been committed, no proceedings in respect of that breach shall be instituted in that place without(a)the consent of the Attorney General of the province in which the breach is alleged to have been committed; or(b)the consent of the Attorney General of Canada, if the proceedings that led to the issuance of the conditional sentence order were instituted by or on behalf of the Attorney General of Canada.",
+      "sha256": "00634cf4edbada6a2d556b10f1702d81f412297bd9468f34fa74e82bfb6d0b65"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:742.6(3.2)",
+      "language": "fr",
+      "text": "Consentement du procureur général de la province(3.2)Si le lieu où le délinquant est trouvé, arrêté ou sous garde est situé à l’extérieur de la province où le manquement est présumé avoir été commis, on ne peut procéder devant le tribunal de ce lieu :a)qu’avec le consentement du procureur général de la province où le manquement est présumé avoir été commis;b)qu’avec le consentement du procureur général du Canada, si les procédures à l’origine de l’ordonnance de sursis ont été engagées par celui-ci ou en son nom.",
+      "sha256": "7fae5723032079890e8eea6501abc4d66ee79a0e62501dc1ec28b9674c93680d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If the offender is found, arrested or in custody outside the province of alleged breach, no proceeding for that breach may be instituted at that place without consent of the Attorney General of the province of alleged breach, or consent of the Attorney General of Canada if the underlying proceedings were instituted by or on behalf of that Attorney General. English expressly joins the branches by 'or' and refers to institution there. French states the consent routes without that connective and refers to proceeding before the local court. Reserve outcomes turning on cumulative consent or the procedural step.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 742.6(3.2) (CC-742.6-3.2). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is found, arrested or held in custody outside the province of alleged breach.",
+    "p2 = The proceedings would be instituted in that other place.",
+    "p3 = No consent meeting the applicable provincial or qualified federal route has been obtained."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: If the offender is found, arrested or in custody outside the province of alleged breach, no proceeding for that breach may be instituted at that place without consent of the Attorney General of the province of alleged breach, or consent of the Attorney General of Canada if the underlying proceedings were instituted by or on behalf of that Attorney General. English expressly joins the branches by 'or' and refers to institution there. French states the consent routes without that connective and refers to proceeding before the local court. Reserve outcomes turning on cumulative consent or the procedural step."
+  ],
+  "authorities": []
+}

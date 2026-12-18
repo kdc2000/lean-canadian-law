@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-733.1-1-a-gate-v1",
+  "provision": "Criminal Code 733.1(1)(a)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:733.1(1)",
+      "language": "en",
+      "text": "(1)An offender who is bound by a probation order and who, without reasonable excuse, fails or refuses to comply with that order is guilty of(a)an indictable offence and is liable to imprisonment for a term of not more than four years; or(b)an offence punishable on summary conviction.",
+      "sha256": "ac00e2662cf2b22d57e4b44ea82f248b709a1f3846474308e317d5721161d033"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:733.1(1)",
+      "language": "fr",
+      "text": "(1)Le délinquant qui, sans excuse raisonnable, omet ou refuse de se conformer à l’ordonnance de probation à laquelle il est soumis est coupable :a)soit d’un acte criminel et passible d’un emprisonnement maximal de quatre ans;b)soit d’une infraction punissable sur déclaration de culpabilité par procédure sommaire.",
+      "sha256": "31e3c9fac3e02c4fd4d5fe439e056bf151b7c2bb6229cf1dd50141cfb9481aed"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "On the indictable branch, the offender is guilty of an indictable offence and liable to imprisonment for up to four years.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 733.1(1)(a) (CC-733.1-1-A). Declared findings for penalty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is bound by a probation order.",
+    "p2 = The offender fails or refuses to comply with that order without reasonable excuse.",
+    "p3 = The matter proceeds by indictment."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-269.1-3-gate-v1",
+  "provision": "Criminal Code 269.1(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:269.1(3)",
+      "language": "en",
+      "text": "No defence(3)It is no defence to a charge under this section that the accused was ordered by a superior or a public authority to perform the act or omission that forms the subject-matter of the charge or that the act or omission is alleged to have been justified by exceptional circumstances, including a state of war, a threat of war, internal political instability or any other public emergency.",
+      "sha256": "8ec22bd46eff1b46b65af9eae30ceae3bb081bda0eb08a621bc097613aa0130c"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:269.1(3)",
+      "language": "fr",
+      "text": "Inadmissibilité de certains moyens de défense(3)Ne constituent pas un moyen de défense contre une accusation fondée sur le présent article ni le fait que l’accusé a obéi aux ordres d’un supérieur ou d’une autorité publique en commettant les actes qui lui sont reprochés ni le fait que ces actes auraient été justifiés par des circonstances exceptionnelles, notamment un état de guerre, une menace de guerre, l’instabilité politique intérieure ou toute autre situation d’urgence.",
+      "sha256": "48a250b9efb99bcb1302f081132fa996acb8e7fb51efd41227213c86947f3016"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "It is no defence to a charge under s. 269.1 that the accused was ordered by a superior or a public authority to perform the act or omission that forms the subject-matter of the charge, or that the act or omission is alleged to have been justified by exceptional circumstances, including a state of war, a threat of war, internal political instability or any other public emergency.",
+    "formal_gate": "tortureCharge&(superiorOrder|exceptionalCircumstances)",
+    "scope": "Criminal Code 269.1(3) (CC-269.1-3). Declared findings for prohibition before overrides. Test: tortureCharge&(superiorOrder|exceptionalCircumstances)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

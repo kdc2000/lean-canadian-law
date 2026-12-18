@@ -1,0 +1,33 @@
+{
+  "interpretation_bundle_id": "interp-cc-790-1-gate-v1",
+  "provision": "Criminal Code 790(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:790(1)",
+      "language": "en",
+      "text": "(1)Nothing in this Act or any other law shall be deemed to require a justice before whom proceedings are commenced or who issues process before or after the trial to be the justice or one of the justices before whom the trial is held.",
+      "sha256": "3db54396e49240fd044cd6327eb5cf561250c46fe62c21f4140e297b974783dd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:790(1)",
+      "language": "fr",
+      "text": "(1)Les dispositions de la présente loi ou de toute autre loi n’ont pas pour effet d’exiger qu’un juge de paix devant qui des procédures sont commencées, ou qui émet des actes de procédure avant ou après le procès, soit le juge de paix ou un des juges de paix devant qui le procès a lieu.",
+      "sha256": "496dcca61cc477777b1790a60bc1af8105ec8955809a9e7ea3332709d6943c5c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Starting the proceedings before a justice, or that justice issuing process before or after the trial, does not by itself require that justice to be the justice, or one of the justices, before whom the trial is held.",
+    "formal_gate": "p1",
+    "scope": "Criminal Code 790(1) (CC-790-1). Declared findings for saving before overrides. Test: p1."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The justice is the justice before whom proceedings commence or who issues process before or after the trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

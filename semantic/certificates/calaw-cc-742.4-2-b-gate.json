@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-742.4-2-b-gate",
+  "declaration": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate",
+  "module": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "ef6adeff39e81b6da7a8ffc57843cad62ff2d14fb42c319563bf739e8cf30b70",
+    "interpretation_sha256": "fce6ba1cee9374fa62ac80dc206d77c91b226cf7f444128587597d440f469fd5",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "daa7e6a2aa97b36877b32d3b17f641ca29bf11356b8e930576a84713efe9d1f5"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-742.4-2-b-gate",
+    "declaration": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate",
+    "theorem": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "0c19ae9d87e847004f756dcb972cc2390fe9d873a193f4584d6fbf37266acb44",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings), (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x) ↔ (CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-742.4-2-b-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning",
+    "declaration": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:742.4(2)",
+        "revision": "855cdfc",
+        "sha256": "638afc87fa77804e58e2eb8c8d7eb81130538051b367001d7419628bbbb92392",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:742.4(2)",
+        "revision": "855cdfc",
+        "sha256": "2745d99b7f367e5e6bc993d6ca6892dc765252caa8a1d6375ecfa8cb256ebf1c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-742.4-2-b-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.Findings",
+      "proposition": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.reference x",
+      "target": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcConditionalSentenceModificationTransferMeaning.CC_742_4_2_b.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 742.4(2)(b) (CC-742.4-2-b). Declared findings for power before overrides. Test: p1."
+  },
+  "envelope_id": "a645087534442c714926d7ed5c64193224650088e6c1f8d8cd72906a2b4f4d04"
+}

@@ -1,0 +1,151 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-725-2a-gate",
+  "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate",
+  "module": "CaLaw.Semantics.SentencingHearingsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "0fc5782c2eae705ff5790cabbca9272243a3319c8bc8479b239f2a50cfa09f1e",
+    "interpretation_sha256": "bb7bfd1e38b2dce526e7e2279090c5b598687850524f3f51d8cf0be7a45d37c8",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "b0694e31f72742891adc6b02a5f24299a8b3cefe73266617c9e8443cd3550b81"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-725-2a-gate",
+    "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate",
+    "theorem": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "591e2c081cfc6e8b5031711da0fc98317668fdec0d7a2c123ecb606663ba5e00",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings), (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x) ↔ (CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-725-2a-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.SentencingHearingsMeaning",
+    "declaration": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:725(2)",
+        "revision": "855cdfc",
+        "sha256": "d48f6cee955bf31ed617211cba0a10adb123883c3f5575f49d9e6cb731ae19dd",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:725(2)",
+        "revision": "855cdfc",
+        "sha256": "fe7a63c4df6aaa4f76df5172e2dada9bb3b4e9dc81aec0f5e56980c7b794ce47",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-725-2a-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.Findings",
+      "proposition": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.reference x",
+      "target": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "p1": "x.p1 = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.SentencingHearingsMeaning.CC_725_2A.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 725(2)(a) (CC-725-2A). Declared findings for duty before overrides. Test: p1."
+  },
+  "envelope_id": "31caf620e8fb72714605d2f961f397efcc8a11c3d9c9f13013dc83c2797b5f7c"
+}

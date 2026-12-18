@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-239-3-gate-v1",
+  "provision": "Criminal Code 239(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:239(3)",
+      "language": "en",
+      "text": "Sequence of convictions only(3)For the purposes of subsection (2), the only question to be considered is the sequence of convictions and no consideration shall be given to the sequence of commission of offences or whether any offence occurred before or after any conviction.",
+      "sha256": "f742c5a52937fe17eeac8d7cabee7d78df1d28c7b766cd64bb53cd10d4371677"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:239(3)",
+      "language": "fr",
+      "text": "Précision relative aux condamnations antérieures(3)Pour l’application du paragraphe (2), il est tenu compte de l’ordre des déclarations de culpabilité et non de l’ordre de perpétration des infractions, ni du fait qu’une infraction a été commise avant ou après une déclaration de culpabilité.",
+      "sha256": "d0608b1ad761fc96b048eec63bde2c8cdf24944bf5861811766ed0bb7b07e33d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For s. 239(2), the only question is the sequence of convictions; no consideration is given to the sequence in which the offences were committed, or to whether any offence occurred before or after any conviction.",
+    "formal_gate": "repeatAttemptInquiry&convictionSequenceMet",
+    "scope": "Criminal Code 239(3) (CC-239-3). Declared findings for definition before overrides. Test: repeatAttemptInquiry&convictionSequenceMet."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

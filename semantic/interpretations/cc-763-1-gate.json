@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-763-1-gate-v1",
+  "provision": "Criminal Code 763(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:763(1)",
+      "language": "en",
+      "text": "(1)If a person is bound by an undertaking, release order or recognizance to appear before a court, provincial court judge or justice for any purpose and the session or sittings of that court or the proceedings are adjourned or an order is made changing the place of trial, that person and their sureties continue to be bound by the undertaking, release order or recognizance as if it had been entered into or issued with respect to the resumed proceedings or the trial at the time and place at which the proceedings are ordered to be resumed or the trial is ordered to be held.",
+      "sha256": "0776e30e3e06c9e3b954a0c2bc6579a15dfcd320d8e12b38c0b7be41168deed6"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:763(1)",
+      "language": "fr",
+      "text": "(1)Lorsqu’une personne est tenue, aux termes d’une promesse, d’une ordonnance de mise en liberté ou d’un engagement de comparaître devant un tribunal, un juge de paix ou un juge de la cour provinciale à une fin quelconque et que la session de ce tribunal ou les procédures sont ajournées, ou qu’une ordonnance est rendue pour changer le lieu du procès, cette personne et ses cautions continuent d’être liées par la promesse, l’ordonnance de mise en liberté ou l’engagement comme si ceux-ci avaient été remis, rendus ou contractés à l’égard des procédures reprises ou du procès aux date, heure et lieu où la reprise des procédures ou la tenue du procès est ordonnée.",
+      "sha256": "ca52697ed10179d45598d9a182fa93190d1278ab8011ec9b5f951afcb06ed50d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Continue to be bound by the undertaking, release order or recognizance as if it had been entered into or issued for the resumed proceedings or the trial at the date, time and place ordered for the resumption or trial.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 763(1) (CC-763-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person is bound by one of those instruments to appear for any purpose before a court, provincial court judge or justice.",
+    "p2 = The court's session or sittings, or the proceedings, are adjourned, or an order changes the place of trial."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

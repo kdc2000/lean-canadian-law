@@ -16,6 +16,7 @@ def rule_CC_715_21 : Rule :=
     actor := "a person appearing at, participating in or presiding at a proceeding",
     statement := "The person must appear, participate or preside in person unless the Criminal Code provides otherwise.",
     conditions := ["The person appears at, participates in or presides at a proceeding.", "No other provision of the Criminal Code makes a different arrangement applicable."],
+    remoteAccusedCond := some .inPersonDefault,
     overrides := [{ kind := .subjectTo, target := "this Act", targetEncoded := false, words := "Except as otherwise provided in this Act", note := "The default yields where the Criminal Code provides otherwise. the full set of such provisions is outside this slice." }],
     quote := "a person who appears at, participates in or presides at a proceeding shall do so in person",
     defLinks := ["CC-2-PERSON"] }
@@ -40,6 +41,7 @@ def rule_CC_715_221 : Rule :=
     actor := "the court",
     statement := "When the court denies a request under Part XXII.01 for a person's appearance or participation by audioconference or videoconference, it must state the reasons for denial in the record.",
     conditions := ["The court denies a request about a person's appearance or participation by audioconference or videoconference under Part XXII.01."],
+    remoteAccusedCond := some .reasonsOnDenial,
     overrides := [],
     quote := "it shall include in the record a statement of the reasons for the denial",
     defLinks := ["CC-2-PERSON"] }
@@ -52,6 +54,7 @@ def rule_CC_715_222 : Rule :=
     actor := "the court",
     statement := "After allowing or requiring a person's appearance or participation by audio or video under Part XXII.01, the court may at any time stop the use of those means and take any measure it considers appropriate in the circumstances to have that person appear or participate.",
     conditions := ["The court allows or requires a person's appearance or participation by audioconference or videoconference under Part XXII.01."],
+    remoteAccusedCond := some .discontinueRemote,
     overrides := [],
     quote := "it may, at any time, cease the use of those technological means and take any measure that it considers appropriate",
     defLinks := ["CC-2-PERSON"] }
@@ -64,6 +67,7 @@ def rule_CC_715_23 : Rule :=
     actor := "the court",
     statement := "Before allowing or requiring an accused or offender to appear by audioconference or videoconference under any of ss. 715.231–715.241, the court must consider appearance by the proposed means appropriate in all the circumstances. The statutory considerations include the five listed factors and do not exhaust the circumstances to be considered. The definition of offender in s. 2 is a source dependency outside this slice, without its own linked rule record.",
     conditions := ["The court is deciding under one of ss. 715.231–715.241 whether to allow or require an accused or offender to appear by audioconference or videoconference.", "The court considers the proposed means appropriate, having regard to all the circumstances.", "Consider the accused's or offender's location and personal circumstances.", "Consider the costs that would arise if the accused or offender appeared in person.", "Consider the suitability of the location from which the accused or offender would appear.", "Consider the accused's or offender's right to a fair and public hearing.", "Consider the nature and seriousness of the offence."],
+    remoteAccusedCond := some .appropriateness,
     overrides := [],
     quote := "the court must be of the opinion that the appearance by those means would be appropriate having regard to all the circumstances, including",
     defLinks := [] }
@@ -76,6 +80,7 @@ def rule_CC_715_231 : Rule :=
     actor := "the court",
     statement := "The court may allow the accused to appear by videoconference at the preliminary inquiry with the consent of the prosecutor and the accused. The appropriateness gate in s. 715.23 applies. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
     conditions := ["The proceeding is the accused's preliminary inquiry.", "The accused consents to appearing by videoconference.", "The prosecutor consents to the accused appearing by videoconference."],
+    remoteAccusedCond := some .preliminaryVideo,
     overrides := [],
     quote := "allow an accused to appear by videoconference at the preliminary inquiry",
     defLinks := ["CC-2-PROSECUTOR"] }
@@ -88,6 +93,7 @@ def rule_CC_715_232_a : Rule :=
     actor := "the court",
     statement := "At a trial for a summary conviction offence the court may allow an accused who is not in custody to appear by videoconference with the consent of the accused and prosecutor. The appropriateness gate in s. 715.23 applies. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
     conditions := ["The trial is for a summary conviction offence.", "The accused is not in custody.", "The accused consents to appearing by videoconference.", "The prosecutor consents to the accused appearing by videoconference."],
+    remoteAccusedCond := some .summaryVideoOutsideCustody,
     overrides := [],
     quote := "if the accused is not in custody, with the consent of the accused and the prosecutor",
     defLinks := ["CC-2-PROSECUTOR"] }
@@ -100,6 +106,7 @@ def rule_CC_715_232_b : Rule :=
     actor := "the court",
     statement := "At a trial for a summary conviction offence the court may allow an accused in custody to appear by videoconference with the accused's consent. The appropriateness gate in s. 715.23 applies. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
     conditions := ["The trial is for a summary conviction offence.", "The accused is in custody.", "The accused consents to appearing by videoconference."],
+    remoteAccusedCond := some .summaryVideoInCustody,
     overrides := [],
     quote := "if the accused is in custody, with the consent of the accused",
     defLinks := [] }
@@ -112,6 +119,7 @@ def rule_CC_715_233_POWER : Rule :=
     actor := "the court",
     statement := "The court may allow the accused to appear by videoconference at a trial for an indictable offence with the consent of the prosecutor and the accused, subject to s. 715.23 and to the prohibition on video appearance while evidence is presented to the jury. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. If the accused lacks access to legal advice during the proceedings, s. 715.242 separately requires the court to be satisfied, before allowing remote appearance, that the accused will be able to understand the proceedings and that any decisions they make during the proceedings will be voluntary.",
     conditions := ["The trial is for an indictable offence.", "The accused consents to appearing by videoconference.", "The prosecutor consents to the accused appearing by videoconference.", "If it is a jury trial, evidence is not then being presented to the jury."],
+    remoteAccusedCond := some .indictableVideo,
     overrides := [],
     quote := "allow an accused to appear by videoconference at a trial for an indictable offence",
     defLinks := ["CC-2-PROSECUTOR"] }
@@ -124,6 +132,7 @@ def rule_CC_715_233_JURY : Rule :=
     actor := "the accused in a jury trial",
     statement := "Under s. 715.233 the accused must not appear by videoconference while evidence is being presented to the jury, even if the accused and prosecutor have consented. Separately, s. 715.241 authorizes the court to allow or require video for an accused in custody with access to legal advice, except during any part in which a witness's evidence is taken. How that separate provision applies to jury evidence presented without taking evidence from a witness is outside this encoding.",
     conditions := ["Evidence is being presented to the jury in a jury trial."],
+    remoteAccusedCond := some .juryEvidenceVideoBar,
     overrides := [{ kind := .exception, target := "715.233", targetEncoded := true, words := "However, an accused must not appear by videoconference", note := "Limits the consent-based video permission in the first sentence. The separate statutory override in s. 715.241 is outside this slice." }],
     quote := "an accused must not appear by videoconference during a jury trial when evidence is being presented to the jury",
     defLinks := [] }
@@ -154,5 +163,58 @@ theorem golden_summary_video_consent :
    !(List.contains rule_CC_715_232_b.conditions "The prosecutor consents to the accused appearing by videoconference.") &&
    List.contains rule_CC_715_232_a.conditions "The accused consents to appearing by videoconference." &&
    List.contains rule_CC_715_232_b.conditions "The accused consents to appearing by videoconference.") = true := by decide
+
+private def applies (r : Rule) (c : RemoteAccusedCase) : Bool :=
+  (r.remoteAccusedCond.map (RemoteAccusedCond.eval c)).getD false
+
+example : applies rule_CC_715_21 { appearsParticipatesOrPresides := true } = true := by decide
+example : applies rule_CC_715_21
+    { appearsParticipatesOrPresides := true, codeProvidesDifferentArrangement := true } = false := by decide
+example : rule_CC_715_22.remoteAccusedCond = none := by decide
+example : applies rule_CC_715_221 { partXXIIOneDecision := some .deniedRemoteRequest } = true := by decide
+example : applies rule_CC_715_221 { partXXIIOneDecision := some .allowedRemoteAppearanceOrParticipation } = false := by decide
+example : applies rule_CC_715_222 { partXXIIOneDecision := some .allowedRemoteAppearanceOrParticipation } = true := by decide
+example : applies rule_CC_715_222 { partXXIIOneDecision := some .requiredRemoteAppearanceOrParticipation } = true := by decide
+example : applies rule_CC_715_222 { partXXIIOneDecision := some .deniedRemoteRequest } = false := by decide
+
+private def assessed : RemoteAccusedCase :=
+  { decidingAccusedOrOffenderRemoteAppearanceUnder715231To241 := true
+    courtConsidersMethodAppropriateInAllCircumstances := true
+    consideredFactors := [.locationAndPersonalCircumstances, .inPersonCosts, .suitabilityOfLocation,
+      .fairAndPublicHearing, .natureAndSeriousnessOfOffence] }
+
+example : applies rule_CC_715_23 assessed = true := by decide
+example : applies rule_CC_715_23 { assessed with consideredFactors := [] } = false := by decide
+example : applies rule_CC_715_23 { assessed with courtConsidersMethodAppropriateInAllCircumstances := false } = false := by decide
+
+private def consent : RemoteAccusedCase :=
+  { stage := some .preliminaryInquiry, accusedConsentsToVideo := true, prosecutorConsentsToVideo := true }
+
+example : applies rule_CC_715_231 consent = true := by decide
+example : applies rule_CC_715_231 { consent with prosecutorConsentsToVideo := false } = false := by decide
+
+private def summaryTrial : RemoteAccusedCase :=
+  { consent with
+    stage := some .summaryConvictionTrial
+    accusedInCustody := some false }
+
+example : applies rule_CC_715_232_a summaryTrial = true := by decide
+example : applies rule_CC_715_232_a { summaryTrial with accusedInCustody := none } = false := by decide
+example : applies rule_CC_715_232_a { summaryTrial with prosecutorConsentsToVideo := false } = false := by decide
+example : applies rule_CC_715_232_b summaryTrial = false := by decide
+example : applies rule_CC_715_232_b
+    { summaryTrial with
+      accusedInCustody := some true
+      prosecutorConsentsToVideo := false } = true := by decide
+example : applies rule_CC_715_232_b
+    { summaryTrial with
+      accusedInCustody := some true
+      accusedConsentsToVideo := false } = false := by decide
+
+example : applies rule_CC_715_233_POWER { consent with stage := some .indictableJudgeTrial } = true := by decide
+example : applies rule_CC_715_233_POWER { consent with stage := some .indictableJuryNotReceivingEvidence } = true := by decide
+example : applies rule_CC_715_233_POWER { consent with stage := some .indictableJuryReceivingEvidence } = false := by decide
+example : applies rule_CC_715_233_JURY { consent with stage := some .indictableJuryReceivingEvidence } = true := by decide
+example : applies rule_CC_715_233_JURY { consent with stage := some .indictableJuryNotReceivingEvidence } = false := by decide
 
 end CaLaw.Rules.CcRemoteAttendanceA

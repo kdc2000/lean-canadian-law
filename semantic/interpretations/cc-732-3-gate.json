@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-732-3-gate-v1",
+  "provision": "Criminal Code 732(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732(3)",
+      "language": "en",
+      "text": "Court may vary intermittent sentence if subsequent offence(3)Where a court imposes a sentence of imprisonment on a person who is subject to an intermittent sentence in respect of another offence, the unexpired portion of the intermittent sentence shall be served on consecutive days unless the court otherwise orders.",
+      "sha256": "f6b6ca06fee60017d034aea64a7dbd694c713aea9e3e013cd4d4b81dbb15a4dd"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732(3)",
+      "language": "fr",
+      "text": "Modification de la peine discontinue(3)Lorsque le tribunal inflige une peine d’emprisonnement au délinquant purgeant déjà une peine discontinue pour une autre infraction, la partie non purgée de cette peine est, sous réserve d’une ordonnance du tribunal au contraire, purgée de façon continue.",
+      "sha256": "c04358f1d906bce18184483d45e0b7621b8d1ed1c23544082d4744ba2ddad40f"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The unexpired portion of the intermittent sentence is to be served on consecutive days unless the court directs otherwise. The English speaks of being subject to the intermittent sentence, while the French speaks of already serving it. Applicability before service begins is a bilingual gap.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 732(3) (CC-732-3). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court imposes a sentence of imprisonment, and the person is subject to an intermittent sentence for another offence. The French requires that the person be already serving it; the pre-service case is withheld.",
+    "p2 = The court does not order otherwise."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The unexpired portion of the intermittent sentence is to be served on consecutive days unless the court directs otherwise. The English speaks of being subject to the intermittent sentence, while the French speaks of already serving it. Applicability before service begins is a bilingual gap."
+  ],
+  "authorities": []
+}

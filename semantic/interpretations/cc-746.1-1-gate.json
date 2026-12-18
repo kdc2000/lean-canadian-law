@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-746.1-1-gate-v1",
+  "provision": "Criminal Code 746.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:746.1(1)",
+      "language": "en",
+      "text": "(1)Unless Parliament otherwise provides by an enactment making express reference to this section, a person who has been sentenced to imprisonment for life without eligibility for parole for a specified number of years pursuant to this Act shall not be considered for parole or released pursuant to a grant of parole under the Corrections and Conditional Release Act or any other Act of Parliament until the expiration or termination of the specified number of years of imprisonment.",
+      "sha256": "cbdf503c8c476841b7b6f552ccc3f56eff6fa56e8a7b4012072d7556ad7f78fb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:746.1(1)",
+      "language": "fr",
+      "text": "(1)Sauf dérogation expresse au présent article prévue par une autre loi fédérale, il est interdit de libérer les condamnés à l’emprisonnement à perpétuité conformément aux modalités d’une libération conditionnelle ou d’examiner leur dossier en vue de leur accorder une telle libération sous le régime d’une loi fédérale, notamment de la Loi sur le système correctionnel et la mise en liberté sous condition, avant que ne soit expiré ou terminé le délai préalable à toute libération conditionnelle qui s’applique dans son cas conformément à la présente loi.",
+      "sha256": "ce23c6fd27e597edf30e83fed65085c0002a2d4a90d0d3b4f0147c7b6efe8101"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person sentenced under the Criminal Code to life imprisonment with a specified period of parole ineligibility may neither be considered for parole nor released on a grant of parole under the Corrections and Conditional Release Act or any other federal Act before the specified imprisonment period expires or terminates, unless an Act of Parliament expressly referring to section 746.1 provides otherwise. The express routes in the Corrections and Conditional Release Act have their own conditions, including the exceptional section 121 route.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 746.1(1) (CC-746.1-1). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person was sentenced under the Criminal Code to life imprisonment with a specified period of parole ineligibility.",
+    "p2 = The specified period of imprisonment has not expired or terminated."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

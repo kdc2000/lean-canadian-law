@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-743.1-3.1-gate-v1",
+  "provision": "Criminal Code 743.1(3.1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(3.1)",
+      "language": "en",
+      "text": "Long-term supervision(3.1)Despite subsection (3), an offender who is subject to long-term supervision under Part XXIV and is sentenced for another offence during the period of the supervision shall be sentenced to imprisonment in a penitentiary.",
+      "sha256": "75d75ecc0be02c25c522c6ef0d661d93b2d1a4fad651e0db1ef493cfa1790cc2"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:743.1(3.1)",
+      "language": "fr",
+      "text": "Surveillance de longue durée(3.1)Malgré le paragraphe (3), lorsque le délinquant soumis à une ordonnance de surveillance de longue durée aux termes de la partie XXIV est condamné pour une autre infraction pendant la période de surveillance, il doit être condamné à l’emprisonnement dans un pénitencier.",
+      "sha256": "63b0ac784cd1872bc189e464f731de68b3287acc3a6fd21c488c75a07818fd3a"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Despite subsection (3), an offender subject to long-term supervision under Part XXIV who is sentenced for another offence during that supervision must be sentenced to imprisonment in a penitentiary.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 743.1(3.1) (CC-743.1-3.1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The offender is subject to long-term supervision under Part XXIV.",
+    "p2 = The offender is sentenced for another offence during the supervision period."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

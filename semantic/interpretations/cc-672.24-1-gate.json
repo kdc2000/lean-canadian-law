@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.24-1-gate-v1",
+  "provision": "Criminal Code 672.24(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.24(1)",
+      "language": "en",
+      "text": "(1)Where the court has reasonable grounds to believe that an accused is unfit to stand trial and the accused is not represented by counsel, the court shall order that the accused be represented by counsel.",
+      "sha256": "f1e8e4a5eb08a85d006feb5b91602eec696e831a857d647cb61f37698a4308c5"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.24(1)",
+      "language": "fr",
+      "text": "(1)Le tribunal, s’il a des motifs raisonnables de croire qu’un accusé est inapte à subir son procès, est tenu, si l’accusé n’est pas représenté par avocat, de lui en désigner un.",
+      "sha256": "0a5bf2aa682eee6273a2cca4d9a0966ed3172fb0cbfe787e462b352d57722272"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court shall order that an unrepresented accused be represented by counsel.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.24(1) (CC-672.24-1). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court has reasonable grounds to believe the accused is unfit to stand trial.",
+    "p2 = The accused is not represented by counsel."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

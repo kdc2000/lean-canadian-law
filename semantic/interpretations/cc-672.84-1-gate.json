@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.84-1-gate-v1",
+  "provision": "Criminal Code 672.84(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.84(1)",
+      "language": "en",
+      "text": "(1)If a Review Board holds a hearing under section 672.81 or 672.82 in respect of a high-risk accused, it shall, on the basis of any relevant information, including disposition information as defined in subsection 672.51(1) and an assessment report made under an assessment ordered under paragraph 672.121(c), if it is satisfied that there is not a substantial likelihood that the accused — whether found to be a high-risk accused under paragraph 672.64(1)(a) or (b) — will use violence that could endanger the life or safety of another person, refer the finding for review to the superior court of criminal jurisdiction.",
+      "sha256": "5e9cc7251078a2aee7546a7935010e715128492f627d0cbaaa856a785969785a"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.84(1)",
+      "language": "fr",
+      "text": "(1)Dans le cas où la commission d’examen tient une audience en vertu des articles 672.81 ou 672.82 à l’égard d’un accusé à haut risque, elle est tenue, à la lumière de tout renseignement utile, notamment les renseignements décisionnels au sens du paragraphe 672.51(1) et tout rapport d’évaluation fait à la suite d’une ordonnance d’évaluation rendue en vertu de l’alinéa 672.121c), si elle est convaincue qu’il n’y a pas de probabilité marquée que l’accusé — qu’il ait fait l’objet d’une déclaration aux termes de l’alinéa 672.64(1)a) ou de l’alinéa 672.64(1)b) — usera de violence de façon qu’il pourrait mettre en danger la vie ou la sécurité d’une autre personne, de renvoyer l’affaire à la cour supérieure de juridiction criminelle pour révision de la déclaration.",
+      "sha256": "b47f3ad997467c5278ad155a2868a0f8819d46b5e9bdc3c582f69e89c7a161d5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Refer the high-risk finding for review to the superior court of criminal jurisdiction if the Board is satisfied, on the basis of relevant information including disposition information under subsection 672.51(1) and a report from an assessment ordered under paragraph 672.121(c), that there is no substantial likelihood the accused will use violence that could endanger another person’s life or safety. The referral rule covers findings under either paragraph 672.64(1)(a) or (b).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 672.84(1) (CC-672.84-1). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Review Board holds a hearing under section 672.81 or 672.82.",
+    "p2 = The accused is a high-risk accused.",
+    "p3 = The Board is satisfied, on the basis of relevant information including disposition information under subsection 672.51(1) and a report from an assessment ordered under paragraph 672.121(c), that there is no substantial likelihood the accused will use violence that could endanger another person’s life or safety."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

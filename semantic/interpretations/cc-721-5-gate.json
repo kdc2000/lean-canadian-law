@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-721-5-gate-v1",
+  "provision": "Criminal Code 721(5)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:721(5)",
+      "language": "en",
+      "text": "Copy of report(5)The clerk of the court shall provide a copy of the report, as soon as practicable after filing, to the offender or counsel for the offender, as directed by the court, and to the prosecutor.",
+      "sha256": "04fdc58c1bb8d20742359b3ca78cb36caefe5d5807b5f0092d65e9e0e911018f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:721(5)",
+      "language": "fr",
+      "text": "Copie du rapport(5)Dans les meilleurs délais possible suivant le dépôt auprès du tribunal du rapport, le greffier en fait parvenir une copie au poursuivant et, sous réserve des instructions du tribunal, au délinquant ou à son avocat.",
+      "sha256": "aa3925f7b7f6b4d8f37bafe834a2f4aaab9369d7036199b6a4248baf5d7c7839"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "As soon as practicable after filing, the clerk must give a copy to the prosecutor and must give a copy to the offender or the offender's counsel, with the court directing the choice between those two recipients. The s. 2 prosecutor and offender definitions are outside this slice.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 721(5) (CC-721-5). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The report has been filed and both deliveries occur as soon as practicable after filing.",
+    "p2 = Follow the court’s direction as between the offender and their counsel; delivery to the prosecutor does not depend on that direction."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

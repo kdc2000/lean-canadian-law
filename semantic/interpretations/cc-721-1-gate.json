@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-721-1-gate-v1",
+  "provision": "Criminal Code 721(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:721(1)",
+      "language": "en",
+      "text": "(1)Subject to regulations made under subsection (2), where an accused, other than an organization, pleads guilty to or is found guilty of an offence, a probation officer shall, if required to do so by a court, prepare and file with the court a report in writing relating to the accused for the purpose of assisting the court in imposing a sentence or in determining whether the accused should be discharged under section 730.",
+      "sha256": "61e6819b8a19c670536630a57d59dc5943ed34a86eda49eb686c86e642dbc2f8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:721(1)",
+      "language": "fr",
+      "text": "(1)Sous réserve des règlements d’application du paragraphe (2), lorsque l’accusé, autre qu’une organisation, plaide coupable ou est reconnu coupable d’une infraction, l’agent de probation est tenu, s’il est requis de le faire par le tribunal, de préparer et de déposer devant celui-ci un rapport écrit concernant l’accusé afin d’aider le tribunal à infliger une peine ou à décider si l’accusé devrait être absous en application de l’article 730.",
+      "sha256": "0bf2fe3e3e13274a4da3a0e56d1fd18979eb000c228cd25d91bb0c65a41b6533"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The probation officer must prepare and file a written report relating to the accused with the court to assist with sentencing or a discharge decision under section 730, subject to regulations under subsection (2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 721(1) (CC-721-1). Declared findings for duty before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The accused is not an organization and has pleaded guilty or been found guilty of an offence.",
+    "p2 = The court requires the report.",
+    "p3 = Any applicable regulations under subsection 721(2) govern."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

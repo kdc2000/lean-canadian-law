@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-304-2-gate-v1",
+  "provision": "Criminal Code 304(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:304(2)",
+      "language": "en",
+      "text": "Sale by servant(2)Where a servant, in the course of his employment, sells a book, magazine, pamphlet or other thing, other than a newspaper, the employer shall be deemed not to publish any defamatory matter contained therein unless it is proved that the employer authorized the sale knowing that(a)defamatory matter was contained therein; or(b)defamatory matter was habitually contained therein, in the case of a periodical.",
+      "sha256": "7b63248dee7bf22f5ad523f99404d3a59828528daf1cdacc142351387ba3a3c8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:304(2)",
+      "language": "fr",
+      "text": "Vente par un employé(2)Lorsqu’un employé, dans le cours de son occupation, vend un livre, un magazine, une brochure ou autre chose, à l’exclusion d’un journal, l’employeur est réputé ne pas publier une matière diffamatoire qui y est contenue, à moins qu’il ne soit prouvé que l’employeur a autorisé la vente sachant :a)qu’une matière diffamatoire y était contenue;b)qu’une matière diffamatoire y était habituellement contenue, dans le cas d’un périodique.",
+      "sha256": "cab81dc48c48edbe23c7da34447e0435d9adccda8d44794d90c78db383072aa5"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Where a servant, in the course of their employment, sells a book, magazine, pamphlet or other thing, other than a newspaper, the employer is deemed not to publish any defamatory matter contained in it unless it is proved that the employer authorized the sale knowing that (a) defamatory matter was contained in it, or (b) in the case of a periodical, defamatory matter was habitually contained in it. Gap: servant (no statutory definition). Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "servantInCourseOfEmploymentSellsNonNewspaperItem&!provedEmployerAuthorizedSaleKnowingDefamatoryMatterContained&!(itemIsPeriodical&provedEmployerAuthorizedSaleKnowingHabituallyContained)",
+    "scope": "Criminal Code 304(2) (CC-304-2). Typed condition before overrides. Test: servantInCourseOfEmploymentSellsNonNewspaperItem&!provedEmployerAuthorizedSaleKnowingDefamatoryMatterContained&!(itemIsPeriodical&provedEmployerAuthorizedSaleKnowingHabituallyContained)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

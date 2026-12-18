@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-231-4-gate-v1",
+  "provision": "Criminal Code 231(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:231(4)",
+      "language": "en",
+      "text": "Murder of peace officer, etc.(4)Irrespective of whether a murder is planned and deliberate on the part of any person, murder is first degree murder when the victim is(a)a police officer, police constable, constable, sheriff, deputy sheriff, sheriff’s officer or other person employed for the preservation and maintenance of the public peace, acting in the course of his duties;(b)a warden, deputy warden, instructor, keeper, jailer, guard or other officer or a permanent employee of a prison, acting in the course of his duties; or(c)a person working in a prison with the permission of the prison authorities and acting in the course of his work therein.",
+      "sha256": "b27bb9594e3d9f78c8308e0e5f45c682a3b185360ec0cf8d1ffbc50200850fbe"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:231(4)",
+      "language": "fr",
+      "text": "Meurtre d’un officier de police, etc.(4)Est assimilé au meurtre au premier degré le meurtre, dans l’exercice de ses fonctions :a)d’un officier ou d’un agent de police, d’un shérif, d’un shérif adjoint, d’un officier de shérif ou d’une autre personne employée à la préservation et au maintien de la paix publique;b)d’un directeur, d’un sous-directeur, d’un instructeur, d’un gardien, d’un geôlier, d’un garde ou d’un autre fonctionnaire ou employé permanent d’une prison;c)d’une personne travaillant dans une prison avec la permission des autorités de la prison.",
+      "sha256": "0bc2dbc0c29d94b60305dfc5e0f54028dfceb0e97dfc0cc4b694367fb0808b5d"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Whether or not the murder is planned and deliberate, murder is first degree murder when the victim is (a) a police officer, police constable, constable, sheriff, deputy sheriff, sheriff's officer or other person employed for the preservation and maintenance of the public peace, acting in the course of duties; (b) a warden, deputy warden, instructor, keeper, jailer, guard or other officer or permanent employee of a prison, acting in the course of duties; or (c) a person working in a prison with the permission of the prison authorities and acting in the course of that work. External gap: prison (s. 2). Case-law gap: whether the accused must know the victim's status. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "isMurder&((victimIsPeaceOrPublicPeaceOfficer|victimIsPrisonOfficerOrPermanentEmployee)&victimActingInCourseOfDuties|victimWorkingInPrisonWithAuthorityPermission&victimActingInCourseOfPrisonWork)",
+    "scope": "Criminal Code 231(4) (CC-231-4). Typed condition before overrides. Test: isMurder&((victimIsPeaceOrPublicPeaceOfficer|victimIsPrisonOfficerOrPermanentEmployee)&victimActingInCourseOfDuties|victimWorkingInPrisonWithAuthorityPermission&victimActingInCourseOfPrisonWork)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

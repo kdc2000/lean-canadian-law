@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-265-2-gate-v1",
+  "provision": "Criminal Code 265(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:265(2)",
+      "language": "en",
+      "text": "Application(2)This section applies to all forms of assault, including sexual assault, sexual assault with a weapon, threats to a third party or causing bodily harm and aggravated sexual assault.",
+      "sha256": "f949f12234f809e976ab492c3d0a3df7d43cd0f1257dae9dd633dadb511c5576"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:265(2)",
+      "language": "fr",
+      "text": "Application(2)Le présent article s’applique à toutes les espèces de voies de fait, y compris les agressions sexuelles, les agressions sexuelles armées, menaces à une tierce personne ou infliction de lésions corporelles et les agressions sexuelles graves.",
+      "sha256": "03ab772920145e731f6362e833684337d375dffa1f78184f079145c1ef691bf6"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Section 265 applies to all forms of assault, including sexual assault, sexual assault with a weapon, threats to a third party or causing bodily harm, and aggravated sexual assault. Carried as a definition of the reach of s. 265, per the scope-provision convention in docs/rule-shape.md; the sexual assault offences themselves are in the cc-sexual-offences sub-block, not here.",
+    "formal_gate": "(ordinaryAssault|sexualAssault|aggravatedAssault)",
+    "scope": "Criminal Code 265(2) (CC-265-2). Declared findings for definition before overrides. Test: (ordinaryAssault|sexualAssault|aggravatedAssault)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

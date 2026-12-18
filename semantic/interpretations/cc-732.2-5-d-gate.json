@@ -1,0 +1,37 @@
+{
+  "interpretation_bundle_id": "interp-cc-732.2-5-d-gate-v1",
+  "provision": "Criminal Code 732.2(5)(d)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:732.2(5)",
+      "language": "en",
+      "text": "Where person convicted of offence(5)Where an offender who is bound by a probation order is convicted of an offence, including an offence under section 733.1, and(a)the time within which an appeal may be taken against that conviction has expired and the offender has not taken an appeal,(b)the offender has taken an appeal against that conviction and the appeal has been dismissed, or(c)the offender has given written notice to the court that convicted the offender that the offender elects not to appeal the conviction or has abandoned the appeal, as the case may be,in addition to any punishment that may be imposed for that offence, the court that made the probation order may, on application by the prosecutor, require the offender to appear before it and, after hearing the prosecutor and the offender,(d)where the probation order was made under paragraph 731(1)(a), revoke the order and impose any sentence that could have been imposed if the passing of sentence had not been suspended, or(e)make such changes to the optional conditions as the court deems desirable, or extend the period for which the order is to remain in force for such period, not exceeding one year, as the court deems desirable,and the court shall thereupon endorse the probation order accordingly and, if it changes the optional conditions or extends the period for which the order is to remain in force, inform the offender of its action and give the offender a copy of the order so endorsed.",
+      "sha256": "6cf7a93fe13df9559120b23384fef0767cafe64190166500cc37a09628029a76"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:732.2(5)",
+      "language": "fr",
+      "text": "Cas de perpétration d’une infraction(5)Lorsque le délinquant soumis à une ordonnance de probation est déclaré coupable d’une infraction, y compris une infraction visée à l’article 733.1, et que, selon le cas :a)le délai durant lequel un appel de cette déclaration de culpabilité peut être interjeté est expiré ou le délinquant n’a pas interjeté appel,b)il a interjeté appel de cette déclaration de culpabilité et l’appel a été rejeté,c)il a donné avis écrit au tribunal qui l’a déclaré coupable qu’il a choisi de ne pas interjeter appel de cette déclaration de culpabilité ou d’abandonner son appel, selon le cas,en sus de toute peine qui peut être infligée pour cette infraction, le tribunal qui a rendu l’ordonnance de probation peut, à la demande du poursuivant, ordonner au délinquant de comparaître devant lui et, après audition du poursuivant et du délinquant :d)lorsque l’ordonnance de probation a été rendue aux termes de l’alinéa 731(1)a), révoquer l’ordonnance et infliger toute peine qui aurait pu être infligée si le prononcé de la peine n’avait pas été suspendu;e)apporter aux conditions facultatives les modifications qu’il estime souhaitables ou prolonger la durée d’application de l’ordonnance pour la période, d’au plus un an, qu’il estime souhaitable.Dès lors, le tribunal vise l’ordonnance de probation en conséquence et, s’il modifie les conditions facultatives de l’ordonnance ou en prolonge la durée d’application, il en informe le délinquant et lui remet une copie de l’ordonnance ainsi visée.",
+      "sha256": "119b49a769584725e9b8927a6ddda63e94b3a8e66a0a00dd271bd8f3438ad072"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "For an order made under s. 731(1)(a), the court may revoke the probation order and impose any sentence that could have been imposed if passing of sentence had not been suspended, in addition to any punishment for the new offence.",
+    "formal_gate": "p1&p2&p3&p4&p5",
+    "scope": "Criminal Code 732.2(5)(d) (CC-732.2-5-D). Declared findings for power before overrides. Test: p1&p2&p3&p4&p5."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = An offender bound by a probation order is convicted of an offence, including a possible s. 733.1 offence.",
+    "p2 = One of 732.2(5)(a), (b) or (c) is satisfied, subject to the bilingual reservations in (a) and the abandonment limb of (c).",
+    "p3 = The prosecutor applies to the court that made the probation order.",
+    "p4 = The court hears the prosecutor and the offender.",
+    "p5 = The original probation order was made under s. 731(1)(a)."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

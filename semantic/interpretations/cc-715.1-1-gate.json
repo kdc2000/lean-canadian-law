@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-715.1-1-gate-v1",
+  "provision": "Criminal Code 715.1(1)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:715.1(1)",
+      "language": "en",
+      "text": "(1)In any proceeding against an accused in which a victim or other witness was under the age of eighteen years at the time the offence is alleged to have been committed, a video recording made within a reasonable time after the alleged offence, in which the victim or witness describes the acts complained of, is admissible in evidence if the victim or witness, while testifying, adopts the contents of the video recording, unless the presiding judge or justice is of the opinion that admission of the video recording in evidence would interfere with the proper administration of justice.",
+      "sha256": "5aff9a16181900702c8ad8ef7b2fef7f76bd1d9deae02c9224e04eac866a181f"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:715.1(1)",
+      "language": "fr",
+      "text": "(1)Dans les procédures dirigées contre l’accusé, dans le cas où une victime ou un témoin est âgé de moins de dix-huit ans au moment de la perpétration de l’infraction reprochée, l’enregistrement vidéo réalisé dans un délai raisonnable après la perpétration de l’infraction reprochée et montrant la victime ou le témoin en train de décrire les faits à l’origine de l’accusation est, sauf si le juge ou le juge de paix qui préside est d’avis que cela nuirait à la bonne administration de la justice, admissible en preuve si la victime ou le témoin confirme dans son témoignage le contenu de l’enregistrement.",
+      "sha256": "913cbd7f4ebb8f48cbd905af71f546d93dc088454c5cdaa726c0403a5071691c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The victim’s or other witness’s video recording is admissible when the age, timing, content and adoption requirements are met and admission would not interfere with the proper administration of justice in the presiding judge’s or justice’s opinion.",
+    "formal_gate": "p1&p2&p3&p4",
+    "scope": "Criminal Code 715.1(1) (CC-715.1-1). Declared findings for permission before overrides. Test: p1&p2&p3&p4."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = This is a proceeding against an accused, and the victim or other witness was under eighteen when the offence was allegedly committed.",
+    "p2 = A video was made within a reasonable time after the alleged offence and shows the victim or witness describing the acts complained of.",
+    "p3 = The victim or witness adopts the contents while testifying.",
+    "p4 = The presiding judge or justice does not consider admission to interfere with the proper administration of justice."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

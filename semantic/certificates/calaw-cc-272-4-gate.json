@@ -1,0 +1,152 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-272-4-gate",
+  "declaration": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate",
+  "module": "CaLaw.Semantics.CcSexualOffencesMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "b29e51a6cd6a2c99b43fcb972dc9723bb29e5881b725da26cd26cd8230822753",
+    "interpretation_sha256": "0cfee2794836bd0b3798ccdba17886aa0e6575db628b844a6f91de5dfb4b3f43",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "866bb47f25ae8f1142adf455c85eddec5e452c9a722bcb4b6dbced847034e018"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-272-4-gate",
+    "declaration": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate",
+    "theorem": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)",
+    "axioms": [
+      "propext"
+    ],
+    "proof_identity": "cd612bb5eeab454b5617bacbc93d21aa2eb3aba0f34d1dc9dcfb99878273ec7a",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.correct proves the declared expected statement in the consumer workspace; axioms ['propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings), (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x) ↔ (CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-272-4-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcSexualOffencesMeaning",
+    "declaration": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:272(4)",
+        "revision": "855cdfc",
+        "sha256": "05ab8cc943cf66392fa79f6642b63f03ac21fdbeb07c6cb76f70e4dcdd4405ae",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:272(4)",
+        "revision": "855cdfc",
+        "sha256": "768f48d3240f4d7f3614ba28e2c22e4d996e2b5f302ee4513f60902e9062f83c",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-272-4-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.Findings",
+      "proposition": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.reference x",
+      "target": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "subsectionThree": "x.hasSubsectionThree = true",
+      "priorConvictionSequence": "x.hasPriorConvictionSequence = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcSexualOffencesMeaning.CC_272_4.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 272(4) (CC-272-4). Declared findings for duty before overrides. Test: subsectionThree&priorConvictionSequence."
+  },
+  "envelope_id": "c954a5cb1806f96f2a6b8b7096b94e0c5684d87ff6f4fa1b7095cb5791fbcbf6"
+}

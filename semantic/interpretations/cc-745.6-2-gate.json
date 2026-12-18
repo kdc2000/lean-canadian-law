@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-745.6-2-gate-v1",
+  "provision": "Criminal Code 745.6(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:745.6(2)",
+      "language": "en",
+      "text": "Exception — multiple murderers(2)A person who has been convicted of more than one murder may not make an application under subsection (1), whether or not proceedings were commenced in respect of any of the murders before another murder was committed.",
+      "sha256": "772c601548dff0e6470973ecc89984f7a64a67132f712f3dd2216d8973096263"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:745.6(2)",
+      "language": "fr",
+      "text": "Exception — auteurs de meurtres multiples(2)La personne déclarée coupable de plus d’un meurtre ne peut présenter une demande en vertu du paragraphe (1), que des procédures aient ou non été engagées à l’égard d’un des meurtres au moment de la commission d’un autre meurtre.",
+      "sha256": "89b49876e899dbd00a4d32e245c24397cb422b868a3e2de1d8ef969754167290"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person convicted of more than one murder cannot apply under subsection (1) within the scope of this bar, regardless of whether proceedings for any of the murders were commenced before another murder was committed. S.C. 1996, c. 34, section 6 applies the bar only if at least one murder of conviction occurred after the subsection came into force, January 9, 1997.",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 745.6(2) (CC-745.6-2). Declared findings for prohibition before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The person was convicted of more than one murder.",
+    "p2 = At least one murder of conviction was committed after this subsection came into force within the scope of S.C. 1996, c. 34, section 6."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

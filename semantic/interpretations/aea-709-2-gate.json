@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-aea-709-2-gate-v1",
+  "provision": "Criminal Code 709(2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:709(2)",
+      "language": "en",
+      "text": "Idem(2)A decision under subsection (1) is deemed to have been made at the trial held in relation to the proceedings mentioned in that subsection.",
+      "sha256": "9120848f8c237294744eef3515fd53358cb528df690d18ded43d8738d458c5d8"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:709(2)",
+      "language": "fr",
+      "text": "Idem(2)La décision prise en vertu du paragraphe (1) est réputée avoir été prise au procès auquel se rapportent les procédures qui y sont visées.",
+      "sha256": "9b81263b187413439b807fa2c041bc7e1a3a8797ff63a13b3f7d66a32ffe84a3"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A decision under s. 709(1) is deemed to have been made at the trial held in relation to the proceedings mentioned in s. 709(1).",
+    "formal_gate": "decisionUnder709_1&relatedTrial",
+    "scope": "Criminal Code 709(2) (AEA-709-2). Declared findings for applicationGate before overrides. Test: decisionUnder709_1&relatedTrial."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

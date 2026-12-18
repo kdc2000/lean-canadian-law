@@ -1,0 +1,31 @@
+{
+  "interpretation_bundle_id": "interp-cc-215-2-b-gate-v1",
+  "provision": "Criminal Code 215(2)(b)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:215(2)",
+      "language": "en",
+      "text": "Offence(2)Every person commits an offence who, being under a legal duty within the meaning of subsection (1), fails without lawful excuse to perform that duty, if(a)with respect to a duty imposed by paragraph (1)(a) or (b),(i)the person to whom the duty is owed is in destitute or necessitous circumstances, or(ii)the failure to perform the duty endangers the life of the person to whom the duty is owed, or causes or is likely to cause the health of that person to be endangered permanently; or(b)with respect to a duty imposed by paragraph (1)(c), the failure to perform the duty endangers the life of the person to whom the duty is owed or causes or is likely to cause the health of that person to be injured permanently.",
+      "sha256": "4d402f36f0b0d974cd62485b096876e7ae468c4b8858158cfae18be2049ae7ec"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:215(2)",
+      "language": "fr",
+      "text": "Infraction(2)Commet une infraction quiconque, ayant une obligation légale au sens du paragraphe (1), omet, sans excuse légitime, de remplir cette obligation, si :a)à l’égard d’une obligation imposée par l’alinéa (1)a) ou b) :(i)ou bien la personne envers laquelle l’obligation doit être remplie se trouve dans le dénuement ou dans le besoin,(ii)ou bien l’omission de remplir l’obligation met en danger la vie de la personne envers laquelle cette obligation doit être remplie, ou expose, ou est de nature à exposer, à un péril permanent la santé de cette personne;b)à l’égard d’une obligation imposée par l’alinéa (1)c), l’omission de remplir l’obligation met en danger la vie de la personne envers laquelle cette obligation doit être remplie, ou cause, ou est de nature à causer, un tort permanent à la santé de cette personne.",
+      "sha256": "727d2fca70011f5e99f3bd70069671c2ffef75f2c59d110410a68ecda7bc0816"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "A person under a legal duty imposed by s. 215(1)(c) commits an offence if they fail without lawful excuse to perform it, and the failure endangers the life of the person owed the duty, or causes or is likely to cause that person's health to be injured permanently. Case-law gap: 'lawful excuse'. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "dutyUnder215_1c&failsToPerformDuty&!hasLawfulExcuse&(endangersLife|causesOrLikelyPermanentHealthInjury)",
+    "scope": "Criminal Code 215(2)(b) (CC-215-2-b). Typed condition before overrides. Test: dutyUnder215_1c&failsToPerformDuty&!hasLawfulExcuse&(endangersLife|causesOrLikelyPermanentHealthInjury)."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

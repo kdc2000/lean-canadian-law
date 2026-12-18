@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-apb-707-3-gate-v1",
+  "provision": "Criminal Code 707(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:707(3)",
+      "language": "en",
+      "text": "Review of detention(3)If the judge before whom a witness is brought under this section is not satisfied that the continued detention of the witness is justified, the judge shall order them to be discharged or to be released on recognizance, with or without sureties, so that the witness will appear and give evidence when required. However, if the judge is satisfied that the continued detention of the witness is justified, the judge may order their continued detention until they do what is required of them under section 550 or the trial is concluded, or until they appear and give evidence when required, except that the total period of detention of the witness from the time they were first detained in custody shall not in any case exceed 90 days.",
+      "sha256": "4b11f01de69a9bdfebbd3b0ad1e03c541673f525f6a91d18af6c8998832e362b"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:707(3)",
+      "language": "fr",
+      "text": "Décision du juge sur la détention(3)Si le juge devant lequel un témoin est conduit en vertu du présent article n’est pas convaincu que la continuation de la détention du témoin est justifiée, il ordonne que ce dernier soit libéré ou relâché sur engagement, avec ou sans caution, afin de comparaître ou de témoigner au besoin. Toutefois, si le juge est convaincu que la continuation de la détention du témoin est justifiée, il peut ordonner que la détention continue jusqu’à ce que le témoin fasse ce qui est exigé de lui en conformité avec l’article 550 ou que le procès soit terminé, ou jusqu’à ce que le témoin comparaisse et témoigne au besoin, sauf que la durée totale de la détention du témoin à compter de la date où il a été pour la première fois placé en détention sous garde ne peut en aucun cas dépasser quatre-vingt-dix jours.",
+      "sha256": "a57ecc30c80dbfb1feb22ed59fce56174dd9b560b15e476d340b8727725b1587"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "If not satisfied that continued detention of the witness is justified, shall order them discharged or released on recognizance (with or without sureties); if satisfied continued detention is justified, may order continued detention until they comply with s. 550, the trial concludes, or they appear and give evidence when required, except that total detention from first detention shall in no case exceed 90 days.",
+    "formal_gate": "witnessDetained&!continuedDetentionJustified",
+    "scope": "Criminal Code 707(3) (APB-707-3). Declared findings for power before overrides. Test: witnessDetained&!continuedDetentionJustified."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

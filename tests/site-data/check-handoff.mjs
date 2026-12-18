@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { fixture } from "./fixture.mjs";
 
 const dir = mkdtempSync(join(tmpdir(),"handoff-"));
-const generator = fixture(dir);
+const { generator, commitHistory } = fixture(dir);
 const registryFile = join(dir, "docs/rules-blocks.json");
 const registry = JSON.parse(readFileSync(registryFile, "utf8"));
 registry.blocks.push(
@@ -29,6 +29,7 @@ const ok = data => ({ok:true,status:200,json:async()=>data});
 globalThis.fetch = async url => {
   if (!url.startsWith(repo + "/")) return {status:404};
   const path = url.slice(repo.length);
+  if (path.startsWith("/commits?")) return ok(commitHistory);
   if (path.startsWith("/issues/comments?")) return ok([
     comment(4,"writer",mark),comment(6,"richardsondx",mark),
     comment(6,"writer","Fixed", "2026-12-13T00:00:00Z")]);

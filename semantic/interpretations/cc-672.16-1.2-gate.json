@@ -1,0 +1,34 @@
+{
+  "interpretation_bundle_id": "interp-cc-672.16-1.2-gate-v1",
+  "provision": "Criminal Code 672.16(1.2)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(1.2)",
+      "language": "en",
+      "text": "Residency as a condition of disposition(1.2)Subject to paragraphs (1.1)(b) and (c), if the accused is subject to a disposition made under paragraph 672.54(b) that requires the accused to reside at a specified place, an assessment ordered under section 672.121 shall require the accused to reside at the same place.",
+      "sha256": "92bc0e8a10f86809704640d294f0d139f58d2452c7b15611d499c6b7db432c94"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:672.16(1.2)",
+      "language": "fr",
+      "text": "Décision comportant une condition de résidence(1.2)Sous réserve des alinéas (1.1)b) et c), si l’accusé fait l’objet d’une décision rendue en vertu de l’alinéa 672.54b) qui l’oblige à résider dans le lieu qui y est précisé, l’ordonnance d’évaluation rendue à son égard en vertu de l’article 672.121 requiert qu’il continue de résider au même endroit.",
+      "sha256": "375c461bc7e33d989be9309295defe25b793d51c7a69f55d3018159462b14b80"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Require the accused to continue residing at the place specified by a paragraph 672.54(b) disposition, subject to the custody exceptions in paragraphs 672.16(1.1)(b) and (c).",
+    "formal_gate": "p1&p2",
+    "scope": "Criminal Code 672.16(1.2) (CC-672.16-1.2). Declared findings for duty before overrides. Test: p1&p2."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The Review Board makes an assessment order under section 672.121 in respect of the accused.",
+    "p2 = A paragraph 672.54(b) disposition requires the accused to reside at a specified place."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

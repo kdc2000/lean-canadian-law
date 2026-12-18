@@ -1,0 +1,32 @@
+{
+  "interpretation_bundle_id": "interp-cc-272-4-gate-v1",
+  "provision": "Criminal Code 272(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:272(4)",
+      "language": "en",
+      "text": "Sequence of convictions only(4)For the purposes of subsection (3), the only question to be considered is the sequence of convictions and no consideration shall be given to the sequence of commission of offences or whether any offence occurred before or after any conviction.",
+      "sha256": "05ab8cc943cf66392fa79f6642b63f03ac21fdbeb07c6cb76f70e4dcdd4405ae"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:272(4)",
+      "language": "fr",
+      "text": "Précision relative aux condamnations antérieures(4)Pour l’application du paragraphe (3), il est tenu compte de l’ordre des déclarations de culpabilité et non de l’ordre de perpétration des infractions, ni du fait qu’une infraction a été commise avant ou après une déclaration de culpabilité.",
+      "sha256": "768f48d3240f4d7f3614ba28e2c22e4d996e2b5f302ee4513f60902e9062f83c"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "When applying subsection (3), consider only the order of convictions. Do not consider the order of commission or whether any offence occurred before or after any conviction.",
+    "formal_gate": "subsectionThree&priorConvictionSequence",
+    "scope": "Criminal Code 272(4) (CC-272-4). Declared findings for duty before overrides. Test: subsectionThree&priorConvictionSequence."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "Named findings supply a scoped reading of the statement, including any referenced tests. Inclusive definitions cover the stated examples only."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}

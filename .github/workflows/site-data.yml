@@ -31,13 +31,10 @@ permissions:
   pull-requests: read
 
 jobs:
-  claim-cap:
-    if: >-
-      (github.event_name == 'issues' && github.event.action != 'closed') ||
-      github.event_name == 'schedule' ||
-      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+  claim-gate:
+    if: github.event_name == 'issues' && github.event.action != 'closed'
     runs-on: ubuntu-latest
-    concurrency: federal-claim-cap
+    concurrency: claim-gate-${{ github.event.issue.number }}
     permissions:
       contents: read
       issues: write
@@ -49,15 +46,20 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             tools/claim_cap.py
+            tools/claim_gate.py
+            tools/federal-picture.json
+            semantic/coverage.json
             docs/rules-blocks.json
+            docs/claim-catalog.json
+            docs/regional-reviews.json
           sparse-checkout-cone-mode: false
-      - run: python3 tools/claim_cap.py --apply
+      - run: python3 tools/claim_gate.py --apply
         env:
           GH_TOKEN: ${{ github.token }}
 
   publish:
     # Bot closures do not trigger another workflow. Read the final issue list.
-    needs: claim-cap
+    needs: claim-gate
     concurrency: site-data
     # A finished check run is what flips a pull request from "checks
     # running" to passed or failed in the data. Regenerate then, but

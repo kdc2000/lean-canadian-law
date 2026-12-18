@@ -1,0 +1,36 @@
+{
+  "interpretation_bundle_id": "interp-cc-727-4-increase-gate-v1",
+  "provision": "Criminal Code 727(4)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:727(4)",
+      "language": "en",
+      "text": "Organizations(4)If, under section 623, the court proceeds with the trial of an organization that has not appeared and pleaded and convicts the organization, the court may, whether or not the organization was notified that a greater punishment would be sought by reason of a previous conviction, make inquiries and hear evidence with respect to previous convictions of the organization and, if any such conviction is proved, may impose a greater punishment by reason of that conviction.",
+      "sha256": "3c77792d7b8d7aa1010a8dfdeae03b781e529952dae538e0196c769442a82984"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:727(4)",
+      "language": "fr",
+      "text": "Cas d’une organisation(4)Lorsque, en conformité avec l’article 623, le tribunal procède à l’instruction des accusations portées contre une organisation qui n’a pas comparu ni inscrit de plaidoyer, il peut, même sans préavis, mais après avoir fait enquête à cet égard, infliger une peine plus sévère à l’accusée en raison de ses condamnations antérieures.",
+      "sha256": "32dc39986063122b09a546d9bff74b74807d3c0d519001d6cfde0c236cfd5047"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "The court may impose greater punishment because of the organization's prior conviction despite lack of notice. English expressly requires conviction in the trial and proof of a previous conviction. French expressly requires a prior inquiry concerning the previous convictions.",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 727(4) (CC-727-4-INCREASE). Declared findings for power before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = The court proceeds under s. 623 with a trial of an organization that has neither appeared nor pleaded.",
+    "p2 = Under the English wording, the organization was convicted and a previous conviction was proved.",
+    "p3 = Under the French wording, the court has first inquired into the previous convictions."
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required.",
+    "Rule qualification: The court may impose greater punishment because of the organization's prior conviction despite lack of notice. English expressly requires conviction in the trial and proof of a previous conviction. French expressly requires a prior inquiry concerning the previous convictions."
+  ],
+  "authorities": []
+}

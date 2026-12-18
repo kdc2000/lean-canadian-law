@@ -1,0 +1,156 @@
+{
+  "schema": "semantica-certificate-envelope/2",
+  "state": "VERIFIED",
+  "reasons": [
+    "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)"
+  ],
+  "counterexample": null,
+  "binding_id": "calaw-cc-269.1-1-gate",
+  "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate",
+  "module": "CaLaw.Semantics.CcAssaultsMeaning",
+  "toolchain": "leanprover/lean4:v4.23.0",
+  "workspace_revision": "calaw-semantics-v2",
+  "assumptions": [],
+  "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)",
+  "certificate_hash": null,
+  "certificate_id": null,
+  "dimensions": {
+    "source_integrity": {
+      "name": "source_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "source_evidence_integrity": {
+      "name": "source_evidence_integrity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "interpretation_provenance": {
+      "name": "interpretation_provenance",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "declared_source_coverage": {
+      "name": "declared_source_coverage",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "formal_declaration_identity": {
+      "name": "formal_declaration_identity",
+      "status": "verified",
+      "detail": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate"
+    },
+    "adapter_or_translation_correctness": {
+      "name": "adapter_or_translation_correctness",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)"
+    },
+    "formal_correspondence": {
+      "name": "formal_correspondence",
+      "status": "verified",
+      "detail": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)"
+    },
+    "domain_restrictions_and_assumptions": {
+      "name": "domain_restrictions_and_assumptions",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "non_vacuity": {
+      "name": "non_vacuity",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "dependency_closure": {
+      "name": "dependency_closure",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "competing_interpretation_status": {
+      "name": "competing_interpretation_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "independent_review_status": {
+      "name": "independent_review_status",
+      "status": "not_checked",
+      "detail": ""
+    },
+    "verification_freshness": {
+      "name": "verification_freshness",
+      "status": "verified",
+      "detail": "checked in this invocation"
+    }
+  },
+  "freshness_inputs": {
+    "source_sha256": "8bfd924164451d9cfc42dc3d9973cbb1d702a0b90e4ce1e4b65a12430858a4a6",
+    "interpretation_sha256": "5ab443b0403b2516b04f1a9b95d678ac85fec833f83854d68a49f1ba9717b573",
+    "declaration_fingerprint": "8f6f755dfb29a010fc638caa3c81adec4d325f3a1d1adbef8069774b1f0d2f52",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "binding_sha256": "ce8b056056590a4ab5fd977613ef7e6fc8b5d9b3758c5d8229328081e9c8d33e"
+  },
+  "proof": {
+    "protocol": "semantica-leanproof/2",
+    "state": "VERIFIED",
+    "route": "C",
+    "binding_id": "calaw-cc-269.1-1-gate",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate",
+    "theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.correct",
+    "expected_statement": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "proof_identity": "11a063054eefbc8c2d676816c9c0bbc4ea37f9c47887f0baf8cc5151413e6ee7",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "scope": "∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)",
+    "reasons": [
+      "theorem CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.correct proves the declared expected statement in the consumer workspace; axioms ['Classical.choice', 'Quot.sound', 'propext'] are within the permitted set; certified statement: ∀ (x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings), (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x) ↔ (CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true)"
+    ],
+    "operational_error": null
+  },
+  "binding": {
+    "protocol": "semantica-binding/1",
+    "semantic_id": "calaw-cc-269.1-1-gate",
+    "project_id": "lean-canadian-law",
+    "project_revision": "calaw-semantics-v2",
+    "lean_module": "CaLaw.Semantics.CcAssaultsMeaning",
+    "declaration": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate",
+    "sources": [
+      {
+        "source_id": "laws-lois-xml:C-46:269.1(1)",
+        "revision": "855cdfc",
+        "sha256": "188faeb7100891e8a67fdeac15bf9a1285b12557faa12a6c15ad6f4a953e1c3f",
+        "language": "en"
+      },
+      {
+        "source_id": "laws-lois-xml:C-46:269.1(1)",
+        "revision": "855cdfc",
+        "sha256": "44344e8c9b92a5dd2b1d8ab64efae791a7cf1fbefbf772afb7a12a7f10071474",
+        "language": "fr"
+      }
+    ],
+    "interpretation_bundle_id": "interp-cc-269.1-1-gate-v1",
+    "reference_representation": {
+      "binder": "x : CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.Findings",
+      "proposition": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.reference x",
+      "target": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.evaluate x = true",
+      "relation": "iff"
+    },
+    "variable_mapping": {
+      "official": "x.hasOfficial = true",
+      "officialInstigation": "x.hasOfficialInstigation = true",
+      "officialConsentOrAcquiescence": "x.hasOfficialConsentOrAcquiescence = true",
+      "inflictsTorture": "x.hasInflictsTorture = true"
+    },
+    "domain": {},
+    "assumptions": [],
+    "adapter_id": null,
+    "adapter": null,
+    "native_theorem": "CaLaw.Semantics.CcAssaultsMeaning.CC_269_1_1.correct",
+    "route": "C",
+    "dependencies": [],
+    "expected_scope": "Criminal Code 269.1(1) (CC-269.1-1). Declared findings for prohibition before overrides. Test: (official|officialInstigation|officialConsentOrAcquiescence)&inflictsTorture."
+  },
+  "envelope_id": "69674a0b97347507ff6ca0a2d8c5553db2ea7ec8a3bf390d02437c2308f54fbf"
+}

@@ -1,0 +1,35 @@
+{
+  "interpretation_bundle_id": "interp-cc-372-3-gate-v1",
+  "provision": "Criminal Code 372(3)",
+  "snapshot_revision": "855cdfc",
+  "spans": [
+    {
+      "source_id": "laws-lois-xml:C-46:372(3)",
+      "language": "en",
+      "text": "Harassing communications(3)Everyone commits an offence who, without lawful excuse and with intent to harass a person, repeatedly communicates, or causes repeated communications to be made, with them by a means of telecommunication.",
+      "sha256": "8a23af63d56fc7b60cd9aec91e4d14468ccc2c4d42bb2b3ec053682c8584f7eb"
+    },
+    {
+      "source_id": "laws-lois-xml:C-46:372(3)",
+      "language": "fr",
+      "text": "Communications harcelantes(3)Commet une infraction quiconque, sans excuse légitime et avec l’intention de harceler quelqu’un, communique avec lui de façon répétée ou fait en sorte que des communications répétées lui soient faites, par un moyen de télécommunication.",
+      "sha256": "4dcc6f11b9948a3c2ffa4658a57a1966a3aa873feabca056f5f357ffdf754f7e"
+    }
+  ],
+  "readings": {
+    "encoded_statement": "Without lawful excuse, a person commits an offence by repeatedly communicating or causing repeated telecommunications communications with a person, intending to harass them. Prose conditions marked debt (Design Plan v2).",
+    "formal_gate": "p1&p2&p3",
+    "scope": "Criminal Code 372(3) (CC-372-3). Declared findings for prohibition before overrides. Test: p1&p2&p3."
+  },
+  "assumptions": [
+    "Same subject, proceeding and relevant period. & requires both, | allows either or both, ! negates.",
+    "The test checks satisfaction of the listed premises only. Each conditional direction is satisfied when inapplicable or complied with.",
+    "p1 = the person has no lawful excuse",
+    "p2 = the person intends to harass",
+    "p3 = communications with the person are repeated and made by telecommunications"
+  ],
+  "unresolved": [
+    "Fact finding, cross-references, overrides and ultimate legal result. Independent bilingual review of the reading is required."
+  ],
+  "authorities": []
+}
